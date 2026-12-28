@@ -1,0 +1,202 @@
+[
+  {
+    "id": "ho_demoblaze.s0.n_products",
+    "step": 0,
+    "question": "How many products are listed on the page?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "9",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_demoblaze.s0.first_price",
+    "step": 0,
+    "question": "What is the price of the first product listed?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "$360",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_demoblaze.s0.third_name",
+    "step": 0,
+    "question": "What is the name of the 3rd product listed?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "Nexus 6",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_demoblaze.s0.email",
+    "step": 0,
+    "question": "What email address does the 'Get in Touch' section give?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "demo@blazemeter.com",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_demoblaze.s0.first_href",
+    "step": 0,
+    "question": "What URL does the first product's link point to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "prod.html?idp_=1",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_demoblaze.s1.n_products",
+    "step": 1,
+    "question": "How many products are listed now?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "6",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_demoblaze.s1.cheapest",
+    "step": 1,
+    "question": "Which listed product is the cheapest?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": null,
+    "choices": null,
+    "error": "TypeError: truth() returned NoneType, expected str"
+  },
+  {
+    "id": "ho_demoblaze.s2.price",
+    "step": 2,
+    "question": "What price is shown for this product (as written)?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "$700 *includes tax",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_demoblaze.s2.title",
+    "step": 2,
+    "question": "Which product's page is open?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "MacBook air",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_demoblaze.s2.can_add",
+    "step": 2,
+    "question": "Is there an 'Add to cart' control on this page?",
+    "kind": "affordance",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_demoblaze.s4.cart_items",
+    "step": 4,
+    "question": "How many products are in the cart?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "1",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_demoblaze.s4.total",
+    "step": 4,
+    "question": "What total does the cart show?",
+    "kind": "text",
+    "answer_type": "int",
+    "answer": "700",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_demoblaze.s4.row_product",
+    "step": 4,
+    "question": "Which product is in the first cart row?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "MacBook air",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_demoblaze.s5.dialog",
+    "step": 5,
+    "question": "What is the title of the dialog that is open?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Place order",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_demoblaze.s5.n_fields",
+    "step": 5,
+    "question": "How many text fields does the order dialog contain?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "6",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_demoblaze.s6.name_value",
+    "step": 6,
+    "question": "What is entered in the Name field?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "Ho Tester",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_demoblaze.s7.card_value",
+    "step": 7,
+    "question": "What is entered in the credit card field?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "4111 1111 1111 1111",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_demoblaze.s7.country_value",
+    "step": 7,
+    "question": "What is entered in the Country field?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "(empty)",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_demoblaze.s8.feedback",
+    "step": 8,
+    "question": "What message heading appears after the purchase?",
+    "kind": "feedback",
+    "answer_type": "string",
+    "answer": "Thank you for your purchase!",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_demoblaze.s8.amount",
+    "step": 8,
+    "question": "What amount (USD) does the purchase confirmation state?",
+    "kind": "feedback",
+    "answer_type": "int",
+    "answer": "700",
+    "choices": null,
+    "error": null
+  }
+]

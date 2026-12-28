@@ -1,0 +1,57 @@
+{
+  "task": "github_repo",
+  "url": "https://github.com/microsoft/playwright",
+  "steps": [
+    {
+      "step": 0,
+      "action": "initial load",
+      "url": "https://github.com/microsoft/playwright",
+      "error": null,
+      "viewport_hidden_roots": 83
+    },
+    {
+      "step": 1,
+      "action": "open packages folder",
+      "url": "https://github.com/microsoft/playwright/tree/main/packages",
+      "error": null,
+      "viewport_hidden_roots": 103
+    },
+    {
+      "step": 2,
+      "action": "open playwright-core folder",
+      "url": "https://github.com/microsoft/playwright/tree/main/packages/playwright-core",
+      "error": null,
+      "viewport_hidden_roots": 121
+    },
+    {
+      "step": 3,
+      "action": "open package.json",
+      "url": "https://github.com/microsoft/playwright/blob/main/packages/playwright-core/package.json",
+      "error": null,
+      "viewport_hidden_roots": 114
+    },
+    {
+      "step": 4,
+      "action": "back to repo root",
+      "url": "https://github.com/microsoft/playwright",
+      "error": null,
+      "viewport_hidden_roots": 83
+    },
+    {
+      "step": 5,
+      "action": "open Issues tab",
+      "url": "https://github.com/microsoft/playwright/issues",
+      "error": null,
+      "viewport_hidden_roots": 49,
+      "probe_mutated_page": true
+    },
+    {
+      "step": 6,
+      "action": "open Pull requests tab",
+      "url": "https://github.com/microsoft/playwright/pulls",
+      "error": null,
+      "viewport_hidden_roots": 48,
+      "restore_mismatch": true
+    }
+  ]
+}

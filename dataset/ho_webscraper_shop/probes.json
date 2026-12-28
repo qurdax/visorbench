@@ -1,0 +1,202 @@
+[
+  {
+    "id": "ho_webscraper_shop.s0.subheading",
+    "step": 0,
+    "question": "What is the second-level heading above the welcome text?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "E-commerce training site",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_webscraper_shop.s0.n_items",
+    "step": 0,
+    "question": "How many products are shown in the top-items list?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "3",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_webscraper_shop.s0.first_full_title",
+    "step": 0,
+    "question": "What is the full (untruncated) name of the first product shown?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "Toshiba Portege Z30-C-16J Grey",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_webscraper_shop.s0.address",
+    "step": 0,
+    "question": "What postal address is given in the page footer?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "Ubelu 5-71, Adazi, Latvia, LV-2164",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_webscraper_shop.s0.n_categories",
+    "step": 0,
+    "question": "How many top-level product categories does the side menu list?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "2",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_webscraper_shop.s1.heading",
+    "step": 1,
+    "question": "Which category page is open now (its heading)?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Computers category",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_webscraper_shop.s1.subcats",
+    "step": 1,
+    "question": "How many subcategories does the side menu show under Computers?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "2",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_webscraper_shop.s2.items",
+    "step": 2,
+    "question": "How many items does the laptop listing report in total?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "117",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_webscraper_shop.s2.second_name",
+    "step": 2,
+    "question": "What is the name of the 2nd laptop on this page?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "Aspire E1-510",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_webscraper_shop.s2.last_page",
+    "step": 2,
+    "question": "What is the highest page number offered in the pagination?",
+    "kind": "offscreen",
+    "answer_type": "int",
+    "answer": "20",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_webscraper_shop.s3.page",
+    "step": 3,
+    "question": "Which page of the laptop listing is shown?",
+    "kind": "change",
+    "answer_type": "int",
+    "answer": "2",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_webscraper_shop.s3.third_price",
+    "step": 3,
+    "question": "What is the price of the 3rd laptop on this page?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "$745.99",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_webscraper_shop.s3.has_prev",
+    "step": 3,
+    "question": "Is there a link to the previous page?",
+    "kind": "affordance",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_webscraper_shop.s4.title",
+    "step": 4,
+    "question": "What is the name of the product being viewed?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Inspiron 15",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_webscraper_shop.s4.active_hdd",
+    "step": 4,
+    "question": "Which HDD option is currently selected?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "128",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_webscraper_shop.s4.disabled_hdd",
+    "step": 4,
+    "question": "Which HDD option cannot be chosen?",
+    "kind": "affordance",
+    "answer_type": "string",
+    "answer": "1024",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_webscraper_shop.s4.stars",
+    "step": 4,
+    "question": "How many rating stars does this product show?",
+    "kind": "attribute",
+    "answer_type": "int",
+    "answer": "3",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_webscraper_shop.s5.price",
+    "step": 5,
+    "question": "What price is shown after the last action?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "$765.99",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_webscraper_shop.s7.heading",
+    "step": 7,
+    "question": "What is the heading of the listing shown now?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Phones / Touch",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_webscraper_shop.s7.cheapest_name",
+    "step": 7,
+    "question": "Which phone on this page has the lowest price?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "Nokia 123",
+    "choices": null,
+    "error": null
+  }
+]

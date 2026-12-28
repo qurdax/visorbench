@@ -1,0 +1,8 @@
+# page https://the-internet.herokuapp.com/checkboxes
+a Skip to content
+main
+ cb
+ cb [checked]
+footer
+ a Elemental Selenium
+ a Sauce Labs

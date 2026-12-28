@@ -1,0 +1,20 @@
+- heading "Quotes to Scrape" [level=1]:
+  - link "Quotes to Scrape":
+    - /url: /
+- paragraph:
+  - link "Login":
+    - /url: /login
+- text: Username
+- textbox "Username Password": agent
+- text: Password
+- textbox
+- button "Login"
+- contentinfo:
+  - paragraph:
+    - text: "Quotes by:"
+    - link "GoodReads.com":
+      - /url: https://www.goodreads.com/quotes
+  - paragraph:
+    - text: Made with ❤ by
+    - link "Zyte":
+      - /url: https://www.zyte.com

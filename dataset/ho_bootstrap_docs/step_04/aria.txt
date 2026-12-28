@@ -1,0 +1,985 @@
+- link "Skip to main content":
+  - /url: "#content"
+- link "Skip to docs navigation":
+  - /url: "#bd-docs-nav"
+- banner:
+  - navigation "Main navigation":
+    - link "Bootstrap":
+      - /url: /docs/5.3/getting-started/introduction/
+      - img "Bootstrap"
+    - button "Search docs…": Search docs… ⌘K
+    - list:
+      - listitem:
+        - link "Docs":
+          - /url: /docs/5.3/getting-started/introduction/
+      - listitem:
+        - link "Examples":
+          - /url: /docs/5.3/examples/
+      - listitem:
+        - link "Icons":
+          - /url: https://icons.getbootstrap.com/
+      - listitem:
+        - link "Blog":
+          - /url: https://blog.getbootstrap.com/
+    - list:
+      - listitem:
+        - link "GitHub":
+          - /url: https://github.com/twbs
+          - img "GitHub"
+      - listitem:
+        - link "X":
+          - /url: https://x.com/getbootstrap
+          - img "X"
+      - listitem:
+        - link "Open Collective":
+          - /url: https://opencollective.com/bootstrap
+          - img "Open Collective"
+      - listitem
+      - listitem:
+        - button "Bootstrap v5.3 (switch to other versions)"
+      - listitem
+      - listitem:
+        - button "Toggle theme (light)"
+- complementary:
+  - navigation "Docs navigation":
+    - list:
+      - listitem:
+        - strong: Getting started
+        - list:
+          - listitem:
+            - link "Introduction":
+              - /url: /docs/5.3/getting-started/introduction
+          - listitem:
+            - link "Download":
+              - /url: /docs/5.3/getting-started/download
+          - listitem:
+            - link "Contents":
+              - /url: /docs/5.3/getting-started/contents
+          - listitem:
+            - link "Browsers & devices":
+              - /url: /docs/5.3/getting-started/browsers-devices
+          - listitem:
+            - link "JavaScript":
+              - /url: /docs/5.3/getting-started/javascript
+          - listitem:
+            - link "Webpack":
+              - /url: /docs/5.3/getting-started/webpack
+          - listitem:
+            - link "Parcel":
+              - /url: /docs/5.3/getting-started/parcel
+          - listitem:
+            - link "Vite":
+              - /url: /docs/5.3/getting-started/vite
+          - listitem:
+            - link "Accessibility":
+              - /url: /docs/5.3/getting-started/accessibility
+          - listitem:
+            - link "RFS":
+              - /url: /docs/5.3/getting-started/rfs
+          - listitem:
+            - link "RTL":
+              - /url: /docs/5.3/getting-started/rtl
+          - listitem:
+            - link "Contribute":
+              - /url: /docs/5.3/getting-started/contribute
+      - listitem:
+        - strong: Customize
+        - list:
+          - listitem:
+            - link "Overview":
+              - /url: /docs/5.3/customize/overview
+          - listitem:
+            - link "Sass":
+              - /url: /docs/5.3/customize/sass
+          - listitem:
+            - link "Options":
+              - /url: /docs/5.3/customize/options
+          - listitem:
+            - link "Color":
+              - /url: /docs/5.3/customize/color
+          - listitem:
+            - link "Color modes":
+              - /url: /docs/5.3/customize/color-modes
+          - listitem:
+            - link "Components":
+              - /url: /docs/5.3/customize/components
+          - listitem:
+            - link "CSS variables":
+              - /url: /docs/5.3/customize/css-variables
+          - listitem:
+            - link "Optimize":
+              - /url: /docs/5.3/customize/optimize
+      - listitem:
+        - strong: Layout
+        - list:
+          - listitem:
+            - link "Breakpoints":
+              - /url: /docs/5.3/layout/breakpoints
+          - listitem:
+            - link "Containers":
+              - /url: /docs/5.3/layout/containers
+          - listitem:
+            - link "Grid":
+              - /url: /docs/5.3/layout/grid
+          - listitem:
+            - link "Columns":
+              - /url: /docs/5.3/layout/columns
+          - listitem:
+            - link "Gutters":
+              - /url: /docs/5.3/layout/gutters
+          - listitem:
+            - link "Utilities":
+              - /url: /docs/5.3/layout/utilities
+          - listitem:
+            - link "Z-index":
+              - /url: /docs/5.3/layout/z-index
+          - listitem:
+            - link "CSS Grid":
+              - /url: /docs/5.3/layout/css-grid
+      - listitem:
+        - strong: Content
+        - list:
+          - listitem:
+            - link "Reboot":
+              - /url: /docs/5.3/content/reboot
+          - listitem:
+            - link "Typography":
+              - /url: /docs/5.3/content/typography
+          - listitem:
+            - link "Images":
+              - /url: /docs/5.3/content/images
+          - listitem:
+            - link "Tables":
+              - /url: /docs/5.3/content/tables
+          - listitem:
+            - link "Figures":
+              - /url: /docs/5.3/content/figures
+      - listitem:
+        - strong: Forms
+        - list:
+          - listitem:
+            - link "Overview":
+              - /url: /docs/5.3/forms/overview
+          - listitem:
+            - link "Form control":
+              - /url: /docs/5.3/forms/form-control
+          - listitem:
+            - link "Select":
+              - /url: /docs/5.3/forms/select
+          - listitem:
+            - link "Checks & radios":
+              - /url: /docs/5.3/forms/checks-radios
+          - listitem:
+            - link "Range":
+              - /url: /docs/5.3/forms/range
+          - listitem:
+            - link "Input group":
+              - /url: /docs/5.3/forms/input-group
+          - listitem:
+            - link "Floating labels":
+              - /url: /docs/5.3/forms/floating-labels
+          - listitem:
+            - link "Layout":
+              - /url: /docs/5.3/forms/layout
+          - listitem:
+            - link "Validation":
+              - /url: /docs/5.3/forms/validation
+      - listitem:
+        - strong: Components
+        - list:
+          - listitem:
+            - link "Accordion":
+              - /url: /docs/5.3/components/accordion
+          - listitem:
+            - link "Alerts":
+              - /url: /docs/5.3/components/alerts
+          - listitem:
+            - link "Badge":
+              - /url: /docs/5.3/components/badge
+          - listitem:
+            - link "Breadcrumb":
+              - /url: /docs/5.3/components/breadcrumb
+          - listitem:
+            - link "Buttons":
+              - /url: /docs/5.3/components/buttons
+          - listitem:
+            - link "Button group":
+              - /url: /docs/5.3/components/button-group
+          - listitem:
+            - link "Card":
+              - /url: /docs/5.3/components/card
+          - listitem:
+            - link "Carousel":
+              - /url: /docs/5.3/components/carousel
+          - listitem:
+            - link "Close button":
+              - /url: /docs/5.3/components/close-button
+          - listitem:
+            - link "Collapse":
+              - /url: /docs/5.3/components/collapse
+          - listitem:
+            - link "Dropdowns":
+              - /url: /docs/5.3/components/dropdowns
+          - listitem:
+            - link "List group":
+              - /url: /docs/5.3/components/list-group
+          - listitem:
+            - link "Modal":
+              - /url: /docs/5.3/components/modal
+          - listitem:
+            - link "Navbar":
+              - /url: /docs/5.3/components/navbar
+          - listitem:
+            - link "Navs & tabs":
+              - /url: /docs/5.3/components/navs-tabs
+          - listitem:
+            - link "Offcanvas":
+              - /url: /docs/5.3/components/offcanvas
+          - listitem:
+            - link "Pagination":
+              - /url: /docs/5.3/components/pagination
+          - listitem:
+            - link "Placeholders":
+              - /url: /docs/5.3/components/placeholders
+          - listitem:
+            - link "Popovers":
+              - /url: /docs/5.3/components/popovers
+          - listitem:
+            - link "Progress":
+              - /url: /docs/5.3/components/progress
+          - listitem:
+            - link "Scrollspy":
+              - /url: /docs/5.3/components/scrollspy
+          - listitem:
+            - link "Spinners":
+              - /url: /docs/5.3/components/spinners
+          - listitem:
+            - link "Toasts":
+              - /url: /docs/5.3/components/toasts
+          - listitem:
+            - link "Tooltips":
+              - /url: /docs/5.3/components/tooltips
+      - listitem:
+        - strong: Helpers
+        - list:
+          - listitem:
+            - link "Clearfix":
+              - /url: /docs/5.3/helpers/clearfix
+          - listitem:
+            - link "Color & background":
+              - /url: /docs/5.3/helpers/color-background
+          - listitem:
+            - link "Colored links":
+              - /url: /docs/5.3/helpers/colored-links
+          - listitem:
+            - link "Focus ring":
+              - /url: /docs/5.3/helpers/focus-ring
+          - listitem:
+            - link "Icon link":
+              - /url: /docs/5.3/helpers/icon-link
+          - listitem:
+            - link "Position":
+              - /url: /docs/5.3/helpers/position
+          - listitem:
+            - link "Ratio":
+              - /url: /docs/5.3/helpers/ratio
+          - listitem:
+            - link "Stacks":
+              - /url: /docs/5.3/helpers/stacks
+          - listitem:
+            - link "Stretched link":
+              - /url: /docs/5.3/helpers/stretched-link
+          - listitem:
+            - link "Text truncation":
+              - /url: /docs/5.3/helpers/text-truncation
+          - listitem:
+            - link "Vertical rule":
+              - /url: /docs/5.3/helpers/vertical-rule
+          - listitem:
+            - link "Visually hidden":
+              - /url: /docs/5.3/helpers/visually-hidden
+      - listitem:
+        - strong: Utilities
+        - list:
+          - listitem:
+            - link "API":
+              - /url: /docs/5.3/utilities/api
+          - listitem:
+            - link "Background":
+              - /url: /docs/5.3/utilities/background
+          - listitem:
+            - link "Borders":
+              - /url: /docs/5.3/utilities/borders
+          - listitem:
+            - link "Colors":
+              - /url: /docs/5.3/utilities/colors
+          - listitem:
+            - link "Display":
+              - /url: /docs/5.3/utilities/display
+          - listitem:
+            - link "Flex":
+              - /url: /docs/5.3/utilities/flex
+          - listitem:
+            - link "Float":
+              - /url: /docs/5.3/utilities/float
+          - listitem:
+            - link "Interactions":
+              - /url: /docs/5.3/utilities/interactions
+          - listitem:
+            - link "Link":
+              - /url: /docs/5.3/utilities/link
+          - listitem:
+            - link "Object fit":
+              - /url: /docs/5.3/utilities/object-fit
+          - listitem:
+            - link "Opacity":
+              - /url: /docs/5.3/utilities/opacity
+          - listitem:
+            - link "Overflow":
+              - /url: /docs/5.3/utilities/overflow
+          - listitem:
+            - link "Position":
+              - /url: /docs/5.3/utilities/position
+          - listitem:
+            - link "Shadows":
+              - /url: /docs/5.3/utilities/shadows
+          - listitem:
+            - link "Sizing":
+              - /url: /docs/5.3/utilities/sizing
+          - listitem:
+            - link "Spacing":
+              - /url: /docs/5.3/utilities/spacing
+          - listitem:
+            - link "Text":
+              - /url: /docs/5.3/utilities/text
+          - listitem:
+            - link "Vertical align":
+              - /url: /docs/5.3/utilities/vertical-align
+          - listitem:
+            - link "Visibility":
+              - /url: /docs/5.3/utilities/visibility
+          - listitem:
+            - link "Z-index":
+              - /url: /docs/5.3/utilities/z-index
+      - listitem:
+        - strong: Extend
+        - list:
+          - listitem:
+            - link "Approach":
+              - /url: /docs/5.3/extend/approach
+          - listitem:
+            - link "Icons":
+              - /url: /docs/5.3/extend/icons
+      - listitem:
+        - strong: About
+        - list:
+          - listitem:
+            - link "Overview":
+              - /url: /docs/5.3/about/overview
+          - listitem:
+            - link "Team":
+              - /url: /docs/5.3/about/team
+          - listitem:
+            - link "Brand":
+              - /url: /docs/5.3/about/brand
+          - listitem:
+            - link "License":
+              - /url: /docs/5.3/about/license
+          - listitem:
+            - link "Translations":
+              - /url: /docs/5.3/about/translations
+      - listitem
+      - listitem:
+        - link "Migration":
+          - /url: /docs/5.3/migration/
+- main:
+  - link "View on GitHub":
+    - /url: https://github.com/twbs/bootstrap/blob/v5.3.9/site/src/content/docs/components/collapse.mdx
+  - heading "Collapse" [level=1]
+  - paragraph: Toggle the visibility of content across your project with a few classes and our JavaScript plugins.
+  - strong: On this page
+  - separator
+  - navigation "On this page":
+    - list:
+      - listitem:
+        - link "How it works":
+          - /url: "#how-it-works"
+      - listitem:
+        - link "Example":
+          - /url: "#example"
+      - listitem:
+        - link "Horizontal":
+          - /url: "#horizontal"
+      - listitem:
+        - link "Multiple toggles and targets":
+          - /url: "#multiple-toggles-and-targets"
+      - listitem:
+        - link "Nested collapse":
+          - /url: "#nested-collapse"
+      - listitem:
+        - link "Accessibility":
+          - /url: "#accessibility"
+      - listitem:
+        - link "CSS":
+          - /url: "#css"
+        - list:
+          - listitem:
+            - link "Sass variables":
+              - /url: "#sass-variables"
+          - listitem:
+            - link "Classes":
+              - /url: "#classes"
+      - listitem:
+        - link "Usage":
+          - /url: "#usage"
+        - list:
+          - listitem:
+            - link "Via data attributes":
+              - /url: "#via-data-attributes"
+          - listitem:
+            - link "Via JavaScript":
+              - /url: "#via-javascript"
+          - listitem:
+            - link "Options":
+              - /url: "#options"
+          - listitem:
+            - link "Methods":
+              - /url: "#methods"
+          - listitem:
+            - link "Events":
+              - /url: "#events"
+  - link "ads via Carbon":
+    - /url: https://srv.carbonads.net/ads/click/x/GTND4277FTBDC2QICT74YKQUF6ADE2QEC6YDVZ3JCAAILKQ7CYSI6K7KC6BD62QYFTSILKQIFTAIC5QUCYADVKQUHEYI55QYCEYDE53ECTNCYBZ52K
+    - img "ads via Carbon"
+  - link "Deploy a java app, dynamic website, or ecommerce app in minutes with prebuilt samples.":
+    - /url: https://srv.carbonads.net/ads/click/x/GTND4277FTBDC2QICT74YKQUF6ADE2QEC6YDVZ3JCAAILKQ7CYSI6K7KC6BD62QYFTSILKQIFTAIC5QUCYADVKQUHEYI55QYCEYDE53ECTNCYBZ52K
+  - link "ads via Carbon":
+    - /url: http://carbonads.net/?utm_source=getbootstrapcom&utm_medium=ad_via_link&utm_campaign=in_unit&utm_term=carbon
+  - 'heading "How it worksLink to this section: How it works" [level=2]':
+    - text: How it works
+    - 'link "Link to this section: How it works"':
+      - /url: "#how-it-works"
+      - text: "#"
+  - paragraph:
+    - text: The collapse JavaScript plugin is used to show and hide content. Buttons or anchors are used as triggers that are mapped to specific elements you toggle. Collapsing an element will animate the
+    - code: height
+    - text: from its current value to
+    - code: "0"
+    - text: . Given how CSS handles animations, you cannot use
+    - code: padding
+    - text: on a
+    - code: .collapse
+    - text: element. Instead, use the class as an independent wrapping element.
+  - paragraph:
+    - text: The animation effect of this component is dependent on the
+    - code: prefers-reduced-motion
+    - text: media query. See the
+    - link "reduced motion section of our accessibility documentation":
+      - /url: /docs/5.3/getting-started/accessibility/#reduced-motion
+    - text: .
+  - 'heading "ExampleLink to this section: Example" [level=2]':
+    - text: Example
+    - 'link "Link to this section: Example"':
+      - /url: "#example"
+      - text: "#"
+  - paragraph: "Click the buttons below to show and hide another element via class changes:"
+  - list:
+    - listitem:
+      - code: .collapse
+      - text: hides content
+    - listitem:
+      - code: .collapsing
+      - text: is applied during transitions
+    - listitem:
+      - code: .collapse.show
+      - text: shows content
+  - paragraph:
+    - text: Generally, we recommend using a
+    - code: <button>
+    - text: with the
+    - code: data-bs-target
+    - text: attribute. While not recommended from a semantic point of view, you can also use an
+    - code: <a>
+    - text: link with the
+    - code: href
+    - text: attribute (and a
+    - code: role="button"
+    - text: ). In both cases, the
+    - code: data-bs-toggle="collapse"
+    - text: is required.
+  - paragraph:
+    - button "Link with href"
+    - button "Button with data-bs-target"
+  - text: html
+  - button "Try it on StackBlitz"
+  - button "Copy to clipboard"
+  - code: <p class="d-inline-flex gap-1"> <a class="btn btn-primary" data-bs-toggle="collapse" href="#collapseExample" role="button" aria-expanded="false" aria-controls="collapseExample"> Link with href </a> <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseExample" aria-expanded="false" aria-controls="collapseExample"> Button with data-bs-target </button> </p> <div class="collapse" id="collapseExample"> <div class="card card-body"> Some placeholder content for the collapse component. This panel is hidden by default but revealed when the user activates the relevant trigger. </div> </div>
+  - 'heading "HorizontalLink to this section: Horizontal" [level=2]':
+    - text: Horizontal
+    - 'link "Link to this section: Horizontal"':
+      - /url: "#horizontal"
+      - text: "#"
+  - paragraph:
+    - text: The collapse plugin supports horizontal collapsing. Add the
+    - code: .collapse-horizontal
+    - text: modifier class to transition the
+    - code: width
+    - text: instead of
+    - code: height
+    - text: and set a
+    - code: width
+    - text: on the immediate child element. Feel free to write your own custom Sass, use inline styles, or use our
+    - link "width utilities":
+      - /url: /docs/5.3/utilities/sizing
+    - text: .
+  - paragraph:
+    - text: Please note that while the example below has a
+    - code: min-height
+    - text: set to avoid excessive repaints in our docs, this is not explicitly required.
+    - strong:
+      - text: Only the
+      - code: width
+      - text: on the child element is required.
+  - paragraph:
+    - button "Toggle width collapse"
+  - text: html
+  - button "Try it on StackBlitz"
+  - button "Copy to clipboard"
+  - code: "<p> <button class=\"btn btn-primary\" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target=\"#collapseWidthExample\" aria-expanded=\"false\" aria-controls=\"collapseWidthExample\"> Toggle width collapse </button> </p> <div style=\"min-height: 120px;\"> <div class=\"collapse collapse-horizontal\" id=\"collapseWidthExample\"> <div class=\"card card-body\" style=\"width: 300px;\"> This is some placeholder content for a horizontal collapse. It’s hidden by default and shown when triggered. </div> </div> </div>"
+  - 'heading "Multiple toggles and targetsLink to this section: Multiple toggles and targets" [level=2]':
+    - text: Multiple toggles and targets
+    - 'link "Link to this section: Multiple toggles and targets"':
+      - /url: "#multiple-toggles-and-targets"
+      - text: "#"
+  - paragraph:
+    - text: A
+    - code: <button>
+    - text: or
+    - code: <a>
+    - text: element can show and hide multiple elements by referencing them with a selector in its
+    - code: data-bs-target
+    - text: or
+    - code: href
+    - text: attribute. Conversely, multiple
+    - code: <button>
+    - text: or
+    - code: <a>
+    - text: elements can show and hide the same element if they each reference it with their
+    - code: data-bs-target
+    - text: or
+    - code: href
+    - text: attribute.
+  - paragraph:
+    - button "Toggle first element"
+    - button "Toggle second element"
+    - button "Toggle both elements"
+  - text: html
+  - button "Try it on StackBlitz"
+  - button "Copy to clipboard"
+  - code: <p class="d-inline-flex gap-1"> <a class="btn btn-primary" data-bs-toggle="collapse" href="#multiCollapseExample1" role="button" aria-expanded="false" aria-controls="multiCollapseExample1">Toggle first element</a> <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#multiCollapseExample2" aria-expanded="false" aria-controls="multiCollapseExample2">Toggle second element</button> <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target=".multi-collapse" aria-expanded="false" aria-controls="multiCollapseExample1 multiCollapseExample2">Toggle both elements</button> </p> <div class="row"> <div class="col"> <div class="collapse multi-collapse" id="multiCollapseExample1"> <div class="card card-body"> Some placeholder content for the first collapse component of this multi-collapse example. This panel is hidden by default but revealed when the user activates the relevant trigger. </div> </div> </div> <div class="col"> <div class="collapse multi-collapse" id="multiCollapseExample2"> <div class="card card-body"> Some placeholder content for the second collapse component of this multi-collapse example. This panel is hidden by default but revealed when the user activates the relevant trigger. </div> </div> </div> </div>
+  - 'heading "Nested collapseLink to this section: Nested collapse" [level=2]':
+    - text: Nested collapse
+    - 'link "Link to this section: Nested collapse"':
+      - /url: "#nested-collapse"
+      - text: "#"
+  - paragraph:
+    - text: Collapse triggers can be placed inside another
+    - code: .collapse
+    - text: element. This is useful when you want to progressively reveal additional content.
+  - paragraph:
+    - button "Toggle parent"
+  - text: html
+  - button "Try it on StackBlitz"
+  - button "Copy to clipboard"
+  - code: <p class="d-inline-flex gap-1"> <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseNestedParent" aria-expanded="false" aria-controls="collapseNestedParent"> Toggle parent </button> </p> <div class="collapse" id="collapseNestedParent"> <div class="card card-body"> <p class="mb-2"> This is the parent collapse. It can contain links, buttons, and even other collapse triggers. </p> <p class="d-inline-flex gap-1 mb-0"> <button class="btn btn-outline-primary btn-sm" type="button" data-bs-toggle="collapse" data-bs-target="#collapseNestedChild" aria-expanded="false" aria-controls="collapseNestedChild"> Toggle nested collapse </button> </p> <div class="collapse mt-2" id="collapseNestedChild"> <div class="card card-body"> This is the nested collapse content. </div> </div> </div> </div>
+  - 'heading "AccessibilityLink to this section: Accessibility" [level=2]':
+    - text: Accessibility
+    - 'link "Link to this section: Accessibility"':
+      - /url: "#accessibility"
+      - text: "#"
+  - paragraph:
+    - text: Be sure to add
+    - code: aria-expanded
+    - text: to the control element. This attribute explicitly conveys the current state of the collapsible element tied to the control to screen readers and similar assistive technologies. If the collapsible element is closed by default, the attribute on the control element should have a value of
+    - code: aria-expanded="false"
+    - text: . If you’ve set the collapsible element to be open by default using the
+    - code: show
+    - text: class, set
+    - code: aria-expanded="true"
+    - text: on the control instead. The plugin will automatically toggle this attribute on the control based on whether or not the collapsible element has been opened or closed (via JavaScript, or because the user triggered another control element also tied to the same collapsible element). If the control element’s HTML element is not a button (e.g., an
+    - code: <a>
+    - text: or
+    - code: <div>
+    - text: ), the attribute
+    - code: role="button"
+    - text: should be added to the element.
+  - paragraph:
+    - text: If your control element is targeting a single collapsible element – i.e. the
+    - code: data-bs-target
+    - text: attribute is pointing to an
+    - code: id
+    - text: selector – you should add the
+    - code: aria-controls
+    - text: attribute to the control element, containing the
+    - code: id
+    - text: of the collapsible element. Modern screen readers and similar assistive technologies make use of this attribute to provide users with additional shortcuts to navigate directly to the collapsible element itself.
+  - paragraph:
+    - text: Note that Bootstrap’s current implementation does not cover the various
+    - emphasis: optional
+    - text: keyboard interactions described in the
+    - link "ARIA Authoring Practices Guide accordion pattern":
+      - /url: https://www.w3.org/WAI/ARIA/apg/patterns/accordion/
+    - text: "- you will need to include these yourself with custom JavaScript."
+  - 'heading "CSSLink to this section: CSS" [level=2]':
+    - text: CSS
+    - 'link "Link to this section: CSS"':
+      - /url: "#css"
+      - text: "#"
+  - 'heading "Sass variablesLink to this section: Sass variables" [level=3]':
+    - text: Sass variables
+    - 'link "Link to this section: Sass variables"':
+      - /url: "#sass-variables"
+      - text: "#"
+  - link "scss/_variables.scss":
+    - /url: https://github.com/twbs/bootstrap/blob/v5.3.9/scss/_variables.scss
+  - button "Copy to clipboard"
+  - code: "$transition-collapse: height .35s ease; $transition-collapse-width: width .35s ease;"
+  - 'heading "ClassesLink to this section: Classes" [level=3]':
+    - text: Classes
+    - 'link "Link to this section: Classes"':
+      - /url: "#classes"
+      - text: "#"
+  - paragraph:
+    - text: Collapse transition classes can be found in
+    - code: scss/_transitions.scss
+    - text: as these are shared across multiple components (collapse and accordion).
+  - link "scss/_transitions.scss":
+    - /url: https://github.com/twbs/bootstrap/blob/v5.3.9/scss/_transitions.scss
+  - button "Copy to clipboard"
+  - code: ".collapse { &:not(.show) { display: none; } } .collapsing { height: 0; overflow: hidden; @include transition($transition-collapse); &.collapse-horizontal { width: 0; height: auto; @include transition($transition-collapse-width); } }"
+  - 'heading "UsageLink to this section: Usage" [level=2]':
+    - text: Usage
+    - 'link "Link to this section: Usage"':
+      - /url: "#usage"
+      - text: "#"
+  - paragraph: "The collapse plugin utilizes a few classes to handle the heavy lifting:"
+  - list:
+    - listitem:
+      - code: .collapse
+      - text: hides the content
+    - listitem:
+      - code: .collapse.show
+      - text: shows the content
+    - listitem:
+      - code: .collapsing
+      - text: is added when the transition starts, and removed when it finishes
+  - paragraph:
+    - text: These classes can be found in
+    - code: _transitions.scss
+    - text: .
+  - 'heading "Via data attributesLink to this section: Via data attributes" [level=3]':
+    - text: Via data attributes
+    - 'link "Link to this section: Via data attributes"':
+      - /url: "#via-data-attributes"
+      - text: "#"
+  - paragraph:
+    - text: Just add
+    - code: data-bs-toggle="collapse"
+    - text: and a
+    - code: data-bs-target
+    - text: to the element to automatically assign control of one or more collapsible elements. The
+    - code: data-bs-target
+    - text: attribute accepts a CSS selector to apply the collapse to. Be sure to add the class
+    - code: collapse
+    - text: to the collapsible element. If you’d like it to default open, add the additional class
+    - code: show
+    - text: .
+  - paragraph:
+    - text: To add accordion-like group management to a collapsible area, add the data attribute
+    - code: data-bs-parent="#selector"
+    - text: . Refer to the
+    - link "accordion page":
+      - /url: /docs/5.3/components/accordion
+    - text: for more information.
+  - 'heading "Via JavaScriptLink to this section: Via JavaScript" [level=3]':
+    - text: Via JavaScript
+    - 'link "Link to this section: Via JavaScript"':
+      - /url: "#via-javascript"
+      - text: "#"
+  - paragraph: "Enable manually with:"
+  - button "Copy":
+    - img "Copy"
+  - code: const collapseElementList = document.querySelectorAll('.collapse') const collapseList = [...collapseElementList].map(collapseEl => new bootstrap.Collapse(collapseEl))
+  - 'heading "OptionsLink to this section: Options" [level=3]':
+    - text: Options
+    - 'link "Link to this section: Options"':
+      - /url: "#options"
+      - text: "#"
+  - paragraph:
+    - text: As options can be passed via data attributes or JavaScript, you can append an option name to
+    - code: data-bs-
+    - text: ", as in"
+    - code: "data-bs-animation=\"{value}\""
+    - text: . Make sure to change the case type of the option name from “
+    - emphasis: camelCase
+    - text: ” to “
+    - emphasis: kebab-case
+    - text: ” when passing the options via data attributes. For example, use
+    - code: data-bs-custom-class="beautifier"
+    - text: instead of
+    - code: data-bs-customClass="beautifier"
+    - text: .
+  - paragraph:
+    - text: As of Bootstrap 5.2.0, all components support an
+    - strong: experimental
+    - text: reserved data attribute
+    - code: data-bs-config
+    - text: that can house simple component configuration as a JSON string. When an element has
+    - code: "data-bs-config='{\"delay\":0, \"title\":123}'"
+    - text: and
+    - code: data-bs-title="456"
+    - text: attributes, the final
+    - code: title
+    - text: value will be
+    - code: "456"
+    - text: and the separate data attributes will override values given on
+    - code: data-bs-config
+    - text: . In addition, existing data attributes are able to house JSON values like
+    - code: "data-bs-delay='{\"show\":0,\"hide\":150}'"
+    - text: .
+  - paragraph:
+    - text: The final configuration object is the merged result of
+    - code: data-bs-config
+    - text: ","
+    - code: data-bs-
+    - text: ", and"
+    - code: js object
+    - text: where the latest given key-value overrides the others.
+  - table:
+    - rowgroup:
+      - row "Name Type Default Description":
+        - columnheader "Name"
+        - columnheader "Type"
+        - columnheader "Default"
+        - columnheader "Description"
+    - rowgroup:
+      - row "parent selector, DOM element null If parent is provided, then all collapsible elements under the specified parent will be closed when this collapsible item is shown. The attribute has to be set on the target collapsible area.":
+        - cell "parent":
+          - code: parent
+        - cell "selector, DOM element"
+        - cell "null":
+          - code: "null"
+        - cell "If parent is provided, then all collapsible elements under the specified parent will be closed when this collapsible item is shown. The attribute has to be set on the target collapsible area."
+      - row "toggle boolean true Toggles the collapsible element on invocation.":
+        - cell "toggle":
+          - code: toggle
+        - cell "boolean"
+        - cell "true":
+          - code: "true"
+        - cell "Toggles the collapsible element on invocation."
+  - 'heading "MethodsLink to this section: Methods" [level=3]':
+    - text: Methods
+    - 'link "Link to this section: Methods"':
+      - /url: "#methods"
+      - text: "#"
+  - paragraph:
+    - strong: All API methods are asynchronous and start a transition.
+    - text: They return to the caller as soon as the transition is started, but before it ends. In addition, a method call on a transitioning component will be ignored.
+    - link "Learn more in our JavaScript docs.":
+      - /url: /docs/5.3/getting-started/javascript/#asynchronous-functions-and-transitions
+  - paragraph:
+    - text: Activates your content as a collapsible element. Accepts an optional options
+    - code: object
+    - text: .
+  - paragraph: "You can create a collapse instance with the constructor, for example:"
+  - button "Copy":
+    - img "Copy"
+  - code: "const bsCollapse = new bootstrap.Collapse('#myCollapse', { toggle: false })"
+  - table:
+    - rowgroup:
+      - row "Method Description":
+        - columnheader "Method"
+        - columnheader "Description"
+    - rowgroup:
+      - row "dispose Destroys an element’s collapse. (Removes stored data on the DOM element)":
+        - cell "dispose":
+          - code: dispose
+        - cell "Destroys an element’s collapse. (Removes stored data on the DOM element)"
+      - 'row "getInstance Static method which allows you to get the collapse instance associated to a DOM element, you can use it like this: bootstrap.Collapse.getInstance(element)."':
+        - cell "getInstance":
+          - code: getInstance
+        - 'cell "Static method which allows you to get the collapse instance associated to a DOM element, you can use it like this: bootstrap.Collapse.getInstance(element)."':
+          - text: "Static method which allows you to get the collapse instance associated to a DOM element, you can use it like this:"
+          - code: bootstrap.Collapse.getInstance(element)
+          - text: .
+      - 'row "getOrCreateInstance Static method which returns a collapse instance associated to a DOM element or create a new one in case it wasn’t initialized. You can use it like this: bootstrap.Collapse.getOrCreateInstance(element)."':
+        - cell "getOrCreateInstance":
+          - code: getOrCreateInstance
+        - 'cell "Static method which returns a collapse instance associated to a DOM element or create a new one in case it wasn’t initialized. You can use it like this: bootstrap.Collapse.getOrCreateInstance(element)."':
+          - text: "Static method which returns a collapse instance associated to a DOM element or create a new one in case it wasn’t initialized. You can use it like this:"
+          - code: bootstrap.Collapse.getOrCreateInstance(element)
+          - text: .
+      - row "hide Hides a collapsible element. Returns to the caller before the collapsible element has actually been hidden (e.g., before the hidden.bs.collapse event occurs).":
+        - cell "hide":
+          - code: hide
+        - cell "Hides a collapsible element. Returns to the caller before the collapsible element has actually been hidden (e.g., before the hidden.bs.collapse event occurs).":
+          - text: Hides a collapsible element.
+          - strong: Returns to the caller before the collapsible element has actually been hidden
+          - text: (e.g., before the
+          - code: hidden.bs.collapse
+          - text: event occurs).
+      - row "show Shows a collapsible element. Returns to the caller before the collapsible element has actually been shown (e.g., before the shown.bs.collapse event occurs).":
+        - cell "show":
+          - code: show
+        - cell "Shows a collapsible element. Returns to the caller before the collapsible element has actually been shown (e.g., before the shown.bs.collapse event occurs).":
+          - text: Shows a collapsible element.
+          - strong: Returns to the caller before the collapsible element has actually been shown
+          - text: (e.g., before the
+          - code: shown.bs.collapse
+          - text: event occurs).
+      - row "toggle Toggles a collapsible element to shown or hidden. Returns to the caller before the collapsible element has actually been shown or hidden (i.e. before the shown.bs.collapse or hidden.bs.collapse event occurs).":
+        - cell "toggle":
+          - code: toggle
+        - cell "Toggles a collapsible element to shown or hidden. Returns to the caller before the collapsible element has actually been shown or hidden (i.e. before the shown.bs.collapse or hidden.bs.collapse event occurs).":
+          - text: Toggles a collapsible element to shown or hidden.
+          - strong: Returns to the caller before the collapsible element has actually been shown or hidden
+          - text: (i.e. before the
+          - code: shown.bs.collapse
+          - text: or
+          - code: hidden.bs.collapse
+          - text: event occurs).
+  - 'heading "EventsLink to this section: Events" [level=3]':
+    - text: Events
+    - 'link "Link to this section: Events"':
+      - /url: "#events"
+      - text: "#"
+  - paragraph: Bootstrap’s collapse class exposes a few events for hooking into collapse functionality.
+  - table:
+    - rowgroup:
+      - row "Event type Description":
+        - columnheader "Event type"
+        - columnheader "Description"
+    - rowgroup:
+      - row "hide.bs.collapse This event is fired immediately when the hide method has been called.":
+        - cell "hide.bs.collapse":
+          - code: hide.bs.collapse
+        - cell "This event is fired immediately when the hide method has been called.":
+          - text: This event is fired immediately when the
+          - code: hide
+          - text: method has been called.
+      - row "hidden.bs.collapse This event is fired when a collapse element has been hidden from the user (will wait for CSS transitions to complete).":
+        - cell "hidden.bs.collapse":
+          - code: hidden.bs.collapse
+        - cell "This event is fired when a collapse element has been hidden from the user (will wait for CSS transitions to complete)."
+      - row "show.bs.collapse This event fires immediately when the show instance method is called.":
+        - cell "show.bs.collapse":
+          - code: show.bs.collapse
+        - cell "This event fires immediately when the show instance method is called.":
+          - text: This event fires immediately when the
+          - code: show
+          - text: instance method is called.
+      - row "shown.bs.collapse This event is fired when a collapse element has been made visible to the user (will wait for CSS transitions to complete).":
+        - cell "shown.bs.collapse":
+          - code: shown.bs.collapse
+        - cell "This event is fired when a collapse element has been made visible to the user (will wait for CSS transitions to complete)."
+  - button "Copy":
+    - img "Copy"
+  - code: "const myCollapsible = document.getElementById('myCollapsible') myCollapsible.addEventListener('hidden.bs.collapse', event => { // do something... })"
+- contentinfo:
+  - link "Bootstrap":
+    - /url: /
+    - img "Bootstrap"
+    - text: Bootstrap
+  - list:
+    - listitem:
+      - text: Designed and built with all the love in the world by the
+      - link "Bootstrap team":
+        - /url: /docs/5.3/about/team
+      - text: with the help of
+      - link "our contributors":
+        - /url: https://github.com/twbs/bootstrap/graphs/contributors
+      - text: .
+    - listitem:
+      - text: Code licensed
+      - link "MIT":
+        - /url: https://github.com/twbs/bootstrap/blob/main/LICENSE
+      - text: ", docs"
+      - link "CC BY 3.0":
+        - /url: https://creativecommons.org/licenses/by/3.0/
+      - text: .
+    - listitem: Currently v5.3.9.
+  - heading "Links" [level=5]
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: /
+    - listitem:
+      - link "Docs":
+        - /url: /docs/5.3/
+    - listitem:
+      - link "Examples":
+        - /url: /docs/5.3/examples
+    - listitem:
+      - link "Icons":
+        - /url: https://icons.getbootstrap.com/
+    - listitem:
+      - link "Blog":
+        - /url: https://blog.getbootstrap.com/
+    - listitem:
+      - link "Swag Store":
+        - /url: https://cottonbureau.com/people/bootstrap
+  - heading "Guides" [level=5]
+  - list:
+    - listitem:
+      - link "Getting started":
+        - /url: /docs/5.3/getting-started
+    - listitem:
+      - link "Starter template":
+        - /url: /docs/5.3/examples/starter-template
+    - listitem:
+      - link "Webpack":
+        - /url: /docs/5.3/getting-started/webpack
+    - listitem:
+      - link "Parcel":
+        - /url: /docs/5.3/getting-started/parcel
+    - listitem:
+      - link "Vite":
+        - /url: /docs/5.3/getting-started/vite
+  - heading "Projects" [level=5]
+  - list:
+    - listitem:
+      - link "Bootstrap 5":
+        - /url: https://github.com/twbs/bootstrap
+    - listitem:
+      - link "Bootstrap 4":
+        - /url: https://github.com/twbs/bootstrap/tree/v4-dev
+    - listitem:
+      - link "Icons":
+        - /url: https://github.com/twbs/icons
+    - listitem:
+      - link "RFS":
+        - /url: https://github.com/twbs/rfs
+    - listitem:
+      - link "Examples repo":
+        - /url: https://github.com/twbs/examples
+  - heading "Community" [level=5]
+  - list:
+    - listitem:
+      - link "Issues":
+        - /url: https://github.com/twbs/bootstrap/issues
+    - listitem:
+      - link "Discussions":
+        - /url: https://github.com/twbs/bootstrap/discussions
+    - listitem:
+      - link "Corporate sponsors":
+        - /url: https://github.com/sponsors/twbs
+    - listitem:
+      - link "Open Collective":
+        - /url: https://opencollective.com/bootstrap
+    - listitem:
+      - link "Stack Overflow":
+        - /url: https://stackoverflow.com/questions/tagged/bootstrap-5
+- status
+- status
+- status
+- status

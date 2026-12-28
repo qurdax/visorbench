@@ -1,0 +1,27 @@
+# page https://demoqa.com/tabs
+header
+ a
+ul
+ li
+  a Accordian
+ li
+  a Auto Complete
+ li
+  a Date Picker
+ li
+  a Slider
+ li
+  a Progress Bar
+ li
+  a Tabs
+ li
+  a Tool Tips
+ li
+  a Menu
+ li
+  a Select Menu
+tabs
+ tab What
+ tab Origin [selected]
+ tab Use
+ tab More [disabled]

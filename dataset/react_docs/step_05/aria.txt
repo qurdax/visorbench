@@ -1,0 +1,1192 @@
+- navigation:
+  - link "React":
+    - /url: /
+    - img
+    - text: React
+  - link "v19.3":
+    - /url: /versions
+  - button "Search ⌘ K":
+    - img
+    - text: Search ⌘ K
+  - link "Learn":
+    - /url: /learn
+  - link "Reference":
+    - /url: /reference/react
+  - link "Community":
+    - /url: /community
+  - link "Blog":
+    - /url: /blog
+  - button "Use Dark Mode":
+    - img
+  - link "Translations":
+    - /url: /community/translations
+    - img
+  - link "Open on GitHub":
+    - /url: https://github.com/react/react/releases
+    - img
+- complementary:
+  - navigation:
+    - list:
+      - heading "react@19.3" [level=3]
+      - listitem:
+        - link "Overview":
+          - /url: /reference/react
+      - listitem:
+        - link "Hooks":
+          - /url: /reference/react/hooks
+          - text: Hooks
+          - img
+        - region:
+          - list:
+            - listitem:
+              - link "useActionState":
+                - /url: /reference/react/useActionState
+            - listitem:
+              - link "useCallback":
+                - /url: /reference/react/useCallback
+            - listitem:
+              - link "useContext":
+                - /url: /reference/react/useContext
+            - listitem:
+              - link "useDebugValue":
+                - /url: /reference/react/useDebugValue
+            - listitem:
+              - link "useDeferredValue":
+                - /url: /reference/react/useDeferredValue
+            - listitem:
+              - link "useEffect":
+                - /url: /reference/react/useEffect
+            - listitem:
+              - link "useEffectEvent":
+                - /url: /reference/react/useEffectEvent
+            - listitem:
+              - link "useId":
+                - /url: /reference/react/useId
+            - listitem:
+              - link "useImperativeHandle":
+                - /url: /reference/react/useImperativeHandle
+            - listitem:
+              - link "useInsertionEffect":
+                - /url: /reference/react/useInsertionEffect
+            - listitem:
+              - link "useLayoutEffect":
+                - /url: /reference/react/useLayoutEffect
+            - listitem:
+              - link "useMemo":
+                - /url: /reference/react/useMemo
+            - listitem:
+              - link "useOptimistic":
+                - /url: /reference/react/useOptimistic
+            - listitem:
+              - link "useReducer":
+                - /url: /reference/react/useReducer
+            - listitem:
+              - link "useRef":
+                - /url: /reference/react/useRef
+            - listitem:
+              - link "useState":
+                - /url: /reference/react/useState
+            - listitem:
+              - link "useSyncExternalStore":
+                - /url: /reference/react/useSyncExternalStore
+            - listitem:
+              - link "useTransition":
+                - /url: /reference/react/useTransition
+      - listitem:
+        - link "Components":
+          - /url: /reference/react/components
+          - text: Components
+          - img
+      - listitem:
+        - link "APIs":
+          - /url: /reference/react/apis
+          - text: APIs
+          - img
+      - separator
+      - heading "react-dom@19.3" [level=3]
+      - listitem:
+        - link "Hooks":
+          - /url: /reference/react-dom/hooks
+          - text: Hooks
+          - img
+      - listitem:
+        - link "Components":
+          - /url: /reference/react-dom/components
+          - text: Components
+          - img
+      - listitem:
+        - link "APIs":
+          - /url: /reference/react-dom
+          - text: APIs
+          - img
+      - listitem:
+        - link "Client APIs":
+          - /url: /reference/react-dom/client
+          - text: Client APIs
+          - img
+      - listitem:
+        - link "Server APIs":
+          - /url: /reference/react-dom/server
+          - text: Server APIs
+          - img
+      - listitem:
+        - link "Static APIs":
+          - /url: /reference/react-dom/static
+          - text: Static APIs
+          - img
+      - separator
+      - heading "React Compiler" [level=3]
+      - listitem:
+        - link "Configuration":
+          - /url: /reference/react-compiler/configuration
+          - text: Configuration
+          - img
+      - listitem:
+        - link "Directives":
+          - /url: /reference/react-compiler/directives
+          - text: Directives
+          - img
+      - listitem:
+        - link "Compiling Libraries":
+          - /url: /reference/react-compiler/compiling-libraries
+      - separator
+      - heading "React DevTools" [level=3]
+      - listitem:
+        - link "React Performance tracks":
+          - /url: /reference/dev-tools/react-performance-tracks
+      - listitem:
+        - link "React DevTools for agents - This feature is available in the latest Experimental version of React":
+          - /url: /reference/dev-tools/react-devtools-cdt-mcp
+          - text: React DevTools for agents
+          - img "- This feature is available in the latest Experimental version of React"
+      - separator
+      - heading "eslint-plugin-react-hooks" [level=3]
+      - listitem:
+        - link "Lints":
+          - /url: /reference/eslint-plugin-react-hooks
+          - text: Lints
+          - img
+      - separator
+      - heading "Rules of React" [level=3]
+      - listitem:
+        - link "Overview":
+          - /url: /reference/rules
+          - text: Overview
+          - img
+      - separator
+      - heading "React Server Components" [level=3]
+      - listitem:
+        - link "Server Components":
+          - /url: /reference/rsc/server-components
+      - listitem:
+        - link "Server Functions":
+          - /url: /reference/rsc/server-functions
+      - listitem:
+        - link "Directives":
+          - /url: /reference/rsc/directives
+          - text: Directives
+          - img
+      - separator
+      - heading "Legacy APIs" [level=3]
+      - listitem:
+        - link "Legacy React APIs":
+          - /url: /reference/react/legacy
+          - text: Legacy React APIs
+          - img
+- main:
+  - article:
+    - link "API Reference":
+      - /url: /reference/react
+    - img
+    - link "Hooks":
+      - /url: /reference/react/hooks
+    - img
+    - button "Copy page":
+      - img
+      - text: Copy page
+    - heading "useState" [level=1]
+    - paragraph:
+      - code: useState
+      - text: is a React Hook that lets you add a
+      - link "state variable":
+        - /url: /learn/state-a-components-memory
+      - text: to your component.
+    - code: const [state, setState] = useState(initialState)
+    - list:
+      - listitem:
+        - link "Reference":
+          - /url: "#reference"
+        - list:
+          - listitem:
+            - link "useState(initialState)":
+              - /url: "#usestate"
+              - code: useState(initialState)
+          - listitem:
+            - link "set functions, like setSomething(nextState)":
+              - /url: "#setstate"
+              - code: set
+              - text: functions, like
+              - code: setSomething(nextState)
+      - listitem:
+        - link "Usage":
+          - /url: "#usage"
+        - list:
+          - listitem:
+            - link "Adding state to a component":
+              - /url: "#adding-state-to-a-component"
+          - listitem:
+            - link "Updating state based on the previous state":
+              - /url: "#updating-state-based-on-the-previous-state"
+          - listitem:
+            - link "Updating objects and arrays in state":
+              - /url: "#updating-objects-and-arrays-in-state"
+          - listitem:
+            - link "Avoiding recreating the initial state":
+              - /url: "#avoiding-recreating-the-initial-state"
+          - listitem:
+            - link "Resetting state with a key":
+              - /url: "#resetting-state-with-a-key"
+          - listitem:
+            - link "Storing information from previous renders":
+              - /url: "#storing-information-from-previous-renders"
+      - listitem:
+        - link "Troubleshooting":
+          - /url: "#troubleshooting"
+        - list:
+          - listitem:
+            - link "I’ve updated the state, but logging gives me the old value":
+              - /url: "#ive-updated-the-state-but-logging-gives-me-the-old-value"
+          - listitem:
+            - link "I’ve updated the state, but the screen doesn’t update":
+              - /url: "#ive-updated-the-state-but-the-screen-doesnt-update"
+          - listitem:
+            - 'link "I’m getting an error: “Too many re-renders”"':
+              - /url: "#im-getting-an-error-too-many-re-renders"
+          - listitem:
+            - link "My initializer or updater function runs twice":
+              - /url: "#my-initializer-or-updater-function-runs-twice"
+          - listitem:
+            - link "I’m trying to set state to a function, but it gets called instead":
+              - /url: "#im-trying-to-set-state-to-a-function-but-it-gets-called-instead"
+    - separator
+    - heading "Reference Link for Reference" [level=2]:
+      - text: Reference
+      - link "Link for Reference":
+        - /url: "#reference"
+    - heading "useState(initialState) Link for this heading" [level=3]:
+      - code: useState(initialState)
+      - link "Link for this heading":
+        - /url: "#usestate"
+    - paragraph:
+      - text: Call
+      - code: useState
+      - text: at the top level of your component to declare a
+      - link "state variable.":
+        - /url: /learn/state-a-components-memory
+    - code: "import { useState } from 'react'; function MyComponent() { const [age, setAge] = useState(28); const [name, setName] = useState('Taylor'); const [todos, setTodos] = useState(() => createTodos()); // ..."
+    - paragraph:
+      - text: The convention is to name state variables like
+      - code: "[something, setSomething]"
+      - text: using
+      - link "array destructuring.":
+        - /url: https://javascript.info/destructuring-assignment
+    - paragraph:
+      - link "See more examples below.":
+        - /url: "#usage"
+    - heading "Parameters Link for Parameters" [level=4]:
+      - text: Parameters
+      - link "Link for Parameters":
+        - /url: "#parameters"
+    - list:
+      - listitem:
+        - code: initialState
+        - text: ": The value you want the state to be initially. It can be a value of any type, but there is a special behavior for functions. This argument is ignored after the initial render."
+        - list:
+          - listitem:
+            - text: If you pass a function as
+            - code: initialState
+            - text: ", it will be treated as an"
+            - emphasis: initializer function
+            - text: . It should be pure, should take no arguments, and should return a value of any type. React will call your initializer function when initializing the component, and store its return value as the initial state.
+            - link "See an example below.":
+              - /url: "#avoiding-recreating-the-initial-state"
+    - heading "Returns Link for Returns" [level=4]:
+      - text: Returns
+      - link "Link for Returns":
+        - /url: "#returns"
+    - paragraph:
+      - code: useState
+      - text: "returns an array with exactly two values:"
+    - list:
+      - listitem:
+        - text: The current state. During the first render, it will match the
+        - code: initialState
+        - text: you have passed.
+      - listitem:
+        - text: The
+        - link "set function":
+          - /url: "#setstate"
+          - code: set
+          - text: function
+        - text: that lets you update the state to a different value and trigger a re-render.
+    - heading "Caveats Link for Caveats" [level=4]:
+      - text: Caveats
+      - link "Link for Caveats":
+        - /url: "#caveats"
+    - list:
+      - listitem:
+        - code: useState
+        - text: is a Hook, so you can only call it
+        - strong: at the top level of your component
+        - text: or your own Hooks. You can’t call it inside loops or conditions. If you need that, extract a new component and move the state into it.
+      - listitem:
+        - text: In Strict Mode, React will
+        - strong: call your initializer function twice
+        - text: in order to
+        - link "help you find accidental impurities.":
+          - /url: "#my-initializer-or-updater-function-runs-twice"
+        - text: This is development-only behavior and does not affect production. If your initializer function is pure (as it should be), this should not affect the behavior. The result from one of the calls will be ignored.
+    - separator
+    - heading "set functions, like setSomething(nextState) Link for this heading" [level=3]:
+      - code: set
+      - text: functions, like
+      - code: setSomething(nextState)
+      - link "Link for this heading":
+        - /url: "#setstate"
+    - paragraph:
+      - text: The
+      - code: set
+      - text: function returned by
+      - code: useState
+      - text: "lets you update the state to a different value and trigger a re-render. You can pass the next state directly, or a function that calculates it from the previous state:"
+    - code: "const [name, setName] = useState('Edward'); function handleClick() { setName('Taylor'); setAge(a => a + 1); // ..."
+    - heading "Parameters Link for Parameters" [level=4]:
+      - text: Parameters
+      - link "Link for Parameters":
+        - /url: "#setstate-parameters"
+    - list:
+      - listitem:
+        - code: nextState
+        - text: ": The value that you want the state to be. It can be a value of any type, but there is a special behavior for functions."
+        - list:
+          - listitem:
+            - text: If you pass a function as
+            - code: nextState
+            - text: ", it will be treated as an"
+            - emphasis: updater function
+            - text: . It must be pure, should take the pending state as its only argument, and should return the next state. React will put your updater function in a queue and re-render your component. During the next render, React will calculate the next state by applying all of the queued updaters to the previous state.
+            - link "See an example below.":
+              - /url: "#updating-state-based-on-the-previous-state"
+    - heading "Returns Link for Returns" [level=4]:
+      - text: Returns
+      - link "Link for Returns":
+        - /url: "#setstate-returns"
+    - paragraph:
+      - code: set
+      - text: functions do not have a return value.
+    - heading "Caveats Link for Caveats" [level=4]:
+      - text: Caveats
+      - link "Link for Caveats":
+        - /url: "#setstate-caveats"
+    - list:
+      - listitem:
+        - paragraph:
+          - text: The
+          - code: set
+          - text: function
+          - strong:
+            - text: only updates the state variable for the
+            - emphasis: next
+            - text: render
+          - text: . If you read the state variable after calling the
+          - code: set
+          - text: function,
+          - link "you will still get the old value":
+            - /url: "#ive-updated-the-state-but-logging-gives-me-the-old-value"
+          - text: that was on the screen before your call.
+      - listitem:
+        - paragraph:
+          - text: If the new value you provide is identical to the current
+          - code: state
+          - text: ", as determined by an"
+          - link "Object.is":
+            - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/is
+            - code: Object.is
+          - text: comparison, React will
+          - strong: skip re-rendering the component and its children.
+          - text: This is an optimization. Although in some cases React may still need to call your component before skipping the children, it shouldn’t affect your code.
+      - listitem:
+        - paragraph:
+          - text: React
+          - link "batches state updates.":
+            - /url: /learn/queueing-a-series-of-state-updates
+          - text: It updates the screen
+          - strong: after all the event handlers have run
+          - text: and have called their
+          - code: set
+          - text: functions. This prevents multiple re-renders during a single event. In the rare case that you need to force React to update the screen earlier, for example to access the DOM, you can use
+          - link "flushSync.":
+            - /url: /reference/react-dom/flushSync
+            - code: flushSync
+            - text: .
+      - listitem:
+        - paragraph:
+          - text: The
+          - code: set
+          - text: function has a stable identity, so you will often see it omitted from Effect dependencies, but including it will not cause the Effect to fire. If the linter lets you omit a dependency without errors, it is safe to do.
+          - link "Learn more about removing Effect dependencies.":
+            - /url: /learn/removing-effect-dependencies#move-dynamic-objects-and-functions-inside-your-effect
+      - listitem:
+        - paragraph:
+          - text: Calling the
+          - code: set
+          - text: function
+          - emphasis: during rendering
+          - text: is only allowed from within the currently rendering component. React will discard its output and immediately attempt to render it again with the new state. This pattern is rarely needed, but you can use it to
+          - strong: store information from the previous renders
+          - text: .
+          - link "See an example below.":
+            - /url: "#storing-information-from-previous-renders"
+      - listitem:
+        - paragraph:
+          - text: In Strict Mode, React will
+          - strong: call your updater function twice
+          - text: in order to
+          - link "help you find accidental impurities.":
+            - /url: "#my-initializer-or-updater-function-runs-twice"
+          - text: This is development-only behavior and does not affect production. If your updater function is pure (as it should be), this should not affect the behavior. The result from one of the calls will be ignored.
+    - separator
+    - heading "Usage Link for Usage" [level=2]:
+      - text: Usage
+      - link "Link for Usage":
+        - /url: "#usage"
+    - heading "Adding state to a component Link for Adding state to a component" [level=3]:
+      - text: Adding state to a component
+      - link "Link for Adding state to a component":
+        - /url: "#adding-state-to-a-component"
+    - paragraph:
+      - text: Call
+      - code: useState
+      - text: at the top level of your component to declare one or more
+      - link "state variables.":
+        - /url: /learn/state-a-components-memory
+    - code: "import { useState } from 'react'; function MyComponent() { const [age, setAge] = useState(42); const [name, setName] = useState('Taylor'); // ..."
+    - paragraph:
+      - text: The convention is to name state variables like
+      - code: "[something, setSomething]"
+      - text: using
+      - link "array destructuring.":
+        - /url: https://javascript.info/destructuring-assignment
+    - paragraph:
+      - code: useState
+      - text: "returns an array with exactly two items:"
+    - list:
+      - listitem: The current state of this state variable, initially set to the initial state you provided.
+      - listitem:
+        - text: The
+        - code: set
+        - text: function that lets you change it to any other value in response to interaction.
+    - paragraph:
+      - text: To update what’s on the screen, call the
+      - code: set
+      - text: "function with some next state:"
+    - code: "function handleClick() { setName('Robin'); }"
+    - paragraph: React will store the next state, render your component again with the new values, and update the UI.
+    - heading "Pitfall" [level=3]:
+      - img
+      - text: Pitfall
+    - paragraph:
+      - text: Calling the
+      - code: set
+      - text: function
+      - link "does not change the current state in the already executing code":
+        - /url: "#ive-updated-the-state-but-logging-gives-me-the-old-value"
+        - strong: does not
+        - text: change the current state in the already executing code
+      - text: ":"
+    - code: "function handleClick() { setName('Robin'); console.log(name); // Still \"Taylor\"! }"
+    - paragraph:
+      - text: It only affects what
+      - code: useState
+      - text: will return starting from the
+      - emphasis: next
+      - text: render.
+    - heading "Basic useState examples Link for Basic useState examples" [level=4]:
+      - text: Basic useState examples
+      - link "Link for Basic useState examples":
+        - /url: "#examples-basic"
+    - button "1. Counter (number)"
+    - button "2. Text field (string)"
+    - button "3. Checkbox (boolean)"
+    - button "4. Form (two variables)"
+    - button "Scroll left":
+      - img
+    - button "Scroll right":
+      - img
+    - 'heading "Example 1 of 4: Counter (number) Link for this heading" [level=4]':
+      - text: "Example 1 of 4: Counter (number)"
+      - link "Link for this heading":
+        - /url: "#counter-number"
+    - paragraph:
+      - text: In this example, the
+      - code: count
+      - text: state variable holds a number. Clicking the button increments it.
+    - button "App.js"
+    - button "Download":
+      - img
+      - text: Download
+    - button "Reload":
+      - img
+      - text: Reload
+    - button "Clear":
+      - img
+      - text: Clear
+    - button "Fork":
+      - img
+      - text: Fork
+    - textbox "Code Editor for App.js"
+    - iframe
+    - button "Next Example":
+      - text: Next Example
+      - img
+    - separator
+    - heading "Updating state based on the previous state Link for Updating state based on the previous state" [level=3]:
+      - text: Updating state based on the previous state
+      - link "Link for Updating state based on the previous state":
+        - /url: "#updating-state-based-on-the-previous-state"
+    - paragraph:
+      - text: Suppose the
+      - code: age
+      - text: is
+      - code: "42"
+      - text: . This handler calls
+      - code: setAge(age + 1)
+      - text: "three times:"
+    - code: "function handleClick() { setAge(age + 1); // setAge(42 + 1) setAge(age + 1); // setAge(42 + 1) setAge(age + 1); // setAge(42 + 1) }"
+    - paragraph:
+      - text: However, after one click,
+      - code: age
+      - text: will only be
+      - code: "43"
+      - text: rather than
+      - code: "45"
+      - text: "! This is because calling the"
+      - code: set
+      - text: function
+      - link "does not update":
+        - /url: /learn/state-as-a-snapshot
+      - text: the
+      - code: age
+      - text: state variable in the already running code. So each
+      - code: setAge(age + 1)
+      - text: call becomes
+      - code: setAge(43)
+      - text: .
+    - paragraph:
+      - text: To solve this problem,
+      - strong:
+        - text: you may pass an
+        - emphasis: updater function
+      - text: to
+      - code: setAge
+      - text: "instead of the next state:"
+    - code: "function handleClick() { setAge(a => a + 1); // setAge(42 => 43) setAge(a => a + 1); // setAge(43 => 44) setAge(a => a + 1); // setAge(44 => 45) }"
+    - paragraph:
+      - text: Here,
+      - code: a => a + 1
+      - text: is your updater function. It takes the pending state and calculates the next state from it.
+    - paragraph:
+      - text: React puts your updater functions in a
+      - link "queue.":
+        - /url: /learn/queueing-a-series-of-state-updates
+      - text: "Then, during the next render, it will call them in the same order:"
+    - list:
+      - listitem:
+        - code: a => a + 1
+        - text: will receive
+        - code: "42"
+        - text: as the pending state and return
+        - code: "43"
+        - text: as the next state.
+      - listitem:
+        - code: a => a + 1
+        - text: will receive
+        - code: "43"
+        - text: as the pending state and return
+        - code: "44"
+        - text: as the next state.
+      - listitem:
+        - code: a => a + 1
+        - text: will receive
+        - code: "44"
+        - text: as the pending state and return
+        - code: "45"
+        - text: as the next state.
+    - paragraph:
+      - text: There are no other queued updates, so React will store
+      - code: "45"
+      - text: as the current state in the end.
+    - paragraph:
+      - text: By convention, it’s common to name the pending state argument for the first letter of the state variable name, like
+      - code: a
+      - text: for
+      - code: age
+      - text: . However, you may also call it like
+      - code: prevAge
+      - text: or something else that you find clearer.
+    - paragraph:
+      - text: React may
+      - link "call your updaters twice":
+        - /url: "#my-initializer-or-updater-function-runs-twice"
+      - text: in development to verify that they are
+      - link "pure.":
+        - /url: /learn/keeping-components-pure
+    - group:
+      - heading "Deep Dive" [level=5]:
+        - img
+        - text: Deep Dive
+      - heading "Is using an updater always preferred? Link for Is using an updater always preferred?" [level=4]:
+        - text: Is using an updater always preferred?
+        - link "Link for Is using an updater always preferred?":
+          - /url: "#is-using-an-updater-always-preferred"
+      - button "Show Details":
+        - img
+        - text: Show Details
+    - heading "The difference between passing an updater and passing the next state directly Link for The difference between passing an updater and passing the next state directly" [level=4]:
+      - text: The difference between passing an updater and passing the next state directly
+      - link "Link for The difference between passing an updater and passing the next state directly":
+        - /url: "#examples-updater"
+    - button "1. Passing the updater function"
+    - button "2. Passing the next state directly"
+    - button "Scroll left":
+      - img
+    - button "Scroll right":
+      - img
+    - 'heading "Example 1 of 2: Passing the updater function Link for this heading" [level=4]':
+      - text: "Example 1 of 2: Passing the updater function"
+      - link "Link for this heading":
+        - /url: "#passing-the-updater-function"
+    - paragraph: This example passes the updater function, so the “+3” button works.
+    - button "App.js"
+    - button "Download":
+      - img
+      - text: Download
+    - button "Reload":
+      - img
+      - text: Reload
+    - button "Clear":
+      - img
+      - text: Clear
+    - button "Fork":
+      - img
+      - text: Fork
+    - textbox "Code Editor for App.js"
+    - iframe
+    - button "Show more":
+      - img
+      - text: Show more
+    - button "Next Example":
+      - text: Next Example
+      - img
+    - separator
+    - heading "Updating objects and arrays in state Link for Updating objects and arrays in state" [level=3]:
+      - text: Updating objects and arrays in state
+      - link "Link for Updating objects and arrays in state":
+        - /url: "#updating-objects-and-arrays-in-state"
+    - paragraph:
+      - text: You can put objects and arrays into state. In React, state is considered read-only, so
+      - strong:
+        - text: you should
+        - emphasis: replace
+        - text: it rather than
+        - emphasis: mutate
+        - text: your existing objects
+      - text: . For example, if you have a
+      - code: form
+      - text: "object in state, don’t mutate it:"
+    - code: "// 🚩 Don't mutate an object in state like this: form.firstName = 'Taylor';"
+    - paragraph: "Instead, replace the whole object by creating a new one:"
+    - code: "// ✅ Replace state with a new object setForm({ ...form, firstName: 'Taylor' });"
+    - paragraph:
+      - text: Read
+      - link "updating objects in state":
+        - /url: /learn/updating-objects-in-state
+      - text: and
+      - link "updating arrays in state":
+        - /url: /learn/updating-arrays-in-state
+      - text: to learn more.
+    - heading "Examples of objects and arrays in state Link for Examples of objects and arrays in state" [level=4]:
+      - text: Examples of objects and arrays in state
+      - link "Link for Examples of objects and arrays in state":
+        - /url: "#examples-objects"
+    - button "1. Form (object)"
+    - button "2. Form (nested object)"
+    - button "3. List (array)"
+    - button "4. Writing concise update logic with Immer"
+    - button "Scroll left":
+      - img
+    - button "Scroll right":
+      - img
+    - 'heading "Example 1 of 4: Form (object) Link for this heading" [level=4]':
+      - text: "Example 1 of 4: Form (object)"
+      - link "Link for this heading":
+        - /url: "#form-object"
+    - paragraph:
+      - text: In this example, the
+      - code: form
+      - text: state variable holds an object. Each input has a change handler that calls
+      - code: setForm
+      - text: with the next state of the entire form. The
+      - code: "{ ...form }"
+      - text: spread syntax ensures that the state object is replaced rather than mutated.
+    - button "App.js"
+    - button "Download":
+      - img
+      - text: Download
+    - button "Reload":
+      - img
+      - text: Reload
+    - button "Clear":
+      - img
+      - text: Clear
+    - button "Fork":
+      - img
+      - text: Fork
+    - textbox "Code Editor for App.js"
+    - iframe
+    - button "Show more":
+      - img
+      - text: Show more
+    - button "Next Example":
+      - text: Next Example
+      - img
+    - separator
+    - heading "Avoiding recreating the initial state Link for Avoiding recreating the initial state" [level=3]:
+      - text: Avoiding recreating the initial state
+      - link "Link for Avoiding recreating the initial state":
+        - /url: "#avoiding-recreating-the-initial-state"
+    - paragraph: React saves the initial state once and ignores it on the next renders.
+    - code: "function TodoList() { const [todos, setTodos] = useState(createInitialTodos()); // ..."
+    - paragraph:
+      - text: Although the result of
+      - code: createInitialTodos()
+      - text: is only used for the initial render, you’re still calling this function on every render. This can be wasteful if it’s creating large arrays or performing expensive calculations.
+    - paragraph:
+      - text: To solve this, you may
+      - strong:
+        - text: pass it as an
+        - emphasis: initializer
+        - text: function
+      - text: to
+      - code: useState
+      - text: "instead:"
+    - code: "function TodoList() { const [todos, setTodos] = useState(createInitialTodos); // ..."
+    - paragraph:
+      - text: Notice that you’re passing
+      - code: createInitialTodos
+      - text: ", which is the"
+      - emphasis: function itself
+      - text: ", and not"
+      - code: createInitialTodos()
+      - text: ", which is the result of calling it. If you pass a function to"
+      - code: useState
+      - text: ", React will only call it during initialization."
+    - paragraph:
+      - text: React may
+      - link "call your initializers twice":
+        - /url: "#my-initializer-or-updater-function-runs-twice"
+      - text: in development to verify that they are
+      - link "pure.":
+        - /url: /learn/keeping-components-pure
+    - heading "The difference between passing an initializer and passing the initial state directly Link for The difference between passing an initializer and passing the initial state directly" [level=4]:
+      - text: The difference between passing an initializer and passing the initial state directly
+      - link "Link for The difference between passing an initializer and passing the initial state directly":
+        - /url: "#examples-initializer"
+    - button "1. Passing the initializer function"
+    - button "2. Passing the initial state directly"
+    - button "Scroll left":
+      - img
+    - button "Scroll right":
+      - img
+    - 'heading "Example 1 of 2: Passing the initializer function Link for this heading" [level=4]':
+      - text: "Example 1 of 2: Passing the initializer function"
+      - link "Link for this heading":
+        - /url: "#passing-the-initializer-function"
+    - paragraph:
+      - text: This example passes the initializer function, so the
+      - code: createInitialTodos
+      - text: function only runs during initialization. It does not run when component re-renders, such as when you type into the input.
+    - button "App.js"
+    - button "Download":
+      - img
+      - text: Download
+    - button "Reload":
+      - img
+      - text: Reload
+    - button "Clear":
+      - img
+      - text: Clear
+    - button "Fork":
+      - img
+      - text: Fork
+    - textbox "Code Editor for App.js"
+    - iframe
+    - button "Show more":
+      - img
+      - text: Show more
+    - button "Next Example":
+      - text: Next Example
+      - img
+    - separator
+    - heading "Resetting state with a key Link for Resetting state with a key" [level=3]:
+      - text: Resetting state with a key
+      - link "Link for Resetting state with a key":
+        - /url: "#resetting-state-with-a-key"
+    - paragraph:
+      - text: You’ll often encounter the
+      - code: key
+      - text: attribute when
+      - link "rendering lists.":
+        - /url: /learn/rendering-lists
+      - text: However, it also serves another purpose.
+    - paragraph:
+      - text: You can
+      - strong:
+        - text: reset a component’s state by passing a different
+        - code: key
+        - text: to a component.
+      - text: In this example, the Reset button changes the
+      - code: version
+      - text: state variable, which we pass as a
+      - code: key
+      - text: to the
+      - code: Form
+      - text: . When the
+      - code: key
+      - text: changes, React re-creates the
+      - code: Form
+      - text: component (and all of its children) from scratch, so its state gets reset.
+    - paragraph:
+      - text: Read
+      - link "preserving and resetting state":
+        - /url: /learn/preserving-and-resetting-state
+      - text: to learn more.
+    - button "App.js"
+    - button "Download":
+      - img
+      - text: Download
+    - button "Reload":
+      - img
+      - text: Reload
+    - button "Clear":
+      - img
+      - text: Clear
+    - button "Fork":
+      - img
+      - text: Fork
+    - textbox "Code Editor for App.js"
+    - iframe
+    - button "Show more":
+      - img
+      - text: Show more
+    - separator
+    - heading "Storing information from previous renders Link for Storing information from previous renders" [level=3]:
+      - text: Storing information from previous renders
+      - link "Link for Storing information from previous renders":
+        - /url: "#storing-information-from-previous-renders"
+    - paragraph: Usually, you will update state in event handlers. However, in rare cases you might want to adjust state in response to rendering — for example, you might want to change a state variable when a prop changes.
+    - paragraph: "In most cases, you don’t need this:"
+    - list:
+      - listitem:
+        - strong:
+          - text: If the value you need can be computed entirely from the current props or other state,
+          - link "remove that redundant state altogether.":
+            - /url: /learn/choosing-the-state-structure#avoid-redundant-state
+        - text: If you’re worried about recomputing too often, the
+        - link "useMemo Hook":
+          - /url: /reference/react/useMemo
+          - code: useMemo
+          - text: Hook
+        - text: can help.
+      - listitem:
+        - text: If you want to reset the entire component tree’s state,
+        - link "pass a different key to your component.":
+          - /url: "#resetting-state-with-a-key"
+          - text: pass a different
+          - code: key
+          - text: to your component.
+      - listitem: If you can, update all the relevant state in the event handlers.
+    - paragraph:
+      - text: In the rare case that none of these apply, there is a pattern you can use to update state based on the values that have been rendered so far, by calling a
+      - code: set
+      - text: function while your component is rendering.
+    - paragraph:
+      - text: Here’s an example. This
+      - code: CountLabel
+      - text: component displays the
+      - code: count
+      - text: "prop passed to it:"
+    - code: "export default function CountLabel({ count }) { return <h1>{count}</h1> }"
+    - paragraph:
+      - text: Say you want to show whether the counter has
+      - emphasis: increased or decreased
+      - text: since the last change. The
+      - code: count
+      - text: prop doesn’t tell you this — you need to keep track of its previous value. Add the
+      - code: prevCount
+      - text: state variable to track it. Add another state variable called
+      - code: trend
+      - text: to hold whether the count has increased or decreased. Compare
+      - code: prevCount
+      - text: with
+      - code: count
+      - text: ", and if they’re not equal, update both"
+      - code: prevCount
+      - text: and
+      - code: trend
+      - text: . Now you can show both the current count prop and
+      - emphasis: how it has changed since the last render
+      - text: .
+    - tablist "Select active file":
+      - tab "App.js"
+      - tab "CountLabel.js" [selected]
+    - button "Reload":
+      - img
+      - text: Reload
+    - button "Clear":
+      - img
+      - text: Clear
+    - button "Fork":
+      - img
+      - text: Fork
+    - textbox "Code Editor for CountLabel.js"
+    - iframe
+    - button "Show more":
+      - img
+      - text: Show more
+    - paragraph:
+      - text: Note that if you call a
+      - code: set
+      - text: function while rendering, it must be inside a condition like
+      - code: prevCount !== count
+      - text: ", and there must be a call like"
+      - code: setPrevCount(count)
+      - text: inside of the condition. Otherwise, your component would re-render in a loop until it crashes. Also, you can only update the state of the
+      - emphasis: currently rendering
+      - text: component like this. Calling the
+      - code: set
+      - text: function of
+      - emphasis: another
+      - text: component during rendering is an error. Finally, your
+      - code: set
+      - text: call should still
+      - link "update state without mutation":
+        - /url: "#updating-objects-and-arrays-in-state"
+      - text: — this doesn’t mean you can break other rules of
+      - link "pure functions.":
+        - /url: /learn/keeping-components-pure
+    - paragraph:
+      - text: This pattern can be hard to understand and is usually best avoided. However, it’s better than updating state in an effect. When you call the
+      - code: set
+      - text: function during render, React will re-render that component immediately after your component exits with a
+      - code: return
+      - text: statement, and before rendering the children. This way, children don’t need to render twice. The rest of your component function will still execute (and the result will be thrown away). If your condition is below all the Hook calls, you may add an early
+      - code: return;
+      - text: to restart rendering earlier.
+    - separator
+    - heading "Troubleshooting Link for Troubleshooting" [level=2]:
+      - text: Troubleshooting
+      - link "Link for Troubleshooting":
+        - /url: "#troubleshooting"
+    - heading "I’ve updated the state, but logging gives me the old value Link for I’ve updated the state, but logging gives me the old value" [level=3]:
+      - text: I’ve updated the state, but logging gives me the old value
+      - link "Link for I’ve updated the state, but logging gives me the old value":
+        - /url: "#ive-updated-the-state-but-logging-gives-me-the-old-value"
+    - paragraph:
+      - text: Calling the
+      - code: set
+      - text: function
+      - strong: does not change state in the running code
+      - text: ":"
+    - code: "function handleClick() { console.log(count); // 0 setCount(count + 1); // Request a re-render with 1 console.log(count); // Still 0! setTimeout(() => { console.log(count); // Also 0! }, 5000); }"
+    - paragraph:
+      - text: This is because
+      - link "states behaves like a snapshot.":
+        - /url: /learn/state-as-a-snapshot
+      - text: Updating state requests another render with the new state value, but does not affect the
+      - code: count
+      - text: JavaScript variable in your already-running event handler.
+    - paragraph:
+      - text: If you need to use the next state, you can save it in a variable before passing it to the
+      - code: set
+      - text: "function:"
+    - code: const nextCount = count + 1; setCount(nextCount); console.log(count); // 0 console.log(nextCount); // 1
+    - separator
+    - heading "I’ve updated the state, but the screen doesn’t update Link for I’ve updated the state, but the screen doesn’t update" [level=3]:
+      - text: I’ve updated the state, but the screen doesn’t update
+      - link "Link for I’ve updated the state, but the screen doesn’t update":
+        - /url: "#ive-updated-the-state-but-the-screen-doesnt-update"
+    - paragraph:
+      - text: React will
+      - strong: ignore your update if the next state is equal to the previous state,
+      - text: as determined by an
+      - link "Object.is":
+        - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/is
+        - code: Object.is
+      - text: "comparison. This usually happens when you change an object or an array in state directly:"
+    - code: "obj.x = 10; // 🚩 Wrong: mutating existing object setObj(obj); // 🚩 Doesn't do anything"
+    - paragraph:
+      - text: You mutated an existing
+      - code: obj
+      - text: object and passed it back to
+      - code: setObj
+      - text: ", so React ignored the update. To fix this, you need to ensure that you’re always"
+      - link "replacing objects and arrays in state instead of mutating them":
+        - /url: "#updating-objects-and-arrays-in-state"
+        - emphasis: replacing
+        - text: objects and arrays in state instead of
+        - emphasis: mutating
+        - text: them
+      - text: ":"
+    - code: "// ✅ Correct: creating a new object setObj({ ...obj, x: 10 });"
+    - separator
+    - 'heading "I’m getting an error: “Too many re-renders” Link for I’m getting an error: “Too many re-renders”" [level=3]':
+      - text: "I’m getting an error: “Too many re-renders”"
+      - 'link "Link for I’m getting an error: “Too many re-renders”"':
+        - /url: "#im-getting-an-error-too-many-re-renders"
+    - paragraph:
+      - text: "You might get an error that says:"
+      - code: Too many re-renders. React limits the number of renders to prevent an infinite loop.
+      - text: Typically, this means that you’re unconditionally setting state
+      - emphasis: during render
+      - text: ", so your component enters a loop: render, set state (which causes a render), render, set state (which causes a render), and so on. Very often, this is caused by a mistake in specifying an event handler:"
+    - code: "// 🚩 Wrong: calls the handler during render return <button onClick={handleClick()}>Click me</button> // ✅ Correct: passes down the event handler return <button onClick={handleClick}>Click me</button> // ✅ Correct: passes down an inline function return <button onClick={(e) => handleClick(e)}>Click me</button>"
+    - paragraph:
+      - text: If you can’t find the cause of this error, click on the arrow next to the error in the console and look through the JavaScript stack to find the specific
+      - code: set
+      - text: function call responsible for the error.
+    - separator
+    - heading "My initializer or updater function runs twice Link for My initializer or updater function runs twice" [level=3]:
+      - text: My initializer or updater function runs twice
+      - link "Link for My initializer or updater function runs twice":
+        - /url: "#my-initializer-or-updater-function-runs-twice"
+    - paragraph:
+      - text: In
+      - link "Strict Mode":
+        - /url: /reference/react/StrictMode
+      - text: ", React will call some of your functions twice instead of once:"
+    - code: "function TodoList() { // This component function will run twice for every render. const [todos, setTodos] = useState(() => { // This initializer function will run twice during initialization. return createTodos(); }); function handleClick() { setTodos(prevTodos => { // This updater function will run twice for every click. return [...prevTodos, createTodo()]; }); } // ..."
+    - paragraph: This is expected and shouldn’t break your code.
+    - paragraph:
+      - text: This
+      - strong: development-only
+      - text: behavior helps you
+      - link "keep components pure.":
+        - /url: /learn/keeping-components-pure
+      - text: React uses the result of one of the calls, and ignores the result of the other call. As long as your component, initializer, and updater functions are pure, this shouldn’t affect your logic. However, if they are accidentally impure, this helps you notice the mistakes.
+    - paragraph: "For example, this impure updater function mutates an array in state:"
+    - code: "setTodos(prevTodos => { // 🚩 Mistake: mutating state prevTodos.push(createTodo()); });"
+    - paragraph:
+      - text: Because React calls your updater function twice, you’ll see the todo was added twice, so you’ll know that there is a mistake. In this example, you can fix the mistake by
+      - link "replacing the array instead of mutating it":
+        - /url: "#updating-objects-and-arrays-in-state"
+      - text: ":"
+    - code: "setTodos(prevTodos => { // ✅ Correct: replacing with new state return [...prevTodos, createTodo()]; });"
+    - paragraph:
+      - text: Now that this updater function is pure, calling it an extra time doesn’t make a difference in behavior. This is why React calling it twice helps you find mistakes.
+      - strong: Only component, initializer, and updater functions need to be pure.
+      - text: Event handlers don’t need to be pure, so React will never call your event handlers twice.
+    - paragraph:
+      - text: Read
+      - link "keeping components pure":
+        - /url: /learn/keeping-components-pure
+      - text: to learn more.
+    - separator
+    - heading "I’m trying to set state to a function, but it gets called instead Link for I’m trying to set state to a function, but it gets called instead" [level=3]:
+      - text: I’m trying to set state to a function, but it gets called instead
+      - link "Link for I’m trying to set state to a function, but it gets called instead":
+        - /url: "#im-trying-to-set-state-to-a-function-but-it-gets-called-instead"
+    - paragraph: "You can’t put a function into state like this:"
+    - code: "const [fn, setFn] = useState(someFunction); function handleClick() { setFn(someOtherFunction); }"
+    - paragraph:
+      - text: Because you’re passing a function, React assumes that
+      - code: someFunction
+      - text: is an
+      - link "initializer function":
+        - /url: "#avoiding-recreating-the-initial-state"
+      - text: ", and that"
+      - code: someOtherFunction
+      - text: is an
+      - link "updater function":
+        - /url: "#updating-state-based-on-the-previous-state"
+      - text: ", so it tries to call them and store the result. To actually"
+      - emphasis: store
+      - text: a function, you have to put
+      - code: () =>
+      - text: before them in both cases. Then React will store the functions you pass.
+    - code: "const [fn, setFn] = useState(() => someFunction); function handleClick() { setFn(() => someOtherFunction); }"
+    - link "Previous useRef":
+      - /url: /reference/react/useRef
+      - img
+      - text: Previous useRef
+    - link "Next useSyncExternalStore":
+      - /url: /reference/react/useSyncExternalStore
+      - img
+      - text: Next useSyncExternalStore
+  - separator
+  - link "Meta Open Source":
+    - /url: https://opensource.fb.com/
+    - img
+  - text: Copyright © Meta Platforms, Inc uwu?
+  - link "Learn React":
+    - /url: /learn
+  - link "Quick Start":
+    - /url: /learn
+  - link "Installation":
+    - /url: /learn/installation
+  - link "Describing the UI":
+    - /url: /learn/describing-the-ui
+  - link "Adding Interactivity":
+    - /url: /learn/adding-interactivity
+  - link "Managing State":
+    - /url: /learn/managing-state
+  - link "Escape Hatches":
+    - /url: /learn/escape-hatches
+  - link "API Reference":
+    - /url: /reference/react
+  - link "React APIs":
+    - /url: /reference/react
+  - link "React DOM APIs":
+    - /url: /reference/react-dom
+  - link "Community":
+    - /url: /community
+  - link "Code of Conduct":
+    - /url: https://github.com/react/react/blob/main/CODE_OF_CONDUCT.md
+  - link "Meet the Team":
+    - /url: /community/team
+  - link "Docs Contributors":
+    - /url: /community/docs-contributors
+  - link "Acknowledgements":
+    - /url: /community/acknowledgements
+  - text: More
+  - link "Blog":
+    - /url: /blog
+  - link "React Native":
+    - /url: https://reactnative.dev/
+  - link "Privacy":
+    - /url: https://opensource.facebook.com/legal/privacy
+  - link "Terms":
+    - /url: https://opensource.fb.com/legal/terms/
+  - link "React on Facebook":
+    - /url: https://www.facebook.com/react
+    - img
+  - link "React on Twitter":
+    - /url: https://twitter.com/reactjs
+    - img
+  - link "React on Bluesky":
+    - /url: https://bsky.app/profile/react.dev
+    - img "Bluesky"
+  - link "React on Github":
+    - /url: https://github.com/react/react
+    - img
+- alert: useState – React

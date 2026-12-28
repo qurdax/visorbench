@@ -1,0 +1,161 @@
+- banner:
+  - navigation:
+    - link "MDN":
+      - /url: /en-US/
+      - img "MDN"
+    - navigation:
+      - button "HTML"
+      - button "CSS"
+      - button "JavaScript"
+      - button "Web APIs"
+      - button "All"
+      - button "Learn"
+      - button "Tools"
+      - button "About"
+      - link "Blog":
+        - /url: /en-US/blog/
+    - button "Search the site":
+      - img
+    - link "Log in":
+      - /url: https://developer.mozilla.org/users/fxa/login/authenticate/?next=%2Fen-US%2Fdocs%2FLearn_web_development%2FCore%2FCSS_layout%2FFlexbox
+      - img
+      - text: Log in
+  - list:
+    - listitem:
+      - link "Learn":
+        - /url: /en-US/docs/Learn_web_development
+    - listitem:
+      - link "Core learning modules":
+        - /url: /en-US/docs/Learn_web_development/Core
+    - listitem:
+      - link "CSS layout":
+        - /url: /en-US/docs/Learn_web_development/Core/CSS_layout
+    - listitem:
+      - link "Flexbox":
+        - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Flexbox
+  - button "Switch color theme": Theme
+  - button "English (US)"
+- main:
+  - complementary:
+    - navigation:
+      - heading "In this article" [level=2]
+      - list:
+        - listitem:
+          - link "Why flexbox?":
+            - /url: "#why_flexbox"
+        - listitem:
+          - link "Introducing a simple example":
+            - /url: "#introducing_a_simple_example"
+        - listitem:
+          - link "Specifying what elements to lay out as flexible boxes":
+            - /url: "#specifying_what_elements_to_lay_out_as_flexible_boxes"
+        - listitem:
+          - link "The flex model":
+            - /url: "#the_flex_model"
+        - listitem:
+          - link "Columns or rows?":
+            - /url: "#columns_or_rows"
+        - listitem:
+          - link "Wrapping":
+            - /url: "#wrapping"
+        - listitem:
+          - link "flex-flow shorthand":
+            - /url: "#flex-flow_shorthand"
+        - listitem:
+          - link "Flexible sizing of flex items":
+            - /url: "#flexible_sizing_of_flex_items"
+        - listitem:
+          - 'link "flex: shorthand versus longhand"':
+            - /url: "#flex_shorthand_versus_longhand"
+        - listitem:
+          - link "Horizontal and vertical alignment":
+            - /url: "#horizontal_and_vertical_alignment"
+        - listitem:
+          - link "Ordering flex items":
+            - /url: "#ordering_flex_items"
+        - listitem:
+          - link "Nested flex boxes":
+            - /url: "#nested_flex_boxes"
+        - listitem:
+          - link "Summary":
+            - /url: "#summary"
+        - listitem:
+          - link "See also":
+            - /url: "#see_also"
+    - link "Otari":
+      - /url: /pong/click?code=aHR0cHM6Ly9zcnYuYnV5c2VsbGFkcy5jb20vYWRzL2NsaWNrL3gvR1RORDQyNzdDV1lENjIzSkNLU0xZS1FVRjZCRFZLUUxGNkFEVFozSkNBQUlWMlFORjZZSTRLSktDNkJENUszTkNLWURQMjNMQ1lCREM1M1VDNkFENUtRVUhFWUk1NVFXRjZTSVYyM0VDVE5DWUJaNTJL.6bCvoEKDsZJVLAFpJZoxSBpVLR6ryA1uyarDyDppA0E%3D&version=2
+      - img "Otari"
+    - link "Ad":
+      - /url: /en-US/advertising
+  - region "Introducing a simple example":
+    - code: "sans-serif 0 purple 100px center white 100px margin: 0; } section { zoom: 0.8; } article { padding: 10px; margin: 10px; background: aqua; } /* Add your flexbox CSS below here */"
+    - link "Play":
+      - /url: https://developer.mozilla.org/en-US/play?uuid=796546053124166f4f4a85eb63ac6d3686b62130&state=rZJBTsMwEEWvMvISNTjpCrlWJFSJC4RlNk48iQ2OHRxHTakqcRoOxklQ4lKqwgqxnPnzn%2BaP5kBU6AxhhCsUEn1eWgCusrwQXW8QGoNT5SbAaak5VVleWk7P03zAOmhno1H4oGuDSzFz1vmD9kOAU59Ttf7S%2BnzrbEAbPt7eOe2jn14CfqEVWDsr%2Fw33qLT%2FE43T79hkRephIIxUTu7hMI82zoakEZ02ewaDsEMyoNfNZtY64VttGaSb0h5LGw8ZbZWon1vvRisZ9KPvDS4OhbpVgUGWpv10cmXREXAKiTC6tQxqtAH94qidcZ7BTukQEUZbTK45P3Y5ZYroV%2Bc6BuntXdRO2aPWCym1bWfUFencuMwiXkYRKfQG7qWEvRv9%2BbW2RQEVGrcDhR7hhi4nfZovSlYkKOyQMGLm3cnxEw%3D%3D&srcPrefix=%2Fen-US%2Fdocs%2FLearn_web_development%2FCore%2FCSS_layout%2FFlexbox%2F
+    - iframe
+- complementary:
+  - navigation:
+    - text: Filter sidebar
+    - textbox "Filter sidebar":
+      - /placeholder: Filter
+    - list:
+      - listitem:
+        - group
+      - listitem:
+        - group
+      - listitem:
+        - group
+      - listitem:
+        - group:
+          - list:
+            - listitem:
+              - link "Introduction":
+                - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Introduction
+            - listitem:
+              - link "Floats":
+                - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Floats
+            - listitem:
+              - 'link "Test: Floats"':
+                - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Test_your_skills/Floats
+            - listitem:
+              - link "Positioning":
+                - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Positioning
+            - listitem:
+              - 'link "Test: Positioning"':
+                - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Test_your_skills/Position
+            - listitem:
+              - emphasis:
+                - link "Flexbox":
+                  - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Flexbox
+            - listitem:
+              - 'link "Test: Flexbox"':
+                - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Test_your_skills/Flexbox
+            - listitem:
+              - link "CSS grid layout":
+                - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Grids
+            - listitem:
+              - 'link "Test: CSS grid"':
+                - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Test_your_skills/Grid
+            - listitem:
+              - 'link "Challenge: Fundamental layout"':
+                - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Fundamental_Layout_Comprehension
+            - listitem:
+              - link "Responsive web design":
+                - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design
+            - listitem:
+              - link "Media queries":
+                - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Media_queries
+            - listitem:
+              - 'link "Test: RWD & media queries"':
+                - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Test_your_skills/Responsive_design
+            - listitem:
+              - 'link "Challenge: mobile-first"':
+                - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Mobile-first_challenge
+            - listitem:
+              - 'link "Test: Layout tests index"':
+                - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Test_your_skills
+            - listitem:
+              - group: Additional tutorials
+      - listitem:
+        - group:
+          - link "Dynamic scripting with JavaScript":
+            - /url: /en-US/docs/Learn_web_development/Core/Scripting

@@ -1,0 +1,177 @@
+- heading "Quotes to Scrape" [level=1]:
+  - link "Quotes to Scrape":
+    - /url: /
+- paragraph:
+  - link "Logout":
+    - /url: /logout
+- 'heading "Viewing tag: love" [level=3]':
+  - text: "Viewing tag:"
+  - link "love":
+    - /url: /tag/love/page/1/
+- text: “It is better to be hated for what you are than to be loved for what you are not.” by André Gide
+- link "(about)":
+  - /url: /author/Andre-Gide
+- text: "-"
+- link "(Goodreads page)":
+  - /url: http://goodreads.com/author/show/7617.Andr_Gide
+- text: "Tags:"
+- link "life":
+  - /url: /tag/life/page/1/
+- link "love":
+  - /url: /tag/love/page/1/
+- text: “This life is what you make it. No matter what, you're going to mess up sometimes, it's a universal truth. But the good part is you get to decide how you're going to mess it up. Girls will be your friends - they'll act like it anyway. But just remember, some come, some go. The ones that stay with you through everything - they're your true best friends. Don't let go of them. Also remember, sisters make the best friends in the world. As for lovers, well, they'll come and go too. And baby, I hate to say it, most of them - actually pretty much all of them are going to break your heart, but you can't give up because if you give up, you'll never find your soulmate. You'll never find that half who makes you whole and that goes for everything. Just because you fail once, doesn't mean you're gonna fail at everything. Keep trying, hold on, and always, always, always believe in yourself, because if you don't, then who will, sweetie? So keep your head high, keep your chin up, and most importantly, keep smiling, because life's a beautiful thing and there's so much to smile about.” by Marilyn Monroe
+- link "(about)":
+  - /url: /author/Marilyn-Monroe
+- text: "-"
+- link "(Goodreads page)":
+  - /url: http://goodreads.com/author/show/82952.Marilyn_Monroe
+- text: "Tags:"
+- link "friends":
+  - /url: /tag/friends/page/1/
+- link "heartbreak":
+  - /url: /tag/heartbreak/page/1/
+- link "inspirational":
+  - /url: /tag/inspirational/page/1/
+- link "life":
+  - /url: /tag/life/page/1/
+- link "love":
+  - /url: /tag/love/page/1/
+- link "sisters":
+  - /url: /tag/sisters/page/1/
+- text: “You may not be her first, her last, or her only. She loved before she may love again. But if she loves you now, what else matters? She's not perfect—you aren't either, and the two of you may never be perfect together but if she can make you laugh, cause you to think twice, and admit to being human and making mistakes, hold onto her and give her the most you can. She may not be thinking about you every second of the day, but she will give you a part of her that she knows you can break—her heart. So don't hurt her, don't change her, don't analyze and don't expect more than she can give. Smile when she makes you happy, let her know when she makes you mad, and miss her when she's not there.” by Bob Marley
+- link "(about)":
+  - /url: /author/Bob-Marley
+- text: "-"
+- link "(Goodreads page)":
+  - /url: http://goodreads.com/author/show/25241.Bob_Marley
+- text: "Tags:"
+- link "love":
+  - /url: /tag/love/page/1/
+- text: “The opposite of love is not hate, it's indifference. The opposite of art is not ugliness, it's indifference. The opposite of faith is not heresy, it's indifference. And the opposite of life is not death, it's indifference.” by Elie Wiesel
+- link "(about)":
+  - /url: /author/Elie-Wiesel
+- text: "-"
+- link "(Goodreads page)":
+  - /url: http://goodreads.com/author/show/1049.Elie_Wiesel
+- text: "Tags:"
+- link "activism":
+  - /url: /tag/activism/page/1/
+- link "apathy":
+  - /url: /tag/apathy/page/1/
+- link "hate":
+  - /url: /tag/hate/page/1/
+- link "indifference":
+  - /url: /tag/indifference/page/1/
+- link "inspirational":
+  - /url: /tag/inspirational/page/1/
+- link "love":
+  - /url: /tag/love/page/1/
+- link "opposite":
+  - /url: /tag/opposite/page/1/
+- link "philosophy":
+  - /url: /tag/philosophy/page/1/
+- text: “It is not a lack of love, but a lack of friendship that makes unhappy marriages.” by Friedrich Nietzsche
+- link "(about)":
+  - /url: /author/Friedrich-Nietzsche
+- text: "-"
+- link "(Goodreads page)":
+  - /url: http://goodreads.com/author/show/1938.Friedrich_Nietzsche
+- text: "Tags:"
+- link "friendship":
+  - /url: /tag/friendship/page/1/
+- link "lack-of-friendship":
+  - /url: /tag/lack-of-friendship/page/1/
+- link "lack-of-love":
+  - /url: /tag/lack-of-love/page/1/
+- link "love":
+  - /url: /tag/love/page/1/
+- link "marriage":
+  - /url: /tag/marriage/page/1/
+- link "unhappy-marriage":
+  - /url: /tag/unhappy-marriage/page/1/
+- text: "“I love you without knowing how, or when, or from where. I love you simply, without problems or pride: I love you in this way because I do not know any other way of loving but this, in which there is no I or you, so intimate that your hand upon my chest is my hand, so intimate that when I fall asleep your eyes close.” by Pablo Neruda"
+- link "(about)":
+  - /url: /author/Pablo-Neruda
+- text: "-"
+- link "(Goodreads page)":
+  - /url: http://goodreads.com/author/show/4026.Pablo_Neruda
+- text: "Tags:"
+- link "love":
+  - /url: /tag/love/page/1/
+- link "poetry":
+  - /url: /tag/poetry/page/1/
+- text: “If you can make a woman laugh, you can make her do anything.” by Marilyn Monroe
+- link "(about)":
+  - /url: /author/Marilyn-Monroe
+- text: "-"
+- link "(Goodreads page)":
+  - /url: http://goodreads.com/author/show/82952.Marilyn_Monroe
+- text: "Tags:"
+- link "girls":
+  - /url: /tag/girls/page/1/
+- link "love":
+  - /url: /tag/love/page/1/
+- text: “The real lover is the man who can thrill you by kissing your forehead or smiling into your eyes or just staring into space.” by Marilyn Monroe
+- link "(about)":
+  - /url: /author/Marilyn-Monroe
+- text: "-"
+- link "(Goodreads page)":
+  - /url: http://goodreads.com/author/show/82952.Marilyn_Monroe
+- text: "Tags:"
+- link "love":
+  - /url: /tag/love/page/1/
+- text: “Love does not begin and end the way we seem to think it does. Love is a battle, love is a war; love is a growing up.” by James Baldwin
+- link "(about)":
+  - /url: /author/James-Baldwin
+- text: "-"
+- link "(Goodreads page)":
+  - /url: http://goodreads.com/author/show/10427.James_Baldwin
+- text: "Tags:"
+- link "love":
+  - /url: /tag/love/page/1/
+- text: “There is nothing I would not do for those who are really my friends. I have no notion of loving people by halves, it is not my nature.” by Jane Austen
+- link "(about)":
+  - /url: /author/Jane-Austen
+- text: "-"
+- link "(Goodreads page)":
+  - /url: http://goodreads.com/author/show/1265.Jane_Austen
+- text: "Tags:"
+- link "friendship":
+  - /url: /tag/friendship/page/1/
+- link "love":
+  - /url: /tag/love/page/1/
+- navigation:
+  - list:
+    - listitem:
+      - link "Next":
+        - /url: /tag/love/page/2/
+- heading "Top Ten tags" [level=2]
+- link "love":
+  - /url: /tag/love/
+- link "inspirational":
+  - /url: /tag/inspirational/
+- link "life":
+  - /url: /tag/life/
+- link "humor":
+  - /url: /tag/humor/
+- link "books":
+  - /url: /tag/books/
+- link "reading":
+  - /url: /tag/reading/
+- link "friendship":
+  - /url: /tag/friendship/
+- link "friends":
+  - /url: /tag/friends/
+- link "truth":
+  - /url: /tag/truth/
+- link "simile":
+  - /url: /tag/simile/
+- contentinfo:
+  - paragraph:
+    - text: "Quotes by:"
+    - link "GoodReads.com":
+      - /url: https://www.goodreads.com/quotes
+  - paragraph:
+    - text: Made with ❤ by
+    - link "Zyte":
+      - /url: https://www.zyte.com

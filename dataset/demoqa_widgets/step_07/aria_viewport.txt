@@ -1,0 +1,52 @@
+- banner:
+  - link:
+    - /url: https://demoqa.com
+    - img
+- img
+- text: Elements
+- img
+- img
+- text: Forms
+- img
+- img
+- text: Alerts, Frame & Windows
+- img
+- img
+- text: Widgets
+- img
+- list:
+  - listitem:
+    - link "Accordian":
+      - /url: /accordian
+      - img
+      - text: Accordian
+  - listitem:
+    - link "Auto Complete":
+      - /url: /auto-complete
+      - img
+      - text: Auto Complete
+  - listitem:
+    - link "Date Picker":
+      - /url: /date-picker
+      - img
+      - text: Date Picker
+  - listitem:
+    - link "Slider":
+      - /url: /slider
+      - img
+      - text: Slider
+  - listitem:
+    - link "Progress Bar":
+      - /url: /progress-bar
+      - img
+      - text: Progress Bar
+- heading "Tabs" [level=1]
+- text: Details about Lorem Ipsum
+- tablist:
+  - tab "What"
+  - tab "Origin"
+  - tab "Use" [selected]
+  - tab "More" [disabled]
+- tabpanel "Use":
+  - paragraph: It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like).
+- contentinfo: © 2013-2026 TOOLSQA.COM | ALL RIGHTS RESERVED.

@@ -1,0 +1,208 @@
+[
+  {
+    "id": "ho_eviltester_form.s0.heading",
+    "step": 0,
+    "question": "What is the main heading of the page?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "HTML Form",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_eviltester_form.s0.dropdown_default",
+    "step": 0,
+    "question": "Which entry is selected in the single-choice drop-down?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "Drop Down Item 3",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_eviltester_form.s0.checked_count",
+    "step": 0,
+    "question": "How many of the form's checkboxes are ticked?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "1",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_eviltester_form.s0.radio_default",
+    "step": 0,
+    "question": "Which radio item is selected?",
+    "kind": "state",
+    "answer_type": "choice",
+    "answer": "radio 2",
+    "choices": [
+      "radio 1",
+      "radio 2",
+      "radio 3"
+    ],
+    "error": null
+  },
+  {
+    "id": "ho_eviltester_form.s0.instructions_href",
+    "step": 0,
+    "question": "What URL path does the link to this form's instructions point to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "/pages/forms/html-form/html-form-instructions/",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_eviltester_form.s0.multi_count",
+    "step": 0,
+    "question": "How many options does the multiple-selection list offer?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "4",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_eviltester_form.s1.username",
+    "step": 1,
+    "question": "What is currently typed in the username field?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "ho_tester",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_eviltester_form.s2.password",
+    "step": 2,
+    "question": "What is currently in the password field?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "pa55word",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_eviltester_form.s3.comment",
+    "step": 3,
+    "question": "What text does the comment area contain now?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "Held-out check",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_eviltester_form.s3.above_filename",
+    "step": 3,
+    "question": "Which field label is in the form row directly above the 'Filename:' row?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "TextArea Comment:",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_eviltester_form.s4.cb_ticked",
+    "step": 4,
+    "question": "Which checkbox did the last action tick?",
+    "kind": "change",
+    "answer_type": "choice",
+    "answer": "Checkbox 1",
+    "choices": [
+      "Checkbox 1",
+      "Checkbox 2",
+      "Checkbox 3"
+    ],
+    "error": null
+  },
+  {
+    "id": "ho_eviltester_form.s4.checked_count",
+    "step": 4,
+    "question": "How many of the form's checkboxes are ticked now?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "2",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_eviltester_form.s5.radio_now",
+    "step": 5,
+    "question": "Which radio item is selected now?",
+    "kind": "state",
+    "answer_type": "choice",
+    "answer": "radio 3",
+    "choices": [
+      "radio 1",
+      "radio 2",
+      "radio 3"
+    ],
+    "error": null
+  },
+  {
+    "id": "ho_eviltester_form.s5.radio_before",
+    "step": 5,
+    "question": "Which radio item was selected before the last action?",
+    "kind": "change",
+    "answer_type": "choice",
+    "answer": "radio 2",
+    "choices": [
+      "radio 1",
+      "radio 2",
+      "radio 3"
+    ],
+    "error": null
+  },
+  {
+    "id": "ho_eviltester_form.s5.cancel",
+    "step": 5,
+    "question": "Does the form offer a button that resets it (cancel)?",
+    "kind": "affordance",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_eviltester_form.s6.dropdown",
+    "step": 6,
+    "question": "Which entry is selected in the single-choice drop-down now?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "Drop Down Item 5",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_eviltester_form.s7.feedback",
+    "step": 7,
+    "question": "What sentence confirms that the form was sent?",
+    "kind": "feedback",
+    "answer_type": "string",
+    "answer": "You submitted the form. The details below show the values you entered for processing.",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_eviltester_form.s7.radioval",
+    "step": 7,
+    "question": "Which value was submitted for radioval?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "rd3",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_eviltester_form.s7.cb_count",
+    "step": 7,
+    "question": "How many values were submitted for checkboxes?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "2",
+    "choices": null,
+    "error": null
+  }
+]

@@ -1,0 +1,292 @@
+{
+  "title": "VisorBench held-out evaluation of the labeled controls view: pre-registration",
+  "written_at": "2026-12-27T17:40:40-05:00",
+  "status": "written before any model call on the held-out tasks (no floor baseline, action or question run yet)",
+  "design": {
+    "blind": "Traces, goals, targets and probes were written from the task scripts, the live pages and the compact/raw ARIA snapshots only; the output of controls.py's labeled view was not looked at for any held-out page.",
+    "sites": "8 public sites not used by the 15 original tasks (none of their domains or pages).",
+    "capture": "one capture pass (uv run visorbench-capture --heldout) plus one live re-verification replay of 5 tasks; 5 probes whose selector was wrong were fixed and their truth taken from the re-verification replay."
+  },
+  "tasks": [
+    {
+      "task": "ho_eviltester_form",
+      "start_url": "https://testpages.eviltester.com/pages/forms/html-form/",
+      "action_steps": 7,
+      "step_descriptions": [
+        "type username",
+        "type password",
+        "type comment",
+        "tick checkbox 1",
+        "pick radio 3",
+        "choose drop down item 5",
+        "submit form"
+      ],
+      "probes_authored": 19,
+      "probes_with_truth": 19,
+      "probes_by_kind": {
+        "text": 1,
+        "state": 7,
+        "count": 4,
+        "attribute": 1,
+        "relation": 2,
+        "change": 2,
+        "affordance": 1,
+        "feedback": 1
+      },
+      "step_errors": 0
+    },
+    {
+      "task": "ho_webscraper_shop",
+      "start_url": "https://webscraper.io/test-sites/e-commerce/static",
+      "action_steps": 7,
+      "step_descriptions": [
+        "open Computers category",
+        "open Laptops subcategory",
+        "go to page 2",
+        "open third laptop",
+        "pick HDD 256",
+        "open Phones category",
+        "open Touch subcategory"
+      ],
+      "probes_authored": 20,
+      "probes_with_truth": 20,
+      "probes_by_kind": {
+        "text": 1,
+        "count": 4,
+        "attribute": 2,
+        "offscreen": 2,
+        "change": 5,
+        "relation": 3,
+        "affordance": 2,
+        "state": 1
+      },
+      "step_errors": 0
+    },
+    {
+      "task": "ho_scrapethis",
+      "start_url": "https://www.scrapethissite.com/pages/",
+      "action_steps": 7,
+      "step_descriptions": [
+        "open hockey teams page",
+        "type search 'new'",
+        "submit search",
+        "go to results page 2",
+        "open sandbox",
+        "open oscar films page",
+        "show 2012 films"
+      ],
+      "probes_authored": 19,
+      "probes_with_truth": 19,
+      "probes_by_kind": {
+        "text": 2,
+        "count": 4,
+        "attribute": 2,
+        "relation": 5,
+        "offscreen": 2,
+        "state": 1,
+        "change": 3
+      },
+      "step_errors": 0
+    },
+    {
+      "task": "ho_demoblaze",
+      "start_url": "https://www.demoblaze.com/",
+      "action_steps": 8,
+      "step_descriptions": [
+        "filter Laptops",
+        "open MacBook air",
+        "add to cart",
+        "open cart",
+        "place order",
+        "type name",
+        "type credit card",
+        "purchase"
+      ],
+      "probes_authored": 20,
+      "probes_with_truth": 19,
+      "probes_by_kind": {
+        "count": 4,
+        "text": 3,
+        "relation": 2,
+        "offscreen": 1,
+        "attribute": 1,
+        "change": 2,
+        "affordance": 1,
+        "state": 3,
+        "feedback": 2
+      },
+      "step_errors": 0
+    },
+    {
+      "task": "ho_practice_table",
+      "start_url": "https://practicetestautomation.com/practice-test-table/",
+      "action_steps": 7,
+      "step_descriptions": [
+        "pick language Java",
+        "untick Beginner",
+        "sort by Enrollments",
+        "open min enrollments list",
+        "choose 10,000+",
+        "pick language Python",
+        "reset filters"
+      ],
+      "probes_authored": 20,
+      "probes_with_truth": 20,
+      "probes_by_kind": {
+        "state": 5,
+        "count": 6,
+        "affordance": 1,
+        "relation": 2,
+        "attribute": 1,
+        "offscreen": 1,
+        "change": 3,
+        "feedback": 1
+      },
+      "step_errors": 0
+    },
+    {
+      "task": "ho_todomvc_vue",
+      "start_url": "https://todomvc.com/examples/vue/dist/",
+      "action_steps": 8,
+      "step_descriptions": [
+        "add todo 'pay rent'",
+        "add todo 'call mom'",
+        "add todo 'water plants'",
+        "complete second todo",
+        "filter Completed",
+        "filter All",
+        "clear completed",
+        "toggle all"
+      ],
+      "probes_authored": 20,
+      "probes_with_truth": 20,
+      "probes_by_kind": {
+        "text": 2,
+        "count": 7,
+        "attribute": 2,
+        "change": 2,
+        "relation": 1,
+        "state": 5,
+        "affordance": 1
+      },
+      "step_errors": 0
+    },
+    {
+      "task": "ho_bootstrap_docs",
+      "start_url": "https://getbootstrap.com/docs/5.3/components/accordion/",
+      "action_steps": 7,
+      "step_descriptions": [
+        "expand item 2 of basic accordion",
+        "expand item 3 of flush accordion",
+        "collapse item 1 of always-open accordion",
+        "open Collapse docs page",
+        "toggle second element",
+        "toggle parent",
+        "toggle nested collapse"
+      ],
+      "probes_authored": 18,
+      "probes_with_truth": 18,
+      "probes_by_kind": {
+        "text": 3,
+        "state": 5,
+        "count": 1,
+        "relation": 2,
+        "attribute": 1,
+        "offscreen": 1,
+        "change": 5
+      },
+      "step_errors": 0
+    },
+    {
+      "task": "ho_python_docs",
+      "start_url": "https://docs.python.org/3/tutorial/index.html",
+      "action_steps": 7,
+      "step_descriptions": [
+        "open Data Structures chapter",
+        "open stacks section",
+        "type search 'enumerate'",
+        "run search",
+        "open first result",
+        "open next page",
+        "switch theme to Dark"
+      ],
+      "probes_authored": 18,
+      "probes_with_truth": 18,
+      "probes_by_kind": {
+        "text": 3,
+        "count": 2,
+        "relation": 1,
+        "attribute": 1,
+        "state": 3,
+        "offscreen": 2,
+        "change": 6
+      },
+      "step_errors": 0
+    }
+  ],
+  "totals": {
+    "tasks": 8,
+    "action_steps": 58,
+    "probes_authored": 154,
+    "probes_with_truth": 153
+  },
+  "frozen_inputs": {
+    "labeled_frozen_marker": "LABELED_VERSION=labeled-v2",
+    "labeled_frozen_sha256": "0d367e2ecae4e16510aec435d15bf0f63717d123300fc9f7c41ada81818ddf0e",
+    "controls_py_sha256": "10efac8713fda1de51fb0ace93242c0119a07f9dd4f6ff5483015ccc626b697b",
+    "tasks_heldout_sha256": "18bb8495ab64d69fcff3cd31c172ec3c787b3948eb1b7f5662133087a44c50e1",
+    "probes_heldout_sha256": "73fe91037476d14ccb0909fc42b247948d9b7c38d18b05d05983215e2db37cda",
+    "floor_targets_heldout_sha256": "a9e30ab9c80bbbbcae61472627e386357e77586aa3eeb9df3366218dceed859e",
+    "floor_goals_heldout_sha256": "33b8b17291ef201736b453cbf838936484e21ca245ceaafb9ba3a244ced6d0f0"
+  },
+  "model": {
+    "name": "qwen3-vl:8b-instruct",
+    "runtime": "local Ollama",
+    "temperature": 0
+  },
+  "actions": {
+    "command": [
+      "uv run visorbench-floor --heldout --out results/heldout --baseline-only",
+      "uv run visorbench-action --heldout --out results/heldout --views compact_aria,viewport_aria,controls_changes,controls_labeled_changes,viewport_controls_labeled"
+    ],
+    "views": [
+      "compact_aria",
+      "viewport_aria",
+      "controls_changes",
+      "controls_labeled_changes",
+      "viewport_controls_labeled"
+    ],
+    "reference": "compact_aria",
+    "settings": "floor.py SYSTEMS[0] prompt, task goal + history (floor_goals_heldout, goal version task-goal-v1), one call per step and view, num_ctx from action_eval.CTX_SIZES (32768/65536/131072, grown when the prompt fills the context); scoring = action_eval (id maps to the target line and action type matches).",
+    "steps": "Eligible steps are those floor.py's baseline asks at full view (as in the original run): targets that are not numbered (YAML-quoted compact lines), not present in the start snapshot (viewport start when the compact page > 12,000 tokens) or too large are excluded mechanically before any model call. 'Solvable at full' = floor.py baseline status ok (num_ctx 16384).",
+    "rule": {
+      "view": "controls_labeled_changes",
+      "reference": "compact_aria",
+      "population": "held-out steps solvable at full view",
+      "margin_pts": 5,
+      "text": "labeled view matches compact for actions if, on held-out steps solvable at full view, its accuracy is within 5 points of compact_aria and McNemar p >= 0.05; it is worse otherwise.",
+      "operationalisation": "diff = acc(controls_labeled_changes) - acc(compact_aria) in percentage points on solvable steps; exact two-sided McNemar on the paired step outcomes. matches: diff >= -5 and p >= 0.05. better: diff > +5 and p < 0.05. worse: every other case (including diff < -5, and diff >= -5 with p < 0.05 when the view loses)."
+    },
+    "secondary": "The same comparison is reported for viewport_aria, controls_changes and viewport_controls_labeled against compact_aria, and every view on all eligible steps; these are descriptive and do not change the primary verdict."
+  },
+  "questions": {
+    "command": "uv run visorbench-score --heldout --out results/heldout --llm ollama:qwen3-vl:8b-instruct --methods semantic_current,compact_aria,controls_labeled_changes,full_aria_history --num-ctx 32768 --max-obs-tokens 24000",
+    "methods": [
+      "semantic_current",
+      "compact_aria",
+      "controls_labeled_changes",
+      "full_aria_history"
+    ],
+    "skip_rule": "as before: a step is scored by the LLM only if every compared method's observation is <= 24,000 tokens; the oracle runs on all probed steps.",
+    "rules": [
+      {
+        "view": "semantic_current",
+        "reference": "full_aria_history",
+        "margin_pts": 3,
+        "text": "semantic_current matches full_aria_history for questions if its LLM accuracy on the scored held-out probes is within 3 points and McNemar p >= 0.05 (paired by probe); worse otherwise; better if more than 3 points above with p < 0.05."
+      }
+    ],
+    "secondary": "controls_labeled_changes vs compact_aria on questions is reported descriptively (same paired statistics), without a decision."
+  },
+  "reporting": "All results are reported against these rules whatever the outcome; no task, step, probe, goal or target is changed after the first model call."
+}

@@ -1,0 +1,48 @@
+{
+  "task": "wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Event_camera",
+  "steps": [
+    {
+      "step": 0,
+      "action": "initial load",
+      "url": "https://en.wikipedia.org/wiki/Event_camera",
+      "error": null,
+      "viewport_hidden_roots": 71
+    },
+    {
+      "step": 1,
+      "action": "scroll down",
+      "url": "https://en.wikipedia.org/wiki/Event_camera",
+      "error": null,
+      "viewport_hidden_roots": 56
+    },
+    {
+      "step": 2,
+      "action": "type search",
+      "url": "https://en.wikipedia.org/wiki/Event_camera",
+      "error": null,
+      "viewport_hidden_roots": 86
+    },
+    {
+      "step": 3,
+      "action": "submit search",
+      "url": "https://en.wikipedia.org/wiki/Predictive_coding",
+      "error": null,
+      "viewport_hidden_roots": 74
+    },
+    {
+      "step": 4,
+      "action": "scroll down",
+      "url": "https://en.wikipedia.org/wiki/Predictive_coding",
+      "error": null,
+      "viewport_hidden_roots": 85
+    },
+    {
+      "step": 5,
+      "action": "back to previous article",
+      "url": "https://en.wikipedia.org/wiki/Event_camera",
+      "error": null,
+      "viewport_hidden_roots": 83
+    }
+  ]
+}

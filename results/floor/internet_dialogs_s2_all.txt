@@ -1,0 +1,6 @@
+# page https://the-internet.herokuapp.com/javascript_alerts
+a Skip to content
+main
+ ul
+  li
+   btn Click for JS Prompt

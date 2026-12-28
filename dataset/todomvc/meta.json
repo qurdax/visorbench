@@ -1,0 +1,69 @@
+{
+  "task": "todomvc",
+  "url": "https://demo.playwright.dev/todomvc/",
+  "steps": [
+    {
+      "step": 0,
+      "action": "initial load",
+      "url": "https://demo.playwright.dev/todomvc/#/",
+      "error": null,
+      "viewport_hidden_roots": 0
+    },
+    {
+      "step": 1,
+      "action": "add todo 'buy milk'",
+      "url": "https://demo.playwright.dev/todomvc/#/",
+      "error": null,
+      "viewport_hidden_roots": 0
+    },
+    {
+      "step": 2,
+      "action": "add todo 'write spec'",
+      "url": "https://demo.playwright.dev/todomvc/#/",
+      "error": null,
+      "viewport_hidden_roots": 0
+    },
+    {
+      "step": 3,
+      "action": "add todo 'ship v0.1'",
+      "url": "https://demo.playwright.dev/todomvc/#/",
+      "error": null,
+      "viewport_hidden_roots": 0
+    },
+    {
+      "step": 4,
+      "action": "complete first todo",
+      "url": "https://demo.playwright.dev/todomvc/#/",
+      "error": null,
+      "viewport_hidden_roots": 0
+    },
+    {
+      "step": 5,
+      "action": "filter Active",
+      "url": "https://demo.playwright.dev/todomvc/#/active",
+      "error": null,
+      "viewport_hidden_roots": 0
+    },
+    {
+      "step": 6,
+      "action": "filter Completed",
+      "url": "https://demo.playwright.dev/todomvc/#/completed",
+      "error": null,
+      "viewport_hidden_roots": 0
+    },
+    {
+      "step": 7,
+      "action": "filter All",
+      "url": "https://demo.playwright.dev/todomvc/#/",
+      "error": null,
+      "viewport_hidden_roots": 0
+    },
+    {
+      "step": 8,
+      "action": "clear completed",
+      "url": "https://demo.playwright.dev/todomvc/#/",
+      "error": null,
+      "viewport_hidden_roots": 0
+    }
+  ]
+}

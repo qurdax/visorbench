@@ -1,0 +1,69 @@
+{
+  "task": "saucedemo_menu",
+  "url": "https://www.saucedemo.com/",
+  "steps": [
+    {
+      "step": 0,
+      "action": "initial load",
+      "url": "https://www.saucedemo.com/",
+      "error": null,
+      "viewport_hidden_roots": 1
+    },
+    {
+      "step": 1,
+      "action": "type username",
+      "url": "https://www.saucedemo.com/",
+      "error": null,
+      "viewport_hidden_roots": 1
+    },
+    {
+      "step": 2,
+      "action": "type password",
+      "url": "https://www.saucedemo.com/",
+      "error": null,
+      "viewport_hidden_roots": 1
+    },
+    {
+      "step": 3,
+      "action": "submit login",
+      "url": "https://www.saucedemo.com/inventory.html",
+      "error": null,
+      "viewport_hidden_roots": 9
+    },
+    {
+      "step": 4,
+      "action": "open product detail",
+      "url": "https://www.saucedemo.com/inventory-item.html?id=4",
+      "error": null,
+      "viewport_hidden_roots": 3
+    },
+    {
+      "step": 5,
+      "action": "add to cart",
+      "url": "https://www.saucedemo.com/inventory-item.html?id=4",
+      "error": null,
+      "viewport_hidden_roots": 3
+    },
+    {
+      "step": 6,
+      "action": "back to products",
+      "url": "https://www.saucedemo.com/inventory.html",
+      "error": null,
+      "viewport_hidden_roots": 9
+    },
+    {
+      "step": 7,
+      "action": "open burger menu",
+      "url": "https://www.saucedemo.com/inventory.html",
+      "error": null,
+      "viewport_hidden_roots": 8
+    },
+    {
+      "step": 8,
+      "action": "close burger menu",
+      "url": "https://www.saucedemo.com/inventory.html",
+      "error": null,
+      "viewport_hidden_roots": 10
+    }
+  ]
+}

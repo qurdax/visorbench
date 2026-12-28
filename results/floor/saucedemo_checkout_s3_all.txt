@@ -1,0 +1,5 @@
+# page https://www.saucedemo.com/inventory.html
+header
+ btn Cart, empty
+ Products Name (A to Z)
+ select Sort products

@@ -1,0 +1,62 @@
+{
+  "task": "mdn_menus_search",
+  "url": "https://developer.mozilla.org/en-US/",
+  "steps": [
+    {
+      "step": 0,
+      "action": "initial load",
+      "url": "https://developer.mozilla.org/en-US/",
+      "error": null,
+      "viewport_hidden_roots": 88
+    },
+    {
+      "step": 1,
+      "action": "open JavaScript menu",
+      "url": "https://developer.mozilla.org/en-US/",
+      "error": null,
+      "viewport_hidden_roots": 87
+    },
+    {
+      "step": 2,
+      "action": "open CSS menu",
+      "url": "https://developer.mozilla.org/en-US/",
+      "error": null,
+      "viewport_hidden_roots": 87
+    },
+    {
+      "step": 3,
+      "action": "close menu",
+      "url": "https://developer.mozilla.org/en-US/",
+      "error": null,
+      "viewport_hidden_roots": 88
+    },
+    {
+      "step": 4,
+      "action": "open search dialog",
+      "url": "https://developer.mozilla.org/en-US/",
+      "error": null,
+      "viewport_hidden_roots": 89
+    },
+    {
+      "step": 5,
+      "action": "type 'flexbox'",
+      "url": "https://developer.mozilla.org/en-US/",
+      "error": null,
+      "viewport_hidden_roots": 88
+    },
+    {
+      "step": 6,
+      "action": "open first suggestion",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Flexbox",
+      "error": null,
+      "viewport_hidden_roots": 111
+    },
+    {
+      "step": 7,
+      "action": "scroll down",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Flexbox",
+      "error": null,
+      "viewport_hidden_roots": 146
+    }
+  ]
+}

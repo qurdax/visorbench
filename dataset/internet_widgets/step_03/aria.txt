@@ -1,0 +1,323 @@
+- link "Skip to content":
+  - /url: "#content"
+- 'link "The Internet: home"':
+  - /url: /
+  - text: The Internet powered by Sauce Labs
+- region "Messages"
+- main:
+  - heading "Welcome to the-internet" [level=1]
+  - heading "Available Examples" [level=2]
+  - text: Filter examples
+  - searchbox "Filter examples"
+  - list:
+    - listitem "A/B Testing - Content that changes between visits":
+      - link "A/B Testing":
+        - /url: /abtest
+      - text: Content that changes between visits
+    - listitem "Accessibility Issues - A page with known accessibility problems for scanners like axe / and a fixed version":
+      - link "Accessibility Issues":
+        - /url: /accessibility_issues
+      - text: A page with known accessibility problems for scanners like axe / and a fixed version
+    - listitem "Add/Remove Elements - Buttons that add and delete elements":
+      - link "Add/Remove Elements":
+        - /url: /add_remove_elements/
+      - text: Buttons that add and delete elements
+    - listitem "Advanced Iframes - A sandboxed (cross-origin) iframe / srcdoc / an iframe inside shadow DOM":
+      - link "Advanced Iframes":
+        - /url: /iframes_advanced
+      - text: A sandboxed (cross-origin) iframe / srcdoc / an iframe inside shadow DOM
+    - listitem "Advanced Shadow DOM - Nested and closed shadow roots / slots / a custom form field":
+      - link "Advanced Shadow DOM":
+        - /url: /shadowdom_advanced
+      - text: Nested and closed shadow roots / slots / a custom form field
+    - listitem "Autocomplete - A search box with suggestions from the server that you pick with the keyboard":
+      - link "Autocomplete":
+        - /url: /autocomplete
+      - text: A search box with suggestions from the server that you pick with the keyboard
+    - 'listitem "Basic Auth (user and pass: admin) - Log in through the browser''s basic auth prompt"':
+      - link "Basic Auth":
+        - /url: /basic_auth
+      - text: "(user and pass: admin) Log in through the browser's basic auth prompt"
+    - listitem "Broken Images - Images that fail to load":
+      - link "Broken Images":
+        - /url: /broken_images
+      - text: Images that fail to load
+    - listitem "Browser Permissions - Ask for notifications / clipboard and camera access and see each permission's state":
+      - link "Browser Permissions":
+        - /url: /permissions
+      - text: Ask for notifications / clipboard and camera access and see each permission's state
+    - listitem "Canvas - Click and type into a canvas":
+      - link "Canvas":
+        - /url: /canvas
+      - text: Click and type into a canvas
+    - listitem "Challenging DOM - Elements without useful ids and a canvas":
+      - link "Challenging DOM":
+        - /url: /challenging_dom
+      - text: Elements without useful ids and a canvas
+    - 'listitem "Chat - A chat where users in the same room see each other''s messages: test with two browsers at once"':
+      - link "Chat":
+        - /url: /chat
+      - text: "A chat where users in the same room see each other's messages: test with two browsers at once"
+    - listitem "Checkboxes - Check and uncheck boxes":
+      - link "Checkboxes":
+        - /url: /checkboxes
+      - text: Check and uncheck boxes
+    - listitem "Context Menu - Right-click to open an alert":
+      - link "Context Menu":
+        - /url: /context_menu
+      - text: Right-click to open an alert
+    - listitem "Cookie Consent - A cookie banner that comes back until you accept / reject or pick cookies":
+      - link "Cookie Consent":
+        - /url: /cookie_consent
+      - text: A cookie banner that comes back until you accept / reject or pick cookies
+    - listitem "Custom Dropdown - A select list built from divs with ARIA roles instead of <select>":
+      - link "Custom Dropdown":
+        - /url: /custom_dropdown
+      - text: A select list built from divs with ARIA roles instead of <select>
+    - listitem "Date & Time Pickers - Native date and time inputs and a calendar widget built with JavaScript":
+      - link "Date & Time Pickers":
+        - /url: /date_pickers
+      - text: Native date and time inputs and a calendar widget built with JavaScript
+    - 'listitem "Digest Authentication (user and pass: admin) - Log in through the browser''s digest auth prompt"':
+      - link "Digest Authentication":
+        - /url: /digest_auth
+      - text: "(user and pass: admin) Log in through the browser's digest auth prompt"
+    - listitem "Disappearing Elements - Menu items that come and go":
+      - link "Disappearing Elements":
+        - /url: /disappearing_elements
+      - text: Menu items that come and go
+    - listitem "Drag and Drop - Swap two boxes with HTML5 drag and drop":
+      - link "Drag and Drop":
+        - /url: /drag_and_drop
+      - text: Swap two boxes with HTML5 drag and drop
+    - listitem "Dropdown - Pick an option from a select list":
+      - link "Dropdown":
+        - /url: /dropdown
+      - text: Pick an option from a select list
+    - listitem "Dynamic Content - Text and images that change on reload":
+      - link "Dynamic Content":
+        - /url: /dynamic_content
+      - text: Text and images that change on reload
+    - listitem "Dynamic Controls - Elements that get added / removed / enabled / disabled":
+      - link "Dynamic Controls":
+        - /url: /dynamic_controls
+      - text: Elements that get added / removed / enabled / disabled
+    - listitem "Dynamic Loading - Elements that appear after a delay":
+      - link "Dynamic Loading":
+        - /url: /dynamic_loading
+      - text: Elements that appear after a delay
+    - listitem "Entry Ad - A modal ad that opens on page load":
+      - link "Entry Ad":
+        - /url: /entry_ad
+      - text: A modal ad that opens on page load
+    - listitem "Exit Intent - A modal that opens when the mouse leaves the page":
+      - link "Exit Intent":
+        - /url: /exit_intent
+      - text: A modal that opens when the mouse leaves the page
+    - listitem "File Download - Download files from a list of links":
+      - link "File Download":
+        - /url: /download
+      - text: Download files from a list of links
+    - listitem "File Upload - Upload a file with a file input or drag and drop":
+      - link "File Upload":
+        - /url: /upload
+      - text: Upload a file with a file input or drag and drop
+    - listitem "Floating Menu - A menu that stays in view while you scroll":
+      - link "Floating Menu":
+        - /url: /floating_menu
+      - text: A menu that stays in view while you scroll
+    - listitem "Forgot Password - A form that sends an email":
+      - link "Forgot Password":
+        - /url: /forgot_password
+      - text: A form that sends an email
+    - listitem "Form Authentication - Log in and out of a secure area":
+      - link "Form Authentication":
+        - /url: /login
+      - text: Log in and out of a secure area
+    - listitem "Form Validation - HTML5 validation in the browser and errors that come back from the server":
+      - link "Form Validation":
+        - /url: /form_validation
+      - text: HTML5 validation in the browser and errors that come back from the server
+    - listitem "Frames - Nested frames and an iframe with an editor":
+      - link "Frames":
+        - /url: /frames
+      - text: Nested frames and an iframe with an editor
+    - listitem "Geolocation - Show the browser's location":
+      - link "Geolocation":
+        - /url: /geolocation
+      - text: Show the browser's location
+    - listitem "Horizontal Slider - Move a range slider with the mouse or keys":
+      - link "Horizontal Slider":
+        - /url: /horizontal_slider
+      - text: Move a range slider with the mouse or keys
+    - listitem "Hovers - Captions that show on mouse hover":
+      - link "Hovers":
+        - /url: /hovers
+      - text: Captions that show on mouse hover
+    - listitem "Infinite Scroll - Content that loads as you scroll":
+      - link "Infinite Scroll":
+        - /url: /infinite_scroll
+      - text: Content that loads as you scroll
+    - listitem "Inputs - A number input field":
+      - link "Inputs":
+        - /url: /inputs
+      - text: A number input field
+    - listitem "JQuery UI Menus - Nested menu built with jQuery UI":
+      - link "JQuery UI Menus":
+        - /url: /jqueryui/menu
+      - text: Nested menu built with jQuery UI
+    - listitem "JavaScript Alerts - Handle JavaScript alert / confirm / prompt dialogs":
+      - link "JavaScript Alerts":
+        - /url: /javascript_alerts
+      - text: Handle JavaScript alert / confirm / prompt dialogs
+    - listitem "JavaScript onload event error - A page that throws a JavaScript error when it loads":
+      - link "JavaScript onload event error":
+        - /url: /javascript_error
+      - text: A page that throws a JavaScript error when it loads
+    - listitem "Key Presses - Shows the last key you pressed":
+      - link "Key Presses":
+        - /url: /key_presses
+      - text: Shows the last key you pressed
+    - listitem "Large & Deep DOM - Deeply nested elements and a big table":
+      - link "Large & Deep DOM":
+        - /url: /large
+      - text: Deeply nested elements and a big table
+    - listitem "Large Form - A long form with many field types":
+      - link "Large Form":
+        - /url: /large_form
+      - text: A long form with many field types
+    - listitem "Live Updates - Updates pushed by the server with Server-Sent Events":
+      - link "Live Updates":
+        - /url: /live_updates
+      - text: Updates pushed by the server with Server-Sent Events
+    - listitem "Locale & Time Zone - Content in the language your browser asks for / dates and numbers in your locale and time zone":
+      - link "Locale & Time Zone":
+        - /url: /locale
+      - text: Content in the language your browser asks for / dates and numbers in your locale and time zone
+    - listitem "Modern File Download - Downloads made with Blob / fetch and data URLs / and Content-Disposition quirks":
+      - link "Modern File Download":
+        - /url: /download_modern
+      - text: Downloads made with Blob / fetch and data URLs / and Content-Disposition quirks
+    - listitem "Multiple Select Dropdown - A select list that allows many options":
+      - link "Multiple Select Dropdown":
+        - /url: /multiple_dropdown
+      - text: A select list that allows many options
+    - listitem "Multiple Windows - A link that opens a new window":
+      - link "Multiple Windows":
+        - /url: /windows
+      - text: A link that opens a new window
+    - listitem "Native Dialog - Modal and non-modal <dialog> elements with Escape and focus handling":
+      - link "Native Dialog":
+        - /url: /dialog
+      - text: Modal and non-modal <dialog> elements with Escape and focus handling
+    - listitem "Nested Frames - Frames inside frames":
+      - link "Nested Frames":
+        - /url: /nested_frames
+      - text: Frames inside frames
+    - listitem "Network & Console - Requests / console messages / a JavaScript error and a CSP violation to catch with Selenium BiDi":
+      - link "Network & Console":
+        - /url: /network_console
+      - text: Requests / console messages / a JavaScript error and a CSP violation to catch with Selenium BiDi
+    - listitem "Notification Messages - A flash message that changes on each click":
+      - link "Notification Messages":
+        - /url: /notification_message
+      - text: A flash message that changes on each click
+    - listitem "Pointer Events - Sort a list / swipe and long-press with pointer events instead of HTML5 drag and drop":
+      - link "Pointer Events":
+        - /url: /pointer_events
+      - text: Sort a list / swipe and long-press with pointer events instead of HTML5 drag and drop
+    - listitem "Radio Buttons - Pick one option per group":
+      - link "Radio Buttons":
+        - /url: /radio_buttons
+      - text: Pick one option per group
+    - listitem "Read-only Inputs - Fields you can read but not change":
+      - link "Read-only Inputs":
+        - /url: /readonly
+      - text: Fields you can read but not change
+    - listitem "Redirect Link - A link that redirects to another page":
+      - link "Redirect Link":
+        - /url: /redirector
+      - text: A link that redirects to another page
+    - listitem "Responsive Layout - A menu that turns into a hamburger button on narrow screens":
+      - link "Responsive Layout":
+        - /url: /responsive
+      - text: A menu that turns into a hamburger button on narrow screens
+    - listitem "SPA Routing - A single-page app that changes the URL with the History API":
+      - link "SPA Routing":
+        - /url: /spa
+      - text: A single-page app that changes the URL with the History API
+    - listitem "SVG - Click and read shapes and text inside an inline SVG chart":
+      - link "SVG":
+        - /url: /svg
+      - text: Click and read shapes and text inside an inline SVG chart
+    - listitem "Secure File Download - Downloads behind basic auth":
+      - link "Secure File Download":
+        - /url: /download_secure
+      - text: Downloads behind basic auth
+    - listitem "Shadow DOM - Content inside shadow roots and slots":
+      - link "Shadow DOM":
+        - /url: /shadowdom
+      - text: Content inside shadow roots and slots
+    - listitem "Shifting Content - Elements that move between page loads":
+      - link "Shifting Content":
+        - /url: /shifting_content
+      - text: Elements that move between page loads
+    - listitem "Slow & Failing API - Calls to an API with a delay and 429 / 500 errors you choose / and a retry":
+      - link "Slow & Failing API":
+        - /url: /slow_api
+      - text: Calls to an API with a delay and 429 / 500 errors you choose / and a retry
+    - listitem "Slow Resources - A request that takes 30 seconds to finish":
+      - link "Slow Resources":
+        - /url: /slow
+      - text: A request that takes 30 seconds to finish
+    - listitem "Sortable Data Tables - Tables you can sort by column":
+      - link "Sortable Data Tables":
+        - /url: /tables
+      - text: Tables you can sort by column
+    - listitem "Stale Element - A list that is rebuilt on a timer or a click so old element references go stale":
+      - link "Stale Element":
+        - /url: /stale_element
+      - text: A list that is rebuilt on a timer or a click so old element references go stale
+    - listitem "Status Codes - Pages that answer 200 / 301 / 404 / 500":
+      - link "Status Codes":
+        - /url: /status_codes
+      - text: Pages that answer 200 / 301 / 404 / 500
+    - listitem "Subdirectories - Pages in nested folders":
+      - link "Subdirectories":
+        - /url: /subdirectories
+      - text: Pages in nested folders
+    - listitem "Toasts - Notifications that hide themselves after a set time":
+      - link "Toasts":
+        - /url: /toasts
+      - text: Notifications that hide themselves after a set time
+    - 'listitem "Two-Factor Login (user: tomsmith / pass: SuperSecretPassword!) - Log in with a password and a one-time code"':
+      - link "Two-Factor Login":
+        - /url: /two_factor
+      - text: "(user: tomsmith / pass: SuperSecretPassword!) Log in with a password and a one-time code"
+    - listitem "Typos - Text that sometimes has a typo":
+      - link "Typos":
+        - /url: /typos
+      - text: Text that sometimes has a typo
+    - listitem "Virtualized List - A list of 10000 rows where only the visible rows exist in the DOM":
+      - link "Virtualized List":
+        - /url: /virtual_list
+      - text: A list of 10000 rows where only the visible rows exist in the DOM
+    - listitem "Visual Differences - A card with small changes you turn on in the URL for visual testing":
+      - link "Visual Differences":
+        - /url: /visual_diff
+      - text: A card with small changes you turn on in the URL for visual testing
+    - listitem "WYSIWYG Editor - A rich text editor inside an iframe":
+      - link "WYSIWYG Editor":
+        - /url: /tinymce
+      - text: A rich text editor inside an iframe
+    - listitem "WebSocket - A chat-style page that sends messages over a WebSocket and shows the echo":
+      - link "WebSocket":
+        - /url: /websocket
+      - text: A chat-style page that sends messages over a WebSocket and shows the echo
+- contentinfo:
+  - text: Powered by
+  - link "Elemental Selenium":
+    - /url: https://elementalselenium.com/
+  - text: and
+  - link "Sauce Labs":
+    - /url: https://saucelabs.com/

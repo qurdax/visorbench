@@ -1,0 +1,197 @@
+- navigation:
+  - link "React":
+    - /url: /
+    - img
+    - text: React
+  - link "v19.3":
+    - /url: /versions
+  - button "Search ⌘ K":
+    - img
+    - text: Search ⌘ K
+  - link "Learn":
+    - /url: /learn
+  - link "Reference":
+    - /url: /reference/react
+  - link "Community":
+    - /url: /community
+  - link "Blog":
+    - /url: /blog
+  - button "Use Dark Mode":
+    - img
+  - link "Translations":
+    - /url: /community/translations
+    - img
+  - link "Open on GitHub":
+    - /url: https://github.com/react/react/releases
+    - img
+- complementary:
+  - navigation:
+    - list:
+      - heading "GET STARTED" [level=3]
+      - listitem:
+        - link "Quick Start":
+          - /url: /learn
+          - text: Quick Start
+          - img
+        - region:
+          - list:
+            - listitem:
+              - 'link "Tutorial: Tic-Tac-Toe"':
+                - /url: /learn/tutorial-tic-tac-toe
+            - listitem:
+              - link "Thinking in React":
+                - /url: /learn/thinking-in-react
+      - listitem:
+        - link "Installation":
+          - /url: /learn/installation
+          - text: Installation
+          - img
+      - listitem:
+        - link "Setup":
+          - /url: /learn/setup
+          - text: Setup
+          - img
+      - listitem:
+        - link "React Compiler":
+          - /url: /learn/react-compiler
+          - text: React Compiler
+          - img
+      - separator
+      - heading "LEARN REACT" [level=3]
+      - listitem:
+        - link "Describing the UI":
+          - /url: /learn/describing-the-ui
+          - text: Describing the UI
+          - img
+      - listitem:
+        - link "Adding Interactivity":
+          - /url: /learn/adding-interactivity
+          - text: Adding Interactivity
+          - img
+      - listitem:
+        - link "Managing State":
+          - /url: /learn/managing-state
+          - text: Managing State
+          - img
+      - listitem:
+        - link "Escape Hatches":
+          - /url: /learn/escape-hatches
+          - text: Escape Hatches
+          - img
+- main:
+  - article:
+    - link "Learn React":
+      - /url: /learn
+    - img
+    - button "Copy page":
+      - img
+      - text: Copy page
+    - heading "Quick Start" [level=1]
+    - paragraph: Welcome to the React documentation! This page will give you an introduction to 80% of the React concepts that you will use on a daily basis.
+    - heading "You will learn" [level=3]
+    - list:
+      - listitem: How to create and nest components
+      - listitem: How to add markup and styles
+      - listitem: How to display data
+      - listitem: How to render conditions and lists
+      - listitem: How to respond to events and update the screen
+      - listitem: How to share data between components
+    - heading "Creating and nesting components Link for Creating and nesting components" [level=2]:
+      - text: Creating and nesting components
+      - link "Link for Creating and nesting components":
+        - /url: "#components"
+    - paragraph:
+      - text: React apps are made out of
+      - emphasis: components
+      - text: . A component is a piece of the UI (user interface) that has its own logic and appearance. A component can be as small as a button, or as large as an entire page.
+    - paragraph: "React components are JavaScript functions that return markup:"
+    - code
+- alert: Quick Start – React
+- button "Search" [expanded]:
+  - banner:
+    - text: Search
+    - searchbox "Search": useState
+    - button "Clear the query":
+      - img
+  - text: React APIs
+  - listbox "Search":
+    - option "useState" [selected]:
+      - link "useState":
+        - /url: /reference/react/useState
+        - img
+        - mark: useState
+        - img
+    - option "Reference useState":
+      - link "Reference useState":
+        - /url: /reference/react/useState#reference
+        - img
+        - img
+        - text: Reference
+        - mark: useState
+    - option "Usage useState":
+      - link "Usage useState":
+        - /url: /reference/react/useState#usage
+        - img
+        - img
+        - text: Usage
+        - mark: useState
+    - option "Troubleshooting useState":
+      - link "Troubleshooting useState":
+        - /url: /reference/react/useState#troubleshooting
+        - img
+        - img
+        - text: Troubleshooting
+        - mark: useState
+    - option "useState(initialState) useState":
+      - link "useState(initialState) useState":
+        - /url: /reference/react/useState#usestate
+        - img
+        - img
+        - mark: useState
+        - text: (initialState)
+        - mark: useState
+  - text: Learn
+  - listbox "Search":
+    - option "Comparing useState and useReducer Extracting State Logic into a Reducer":
+      - link "Comparing useState and useReducer Extracting State Logic into a Reducer":
+        - /url: /learn/extracting-state-logic-into-a-reducer#comparing-usestate-and-usereducer
+        - img
+        - text: Comparing
+        - mark: useState
+        - text: and useReducer Extracting State Logic into a Reducer
+    - option "useState Using TypeScript":
+      - link "useState Using TypeScript":
+        - /url: /learn/typescript#typing-usestate
+        - img
+        - mark: useState
+        - text: Using TypeScript
+    - 'option "Anatomy of useState State: A Component''s Memory"':
+      - 'link "Anatomy of useState State: A Component''s Memory"':
+        - /url: /learn/state-a-components-memory#anatomy-of-usestate
+        - img
+        - text: Anatomy of
+        - mark: useState
+        - text: "State: A Component's Memory"
+    - 'option "Step 3: Represent the state in memory with useState Reacting to Input with State"':
+      - 'link "Step 3: Represent the state in memory with useState Reacting to Input with State"':
+        - /url: /learn/reacting-to-input-with-state#step-3-represent-the-state-in-memory-with-usestate
+        - img
+        - text: "Step 3: Represent the state in memory with"
+        - mark: useState
+        - text: Reacting to Input with State
+  - contentinfo:
+    - link "Search by Algolia":
+      - /url: https://www.algolia.com/ref/docsearch/?utm_source=react.dev&utm_medium=referral&utm_content=powered_by&utm_campaign=docsearch
+      - text: Search by
+      - img "Algolia"
+    - list:
+      - listitem:
+        - img "Enter key"
+        - text: to select
+      - listitem:
+        - img "Arrow down"
+        - img "Arrow up"
+        - text: to navigate
+      - listitem:
+        - img "Escape key"
+        - text: to close

@@ -1,0 +1,228 @@
+- banner:
+  - navigation "Main navigation":
+    - link "Bootstrap":
+      - /url: /docs/5.3/getting-started/introduction/
+      - img "Bootstrap"
+    - button "Search docs…": Search docs… ⌘K
+    - list:
+      - listitem:
+        - link "Docs":
+          - /url: /docs/5.3/getting-started/introduction/
+      - listitem:
+        - link "Examples":
+          - /url: /docs/5.3/examples/
+      - listitem:
+        - link "Icons":
+          - /url: https://icons.getbootstrap.com/
+      - listitem:
+        - link "Blog":
+          - /url: https://blog.getbootstrap.com/
+    - list:
+      - listitem:
+        - link "GitHub":
+          - /url: https://github.com/twbs
+          - img "GitHub"
+      - listitem:
+        - link "X":
+          - /url: https://x.com/getbootstrap
+          - img "X"
+      - listitem:
+        - link "Open Collective":
+          - /url: https://opencollective.com/bootstrap
+          - img "Open Collective"
+      - listitem
+      - listitem:
+        - button "Bootstrap v5.3 (switch to other versions)"
+      - listitem
+      - listitem:
+        - button "Toggle theme (light)"
+- complementary:
+  - navigation "Docs navigation":
+    - list:
+      - listitem:
+        - list:
+          - listitem:
+            - link "Validation":
+              - /url: /docs/5.3/forms/validation
+      - listitem:
+        - strong: Components
+        - list:
+          - listitem:
+            - link "Accordion":
+              - /url: /docs/5.3/components/accordion
+          - listitem:
+            - link "Alerts":
+              - /url: /docs/5.3/components/alerts
+          - listitem:
+            - link "Badge":
+              - /url: /docs/5.3/components/badge
+          - listitem:
+            - link "Breadcrumb":
+              - /url: /docs/5.3/components/breadcrumb
+          - listitem:
+            - link "Buttons":
+              - /url: /docs/5.3/components/buttons
+          - listitem:
+            - link "Button group":
+              - /url: /docs/5.3/components/button-group
+          - listitem:
+            - link "Card":
+              - /url: /docs/5.3/components/card
+          - listitem:
+            - link "Carousel":
+              - /url: /docs/5.3/components/carousel
+          - listitem:
+            - link "Close button":
+              - /url: /docs/5.3/components/close-button
+          - listitem:
+            - link "Collapse":
+              - /url: /docs/5.3/components/collapse
+          - listitem:
+            - link "Dropdowns":
+              - /url: /docs/5.3/components/dropdowns
+          - listitem:
+            - link "List group":
+              - /url: /docs/5.3/components/list-group
+          - listitem:
+            - link "Modal":
+              - /url: /docs/5.3/components/modal
+          - listitem:
+            - link "Navbar":
+              - /url: /docs/5.3/components/navbar
+          - listitem:
+            - link "Navs & tabs":
+              - /url: /docs/5.3/components/navs-tabs
+          - listitem:
+            - link "Offcanvas":
+              - /url: /docs/5.3/components/offcanvas
+          - listitem:
+            - link "Pagination":
+              - /url: /docs/5.3/components/pagination
+          - listitem:
+            - link "Placeholders":
+              - /url: /docs/5.3/components/placeholders
+          - listitem:
+            - link "Popovers":
+              - /url: /docs/5.3/components/popovers
+          - listitem:
+            - link "Progress":
+              - /url: /docs/5.3/components/progress
+          - listitem:
+            - link "Scrollspy":
+              - /url: /docs/5.3/components/scrollspy
+          - listitem:
+            - link "Spinners":
+              - /url: /docs/5.3/components/spinners
+- main:
+  - link "View on GitHub":
+    - /url: https://github.com/twbs/bootstrap/blob/v5.3.9/site/src/content/docs/components/collapse.mdx
+  - heading "Collapse" [level=1]
+  - paragraph: Toggle the visibility of content across your project with a few classes and our JavaScript plugins.
+  - strong: On this page
+  - separator
+  - navigation "On this page":
+    - list:
+      - listitem:
+        - link "How it works":
+          - /url: "#how-it-works"
+      - listitem:
+        - link "Example":
+          - /url: "#example"
+      - listitem:
+        - link "Horizontal":
+          - /url: "#horizontal"
+      - listitem:
+        - link "Multiple toggles and targets":
+          - /url: "#multiple-toggles-and-targets"
+      - listitem:
+        - link "Nested collapse":
+          - /url: "#nested-collapse"
+      - listitem:
+        - link "Accessibility":
+          - /url: "#accessibility"
+      - listitem:
+        - link "CSS":
+          - /url: "#css"
+        - list:
+          - listitem:
+            - link "Sass variables":
+              - /url: "#sass-variables"
+          - listitem:
+            - link "Classes":
+              - /url: "#classes"
+      - listitem:
+        - link "Usage":
+          - /url: "#usage"
+        - list:
+          - listitem:
+            - link "Via data attributes":
+              - /url: "#via-data-attributes"
+          - listitem:
+            - link "Via JavaScript":
+              - /url: "#via-javascript"
+          - listitem:
+            - link "Options":
+              - /url: "#options"
+          - listitem:
+            - link "Methods":
+              - /url: "#methods"
+          - listitem:
+            - link "Events":
+              - /url: "#events"
+  - link "ads via Carbon":
+    - /url: https://srv.carbonads.net/ads/click/x/GTND4277FTBDC2QICT74YKQUF6ADE2QEC6YDVZ3JCAAILKQ7CYSI6K7KC6BD62QYFTSILKQIFTAIC5QUCYADVKQUHEYI55QYCEYDE53ECTNCYBZ52K
+    - img "ads via Carbon"
+  - link "Deploy a java app, dynamic website, or ecommerce app in minutes with prebuilt samples.":
+    - /url: https://srv.carbonads.net/ads/click/x/GTND4277FTBDC2QICT74YKQUF6ADE2QEC6YDVZ3JCAAILKQ7CYSI6K7KC6BD62QYFTSILKQIFTAIC5QUCYADVKQUHEYI55QYCEYDE53ECTNCYBZ52K
+  - 'heading "How it worksLink to this section: How it works" [level=2]':
+    - text: How it works
+    - 'link "Link to this section: How it works"':
+      - /url: "#how-it-works"
+      - text: "#"
+  - paragraph:
+    - text: The collapse JavaScript plugin is used to show and hide content. Buttons or anchors are used as triggers that are mapped to specific elements you toggle. Collapsing an element will animate the
+    - code: height
+    - text: from its current value to
+    - code: "0"
+    - text: . Given how CSS handles animations, you cannot use
+    - code: padding
+    - text: on a
+    - code: .collapse
+    - text: element. Instead, use the class as an independent wrapping element.
+  - paragraph:
+    - text: The animation effect of this component is dependent on the
+    - code: prefers-reduced-motion
+    - text: media query. See the
+    - link "reduced motion section of our accessibility documentation":
+      - /url: /docs/5.3/getting-started/accessibility/#reduced-motion
+    - text: .
+  - 'heading "ExampleLink to this section: Example" [level=2]':
+    - text: Example
+    - 'link "Link to this section: Example"':
+      - /url: "#example"
+      - text: "#"
+  - paragraph: "Click the buttons below to show and hide another element via class changes:"
+  - list:
+    - listitem:
+      - code: .collapse
+      - text: hides content
+    - listitem:
+      - code: .collapsing
+      - text: is applied during transitions
+    - listitem:
+      - code: .collapse.show
+      - text: shows content
+  - paragraph:
+    - text: Generally, we recommend using a
+    - code: <button>
+    - text: with the
+    - code: data-bs-target
+    - text: attribute. While not recommended from a semantic point of view, you can also use an
+    - code: <a>
+    - text: link with the
+    - code: href
+    - text: attribute (and a
+    - code: role="button"
+    - text: ). In both cases, the
+    - code: data-bs-toggle="collapse"
+    - text: is required.

@@ -1,0 +1,19 @@
+- link "Skip to content":
+  - /url: "#content"
+- 'link "The Internet: home"':
+  - /url: /
+  - text: The Internet powered by Sauce Labs
+- region "Messages"
+- main:
+  - heading "Add/Remove Elements" [level=3]
+  - button "Add Element"
+  - separator
+  - button "Delete"
+  - button "Delete"
+- contentinfo:
+  - text: Powered by
+  - link "Elemental Selenium":
+    - /url: https://elementalselenium.com/
+  - text: and
+  - link "Sauce Labs":
+    - /url: https://saucelabs.com/

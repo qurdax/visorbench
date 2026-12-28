@@ -1,0 +1,7 @@
+# page https://the-internet.herokuapp.com/dynamic_loading/2
+a Skip to content
+- 'heading "Example 2: Element rendered after the fact" [level=4]'
+ btn Start
+footer
+ a Elemental Selenium
+ a Sauce Labs

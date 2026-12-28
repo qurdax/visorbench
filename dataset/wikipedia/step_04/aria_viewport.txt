@@ -1,0 +1,184 @@
+- text: Sorry to interrupt, but we can't show this to everyone. In fact, only a small fraction will see it. Please, donate $2.75.
+- button "Close"
+- button "No, but maybe later when I have more time"
+- button "Yes, I'll donate $2.75"
+- navigation "Contents":
+  - heading "Contents" [level=2]
+  - button "Hide Contents": hide
+  - list:
+    - listitem:
+      - link "(Top)":
+        - /url: "#"
+    - listitem:
+      - link "Origins":
+        - /url: "#Origins"
+    - listitem:
+      - link "General framework":
+        - /url: "#General_framework"
+      - button "Toggle General framework subsection" [expanded]
+      - list:
+        - listitem:
+          - link "Precision weighting":
+            - /url: "#Precision_weighting"
+        - listitem:
+          - link "Active inference":
+            - /url: "#Active_inference"
+        - listitem:
+          - link "Dual process theory":
+            - /url: "#Dual_process_theory"
+        - listitem:
+          - link "Mental representation":
+            - /url: "#Mental_representation"
+    - listitem:
+      - link "Neural theory in predictive coding":
+        - /url: "#Neural_theory_in_predictive_coding"
+    - listitem:
+      - link "Applying predictive coding":
+        - /url: "#Applying_predictive_coding"
+      - button "Toggle Applying predictive coding subsection" [expanded]
+      - list:
+        - listitem:
+          - link "Perception":
+            - /url: "#Perception"
+        - listitem:
+          - link "Interoception":
+            - /url: "#Interoception"
+        - listitem:
+          - link "Human development":
+            - /url: "#Human_development"
+          - list:
+            - listitem:
+              - link "Neurodevelopmental disorders":
+                - /url: "#Neurodevelopmental_disorders"
+        - listitem:
+          - link "Psychopathology":
+            - /url: "#Psychopathology"
+        - listitem:
+          - link "Computer science":
+            - /url: "#Computer_science"
+        - listitem:
+          - link "Challenges":
+            - /url: "#Challenges"
+    - listitem:
+      - link "Studies of predictive coding":
+        - /url: "#Studies_of_predictive_coding"
+      - button "Toggle Studies of predictive coding subsection" [expanded]
+      - list:
+        - listitem:
+          - link "EEG/ERP":
+            - /url: "#EEG/ERP"
+    - listitem:
+      - link "See also":
+        - /url: "#See_also"
+    - listitem:
+      - link "References":
+        - /url: "#References"
+- main:
+  - navigation "Appearance":
+    - text: Appearance
+    - button "Hide Appearance": hide
+    - text: Text
+    - list:
+      - listitem:
+        - radio "Small"
+        - text: Small
+        - radio "Standard" [checked]
+        - text: Standard
+        - radio "Large"
+        - text: Large
+    - text: Width
+    - list:
+      - listitem:
+        - radio "Standard" [checked]
+        - text: Standard
+        - radio "Wide"
+        - text: Wide
+    - text: Color
+    - list:
+      - listitem:
+        - radio "Automatic"
+        - text: Automatic
+        - radio "Light" [checked]
+        - text: Light
+        - radio "Dark"
+        - text: Dark
+  - region "General framework":
+    - figure "Conceptual Schematic of Predictive Coding with 2 levels"
+    - paragraph:
+      - text: Prediction errors can not only be used for inferring distal causes, but also for them via . Here the idea is that the learned by cortical neurons reflect the
+      - link "statistical regularities":
+        - /url: https://en.wikipedia.org/wiki/Efficient_coding_hypothesis#Natural_images_and_statistics
+      - text: in the sensory data. This idea is also present in many other theories of neural learning, such as
+      - link "sparse coding":
+        - /url: https://en.wikipedia.org/wiki/Sparse_coding
+      - text: ", with the central difference being that in predictive coding not only the connections to sensory inputs are learned (i.e., the"
+      - link "receptive field":
+        - /url: https://en.wikipedia.org/wiki/Receptive_field
+      - text: ), but also top-down predictive connections from higher-level representations. This makes predictive coding similar to some other models of hierarchical learning, such as
+      - link "Helmholtz machines":
+        - /url: https://en.wikipedia.org/wiki/Helmholtz_machines
+      - text: and
+      - link "Deep belief networks":
+        - /url: https://en.wikipedia.org/wiki/Deep_belief_network
+      - text: ", which however employ different learning algorithms. Thus, the dual use of prediction errors for both inference and learning is one of the defining features of predictive coding."
+      - superscript:
+        - link "[6]":
+          - /url: "#cite_note-6"
+    - region "Precision weighting":
+      - heading "Precision weighting" [level=3]
+      - link "edit":
+        - /url: /w/index.php?title=Predictive_coding&action=edit&section=3
+      - paragraph:
+        - text: The precision of incoming sensory input is their predictability based on
+        - link "signal noise":
+          - /url: https://en.wikipedia.org/wiki/Noise_(signal_processing)
+        - text: and other factors. Estimates of the precision are crucial for effectively minimizing prediction error, as it allows to weight sensory inputs and predictions according to their reliability.
+        - superscript:
+          - link "[7]":
+            - /url: "#cite_note-7"
+        - text: For instance, the noise in the visual signal varies between dawn and dusk, such that greater conditional confidence is assigned to sensory prediction errors in broad daylight than at nightfall.
+        - superscript:
+          - link "[8]":
+            - /url: "#cite_note-8"
+        - text: Similar approaches are successfully used in other algorithms performing
+        - link "Bayesian inference":
+          - /url: https://en.wikipedia.org/wiki/Bayesian_inference
+        - text: ", e.g., for"
+        - link "Bayesian filtering":
+          - /url: https://en.wikipedia.org/wiki/Bayesian_filtering
+        - text: in the
+        - link "Kalman filter":
+          - /url: https://en.wikipedia.org/wiki/Kalman_filter
+        - text: .
+      - paragraph:
+        - text: It has also been proposed that such weighting of prediction errors in proportion to their estimated precision is, in essence,
+        - link "attention":
+          - /url: https://en.wikipedia.org/wiki/Attention
+        - text: ","
+        - superscript:
+          - link "[9]":
+            - /url: "#cite_note-kf-9"
+        - text: and that the process of devoting attention may be neurobiologically accomplished by
+        - link "ascending reticular activating systems":
+          - /url: https://en.wikipedia.org/wiki/Reticular_activating_system
+        - text: (ARAS) optimizing the “gain” of prediction error units. However, it has also been argued that precision weighting can only explain “endogenous spatial attention”, but not other forms of attention.
+        - superscript:
+          - link "[10]":
+            - /url: "#cite_note-10"
+    - region "Active inference":
+      - heading "Active inference" [level=3]
+      - link "edit":
+        - /url: /w/index.php?title=Predictive_coding&action=edit&section=4
+      - paragraph:
+        - text: The same principle of prediction error minimization has been used to provide an account of behavior in which motor actions are not commands but descending proprioceptive predictions. In this scheme of
+        - link "active inference":
+          - /url: https://en.wikipedia.org/wiki/Active_inference
+        - text: ", classical reflex arcs are coordinated so as to selectively sample sensory input in ways that better fulfill predictions, thereby minimizing proprioceptive prediction errors."
+        - superscript:
+          - link "[9]":
+            - /url: "#cite_note-kf-9"
+        - text: Indeed, Adams et al. (2013) review evidence suggesting that this view of hierarchical predictive coding in the motor system provides a principled and neurally plausible framework for explaining the agranular organization of the motor cortex.
+        - superscript:
+          - link "[11]":
+            - /url: "#cite_note-:1-11"
+        - text: "This view suggests that “perceptual and motor systems should not be regarded as separate but instead as a single active inference machine that tries to predict its sensory input in all domains: visual, auditory, somatosensory, interoceptive and, in the case of the motor system, proprioceptive.”"

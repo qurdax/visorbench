@@ -1,0 +1,395 @@
+- navigation "Related":
+  - list:
+    - listitem:
+      - link "index":
+        - /url: genindex.html
+    - listitem:
+      - link "modules":
+        - /url: py-modindex.html
+      - text: "|"
+    - listitem:
+      - img "Python logo"
+    - listitem:
+      - link "Python":
+        - /url: https://www.python.org/
+      - text: »
+    - listitem:
+      - combobox "Language":
+        - option "German | Deutsch"
+        - option "Greek | Ελληνικά"
+        - option "English" [selected]
+        - option "Spanish | español"
+        - option "Persian | فارسی"
+        - option "French | français"
+        - option "Italian | italiano"
+        - option "Japanese | 日本語"
+        - option "Korean | 한국어"
+        - option "Punjabi | ਪੰਜਾਬੀ"
+        - option "Polish | polski"
+        - option "Brazilian Portuguese | Português brasileiro"
+        - option "Romanian | Românește"
+        - option "Russian | Русский"
+        - option "Turkish | Türkçe"
+        - option "Simplified Chinese | 简体中文"
+        - option "Traditional Chinese | 繁體中文"
+      - combobox "Python version":
+        - option "dev (3.16)"
+        - option "3.15.3" [selected]
+        - option "3.14"
+        - option "3.13"
+        - option "3.12"
+        - option "3.11"
+        - option "3.10"
+        - option "3.9"
+        - option "3.8"
+        - option "3.7"
+        - option "3.6"
+        - option "3.5"
+        - option "3.4"
+        - option "3.3"
+        - option "3.2"
+        - option "3.1"
+        - option "3.0"
+        - option "2.7"
+        - option "2.6"
+    - listitem
+    - listitem:
+      - link "3.15.3 documentation":
+        - /url: index.html
+      - text: »
+    - listitem:
+      - link "Search":
+        - /url: ""
+    - listitem:
+      - text: Theme
+      - combobox "Theme":
+        - option "Auto" [selected]
+        - option "Light"
+        - option "Dark"
+      - text: "|"
+- main:
+  - heading "Search" [level=1]
+  - paragraph: Searching for multiple words only shows matches that contain all words.
+  - textbox "Search": enumerate
+  - button "search"
+  - heading "Search Results" [level=2]
+  - paragraph: Search finished, found 58 pages matching the search query.
+  - list:
+    - listitem:
+      - link "enumerate":
+        - /url: builtins/functions.html#enumerate
+      - text: (Python function, in Built-in functions)
+    - listitem:
+      - link "threading.enumerate":
+        - /url: library/threading.html#threading.enumerate
+      - text: (Python function, in threading — Thread-based parallelism)
+    - listitem:
+      - link "Enum guide":
+        - /url: howto/enum.html
+      - paragraph: "...r() of a member shows only the enum name and member name: >>> print(Weekday.THURSDAY) Weekday.THURSDAY The type of an enumeration member is the enum it belongs to: >>> type(Weekday.MONDAY) <enum 'Weekday'> >>> isinstance(Weekday.FRIDAY, W..."
+    - listitem:
+      - link "enum — Support for enumerations":
+        - /url: library/enum.html
+      - paragraph: "enum — Support for enumerations Added in version 3.4. Source code: Lib/enum.py Important This page contains the API reference information. For tutorial information and discussion of more advanced topics, see Basic Tutor..."
+    - listitem:
+      - link "What’s New in Python 2.3":
+        - /url: whatsnew/2.3.html
+      - paragraph: ...hat have improved the performance of new-style classes. A few new built-in functions have been added such as sum() and enumerate(). The in operator can now be used for substring searches (e.g. "ab" in "abc" returns True). Some of the many...
+    - listitem:
+      - link "winreg.KEY_ENUMERATE_SUB_KEYS":
+        - /url: library/winreg.html#winreg.KEY_ENUMERATE_SUB_KEYS
+      - text: (Python data, in winreg — Windows registry access)
+    - listitem:
+      - link "Brief tour of the standard library — part II":
+        - /url: tutorial/stdlib2.html
+      - paragraph: "...%n-seqnum %f-format): Ashley_%n%f >>> t = BatchRename(fmt) >>> date = time.strftime('%d%b%y') >>> for i, filename in enumerate(photofiles): ... base, ext = os.path.splitext(filename) ... newname = t.substitute(d=date, n=i, f=ext)..."
+    - listitem:
+      - link "Built-in functions":
+        - /url: builtins/functions.html
+      - paragraph: ...t() bytearray() bytes() C callable() chr() classmethod() compile() complex() D delattr() dict() dir() divmod() E enumerate() eval() exec() F filter() float() format() frozendict() frozenset() G getattr() globals() H hasattr() hash...
+    - listitem:
+      - link "Built-in Types":
+        - /url: builtins/stdtypes.html
+      - paragraph: "...es)) else: raise ValueError(\"byteorder must be either 'little' or 'big'\") n = sum(b << i*8 for i, b in enumerate(little_ordered)) if signed and little_ordered and (little_ordered[-1] & 0x80): n -= 1 << 8*len(lit..."
+    - listitem:
+      - link "calendar — General calendar-related functions":
+        - /url: library/calendar.html
+      - paragraph: ...r.SATURDAY calendar.SUNDAY Aliases for the days of the week, where MONDAY is 0 and SUNDAY is 6. class calendar.Day Enumeration defining days of the week as integer constants. The members of this enumeration are exported to the module s...
+    - listitem:
+      - link "Changelog":
+        - /url: whatsnew/changelog.html
+      - paragraph: "...ields for cold executors that bypass _Py_ExecutorInit(). gh-153932: Fix thread safety issue in the __reduce__ method of enumerate. gh-153881: Fix potential data race when calling __getstate__() under the free-threaded build. gh-153570: Fix..."
+    - listitem:
+      - link "Code Objects":
+        - /url: c-api/code.html
+      - paragraph: "...n exception on error (e.g. if the given watcher_id was never registered.) Added in version 3.12. type PyCodeEvent Enumeration of possible code object watcher events: - PY_CODE_EVENT_CREATE - PY_CODE_EVENT_DESTROY Added in version 3.1..."
+    - listitem:
+      - link "collections — Container datatypes":
+        - /url: library/collections.html
+      - paragraph: ...isets and their use cases, see Knuth, Donald. The Art of Computer Programming Volume II, Section 4.6.3, Exercise 19. To enumerate all distinct multisets of a given size over a given set of elements, see itertools.combinations_with_replaceme...
+    - listitem:
+      - link "Context Variables Objects":
+        - /url: c-api/contextvars.html
+      - paragraph: "...xception on error (e.g. if the given watcher_id was never registered.) Added in version 3.14. type PyContextEvent Enumeration of possible context object watcher events: Py_CONTEXT_SWITCHED: The current context has switched to a diffe..."
+    - listitem:
+      - link "Data model":
+        - /url: reference/datamodel.html
+      - paragraph: ...consideration by the import system or the standard library. module.__path__ A (possibly empty) sequence of strings enumerating the locations where the package’s submodules will be found. Non-package modules should not have a __path__ a...
+    - listitem:
+      - link "Data Structures":
+        - /url: tutorial/datastructures.html
+      - paragraph: "...When looping through a sequence, the position index and corresponding value can be retrieved at the same time using the enumerate() function. >>> for i, v in enumerate(['tic', 'tac', 'toe']): ... print(i, v) ... 0 tic 1 tac 2 toe To l..."
+    - listitem:
+      - link "Data Types":
+        - /url: library/datatypes.html
+      - paragraph: ...e a variety of specialized data types such as dates and times, fixed-type arrays, heap queues, double-ended queues, and enumerations. Python also provides some built-in data types, in particular, list, tuple, dict, frozendict, set, and fro...
+    - listitem:
+      - link "Descriptor guide":
+        - /url: howto/descriptor.html
+      - paragraph: "...PyType_Ready() which calls add_methods() slot_names = mapping.get('slot_names', []) for offset, name in enumerate(slot_names): mapping[name] = Member(name, clsname, offset) return type.__new__(mcls, clsna..."
+    - listitem:
+      - link "Design and History FAQ":
+        - /url: faq/design.html
+      - paragraph: "...er.the_list def __hash__(self): l = self.the_list result = 98767 - len(l)*555 for i, el in enumerate(l): try: result = result + (hash(el) % 9999999) * 1001 + i except Exce..."
+    - listitem:
+      - link "Dictionary objects":
+        - /url: c-api/dict.html
+      - paragraph: "...e been watched by this watcher. Return 0 on success or -1 on error. Added in version 3.12. type PyDict_WatchEvent Enumeration of possible dictionary watcher events: PyDict_EVENT_ADDED, PyDict_EVENT_MODIFIED, PyDict_EVENT_DELETED, PyDi..."
+    - listitem:
+      - link "Exception Handling":
+        - /url: c-api/exceptions.html
+      - paragraph: ...egory is PyExc_RuntimeWarning. The standard Python warning categories are available as global variables whose names are enumerated at Warning types. For information about warning control, see the documentation for the warnings module and th...
+    - listitem:
+      - link "Function Objects":
+        - /url: c-api/function.html
+      - paragraph: "...on error (e.g. if the given watcher_id was never registered.) Added in version 3.12. type PyFunction_WatchEvent Enumeration of possible function watcher events: PyFunction_EVENT_CREATE PyFunction_EVENT_DESTROY PyFunction_EVENT_MODI..."
+    - listitem:
+      - link "Functional programming guide":
+        - /url: howto/functional.html
+      - paragraph: "..., 8] This can also be written as a list comprehension: >>> list(x for x in range(10) if is_even(x)) [0, 2, 4, 6, 8] enumerate(iter, start=0) counts off the elements in the iterable returning 2-tuples containing the count (from start) an..."
+    - listitem:
+      - link "functools — Higher-order functions and operations on callable objects":
+        - /url: library/functools.html
+      - paragraph: "...\") ... print(arg) ... >>> @fun.register ... def _(arg: list, verbose=False): ... if verbose: ... print(\"Enumerate this:\") ... for i, elem in enumerate(arg): ... print(i, elem) typing.Union can also be used: >>>..."
+    - listitem:
+      - link "Importing Modules":
+        - /url: c-api/import.html
+      - paragraph: ...Return 0 on success and -1 with an exception set otherwise. Added in version 3.15. type PyImport_LazyImportsMode Enumeration of possible lazy import modes. enumerator PyImport_LAZY_NORMAL Respect lazy and module.__lazy_modules__. T...
+    - listitem:
+      - link "importlib — The implementation of import":
+        - /url: library/importlib.html
+      - paragraph: ...or namespace packages), it should be set to None. submodule_search_locations A (possibly empty) sequence of strings enumerating the locations in which a package’s submodules will be found (see module.__path__). Most of the time there wi...
+    - listitem:
+      - link "Iterator Objects":
+        - /url: c-api/iterator.html
+      - paragraph: ...here for completeness. These pointers are part of the Stable ABI. C type Python type PyTypeObject PyEnum_Type enumerate PyTypeObject PyFilter_Type filter PyTypeObject PyMap_Type map PyTypeObject PyReversed_Type r...
+    - listitem:
+      - link "itertools — Functions creating iterators for efficient looping":
+        - /url: library/itertools.html
+      - paragraph: "...= len(iterators) if not num_active: return while True: values = [] for i, iterator in enumerate(iterators): try: value = next(iterator) except StopIteration:..."
+    - listitem:
+      - link "Modules":
+        - /url: tutorial/modules.html
+      - paragraph: ...'callable', 'chr', 'classmethod', 'compile', 'complex', 'copyright', 'credits', 'delattr', 'dict', 'dir', 'divmod', 'enumerate', 'eval', 'exec', 'exit', 'filter', 'float', 'format', 'frozenset', 'getattr', 'globals', 'hasattr', 'hash',...
+    - listitem:
+      - link "More Control Flow Tools":
+        - /url: tutorial/controlflow.html
+      - paragraph: "...... print(i, a[i]) ... 0 Mary 1 had 2 a 3 little 4 lamb In most such cases, however, it is convenient to use the enumerate() function, see Looping Techniques. A strange thing happens if you just print a range: >>> range(10) range(0,..."
+    - listitem:
+      - link "multiprocessing — Process-based parallelism":
+        - /url: library/multiprocessing.html
+      - paragraph: ...t methods. Added in version 3.4. Note multiprocessing contains no analogues of threading.active_count(), threading.enumerate(), threading.settrace(), threading.setprofile(), threading.Timer, or threading.local. Connection Objects Co...
+    - listitem:
+      - link "os — Miscellaneous operating system interfaces":
+        - /url: library/os.html
+      - paragraph: ...ifferently. On some platforms, the constructed path may not be valid if the original scandir() argument was usable for enumeration but not for joining with the entry name. If the scandir() path argument was a file descriptor, the path att...
+    - listitem:
+      - link "pstats — Statistics for profilers":
+        - /url: library/pstats.html
+      - paragraph: ...tionProfile objects containing timing and call count information. Added in version 3.9. class pstats.SortKey An enumeration of valid sort keys for Stats.sort_stats(). CALLS Sort by call count. CUMULATIVE Sort by cumulative tim...
+    - listitem:
+      - link "py_compile — Compile Python source files":
+        - /url: library/py_compile.html
+      - paragraph: "...lt value instead. Changed in version 3.8: The quiet parameter was added. class py_compile.PycInvalidationMode An enumeration of possible methods the interpreter can use to determine whether a bytecode file is up to date with a source..."
+    - listitem:
+      - link "Python Documentation contents":
+        - /url: contents.html
+      - paragraph: "...Modules from ZIP Archives PEP 277: Unicode file name support for Windows NT PEP 278: Universal Newline Support PEP 279: enumerate() PEP 282: The logging Package PEP 285: A Boolean Type PEP 293: Codec Error Handling Callbacks PEP 301: Packag..."
+    - listitem:
+      - link "Remote debugging attachment protocol":
+        - /url: howto/remote_debugging.html
+      - paragraph: "...nts granted to the debugging process. Windows (PE) To find the PyRuntime structure on Windows: Use the ToolHelp API to enumerate all modules loaded in the target process. This is done using functions such as CreateToolhelp32Snapshot, Modul..."
+    - listitem:
+      - link "Sorting techniques":
+        - /url: howto/sorting.html
+      - paragraph: "...o sort the student data by grade using the DSU approach: >>> decorated = [(student.grade, i, student) for i, student in enumerate(student_objects)] >>> decorated.sort() >>> [student for grade, i, student in decorated] # undeco..."
+    - listitem:
+      - link "symtable — Access to the compiler’s symbol tables":
+        - /url: library/symtable.html
+      - paragraph: "...e. Added in version 3.15: Added the module parameter. Examining Symbol Tables class symtable.SymbolTableType An enumeration indicating the type of a SymbolTable object. MODULE = \"module\" Used for the symbol table of a module...."
+    - listitem:
+      - link "Synchronization primitives":
+        - /url: c-api/synchronization.html
+      - paragraph: ...ead.TIMEOUT_MAX, which is expressed in seconds. type PyLockStatus The result of acquiring a lock with a timeout. enumerator PY_LOCK_FAILURE Failed to acquire the lock. enumerator PY_LOCK_ACQUIRED The lock was successfully acquire...
+    - listitem:
+      - link "The import system":
+        - /url: reference/import.html
+      - paragraph: ...n 3.4. 5.4.4. __path__ attributes on modules The __path__ attribute should be a (possibly empty) sequence of strings enumerating the locations where the package’s submodules will be found. By definition, if a module has a __path__ attrib...
+    - listitem:
+      - link "The Python standard library":
+        - /url: library/index.html
+      - paragraph: ...llow and deep copy operations pprint — Data pretty printer reprlib — Alternate repr() implementation enum — Support for enumerations graphlib — Functionality to operate with graph-like structures Numeric and Mathematical Modules numbers —...
+    - listitem:
+      - link "Thread states and the global interpreter lock":
+        - /url: c-api/threads.html
+      - paragraph: ...ATE Part of the Stable ABI.The type of the value returned by PyGILState_Ensure() and passed to PyGILState_Release(). enumerator PyGILState_LOCKED The GIL was already held when PyGILState_Ensure() was called. enumerator PyGILState_UNL...
+    - listitem:
+      - link "threading — Thread-based parallelism":
+        - /url: library/threading.html
+      - paragraph: ...Return the number of Thread objects currently alive. The returned count is equal to the length of the list returned by enumerate(). The function activeCount is a deprecated alias for this function. threading.current_thread() Return the...
+    - listitem:
+      - link "Timer file descriptor guide":
+        - /url: howto/timerfd.html
+      - paragraph: "...os.timerfd_settime_ns() in nanoseconds. # Timer 1 fires every 0.25 seconds; timer 2 every 0.5 seconds; etc for i, fd in enumerate(fds, start=1): one_sec_in_nsec = 10**9 i = i * one_sec_in_nsec os.timerfd_settime_ns(fd, initial=i..."
+    - listitem:
+      - link "tkinter — Python interface to Tcl/Tk":
+        - /url: library/tkinter.html
+      - paragraph: ...entation). It is '??' for other events. Added in version 3.15. class tkinter.EventType(*values) An enum.StrEnum enumerating the Tk event types, used as the value of Event.type. Its members include, among others, KeyPress, KeyRelease...
+    - listitem:
+      - link "tracemalloc — Trace memory allocations":
+        - /url: library/tracemalloc.html
+      - paragraph: "...nown>\"), )) top_stats = snapshot.statistics(key_type) print(\"Top %s lines\" % limit) for index, stat in enumerate(top_stats[:limit], 1): frame = stat.traceback[0] print(\"#%s: %s:%s: %.1f KiB\" %..."
+    - listitem:
+      - link "Unicode guide":
+        - /url: howto/unicode.html
+      - paragraph: "...particular character: import unicodedata u = chr(233) + chr(0x0bf2) + chr(3972) + chr(6000) + chr(13231) for i, c in enumerate(u): print(i, '%04x' % ord(c), unicodedata.category(c), end=\" \") print(unicodedata.name(c)) # Get nume..."
+    - listitem:
+      - link "Using Python on Windows":
+        - /url: using/windows.html
+      - paragraph: ...on qualifier as determined above) can be set to specify the full version. If no such option is found, the launcher will enumerate the installed Python versions and use the latest minor release found for the major version, which is likely, a...
+    - listitem:
+      - link "uuid — UUID objects according to RFC 9562":
+        - /url: library/uuid.html
+      - paragraph: "...UUID. All instances of UUID have an is_safe attribute which relays any information about the UUID’s safety, using this enumeration: class uuid.SafeUUID Added in version 3.7. safe The UUID was generated by the platform in a multiproce..."
+    - listitem:
+      - link "What’s New in Python":
+        - /url: whatsnew/index.html
+      - paragraph: "...Modules from ZIP Archives PEP 277: Unicode file name support for Windows NT PEP 278: Universal Newline Support PEP 279: enumerate() PEP 282: The logging Package PEP 285: A Boolean Type PEP 293: Codec Error Handling Callbacks PEP 301: Packag..."
+    - listitem:
+      - link "What’s New In Python 3.11":
+        - /url: whatsnew/3.11.html
+      - paragraph: "...import Union >>> @fun.register ... def _(arg: Union[list, set], verbose=False): ... if verbose: ... print(\"Enumerate this:\") ... for i, elem in enumerate(arg): ... print(i, elem) ... (Contributed by Yurii Karabas..."
+    - listitem:
+      - link "What’s New In Python 3.12":
+        - /url: whatsnew/3.12.html
+      - paragraph: ...ed by Charles Machalow in gh-99547.) Add os.listdrives(), os.listvolumes() and os.listmounts() functions on Windows for enumerating drives, volumes and mount points. (Contributed by Steve Dower in gh-102519.) os.stat() and os.lstat() are no...
+    - listitem:
+      - link "What’s New In Python 3.4":
+        - /url: whatsnew/3.4.html
+      - paragraph: "...provisional API for asynchronous IO (PEP 3156). ensurepip: Bootstrapping the pip installer (PEP 453). enum: Support for enumeration types (PEP 435). pathlib: Object-oriented filesystem paths (PEP 428). selectors: High-level and efficient I/..."
+    - listitem:
+      - link "What’s New In Python 3.6":
+        - /url: whatsnew/3.6.html
+      - paragraph: "...he existing 'mbcs' encoding, which uses the CP_ACP code page. (Contributed by Steve Dower in bpo-27959.) enum Two new enumeration base classes have been added to the enum module: Flag and IntFlag. Both are used to define constants that c..."
+    - listitem:
+      - link "winreg — Windows registry access":
+        - /url: library/winreg.html
+      - paragraph: ...value to remove. Raises an auditing event winreg.DeleteValue with arguments key, value. winreg.EnumKey(key, index) Enumerates subkeys of an open registry key, returning a string. key is an already open key, or one of the predefined HKE...
+    - listitem:
+      - link "xml.parsers.expat — Fast XML parsing using Expat":
+        - /url: library/pyexpat.html
+      - paragraph: "...te type is a string passed as type: 'CDATA', 'ID', 'IDREF', 'IDREFS', 'ENTITY', 'ENTITIES', 'NMTOKEN' or 'NMTOKENS', an enumeration like '(x|y)', or a notation list like 'NOTATION(n1|n2)'. default gives the default value for the attribute u..."
+    - listitem:
+      - link "zipfile — Work with ZIP archives":
+        - /url: library/zipfile.html
+      - paragraph: ...ed 3.10 and 3.11 versions must pass all io.TextIOWrapper arguments, encoding included, as keywords. Path.iterdir() Enumerate the children of the current directory. Path.is_dir() Return True if the current context references a direc...
+    - listitem:
+      - link "Built-in functions":
+        - /url: builtins/functions.html#enumerate
+      - paragraph: enumerate(iterable, start=0)
+- navigation "Main": «
+- navigation "Related":
+  - list:
+    - listitem:
+      - link "index":
+        - /url: genindex.html
+    - listitem:
+      - link "modules":
+        - /url: py-modindex.html
+      - text: "|"
+    - listitem:
+      - img "Python logo"
+    - listitem:
+      - link "Python":
+        - /url: https://www.python.org/
+      - text: »
+    - listitem:
+      - combobox "Language":
+        - option "German | Deutsch"
+        - option "Greek | Ελληνικά"
+        - option "English" [selected]
+        - option "Spanish | español"
+        - option "Persian | فارسی"
+        - option "French | français"
+        - option "Italian | italiano"
+        - option "Japanese | 日本語"
+        - option "Korean | 한국어"
+        - option "Punjabi | ਪੰਜਾਬੀ"
+        - option "Polish | polski"
+        - option "Brazilian Portuguese | Português brasileiro"
+        - option "Romanian | Românește"
+        - option "Russian | Русский"
+        - option "Turkish | Türkçe"
+        - option "Simplified Chinese | 简体中文"
+        - option "Traditional Chinese | 繁體中文"
+      - combobox "Python version":
+        - option "dev (3.16)"
+        - option "3.15.3" [selected]
+        - option "3.14"
+        - option "3.13"
+        - option "3.12"
+        - option "3.11"
+        - option "3.10"
+        - option "3.9"
+        - option "3.8"
+        - option "3.7"
+        - option "3.6"
+        - option "3.5"
+        - option "3.4"
+        - option "3.3"
+        - option "3.2"
+        - option "3.1"
+        - option "3.0"
+        - option "2.7"
+        - option "2.6"
+    - listitem
+    - listitem:
+      - link "3.15.3 documentation":
+        - /url: index.html
+      - text: »
+    - listitem:
+      - link "Search":
+        - /url: ""
+    - listitem:
+      - text: Theme
+      - combobox "Theme":
+        - option "Auto" [selected]
+        - option "Light"
+        - option "Dark"
+      - text: "|"
+- text: ©
+- link "Copyright":
+  - /url: copyright.html
+- text: 2001 Python Software Foundation. This page is licensed under the Python Software Foundation License Version 2. Examples, recipes, and other code in the documentation are additionally licensed under the Zero Clause BSD License. See
+- link "History and License":
+  - /url: /license.html
+- text: for more information. The Python Software Foundation is a non-profit corporation.
+- link "Please donate.":
+  - /url: https://www.python.org/psf/donations/
+- text: Last updated on Dec 27, 2026 (19:42 UTC).
+- link "Found a bug":
+  - /url: /bugs.html
+- text: "? Created using"
+- link "Sphinx":
+  - /url: https://www.sphinx-doc.org/
+- text: 9.1.1.

@@ -1,0 +1,269 @@
+[
+  {
+    "id": "hackernews.s0.count",
+    "step": 0,
+    "question": "How many stories are listed on the page?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "30",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "hackernews.s0.top_title",
+    "step": 0,
+    "question": "What is the title of the #1 story?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "Java4Shell: RCE in OpenJDK when processing Base64",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "hackernews.s0.top_points",
+    "step": 0,
+    "question": "How many points does the #1 story have?",
+    "kind": "text",
+    "answer_type": "int",
+    "answer": "643",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "hackernews.s0.top_user",
+    "step": 0,
+    "question": "Which user submitted the #1 story?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "werrett",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "hackernews.s0.top_comments",
+    "step": 0,
+    "question": "How many comments does the #1 story have?",
+    "kind": "relation",
+    "answer_type": "int",
+    "answer": "170",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "hackernews.s0.top_id",
+    "step": 0,
+    "question": "What is the item id of the #1 story (as used in its comments link)?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "50538240",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "hackernews.s0.top_time",
+    "step": 0,
+    "question": "What is the exact submission timestamp (ISO format) of the #1 story?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "2026-11-17T21:11:28",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "hackernews.s0.last_title",
+    "step": 0,
+    "question": "What is the title of the last story on the page?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "Adopting Python 3.15's lazy imports: a 4\u00d7 faster CLI, and where they didn't help",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "hackernews.s0.more",
+    "step": 0,
+    "question": "Is there a 'More' link to load further stories?",
+    "kind": "affordance",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "hackernews.s1.top_title",
+    "step": 1,
+    "question": "What is the title of the first story listed now?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "AV1 vs. AV2: Which Video Codec Should You Use in 2026?",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "hackernews.s1.top_user",
+    "step": 1,
+    "question": "Which user submitted the first story listed?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "mondainx",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "hackernews.s1.selected",
+    "step": 1,
+    "question": "Which top navigation section is highlighted as current?",
+    "kind": "state",
+    "answer_type": "choice",
+    "answer": "new",
+    "choices": [
+      "new",
+      "past",
+      "comments",
+      "ask",
+      "show",
+      "jobs"
+    ],
+    "error": null
+  },
+  {
+    "id": "hackernews.s1.last_rank",
+    "step": 1,
+    "question": "What is the rank number of the last story on the page?",
+    "kind": "offscreen",
+    "answer_type": "int",
+    "answer": "30",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "hackernews.s2.date_heading",
+    "step": 2,
+    "question": "Stories from which date are shown (as written on the page)?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "November 17, 2026",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "hackernews.s2.top_title",
+    "step": 2,
+    "question": "What is the title of the #1 story?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "New Evidence Shows School Phone Bans Are Gradually Improving Test Scores",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "hackernews.s2.count",
+    "step": 2,
+    "question": "How many stories are listed on the page?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "30",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "hackernews.s3.top_title",
+    "step": 3,
+    "question": "What is the title of the #1 story?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Java4Shell: RCE in OpenJDK when processing Base64",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "hackernews.s3.second_title",
+    "step": 3,
+    "question": "What is the title of the #2 story?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "ID.me terms required for IRS sign-in",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "hackernews.s3.top_id",
+    "step": 3,
+    "question": "What is the item id of the #1 story (as used in its comments link)?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "50538240",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "hackernews.s4.first_rank",
+    "step": 4,
+    "question": "What rank number does the first story on this page have?",
+    "kind": "change",
+    "answer_type": "int",
+    "answer": "31",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "hackernews.s4.last_rank",
+    "step": 4,
+    "question": "What rank number does the last story on this page have?",
+    "kind": "offscreen",
+    "answer_type": "int",
+    "answer": "60",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "hackernews.s4.top_title",
+    "step": 4,
+    "question": "What is the title of the first story on this page?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "Adopting Python 3.15's lazy imports: a 4\u00d7 faster CLI, and where they didn't help",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "hackernews.s4.more_href",
+    "step": 4,
+    "question": "Which page number does the 'More' link lead to (its p= parameter)?",
+    "kind": "attribute",
+    "answer_type": "int",
+    "answer": "3",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "hackernews.s5.first_rank",
+    "step": 5,
+    "question": "What rank number does the first story on this page have?",
+    "kind": "change",
+    "answer_type": "int",
+    "answer": "1",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "hackernews.s5.top_points",
+    "step": 5,
+    "question": "How many points does the #1 story have?",
+    "kind": "text",
+    "answer_type": "int",
+    "answer": "643",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "hackernews.s5.count",
+    "step": 5,
+    "question": "How many stories are listed on the page?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "30",
+    "choices": null,
+    "error": null
+  }
+]

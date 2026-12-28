@@ -1,0 +1,405 @@
+- link "Skip to content":
+  - /url: "#start-of-content"
+- banner:
+  - heading "Navigation Menu" [level=2]
+  - link "Homepage":
+    - /url: /
+  - navigation "Global":
+    - list:
+      - listitem:
+        - button "Products"
+      - listitem:
+        - button "Developers"
+      - listitem:
+        - button "Businesses"
+      - listitem:
+        - button "Resources"
+      - listitem:
+        - link "Pricing":
+          - /url: https://github.com/pricing
+  - button "Search or jump to, type / to search": Search
+  - link "Sign in":
+    - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Fmicrosoft%2Fplaywright
+  - link "Sign up":
+    - /url: /signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=microsoft%2Fplaywright
+  - button "Appearance settings"
+- main:
+  - navigation "Breadcrumbs":
+    - list:
+      - listitem:
+        - link "microsoft":
+          - /url: /microsoft
+      - listitem:
+        - link "playwright":
+          - /url: /microsoft/playwright
+  - heading "Repository navigation" [level=2]
+  - navigation "Repository":
+    - list:
+      - listitem:
+        - link "Code":
+          - /url: /microsoft/playwright
+      - listitem:
+        - link "Issues (44)":
+          - /url: /microsoft/playwright/issues
+      - listitem:
+        - link "Pull requests (28)":
+          - /url: /microsoft/playwright/pulls
+      - listitem:
+        - link "Actions":
+          - /url: /microsoft/playwright/actions
+      - listitem:
+        - link "Security and quality":
+          - /url: /microsoft/playwright/security
+      - listitem:
+        - link "Insights":
+          - /url: /microsoft/playwright/insights
+  - heading "Collapse file tree" [level=2]:
+    - button "Collapse file tree" [expanded]
+  - heading "Files" [level=2]
+  - button "main branch": main
+  - button "Search this repository (forward slash)"
+  - combobox "Go to file"
+  - navigation "File Tree Navigation":
+    - tree "Files":
+      - treeitem ".azure-pipelines" [level=1]
+      - treeitem ".redacted" [level=1]
+      - treeitem ".github" [level=1]
+      - treeitem "browser_patches" [level=1]
+      - treeitem "docs" [level=1]
+      - treeitem "examples" [level=1]
+      - treeitem "packages" [expanded] [level=1]:
+        - text: packages
+        - group "packages":
+          - treeitem "dashboard" [level=2]
+          - treeitem "extension" [level=2]
+          - treeitem "html-reporter" [level=2]
+          - treeitem "injected/src" [level=2]
+          - treeitem "isomorphic" [level=2]
+          - treeitem "playwright-browser-chromium" [level=2]
+          - treeitem "playwright-browser-firefox" [level=2]
+          - treeitem "playwright-browser-webkit" [level=2]
+          - treeitem "playwright-chromium" [level=2]
+          - treeitem "playwright-client" [level=2]
+          - treeitem "playwright-core" [level=2]
+          - treeitem "playwright-firefox" [level=2]
+          - treeitem "playwright-test" [level=2]
+          - treeitem "playwright-webkit" [level=2]
+          - treeitem "playwright" [level=2]
+          - treeitem "protocol" [level=2]
+          - treeitem "recorder" [level=2]
+          - treeitem "trace-viewer" [level=2]
+          - treeitem "utils" [level=2]
+          - treeitem "web" [level=2]
+      - treeitem "tests" [level=1]
+      - treeitem "utils" [level=1]
+      - treeitem ".editorconfig" [level=1]
+      - treeitem ".gitattributes" [level=1]
+      - treeitem ".gitignore" [level=1]
+      - treeitem "AGENTS.md" [level=1]
+      - treeitem "CODE_OF_CONDUCT.md" [level=1]
+      - treeitem "CONTRIBUTING.md" [level=1]
+      - treeitem "FILING_ISSUES.md" [level=1]
+      - treeitem "LICENSE" [level=1]
+      - treeitem "NOTICE" [level=1]
+      - treeitem "README.md" [level=1]
+      - treeitem "SECURITY.md" [level=1]
+      - treeitem "SUPPORT.md" [level=1]
+      - treeitem "eslint.config.mjs" [level=1]
+      - treeitem "package-lock.json" [level=1]
+      - treeitem "package.json" [level=1]
+      - treeitem "tsconfig.json" [level=1]
+  - slider "Draggable pane splitter"
+  - navigation "Breadcrumbs":
+    - heading "Breadcrumbs" [level=2]
+    - list:
+      - listitem:
+        - link "playwright":
+          - /url: /microsoft/playwright/tree/main
+  - heading "packages" [level=1]
+  - button "Copy path"
+  - heading "Directory actions" [level=2]
+  - heading "More options" [level=2]
+  - button "More options"
+  - heading "Latest commit" [level=2]
+  - link "pavelfeldman":
+    - /url: /pavelfeldman
+    - img "pavelfeldman"
+  - link "commits by pavelfeldman":
+    - /url: /microsoft/playwright/commits?author=pavelfeldman
+    - text: pavelfeldman
+  - 'link "feat(connect): add launchOptions option to browserType.connect ("':
+    - /url: /microsoft/playwright/commit/c2651d4867a0da1589fc2260c1a7fb7dfdd60272
+  - link "#44106":
+    - /url: https://github.com/microsoft/playwright/pull/44106
+  - link ")":
+    - /url: /microsoft/playwright/commit/c2651d4867a0da1589fc2260c1a7fb7dfdd60272
+  - button "failure"
+  - link "Commit c2651d4":
+    - /url: /microsoft/playwright/commit/c2651d4867a0da1589fc2260c1a7fb7dfdd60272
+    - text: c2651d4
+  - text: · 4 hours ago
+  - heading "History" [level=2]
+  - link "History":
+    - /url: /microsoft/playwright/commits/main/packages
+  - heading "Folders and files" [level=2]
+  - table "Folders and files":
+    - rowgroup:
+      - row "Name Last commit message Last commit date":
+        - columnheader "Name"
+        - columnheader "Last commit message"
+        - columnheader "Last commit date"
+    - rowgroup:
+      - row "parent directory Parent directory":
+        - cell "parent directory Parent directory":
+          - heading "parent directory" [level=3]
+          - link "Parent directory":
+            - /url: /microsoft/playwright/tree/main
+            - text: ..
+      - 'row "dashboard, (Directory) fix: serve every server with a WebSocket under a random path (#43694) 3 weeks ago"':
+        - cell "dashboard, (Directory)":
+          - link "dashboard, (Directory)":
+            - /url: /microsoft/playwright/tree/main/packages/dashboard
+            - text: dashboard
+        - 'cell "fix: serve every server with a WebSocket under a random path (#43694)"':
+          - 'link "fix: serve every server with a WebSocket under a random path ("':
+            - /url: /microsoft/playwright/commit/3a76ecac48ce34859f965386b992079a57d337fc
+          - link "#43694":
+            - /url: https://github.com/microsoft/playwright/pull/43694
+          - link ")":
+            - /url: /microsoft/playwright/commit/3a76ecac48ce34859f965386b992079a57d337fc
+        - cell "3 weeks ago"
+      - 'row "extension, (Directory) feat(cli): detach --close-tabs for extension sessions (#44084) 5 days ago"':
+        - cell "extension, (Directory)":
+          - link "extension, (Directory)":
+            - /url: /microsoft/playwright/tree/main/packages/extension
+            - text: extension
+        - 'cell "feat(cli): detach --close-tabs for extension sessions (#44084)"':
+          - 'link "feat(cli): detach --close-tabs for extension sessions ("':
+            - /url: /microsoft/playwright/commit/fb10ea7d556bbf149b6ee0d44d0abaf9b1c6d845
+          - link "#44084":
+            - /url: https://github.com/microsoft/playwright/pull/44084
+          - link ")":
+            - /url: /microsoft/playwright/commit/fb10ea7d556bbf149b6ee0d44d0abaf9b1c6d845
+        - cell "5 days ago"
+      - 'row "html-reporter, (Directory) fix(html): show full step title as a tooltip (#43848) 2 weeks ago"':
+        - cell "html-reporter, (Directory)":
+          - link "html-reporter, (Directory)":
+            - /url: /microsoft/playwright/tree/main/packages/html-reporter
+            - text: html-reporter
+        - 'cell "fix(html): show full step title as a tooltip (#43848)"':
+          - 'link "fix(html): show full step title as a tooltip ("':
+            - /url: /microsoft/playwright/commit/9a6aac0bd7dbf51cd09f3f45d36fd64deedd7523
+          - link "#43848":
+            - /url: https://github.com/microsoft/playwright/pull/43848
+          - link ")":
+            - /url: /microsoft/playwright/commit/9a6aac0bd7dbf51cd09f3f45d36fd64deedd7523
+        - cell "2 weeks ago"
+      - 'row "injected/src, (Directory) fix(selectors): support labels for form-associated custom elements (#… 2 weeks ago"':
+        - cell "injected/src, (Directory)":
+          - link "injected/src, (Directory)":
+            - /url: /microsoft/playwright/tree/main/packages/injected/src
+            - text: injected/src
+        - 'cell "fix(selectors): support labels for form-associated custom elements (#…"':
+          - 'link "fix(selectors): support labels for form-associated custom elements ("':
+            - /url: /microsoft/playwright/commit/3eb8346a4f8ac8d3b74646d8027cd0e2d8024a8b
+          - link "#…":
+            - /url: https://github.com/microsoft/playwright/pull/43900
+        - cell "2 weeks ago"
+      - 'row "isomorphic, (Directory) fix(trace-viewer): harden snapshot rendering (#44177) 7 hours ago"':
+        - cell "isomorphic, (Directory)":
+          - link "isomorphic, (Directory)":
+            - /url: /microsoft/playwright/tree/main/packages/isomorphic
+            - text: isomorphic
+        - 'cell "fix(trace-viewer): harden snapshot rendering (#44177)"':
+          - 'link "fix(trace-viewer): harden snapshot rendering ("':
+            - /url: /microsoft/playwright/commit/9c013a2324cbac3b7bb4212ee01eeb83471f3465
+          - link "#44177":
+            - /url: https://github.com/microsoft/playwright/pull/44177
+          - link ")":
+            - /url: /microsoft/playwright/commit/9c013a2324cbac3b7bb4212ee01eeb83471f3465
+        - cell "7 hours ago"
+      - 'row "playwright-browser-chromium, (Directory) chore: mark 1.66.0-next (#43890) 2 weeks ago"':
+        - cell "playwright-browser-chromium, (Directory)":
+          - link "playwright-browser-chromium, (Directory)":
+            - /url: /microsoft/playwright/tree/main/packages/playwright-browser-chromium
+            - text: playwright-browser-chromium
+        - 'cell "chore: mark 1.66.0-next (#43890)"':
+          - 'link "chore: mark 1.66.0-next ("':
+            - /url: /microsoft/playwright/commit/cbae73294152177d21bf3a1069785c505c05ac9f
+          - link "#43890":
+            - /url: https://github.com/microsoft/playwright/pull/43890
+          - link ")":
+            - /url: /microsoft/playwright/commit/cbae73294152177d21bf3a1069785c505c05ac9f
+        - cell "2 weeks ago"
+      - 'row "playwright-browser-firefox, (Directory) chore: mark 1.66.0-next (#43890) 2 weeks ago"':
+        - cell "playwright-browser-firefox, (Directory)":
+          - link "playwright-browser-firefox, (Directory)":
+            - /url: /microsoft/playwright/tree/main/packages/playwright-browser-firefox
+            - text: playwright-browser-firefox
+        - 'cell "chore: mark 1.66.0-next (#43890)"':
+          - 'link "chore: mark 1.66.0-next ("':
+            - /url: /microsoft/playwright/commit/cbae73294152177d21bf3a1069785c505c05ac9f
+          - link "#43890":
+            - /url: https://github.com/microsoft/playwright/pull/43890
+          - link ")":
+            - /url: /microsoft/playwright/commit/cbae73294152177d21bf3a1069785c505c05ac9f
+        - cell "2 weeks ago"
+      - 'row "playwright-browser-webkit, (Directory) chore: mark 1.66.0-next (#43890) 2 weeks ago"':
+        - cell "playwright-browser-webkit, (Directory)":
+          - link "playwright-browser-webkit, (Directory)":
+            - /url: /microsoft/playwright/tree/main/packages/playwright-browser-webkit
+            - text: playwright-browser-webkit
+        - 'cell "chore: mark 1.66.0-next (#43890)"':
+          - 'link "chore: mark 1.66.0-next ("':
+            - /url: /microsoft/playwright/commit/cbae73294152177d21bf3a1069785c505c05ac9f
+          - link "#43890":
+            - /url: https://github.com/microsoft/playwright/pull/43890
+          - link ")":
+            - /url: /microsoft/playwright/commit/cbae73294152177d21bf3a1069785c505c05ac9f
+        - cell "2 weeks ago"
+      - 'row "playwright-chromium, (Directory) chore: mark 1.66.0-next (#43890) 2 weeks ago"':
+        - cell "playwright-chromium, (Directory)":
+          - link "playwright-chromium, (Directory)":
+            - /url: /microsoft/playwright/tree/main/packages/playwright-chromium
+            - text: playwright-chromium
+        - 'cell "chore: mark 1.66.0-next (#43890)"':
+          - 'link "chore: mark 1.66.0-next ("':
+            - /url: /microsoft/playwright/commit/cbae73294152177d21bf3a1069785c505c05ac9f
+          - link "#43890":
+            - /url: https://github.com/microsoft/playwright/pull/43890
+          - link ")":
+            - /url: /microsoft/playwright/commit/cbae73294152177d21bf3a1069785c505c05ac9f
+        - cell "2 weeks ago"
+      - 'row "playwright-client, (Directory) feat(connect): add launchOptions option to browserType.connect (#44106) 4 hours ago"':
+        - cell "playwright-client, (Directory)":
+          - link "playwright-client, (Directory)":
+            - /url: /microsoft/playwright/tree/main/packages/playwright-client
+            - text: playwright-client
+        - 'cell "feat(connect): add launchOptions option to browserType.connect (#44106)"':
+          - 'link "feat(connect): add launchOptions option to browserType.connect ("':
+            - /url: /microsoft/playwright/commit/c2651d4867a0da1589fc2260c1a7fb7dfdd60272
+          - link "#44106":
+            - /url: https://github.com/microsoft/playwright/pull/44106
+          - link ")":
+            - /url: /microsoft/playwright/commit/c2651d4867a0da1589fc2260c1a7fb7dfdd60272
+        - cell "4 hours ago"
+      - 'row "playwright-core, (Directory) feat(connect): add launchOptions option to browserType.connect (#44106) 4 hours ago"':
+        - cell "playwright-core, (Directory)":
+          - link "playwright-core, (Directory)":
+            - /url: /microsoft/playwright/tree/main/packages/playwright-core
+            - text: playwright-core
+        - 'cell "feat(connect): add launchOptions option to browserType.connect (#44106)"':
+          - 'link "feat(connect): add launchOptions option to browserType.connect ("':
+            - /url: /microsoft/playwright/commit/c2651d4867a0da1589fc2260c1a7fb7dfdd60272
+          - link "#44106":
+            - /url: https://github.com/microsoft/playwright/pull/44106
+          - link ")":
+            - /url: /microsoft/playwright/commit/c2651d4867a0da1589fc2260c1a7fb7dfdd60272
+        - cell "4 hours ago"
+      - 'row "playwright-firefox, (Directory) chore: mark 1.66.0-next (#43890) 2 weeks ago"':
+        - cell "playwright-firefox, (Directory)":
+          - link "playwright-firefox, (Directory)":
+            - /url: /microsoft/playwright/tree/main/packages/playwright-firefox
+            - text: playwright-firefox
+        - 'cell "chore: mark 1.66.0-next (#43890)"':
+          - 'link "chore: mark 1.66.0-next ("':
+            - /url: /microsoft/playwright/commit/cbae73294152177d21bf3a1069785c505c05ac9f
+          - link "#43890":
+            - /url: https://github.com/microsoft/playwright/pull/43890
+          - link ")":
+            - /url: /microsoft/playwright/commit/cbae73294152177d21bf3a1069785c505c05ac9f
+        - cell "2 weeks ago"
+      - 'row "playwright-test, (Directory) chore: mark 1.66.0-next (#43890) 2 weeks ago"':
+        - cell "playwright-test, (Directory)":
+          - link "playwright-test, (Directory)":
+            - /url: /microsoft/playwright/tree/main/packages/playwright-test
+            - text: playwright-test
+        - 'cell "chore: mark 1.66.0-next (#43890)"':
+          - 'link "chore: mark 1.66.0-next ("':
+            - /url: /microsoft/playwright/commit/cbae73294152177d21bf3a1069785c505c05ac9f
+          - link "#43890":
+            - /url: https://github.com/microsoft/playwright/pull/43890
+          - link ")":
+            - /url: /microsoft/playwright/commit/cbae73294152177d21bf3a1069785c505c05ac9f
+        - cell "2 weeks ago"
+      - 'row "playwright-webkit, (Directory) chore: mark 1.66.0-next (#43890) 2 weeks ago"':
+        - cell "playwright-webkit, (Directory)":
+          - link "playwright-webkit, (Directory)":
+            - /url: /microsoft/playwright/tree/main/packages/playwright-webkit
+            - text: playwright-webkit
+        - 'cell "chore: mark 1.66.0-next (#43890)"':
+          - 'link "chore: mark 1.66.0-next ("':
+            - /url: /microsoft/playwright/commit/cbae73294152177d21bf3a1069785c505c05ac9f
+          - link "#43890":
+            - /url: https://github.com/microsoft/playwright/pull/43890
+          - link ")":
+            - /url: /microsoft/playwright/commit/cbae73294152177d21bf3a1069785c505c05ac9f
+        - cell "2 weeks ago"
+      - 'row "playwright, (Directory) feat(connect): add launchOptions option to browserType.connect (#44106) 4 hours ago"':
+        - cell "playwright, (Directory)":
+          - link "playwright, (Directory)":
+            - /url: /microsoft/playwright/tree/main/packages/playwright
+            - text: playwright
+        - 'cell "feat(connect): add launchOptions option to browserType.connect (#44106)"':
+          - 'link "feat(connect): add launchOptions option to browserType.connect ("':
+            - /url: /microsoft/playwright/commit/c2651d4867a0da1589fc2260c1a7fb7dfdd60272
+          - link "#44106":
+            - /url: https://github.com/microsoft/playwright/pull/44106
+          - link ")":
+            - /url: /microsoft/playwright/commit/c2651d4867a0da1589fc2260c1a7fb7dfdd60272
+        - cell "4 hours ago"
+      - 'row "protocol, (Directory) fix(mcp): do not wait for busy pages longer than 10s when connecting … yesterday"':
+        - cell "protocol, (Directory)":
+          - link "protocol, (Directory)":
+            - /url: /microsoft/playwright/tree/main/packages/protocol
+            - text: protocol
+        - 'cell "fix(mcp): do not wait for busy pages longer than 10s when connecting …"':
+          - 'link "fix(mcp): do not wait for busy pages longer than 10s when connecting …"':
+            - /url: /microsoft/playwright/commit/90b35935df05c70f5b53ee128eae1e66c7fe3d6f
+        - cell "yesterday"
+      - 'row "recorder, (Directory) feat(reporter): introduce TestStep.subtitle, unify step formatting (#… 3 months ago"':
+        - cell "recorder, (Directory)":
+          - link "recorder, (Directory)":
+            - /url: /microsoft/playwright/tree/main/packages/recorder
+            - text: recorder
+        - 'cell "feat(reporter): introduce TestStep.subtitle, unify step formatting (#…"':
+          - 'link "feat(reporter): introduce TestStep.subtitle, unify step formatting ("':
+            - /url: /microsoft/playwright/commit/17454b035a9012707becddbdc909517d3682f303
+          - link "#…":
+            - /url: https://github.com/microsoft/playwright/pull/42422
+        - cell "3 months ago"
+      - 'row "trace-viewer, (Directory) fix(server): sandbox trace file routes and check the WebSocket origin (… 7 hours ago"':
+        - cell "trace-viewer, (Directory)":
+          - link "trace-viewer, (Directory)":
+            - /url: /microsoft/playwright/tree/main/packages/trace-viewer
+            - text: trace-viewer
+        - 'cell "fix(server): sandbox trace file routes and check the WebSocket origin (…"':
+          - 'link "fix(server): sandbox trace file routes and check the WebSocket origin ("':
+            - /url: /microsoft/playwright/commit/9efd7d3147044e12860c807d8940d925a757737a
+          - link "…":
+            - /url: https://github.com/microsoft/playwright/pull/44178
+        - cell "7 hours ago"
+      - 'row "utils, (Directory) fix(server): sandbox trace file routes and check the WebSocket origin (… 7 hours ago"':
+        - cell "utils, (Directory)":
+          - link "utils, (Directory)":
+            - /url: /microsoft/playwright/tree/main/packages/utils
+            - text: utils
+        - 'cell "fix(server): sandbox trace file routes and check the WebSocket origin (…"':
+          - 'link "fix(server): sandbox trace file routes and check the WebSocket origin ("':
+            - /url: /microsoft/playwright/commit/9efd7d3147044e12860c807d8940d925a757737a
+          - link "…":
+            - /url: https://github.com/microsoft/playwright/pull/44178
+        - cell "7 hours ago"
+      - 'row "web, (Directory) feat(html-reporter): add Blink mode for image mismatches (#44131) 10 hours ago"':
+        - cell "web, (Directory)":
+          - link "web, (Directory)":
+            - /url: /microsoft/playwright/tree/main/packages/web
+            - text: web
+        - 'cell "feat(html-reporter): add Blink mode for image mismatches (#44131)"':
+          - 'link "feat(html-reporter): add Blink mode for image mismatches ("':
+            - /url: /microsoft/playwright/commit/75e1e71404b0cad10d01ba54a9d8ef89fea13b76
+          - link "#44131":
+            - /url: https://github.com/microsoft/playwright/pull/44131
+          - link ")":
+            - /url: /microsoft/playwright/commit/75e1e71404b0cad10d01ba54a9d8ef89fea13b76
+        - cell "10 hours ago"

@@ -1,0 +1,24 @@
+# page https://developer.mozilla.org/en-US/
+header
+ nav
+  a MDN
+   @/en-US/
+   img MDN
+  nav
+   btn HTML
+   btn CSS
+   btn JavaScript [expanded]
+   p
+h Resources for Developers, by Developers _ [level=1]
+p
+ Documenting
+ a CSS
+  @/en-US/docs/Web/CSS
+ ","
+ a HTML
+  @/en-US/docs/Web/HTML
+ ", and"
+ a JavaScript
+  @/en-US/docs/Web/JavaScript
+ ", since 2005."
+btn Search

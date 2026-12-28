@@ -1,0 +1,19 @@
+- link "Skip to content":
+  - /url: "#content"
+- 'link "The Internet: home"':
+  - /url: /
+  - text: The Internet powered by Sauce Labs
+- region "Messages"
+- main:
+  - heading "Dropdown List" [level=3]
+  - combobox:
+    - option "Please select an option" [disabled]
+    - option "Option 1"
+    - option "Option 2" [selected]
+- contentinfo:
+  - text: Powered by
+  - link "Elemental Selenium":
+    - /url: https://elementalselenium.com/
+  - text: and
+  - link "Sauce Labs":
+    - /url: https://saucelabs.com/

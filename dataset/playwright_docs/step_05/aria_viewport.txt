@@ -1,0 +1,216 @@
+- navigation "Main":
+  - link "Playwright logo Playwright":
+    - /url: /
+    - img "Playwright logo"
+    - text: Playwright
+  - link "Docs":
+    - /url: /docs/intro
+  - link "MCP":
+    - /url: /mcp/introduction
+  - link "CLI":
+    - /url: /agent-cli/introduction
+  - link "API":
+    - /url: /docs/api/class-playwright
+  - button "Node.js"
+  - link "GitHub repository":
+    - /url: https://github.com/microsoft/playwright
+  - link "Discord server":
+    - /url: https://aka.ms/playwright/discord
+  - button "Switch between dark and light mode (currently system mode)"
+  - button "Search (Meta+k)": Search ⌘ K
+- complementary:
+  - navigation "Docs sidebar":
+    - list:
+      - listitem:
+        - button "Getting Started" [expanded]
+        - list:
+          - listitem:
+            - link "Installation":
+              - /url: /docs/intro
+          - listitem:
+            - link "Writing tests":
+              - /url: /docs/writing-tests
+          - listitem:
+            - link "Generating tests":
+              - /url: /docs/codegen-intro
+          - listitem:
+            - link "Running and debugging tests":
+              - /url: /docs/running-tests
+          - listitem:
+            - link "Trace viewer":
+              - /url: /docs/trace-viewer-intro
+          - listitem:
+            - link "Setting up CI":
+              - /url: /docs/ci-intro
+          - listitem:
+            - link "VS Code":
+              - /url: /docs/getting-started-vscode
+      - listitem:
+        - link "Release notes":
+          - /url: /docs/release-notes
+      - listitem:
+        - link "Canary releases":
+          - /url: /docs/canary-releases
+      - listitem:
+        - button "Playwright Test" [expanded]
+        - list:
+          - listitem:
+            - link "Agents":
+              - /url: /docs/test-agents
+          - listitem:
+            - link "Annotations":
+              - /url: /docs/test-annotations
+          - listitem:
+            - link "Command line":
+              - /url: /docs/test-cli
+          - listitem:
+            - link "Configuration":
+              - /url: /docs/test-configuration
+          - listitem:
+            - link "Configuration (use)":
+              - /url: /docs/test-use-options
+          - listitem:
+            - link "Emulation":
+              - /url: /docs/emulation
+          - listitem:
+            - link "Fixtures":
+              - /url: /docs/test-fixtures
+          - listitem:
+            - link "Global setup and teardown":
+              - /url: /docs/test-global-setup-teardown
+          - listitem:
+            - link "Parallelism":
+              - /url: /docs/test-parallel
+          - listitem:
+            - link "Parameterize tests":
+              - /url: /docs/test-parameterize
+- main:
+  - article:
+    - navigation "Breadcrumbs":
+      - list:
+        - listitem:
+          - link "Home page":
+            - /url: /
+            - img
+        - listitem: Guides
+        - listitem: Locators
+    - heading "Locators" [level=1]
+    - heading "IntroductionDirect link to Introduction" [level=2]:
+      - text: Introduction
+      - link "Direct link to Introduction":
+        - /url: "#introduction"
+        - text: "#"
+    - paragraph:
+      - link "Locator":
+        - /url: /docs/api/class-locator
+      - text: s are the central piece of Playwright's auto-waiting and retry-ability. In a nutshell, locators represent a way to find element(s) on the page at any moment.
+    - heading "Quick GuideDirect link to Quick Guide" [level=3]:
+      - text: Quick Guide
+      - link "Direct link to Quick Guide":
+        - /url: "#quick-guide"
+        - text: "#"
+    - paragraph: These are the recommended built-in locators.
+    - list:
+      - listitem:
+        - link "page.getByRole()":
+          - /url: "#locate-by-role"
+        - text: to locate by explicit and implicit accessibility attributes.
+      - listitem:
+        - link "page.getByText()":
+          - /url: "#locate-by-text"
+        - text: to locate by text content.
+      - listitem:
+        - link "page.getByLabel()":
+          - /url: "#locate-by-label"
+        - text: to locate a form control by associated label's text.
+      - listitem:
+        - link "page.getByPlaceholder()":
+          - /url: "#locate-by-placeholder"
+        - text: to locate an input by placeholder.
+      - listitem:
+        - link "page.getByAltText()":
+          - /url: "#locate-by-alt-text"
+        - text: to locate an element, usually image, by its text alternative.
+      - listitem:
+        - link "page.getByTitle()":
+          - /url: "#locate-by-title"
+        - text: to locate an element by its title attribute.
+      - listitem:
+        - link "page.getByTestId()":
+          - /url: "#locate-by-test-id"
+        - text: to locate an element based on its
+        - code: data-testid
+        - text: attribute (other attributes can be configured).
+    - code: await page.getByLabel('User Name').fill('John'); await page.getByLabel('Password').fill('secret-password');
+    - button "Copy code to clipboard"
+  - list:
+    - listitem:
+      - link "Introduction":
+        - /url: "#introduction"
+      - list:
+        - listitem:
+          - link "Quick Guide":
+            - /url: "#quick-guide"
+    - listitem:
+      - link "Locating elements":
+        - /url: "#locating-elements"
+      - list:
+        - listitem:
+          - link "Locate by role":
+            - /url: "#locate-by-role"
+        - listitem:
+          - link "Locate by label":
+            - /url: "#locate-by-label"
+        - listitem:
+          - link "Locate by placeholder":
+            - /url: "#locate-by-placeholder"
+        - listitem:
+          - link "Locate by text":
+            - /url: "#locate-by-text"
+        - listitem:
+          - link "Locate by alt text":
+            - /url: "#locate-by-alt-text"
+        - listitem:
+          - link "Locate by title":
+            - /url: "#locate-by-title"
+        - listitem:
+          - link "Locate by test id":
+            - /url: "#locate-by-test-id"
+        - listitem:
+          - link "Locate by CSS or XPath":
+            - /url: "#locate-by-css-or-xpath"
+    - listitem:
+      - link "Locate in Shadow DOM":
+        - /url: "#locate-in-shadow-dom"
+    - listitem:
+      - link "Filtering Locators":
+        - /url: "#filtering-locators"
+      - list:
+        - listitem:
+          - link "Filter by text":
+            - /url: "#filter-by-text"
+        - listitem:
+          - link "Filter by not having text":
+            - /url: "#filter-by-not-having-text"
+        - listitem:
+          - link "Filter by child/descendant":
+            - /url: "#filter-by-childdescendant"
+        - listitem:
+          - link "Filter by not having child/descendant":
+            - /url: "#filter-by-not-having-childdescendant"
+    - listitem:
+      - link "Locator operators":
+        - /url: "#locator-operators"
+      - list:
+        - listitem:
+          - link "Matching inside a locator":
+            - /url: "#matching-inside-a-locator"
+        - listitem:
+          - link "Matching two locators simultaneously":
+            - /url: "#matching-two-locators-simultaneously"
+        - listitem:
+          - link "Matching one of the two alternative locators":
+            - /url: "#matching-one-of-the-two-alternative-locators"
+        - listitem:
+          - link "Matching only visible elements":
+            - /url: "#matching-only-visible-elements"

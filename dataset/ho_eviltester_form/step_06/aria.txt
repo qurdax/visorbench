@@ -1,0 +1,438 @@
+- banner:
+  - navigation:
+    - link:
+      - /url: /
+      - img
+    - list:
+      - listitem:
+        - link "Pages":
+          - /url: /pages/
+      - listitem:
+        - link "Apps":
+          - /url: /apps/
+      - listitem:
+        - link "Fun and Games":
+          - /url: /fun-and-games/
+      - listitem:
+        - link "Tools":
+          - /url: /tools/
+      - listitem:
+        - link "Challenges":
+          - /url: /challenges/
+      - listitem:
+        - link "Reference Information and Tutorials":
+          - /url: /reference/
+  - text: Support this site by joining our Patreon. For as little as $1 a month you receive exclusive ad-free content, ebooks and online training courses. —
+  - link "Learn more":
+    - /url: https://patreon.com/eviltester
+- complementary:
+  - navigation:
+    - list:
+      - listitem:
+        - link "Practice Pages":
+          - /url: /
+        - list:
+          - listitem:
+            - text: 
+            - link "Pages":
+              - /url: /pages/
+            - list:
+              - listitem:
+                - text: 
+                - link "Basics":
+                  - /url: /pages/basics/
+              - listitem:
+                - text: 
+                - link "Input Elements":
+                  - /url: /pages/input-elements/
+              - listitem:
+                - text: 
+                - link "Forms":
+                  - /url: /pages/forms/
+                - list:
+                  - listitem:
+                    - text: 
+                    - link "Basic Inputs":
+                      - /url: /pages/forms/basic-inputs/
+                  - listitem:
+                    - text: 
+                    - link "Number Inputs":
+                      - /url: /pages/forms/number-inputs/
+                  - listitem:
+                    - text: 
+                    - link "Text Inputs":
+                      - /url: /pages/forms/text-inputs/
+                  - listitem:
+                    - text: 
+                    - link "Other Text":
+                      - /url: /pages/forms/other-text/
+                  - listitem:
+                    - text: 
+                    - link "Special Formats":
+                      - /url: /pages/forms/special-formats/
+                  - listitem:
+                    - text: 
+                    - link "HTML Form":
+                      - /url: /pages/forms/html-form/
+                    - list:
+                      - listitem:
+                        - link "Instructions":
+                          - /url: /pages/forms/html-form/html-form-instructions/
+                  - listitem:
+                    - text: 
+                    - link "Ajax":
+                      - /url: /pages/forms/ajax/
+                  - listitem:
+                    - text: 
+                    - link "JavaScript Validation":
+                      - /url: /pages/forms/javascript-validation/
+              - listitem:
+                - text: 
+                - link "CSS":
+                  - /url: /pages/css/
+              - listitem:
+                - text: 
+                - link "Navigation":
+                  - /url: /pages/navigation/
+              - listitem:
+                - text: 
+                - link "Embedded Content":
+                  - /url: /pages/embedded-pages/
+              - listitem:
+                - text: 
+                - link "Files":
+                  - /url: /pages/files/
+              - listitem:
+                - text: 
+                - link "Storage":
+                  - /url: /pages/storage/
+              - listitem:
+                - text: 
+                - link "Interaction":
+                  - /url: /pages/interaction/
+              - listitem:
+                - text: 
+                - link "Mobile":
+                  - /url: /pages/mobile/
+              - listitem:
+                - text: 
+                - link "Errors":
+                  - /url: /pages/errors/
+              - listitem:
+                - text: 
+                - link "Auth":
+                  - /url: /pages/auth/
+              - listitem:
+                - text: 
+                - link "Web Components":
+                  - /url: /pages/web-components/
+              - listitem:
+                - text: 
+                - link "Browser APIs":
+                  - /url: /pages/browser-apis/
+          - listitem:
+            - text: 
+            - link "Apps":
+              - /url: /apps/
+          - listitem:
+            - text: 
+            - link "Fun and Games":
+              - /url: /fun-and-games/
+          - listitem:
+            - text: 
+            - link "Tools":
+              - /url: /tools/
+          - listitem:
+            - text: 
+            - link "Challenges":
+              - /url: /challenges/
+          - listitem:
+            - text: 
+            - link "Reference Information and Tutorials":
+              - /url: /reference/
+- complementary:
+  - paragraph: Support this site by joining our Patreon. As little as $1 a month, and you receive exclusive content, ebooks and videos.
+  - paragraph:
+    - link "Learn More":
+      - /url: https://patreon.com/eviltester
+  - paragraph: Tag Cloud
+  - list:
+    - listitem:
+      - link "AI 1":
+        - /url: /tags/ai/
+    - listitem:
+      - link "Alerts 2":
+        - /url: /tags/alerts/
+    - listitem:
+      - link "API 21":
+        - /url: /tags/api/
+    - listitem:
+      - link "Attributes 2":
+        - /url: /tags/attributes/
+    - listitem:
+      - link "Authentication 3":
+        - /url: /tags/authentication/
+    - listitem:
+      - link "Automating 3":
+        - /url: /tags/automating/
+    - listitem:
+      - link "Canvas 3":
+        - /url: /tags/canvas/
+    - listitem:
+      - link "Components 1":
+        - /url: /tags/components/
+    - listitem:
+      - link "Cookies 3":
+        - /url: /tags/cookies/
+    - listitem:
+      - link "CSS 4":
+        - /url: /tags/css/
+    - listitem:
+      - link "Elements 20":
+        - /url: /tags/elements/
+    - listitem:
+      - link "Errors 4":
+        - /url: /tags/errors/
+    - listitem:
+      - link "Exploratory Testing 74":
+        - /url: /tags/exploratory-testing/
+    - listitem:
+      - link "Files 2":
+        - /url: /tags/files/
+    - listitem:
+      - link "Forms 8":
+        - /url: /tags/forms/
+    - listitem:
+      - link "Frames 4":
+        - /url: /tags/frames/
+    - listitem:
+      - link "Games 18":
+        - /url: /tags/games/
+    - listitem:
+      - link "Hover 1":
+        - /url: /tags/hover/
+    - listitem:
+      - link "HTML 1":
+        - /url: /tags/html/
+    - listitem:
+      - link "HTTP 1":
+        - /url: /tags/http/
+    - listitem:
+      - link "Images 1":
+        - /url: /tags/images/
+    - listitem:
+      - link "Input 7":
+        - /url: /tags/input/
+    - listitem:
+      - link "Interaction 49":
+        - /url: /tags/interaction/
+    - listitem:
+      - link "Java 1":
+        - /url: /tags/java/
+    - listitem:
+      - link "JavaScript 63":
+        - /url: /tags/javascript/
+    - listitem:
+      - link "JSON 1":
+        - /url: /tags/json/
+    - listitem:
+      - link "Local Storage 1":
+        - /url: /tags/local-storage/
+    - listitem:
+      - link "Locators 19":
+        - /url: /tags/locators/
+    - listitem:
+      - link "Mobile 1":
+        - /url: /tags/mobile/
+    - listitem:
+      - link "Navigation 7":
+        - /url: /tags/navigation/
+    - listitem:
+      - link "Randomness 1":
+        - /url: /tags/randomness/
+    - listitem:
+      - link "Security Testing 1":
+        - /url: /tags/security-testing/
+    - listitem:
+      - link "Shadow Dom 3":
+        - /url: /tags/shadow-dom/
+    - listitem:
+      - link "Storage 5":
+        - /url: /tags/storage/
+    - listitem:
+      - link "Synchronization 12":
+        - /url: /tags/synchronization/
+    - listitem:
+      - link "Table 2":
+        - /url: /tags/table/
+    - listitem:
+      - link "Test Data 2":
+        - /url: /tags/test-data/
+    - listitem:
+      - link "Text 4":
+        - /url: /tags/text/
+    - listitem:
+      - link "Tool 3":
+        - /url: /tags/tool/
+    - listitem:
+      - link "WebDriver 2":
+        - /url: /tags/webdriver/
+  - paragraph: Categories
+  - list:
+    - listitem:
+      - link "Advanced 11":
+        - /url: /categories/advanced/
+    - listitem:
+      - link "Basics 22":
+        - /url: /categories/basics/
+    - listitem:
+      - link "Buggy Game 17":
+        - /url: /categories/buggy-game/
+    - listitem:
+      - link "Challenges 12":
+        - /url: /categories/challenges/
+    - listitem:
+      - link "Fun and Games 19":
+        - /url: /categories/fun-and-games/
+    - listitem:
+      - link "Intermediate 17":
+        - /url: /categories/intermediate/
+    - listitem:
+      - link "Micro App 33":
+        - /url: /categories/micro-app/
+    - listitem:
+      - link "Reference 6":
+        - /url: /categories/reference/
+    - listitem:
+      - link "Tool 3":
+        - /url: /categories/tool/
+- main:
+  - navigation "breadcrumb":
+    - list:
+      - listitem:
+        - link "Pages":
+          - /url: /pages/
+      - listitem:
+        - text: /
+        - link "Forms":
+          - /url: /pages/forms/
+      - listitem: / HTML Form
+  - heading "HTML Form" [level=1]
+  - paragraph: "Tags:"
+  - list:
+    - listitem:
+      - link "Elements":
+        - /url: https://testpages.eviltester.com/tags/elements/
+    - listitem:
+      - link "Locators":
+        - /url: https://testpages.eviltester.com/tags/locators/
+    - listitem:
+      - link "Forms":
+        - /url: https://testpages.eviltester.com/tags/forms/
+    - listitem:
+      - link "Exploratory Testing":
+        - /url: https://testpages.eviltester.com/tags/exploratory-testing/
+  - paragraph: "Categories:"
+  - list:
+    - listitem:
+      - link "Basics":
+        - /url: https://testpages.eviltester.com/categories/basics/
+  - paragraph: Submit this simple HTML form will POST your details to be processed by another part of the application and shown on a results page.
+  - separator
+  - table:
+    - rowgroup:
+      - 'row "Username: ho_tester"':
+        - 'cell "Username: ho_tester"':
+          - text: "Username:"
+          - textbox: ho_tester
+      - 'row "Password: pa55word"':
+        - 'cell "Password: pa55word"':
+          - text: "Password:"
+          - textbox: pa55word
+      - 'row "TextArea Comment: Held-out check"':
+        - 'cell "TextArea Comment: Held-out check"':
+          - text: "TextArea Comment:"
+          - textbox: Held-out check
+      - 'row "Filename: Choose File"':
+        - 'cell "Filename: Choose File"':
+          - text: "Filename:"
+          - button "Choose File"
+      - 'row "Checkbox Items: Checkbox 1 Checkbox 2 Checkbox 3"':
+        - 'cell "Checkbox Items: Checkbox 1 Checkbox 2 Checkbox 3"':
+          - text: "Checkbox Items:"
+          - checkbox [checked]
+          - text: Checkbox 1
+          - checkbox
+          - text: Checkbox 2
+          - checkbox [checked]
+          - text: Checkbox 3
+      - 'row "Radio Items: radio 1 radio 2 radio 3"':
+        - 'cell "Radio Items: radio 1 radio 2 radio 3"':
+          - text: "Radio Items:"
+          - radio
+          - text: radio 1
+          - radio
+          - text: radio 2
+          - radio [checked]
+          - text: radio 3
+      - row "Multiple Select Values Selection Item 4":
+        - cell "Multiple Select Values Selection Item 4":
+          - text: Multiple Select Values
+          - listbox:
+            - option "Selection Item 1"
+            - option "Selection Item 2"
+            - option "Selection Item 3"
+            - option "Selection Item 4" [selected]
+      - 'row "Dropdown: Drop Down Item 5"':
+        - 'cell "Dropdown: Drop Down Item 5"':
+          - text: "Dropdown:"
+          - combobox:
+            - option "Drop Down Item 1"
+            - option "Drop Down Item 2"
+            - option "Drop Down Item 3"
+            - option "Drop Down Item 4"
+            - option "Drop Down Item 5" [selected]
+            - option "Drop Down Item 6"
+      - row "Submit":
+        - cell "Submit":
+          - button "Submit"
+      - row "cancel submit":
+        - cell "cancel submit":
+          - button "cancel"
+          - button "submit"
+  - separator
+  - paragraph:
+    - link "HTML Form - Instructions":
+      - /url: /pages/forms/html-form/html-form-instructions/
+  - paragraph
+- contentinfo:
+  - paragraph:
+    - text: Help keep this site free by joining our
+    - link "Patreon Membership site":
+      - /url: https://patreon.com/eviltester
+    - text: . Membership costs as little as $1 a month and includes access to exclusive
+    - link "e-books and online training courses":
+      - /url: https://www.testerhq.com/
+    - text: .
+  - paragraph:
+    - text: If you'd like to see your advertising message here or learn about corporate sponsorship then
+    - link "Contact Us":
+      - /url: https://linkedin.com/in/eviltester
+    - text: .
+  - list:
+    - listitem "Twitter":
+      - link "Twitter":
+        - /url: https://twitter.com/eviltester
+        - text: 
+    - listitem "LinkedIn":
+      - link "LinkedIn":
+        - /url: https://linkedin.com/in/eviltester
+        - text: 
+  - list:
+    - listitem "GitHub":
+      - link "GitHub":
+        - /url: https://github.com/eviltester
+        - text: 
+  - text: © 2025–2026 Compendium Developments Ltd
+  - link "Privacy Policy":
+    - /url: https://www.eviltester.com/page/privacy/

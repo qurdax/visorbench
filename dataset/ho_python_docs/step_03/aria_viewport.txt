@@ -1,0 +1,168 @@
+- navigation "Related":
+  - list:
+    - listitem:
+      - search:
+        - searchbox "Quick search": enumerate
+        - button "Go"
+      - text: "|"
+    - listitem:
+      - text: Theme
+      - combobox "Theme"
+      - text: "|"
+- main:
+  - heading "5. Data Structures" [level=1]
+  - paragraph: This chapter describes some things you’ve learned about already in more detail, and adds some new things as well.
+  - heading "5.1. More on Lists" [level=2]
+  - paragraph:
+    - text: The
+    - link "list":
+      - /url: ../builtins/stdtypes.html#typesseq-list
+    - text: "data type has some more methods. Here are all of the methods of list objects:"
+  - term:
+    - text: list.append(
+    - emphasis: value
+    - text: ","
+    - emphasis: /
+    - text: )
+  - definition:
+    - paragraph:
+      - text: Add an item to the end of the list. Similar to
+      - code: a[len(a):] = [x]
+      - text: .
+  - term:
+    - text: list.extend(
+    - emphasis: iterable
+    - text: ","
+    - emphasis: /
+    - text: )
+  - definition:
+    - paragraph:
+      - text: Extend the list by appending all the items from the iterable. Similar to
+      - code: a[len(a):] = iterable
+      - text: .
+  - term:
+    - text: list.insert(
+    - emphasis: index
+    - text: ","
+    - emphasis: value
+    - text: ","
+    - emphasis: /
+    - text: )
+  - definition:
+    - paragraph:
+      - text: Insert an item at a given position. The first argument is the index of the element before which to insert, so
+      - code: a.insert(0, x)
+      - text: inserts at the front of the list, and
+      - code: a.insert(len(a), x)
+      - text: is equivalent to
+      - code: a.append(x)
+      - text: .
+  - term:
+    - text: list.remove(
+    - emphasis: value
+    - text: ","
+    - emphasis: /
+    - text: )
+  - definition:
+    - paragraph:
+      - text: Remove the first item from the list whose value is equal to
+      - emphasis: value
+      - text: . It raises a
+      - link "ValueError":
+        - /url: ../builtins/exceptions.html#ValueError
+        - code: ValueError
+      - text: if there is no such item.
+  - term:
+    - text: list.pop(
+    - emphasis: index=-1
+    - text: ","
+    - emphasis: /
+    - text: )
+  - definition:
+    - paragraph:
+      - text: Remove the item at the given position in the list, and return it. If no index is specified,
+      - code: a.pop()
+      - text: removes and returns the last item in the list. It raises an
+      - link "IndexError":
+        - /url: ../builtins/exceptions.html#IndexError
+        - code: IndexError
+      - text: if the list is empty or the index is outside the list range.
+  - term: list.clear()
+  - definition:
+    - paragraph:
+      - text: Remove all items from the list. Similar to
+      - code: del a[:]
+      - text: .
+- navigation "Main":
+  - heading "Table of Contents" [level=3]:
+    - link "Table of Contents":
+      - /url: ../contents.html
+  - list:
+    - listitem:
+      - link "5. Data Structures":
+        - /url: "#"
+      - list:
+        - listitem:
+          - link "5.1. More on Lists":
+            - /url: "#more-on-lists"
+          - list:
+            - listitem:
+              - link "5.1.1. Using Lists as Stacks":
+                - /url: "#using-lists-as-stacks"
+            - listitem:
+              - link "5.1.2. Using Lists as Queues":
+                - /url: "#using-lists-as-queues"
+            - listitem:
+              - link "5.1.3. List Comprehensions":
+                - /url: "#list-comprehensions"
+            - listitem:
+              - link "5.1.4. Nested List Comprehensions":
+                - /url: "#nested-list-comprehensions"
+            - listitem:
+              - link "5.1.5. Unpacking in Lists and List Comprehensions":
+                - /url: "#unpacking-in-lists-and-list-comprehensions"
+        - listitem:
+          - link "5.2. The del statement":
+            - /url: "#the-del-statement"
+            - text: 5.2. The
+            - code: del
+            - text: statement
+        - listitem:
+          - link "5.3. Tuples and Sequences":
+            - /url: "#tuples-and-sequences"
+        - listitem:
+          - link "5.4. Sets":
+            - /url: "#sets"
+        - listitem:
+          - link "5.5. Dictionaries":
+            - /url: "#dictionaries"
+        - listitem:
+          - link "5.6. Looping Techniques":
+            - /url: "#looping-techniques"
+        - listitem:
+          - link "5.7. More on Conditions":
+            - /url: "#more-on-conditions"
+        - listitem:
+          - link "5.8. Comparing Sequences and Other Types":
+            - /url: "#comparing-sequences-and-other-types"
+  - heading "Previous topic" [level=4]
+  - paragraph:
+    - link "4. More Control Flow Tools":
+      - /url: controlflow.html
+  - heading "Next topic" [level=4]
+  - paragraph:
+    - link "6. Modules":
+      - /url: modules.html
+  - note "source link":
+    - heading "This page" [level=3]
+    - list:
+      - listitem:
+        - link "Report a bug":
+          - /url: ../bugs.html
+      - listitem:
+        - link "Improve this page":
+          - /url: https://docs.python.org/3/improve-page.html?pagetitle=5.+Data+Structures&pageurl=https%3A%2F%2Fdocs.python.org%2F3%2Ftutorial%2Fdatastructures.html&pagesource=tutorial%2Fdatastructures.rst
+      - listitem:
+        - link "Show source":
+          - /url: https://github.com/python/cpython/blob/3.15/Doc/tutorial/datastructures.rst?plain=1
+  - text: «

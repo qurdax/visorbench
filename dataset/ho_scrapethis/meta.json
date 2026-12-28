@@ -1,0 +1,62 @@
+{
+  "task": "ho_scrapethis",
+  "url": "https://www.scrapethissite.com/pages/",
+  "steps": [
+    {
+      "step": 0,
+      "action": "initial load",
+      "url": "https://www.scrapethissite.com/pages/",
+      "error": null,
+      "viewport_hidden_roots": 13
+    },
+    {
+      "step": 1,
+      "action": "open hockey teams page",
+      "url": "https://www.scrapethissite.com/pages/forms/",
+      "error": null,
+      "viewport_hidden_roots": 29
+    },
+    {
+      "step": 2,
+      "action": "type search 'new'",
+      "url": "https://www.scrapethissite.com/pages/forms/",
+      "error": null,
+      "viewport_hidden_roots": 29
+    },
+    {
+      "step": 3,
+      "action": "submit search",
+      "url": "https://www.scrapethissite.com/pages/forms/?q=new",
+      "error": null,
+      "viewport_hidden_roots": 29
+    },
+    {
+      "step": 4,
+      "action": "go to results page 2",
+      "url": "https://www.scrapethissite.com/pages/forms/?page_num=2&q=new",
+      "error": null,
+      "viewport_hidden_roots": 29
+    },
+    {
+      "step": 5,
+      "action": "open sandbox",
+      "url": "https://www.scrapethissite.com/pages/",
+      "error": null,
+      "viewport_hidden_roots": 13
+    },
+    {
+      "step": 6,
+      "action": "open oscar films page",
+      "url": "https://www.scrapethissite.com/pages/ajax-javascript/",
+      "error": null,
+      "viewport_hidden_roots": 13
+    },
+    {
+      "step": 7,
+      "action": "show 2012 films",
+      "url": "https://www.scrapethissite.com/pages/ajax-javascript/#2012",
+      "error": null,
+      "viewport_hidden_roots": 20
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "task": "ho_bootstrap_docs",
+  "url": "https://getbootstrap.com/docs/5.3/components/accordion/",
+  "steps": [
+    {
+      "step": 0,
+      "action": "initial load",
+      "url": "https://getbootstrap.com/docs/5.3/components/accordion/",
+      "error": null,
+      "viewport_hidden_roots": 91
+    },
+    {
+      "step": 1,
+      "action": "expand item 2 of basic accordion",
+      "url": "https://getbootstrap.com/docs/5.3/components/accordion/",
+      "error": null,
+      "viewport_hidden_roots": 133
+    },
+    {
+      "step": 2,
+      "action": "expand item 3 of flush accordion",
+      "url": "https://getbootstrap.com/docs/5.3/components/accordion/",
+      "error": null,
+      "viewport_hidden_roots": 174
+    },
+    {
+      "step": 3,
+      "action": "collapse item 1 of always-open accordion",
+      "url": "https://getbootstrap.com/docs/5.3/components/accordion/",
+      "error": null,
+      "viewport_hidden_roots": 176
+    },
+    {
+      "step": 4,
+      "action": "open Collapse docs page",
+      "url": "https://getbootstrap.com/docs/5.3/components/collapse/",
+      "error": null,
+      "viewport_hidden_roots": 93
+    },
+    {
+      "step": 5,
+      "action": "toggle second element",
+      "url": "https://getbootstrap.com/docs/5.3/components/collapse/",
+      "error": null,
+      "viewport_hidden_roots": 138
+    },
+    {
+      "step": 6,
+      "action": "toggle parent",
+      "url": "https://getbootstrap.com/docs/5.3/components/collapse/",
+      "error": null,
+      "viewport_hidden_roots": 132
+    },
+    {
+      "step": 7,
+      "action": "toggle nested collapse",
+      "url": "https://getbootstrap.com/docs/5.3/components/collapse/",
+      "error": null,
+      "viewport_hidden_roots": 134
+    }
+  ]
+}

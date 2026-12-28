@@ -1,0 +1,425 @@
+- banner:
+  - link "Books to Scrape":
+    - /url: ../index.html
+  - text: We love being scraped!
+- list:
+  - listitem:
+    - link "Home":
+      - /url: ../index.html
+  - listitem: / All products
+- complementary:
+  - list:
+    - listitem:
+      - link "Books":
+        - /url: category/books_1/index.html
+      - list:
+        - listitem:
+          - link "Travel":
+            - /url: category/books/travel_2/index.html
+        - listitem:
+          - link "Mystery":
+            - /url: category/books/mystery_3/index.html
+        - listitem:
+          - link "Historical Fiction":
+            - /url: category/books/historical-fiction_4/index.html
+        - listitem:
+          - link "Sequential Art":
+            - /url: category/books/sequential-art_5/index.html
+        - listitem:
+          - link "Classics":
+            - /url: category/books/classics_6/index.html
+        - listitem:
+          - link "Philosophy":
+            - /url: category/books/philosophy_7/index.html
+        - listitem:
+          - link "Romance":
+            - /url: category/books/romance_8/index.html
+        - listitem:
+          - link "Womens Fiction":
+            - /url: category/books/womens-fiction_9/index.html
+        - listitem:
+          - link "Fiction":
+            - /url: category/books/fiction_10/index.html
+        - listitem:
+          - link "Childrens":
+            - /url: category/books/childrens_11/index.html
+        - listitem:
+          - link "Religion":
+            - /url: category/books/religion_12/index.html
+        - listitem:
+          - link "Nonfiction":
+            - /url: category/books/nonfiction_13/index.html
+        - listitem:
+          - link "Music":
+            - /url: category/books/music_14/index.html
+        - listitem:
+          - link "Default":
+            - /url: category/books/default_15/index.html
+        - listitem:
+          - link "Science Fiction":
+            - /url: category/books/science-fiction_16/index.html
+        - listitem:
+          - link "Sports and Games":
+            - /url: category/books/sports-and-games_17/index.html
+        - listitem:
+          - link "Add a comment":
+            - /url: category/books/add-a-comment_18/index.html
+        - listitem:
+          - link "Fantasy":
+            - /url: category/books/fantasy_19/index.html
+        - listitem:
+          - link "New Adult":
+            - /url: category/books/new-adult_20/index.html
+        - listitem:
+          - link "Young Adult":
+            - /url: category/books/young-adult_21/index.html
+        - listitem:
+          - link "Science":
+            - /url: category/books/science_22/index.html
+        - listitem:
+          - link "Poetry":
+            - /url: category/books/poetry_23/index.html
+        - listitem:
+          - link "Paranormal":
+            - /url: category/books/paranormal_24/index.html
+        - listitem:
+          - link "Art":
+            - /url: category/books/art_25/index.html
+        - listitem:
+          - link "Psychology":
+            - /url: category/books/psychology_26/index.html
+        - listitem:
+          - link "Autobiography":
+            - /url: category/books/autobiography_27/index.html
+        - listitem:
+          - link "Parenting":
+            - /url: category/books/parenting_28/index.html
+        - listitem:
+          - link "Adult Fiction":
+            - /url: category/books/adult-fiction_29/index.html
+        - listitem:
+          - link "Humor":
+            - /url: category/books/humor_30/index.html
+        - listitem:
+          - link "Horror":
+            - /url: category/books/horror_31/index.html
+        - listitem:
+          - link "History":
+            - /url: category/books/history_32/index.html
+        - listitem:
+          - link "Food and Drink":
+            - /url: category/books/food-and-drink_33/index.html
+        - listitem:
+          - link "Christian Fiction":
+            - /url: category/books/christian-fiction_34/index.html
+        - listitem:
+          - link "Business":
+            - /url: category/books/business_35/index.html
+        - listitem:
+          - link "Biography":
+            - /url: category/books/biography_36/index.html
+        - listitem:
+          - link "Thriller":
+            - /url: category/books/thriller_37/index.html
+        - listitem:
+          - link "Contemporary":
+            - /url: category/books/contemporary_38/index.html
+        - listitem:
+          - link "Spirituality":
+            - /url: category/books/spirituality_39/index.html
+        - listitem:
+          - link "Academic":
+            - /url: category/books/academic_40/index.html
+        - listitem:
+          - link "Self Help":
+            - /url: category/books/self-help_41/index.html
+        - listitem:
+          - link "Historical":
+            - /url: category/books/historical_42/index.html
+        - listitem:
+          - link "Christian":
+            - /url: category/books/christian_43/index.html
+        - listitem:
+          - link "Suspense":
+            - /url: category/books/suspense_44/index.html
+        - listitem:
+          - link "Short Stories":
+            - /url: category/books/short-stories_45/index.html
+        - listitem:
+          - link "Novels":
+            - /url: category/books/novels_46/index.html
+        - listitem:
+          - link "Health":
+            - /url: category/books/health_47/index.html
+        - listitem:
+          - link "Politics":
+            - /url: category/books/politics_48/index.html
+        - listitem:
+          - link "Cultural":
+            - /url: category/books/cultural_49/index.html
+        - listitem:
+          - link "Erotica":
+            - /url: category/books/erotica_50/index.html
+        - listitem:
+          - link "Crime":
+            - /url: category/books/crime_51/index.html
+- heading "All products" [level=1]
+- strong: "1000"
+- text: results - showing
+- strong: "41"
+- text: to
+- strong: "60"
+- text: .
+- alert:
+  - strong: Warning!
+  - text: This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning.
+- list:
+  - listitem:
+    - article:
+      - 'link "Slow States of Collapse: Poems"':
+        - /url: slow-states-of-collapse-poems_960/index.html
+        - 'img "Slow States of Collapse: Poems"'
+      - paragraph:     
+      - 'heading "Slow States of Collapse: ..." [level=3]':
+        - 'link "Slow States of Collapse: ..."':
+          - /url: slow-states-of-collapse-poems_960/index.html
+      - paragraph: £57.31
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - link "Reasons to Stay Alive":
+        - /url: reasons-to-stay-alive_959/index.html
+        - img "Reasons to Stay Alive"
+      - paragraph:     
+      - heading "Reasons to Stay Alive" [level=3]:
+        - link "Reasons to Stay Alive":
+          - /url: reasons-to-stay-alive_959/index.html
+      - paragraph: £26.41
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - 'link "Private Paris (Private #10)"':
+        - /url: private-paris-private-10_958/index.html
+        - 'img "Private Paris (Private #10)"'
+      - paragraph:     
+      - 'heading "Private Paris (Private #10)" [level=3]':
+        - 'link "Private Paris (Private #10)"':
+          - /url: private-paris-private-10_958/index.html
+      - paragraph: £47.61
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - 'link "#HigherSelfie: Wake Up Your Life. Free Your Soul. Find Your Tribe."':
+        - /url: higherselfie-wake-up-your-life-free-your-soul-find-your-tribe_957/index.html
+        - 'img "#HigherSelfie: Wake Up Your Life. Free Your Soul. Find Your Tribe."'
+      - paragraph:     
+      - 'heading "#HigherSelfie: Wake Up Your ..." [level=3]':
+        - 'link "#HigherSelfie: Wake Up Your ..."':
+          - /url: higherselfie-wake-up-your-life-free-your-soul-find-your-tribe_957/index.html
+      - paragraph: £23.11
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - 'link "Without Borders (Wanderlove #1)"':
+        - /url: without-borders-wanderlove-1_956/index.html
+        - 'img "Without Borders (Wanderlove #1)"'
+      - paragraph:     
+      - 'heading "Without Borders (Wanderlove #1)" [level=3]':
+        - 'link "Without Borders (Wanderlove #1)"':
+          - /url: without-borders-wanderlove-1_956/index.html
+      - paragraph: £45.07
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - link "When We Collided":
+        - /url: when-we-collided_955/index.html
+        - img "When We Collided"
+      - paragraph:     
+      - heading "When We Collided" [level=3]:
+        - link "When We Collided":
+          - /url: when-we-collided_955/index.html
+      - paragraph: £31.77
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - link "We Love You, Charlie Freeman":
+        - /url: we-love-you-charlie-freeman_954/index.html
+        - img "We Love You, Charlie Freeman"
+      - paragraph:     
+      - heading "We Love You, Charlie ..." [level=3]:
+        - link "We Love You, Charlie ...":
+          - /url: we-love-you-charlie-freeman_954/index.html
+      - paragraph: £50.27
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - 'link "Untitled Collection: Sabbath Poems 2014"':
+        - /url: untitled-collection-sabbath-poems-2014_953/index.html
+        - 'img "Untitled Collection: Sabbath Poems 2014"'
+      - paragraph:     
+      - 'heading "Untitled Collection: Sabbath Poems ..." [level=3]':
+        - 'link "Untitled Collection: Sabbath Poems ..."':
+          - /url: untitled-collection-sabbath-poems-2014_953/index.html
+      - paragraph: £14.27
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - 'link "Unseen City: The Majesty of Pigeons, the Discreet Charm of Snails & Other Wonders of the Urban Wilderness"':
+        - /url: unseen-city-the-majesty-of-pigeons-the-discreet-charm-of-snails-other-wonders-of-the-urban-wilderness_952/index.html
+        - 'img "Unseen City: The Majesty of Pigeons, the Discreet Charm of Snails & Other Wonders of the Urban Wilderness"'
+      - paragraph:     
+      - 'heading "Unseen City: The Majesty ..." [level=3]':
+        - 'link "Unseen City: The Majesty ..."':
+          - /url: unseen-city-the-majesty-of-pigeons-the-discreet-charm-of-snails-other-wonders-of-the-urban-wilderness_952/index.html
+      - paragraph: £44.18
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - link "Unicorn Tracks":
+        - /url: unicorn-tracks_951/index.html
+        - img "Unicorn Tracks"
+      - paragraph:     
+      - heading "Unicorn Tracks" [level=3]:
+        - link "Unicorn Tracks":
+          - /url: unicorn-tracks_951/index.html
+      - paragraph: £18.78
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - 'link "Unbound: How Eight Technologies Made Us Human, Transformed Society, and Brought Our World to the Brink"':
+        - /url: unbound-how-eight-technologies-made-us-human-transformed-society-and-brought-our-world-to-the-brink_950/index.html
+        - 'img "Unbound: How Eight Technologies Made Us Human, Transformed Society, and Brought Our World to the Brink"'
+      - paragraph:     
+      - 'heading "Unbound: How Eight Technologies ..." [level=3]':
+        - 'link "Unbound: How Eight Technologies ..."':
+          - /url: unbound-how-eight-technologies-made-us-human-transformed-society-and-brought-our-world-to-the-brink_950/index.html
+      - paragraph: £25.52
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - 'link "Tsubasa: WoRLD CHRoNiCLE 2 (Tsubasa WoRLD CHRoNiCLE #2)"':
+        - /url: tsubasa-world-chronicle-2-tsubasa-world-chronicle-2_949/index.html
+        - 'img "Tsubasa: WoRLD CHRoNiCLE 2 (Tsubasa WoRLD CHRoNiCLE #2)"'
+      - paragraph:     
+      - 'heading "Tsubasa: WoRLD CHRoNiCLE 2 ..." [level=3]':
+        - 'link "Tsubasa: WoRLD CHRoNiCLE 2 ..."':
+          - /url: tsubasa-world-chronicle-2-tsubasa-world-chronicle-2_949/index.html
+      - paragraph: £16.28
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - 'link "Throwing Rocks at the Google Bus: How Growth Became the Enemy of Prosperity"':
+        - /url: throwing-rocks-at-the-google-bus-how-growth-became-the-enemy-of-prosperity_948/index.html
+        - 'img "Throwing Rocks at the Google Bus: How Growth Became the Enemy of Prosperity"'
+      - paragraph:     
+      - heading "Throwing Rocks at the ..." [level=3]:
+        - link "Throwing Rocks at the ...":
+          - /url: throwing-rocks-at-the-google-bus-how-growth-became-the-enemy-of-prosperity_948/index.html
+      - paragraph: £31.12
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - link "This One Summer":
+        - /url: this-one-summer_947/index.html
+        - img "This One Summer"
+      - paragraph:     
+      - heading "This One Summer" [level=3]:
+        - link "This One Summer":
+          - /url: this-one-summer_947/index.html
+      - paragraph: £19.49
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - link "Thirst":
+        - /url: thirst_946/index.html
+        - img "Thirst"
+      - paragraph:     
+      - heading "Thirst" [level=3]:
+        - link "Thirst":
+          - /url: thirst_946/index.html
+      - paragraph: £17.27
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - 'link "The Torch Is Passed: A Harding Family Story"':
+        - /url: the-torch-is-passed-a-harding-family-story_945/index.html
+        - 'img "The Torch Is Passed: A Harding Family Story"'
+      - paragraph:     
+      - 'heading "The Torch Is Passed: ..." [level=3]':
+        - 'link "The Torch Is Passed: ..."':
+          - /url: the-torch-is-passed-a-harding-family-story_945/index.html
+      - paragraph: £19.09
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - link "The Secret of Dreadwillow Carse":
+        - /url: the-secret-of-dreadwillow-carse_944/index.html
+        - img "The Secret of Dreadwillow Carse"
+      - paragraph:     
+      - heading "The Secret of Dreadwillow ..." [level=3]:
+        - link "The Secret of Dreadwillow ...":
+          - /url: the-secret-of-dreadwillow-carse_944/index.html
+      - paragraph: £56.13
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - 'link "The Pioneer Woman Cooks: Dinnertime: Comfort Classics, Freezer Food, 16-Minute Meals, and Other Delicious Ways to Solve Supper!"':
+        - /url: the-pioneer-woman-cooks-dinnertime-comfort-classics-freezer-food-16-minute-meals-and-other-delicious-ways-to-solve-supper_943/index.html
+        - 'img "The Pioneer Woman Cooks: Dinnertime: Comfort Classics, Freezer Food, 16-Minute Meals, and Other Delicious Ways to Solve Supper!"'
+      - paragraph:     
+      - 'heading "The Pioneer Woman Cooks: ..." [level=3]':
+        - 'link "The Pioneer Woman Cooks: ..."':
+          - /url: the-pioneer-woman-cooks-dinnertime-comfort-classics-freezer-food-16-minute-meals-and-other-delicious-ways-to-solve-supper_943/index.html
+      - paragraph: £56.41
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - link "The Past Never Ends":
+        - /url: the-past-never-ends_942/index.html
+        - img "The Past Never Ends"
+      - paragraph:     
+      - heading "The Past Never Ends" [level=3]:
+        - link "The Past Never Ends":
+          - /url: the-past-never-ends_942/index.html
+      - paragraph: £56.50
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - 'link "The Natural History of Us (The Fine Art of Pretending #2)"':
+        - /url: the-natural-history-of-us-the-fine-art-of-pretending-2_941/index.html
+        - 'img "The Natural History of Us (The Fine Art of Pretending #2)"'
+      - paragraph:     
+      - heading "The Natural History of ..." [level=3]:
+        - link "The Natural History of ...":
+          - /url: the-natural-history-of-us-the-fine-art-of-pretending-2_941/index.html
+      - paragraph: £45.22
+      - paragraph:  In stock
+      - button "Add to basket"
+- list:
+  - listitem:
+    - link "previous":
+      - /url: page-2.html
+  - listitem: Page 3 of 50
+  - listitem:
+    - link "next":
+      - /url: page-4.html
+- contentinfo

@@ -1,0 +1,635 @@
+- table:
+  - rowgroup:
+    - row "Hacker Newsnew | past | comments | ask | show | jobs | submit login":
+      - cell "Hacker Newsnew | past | comments | ask | show | jobs | submit login":
+        - table:
+          - rowgroup:
+            - row "Hacker Newsnew | past | comments | ask | show | jobs | submit login":
+              - cell:
+                - link:
+                  - /url: https://news.ycombinator.com
+                  - img
+              - cell "Hacker Newsnew | past | comments | ask | show | jobs | submit":
+                - link "Hacker News":
+                  - /url: news
+                - link "new":
+                  - /url: newest
+                - text: "|"
+                - link "past":
+                  - /url: front
+                - text: "|"
+                - link "comments":
+                  - /url: newcomments
+                - text: "|"
+                - link "ask":
+                  - /url: ask
+                - text: "|"
+                - link "show":
+                  - /url: show
+                - text: "|"
+                - link "jobs":
+                  - /url: jobs
+                - text: "|"
+                - link "submit":
+                  - /url: submit
+              - cell "login":
+                - link "login":
+                  - /url: login?goto=news%3Fp%3D2
+    - row
+    - row:
+      - cell:
+        - table:
+          - rowgroup:
+            - 'row "31. upvote Adopting Python 3.15''s lazy imports: a 4× faster CLI, and where they didn''t help (namegarage.com)"':
+              - cell "31."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50497903&how=up&goto=news%3Fp%3D2
+              - 'cell "Adopting Python 3.15''s lazy imports: a 4× faster CLI, and where they didn''t help (namegarage.com)"':
+                - 'link "Adopting Python 3.15''s lazy imports: a 4× faster CLI, and where they didn''t help"':
+                  - /url: https://namegarage.com/blog/python-3-15-lazy-imports
+                - text: (
+                - link "namegarage.com":
+                  - /url: from?site=namegarage.com
+                - text: )
+            - row "6 points by rbanffy 1 hour ago | hide | 3 comments":
+              - cell
+              - cell "6 points by rbanffy 1 hour ago | hide | 3 comments":
+                - text: 6 points by
+                - link "rbanffy":
+                  - /url: user?id=rbanffy
+                - link "1 hour ago":
+                  - /url: item?id=50497903
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50497903&goto=news%3Fp%3D2
+                - text: "|"
+                - link "3 comments":
+                  - /url: item?id=50497903
+            - row
+            - row "32. upvote New Evidence Shows School Phone Bans Are Gradually Improving Test Scores (nytimes.com)":
+              - cell "32."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50530163&how=up&goto=news%3Fp%3D2
+              - cell "New Evidence Shows School Phone Bans Are Gradually Improving Test Scores (nytimes.com)":
+                - link "New Evidence Shows School Phone Bans Are Gradually Improving Test Scores":
+                  - /url: https://www.nytimes.com/2026/11/17/upshot/school-phone-bans-study-scores.html
+                - text: (
+                - link "nytimes.com":
+                  - /url: from?site=nytimes.com
+                - text: )
+            - row "1197 points by donohoe 16 hours ago | hide | 598 comments":
+              - cell
+              - cell "1197 points by donohoe 16 hours ago | hide | 598 comments":
+                - text: 1197 points by
+                - link "donohoe":
+                  - /url: user?id=donohoe
+                - link "16 hours ago":
+                  - /url: item?id=50530163
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50530163&goto=news%3Fp%3D2
+                - text: "|"
+                - link "598 comments":
+                  - /url: item?id=50530163
+            - row
+            - 'row "33. upvote Show HN: Alloy CSS, dialogs, menus and tabs that work with JavaScript off (alloyhtml.com)"':
+              - cell "33."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50532385&how=up&goto=news%3Fp%3D2
+              - 'cell "Show HN: Alloy CSS, dialogs, menus and tabs that work with JavaScript off (alloyhtml.com)"':
+                - 'link "Show HN: Alloy CSS, dialogs, menus and tabs that work with JavaScript off"':
+                  - /url: https://alloyhtml.com/example.html
+                - text: (
+                - link "alloyhtml.com":
+                  - /url: from?site=alloyhtml.com
+                - text: )
+            - row "182 points by prafandy 13 hours ago | hide | 33 comments":
+              - cell
+              - cell "182 points by prafandy 13 hours ago | hide | 33 comments":
+                - text: 182 points by
+                - link "prafandy":
+                  - /url: user?id=prafandy
+                - link "13 hours ago":
+                  - /url: item?id=50532385
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50532385&goto=news%3Fp%3D2
+                - text: "|"
+                - link "33 comments":
+                  - /url: item?id=50532385
+            - row
+            - row "34. upvote Carnegie Mellon is putting computer science courses on YouTube for free (cmu.edu)":
+              - cell "34."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50522980&how=up&goto=news%3Fp%3D2
+              - cell "Carnegie Mellon is putting computer science courses on YouTube for free (cmu.edu)":
+                - link "Carnegie Mellon is putting computer science courses on YouTube for free":
+                  - /url: https://www.cs.cmu.edu/learn/
+                - text: (
+                - link "cmu.edu":
+                  - /url: from?site=cmu.edu
+                - text: )
+            - row "2294 points by pcompeau 1 day ago | hide | 313 comments":
+              - cell
+              - cell "2294 points by pcompeau 1 day ago | hide | 313 comments":
+                - text: 2294 points by
+                - link "pcompeau":
+                  - /url: user?id=pcompeau
+                - link "1 day ago":
+                  - /url: item?id=50522980
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50522980&goto=news%3Fp%3D2
+                - text: "|"
+                - link "313 comments":
+                  - /url: item?id=50522980
+            - row
+            - row "35. upvote Bank CEOs, NSA Tell Congress That AI-Driven Patches Are Behind Outages (washingtonsun.com)":
+              - cell "35."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50540836&how=up&goto=news%3Fp%3D2
+              - cell "Bank CEOs, NSA Tell Congress That AI-Driven Patches Are Behind Outages (washingtonsun.com)":
+                - link "Bank CEOs, NSA Tell Congress That AI-Driven Patches Are Behind Outages":
+                  - /url: https://www.washingtonsun.com/technology/bank-ceos-nsa-tell-congress-ai-driven-patches-behind-outages
+                - text: (
+                - link "washingtonsun.com":
+                  - /url: from?site=washingtonsun.com
+                - text: )
+            - row "33 points by ryeights 2 hours ago | hide | 13 comments":
+              - cell
+              - cell "33 points by ryeights 2 hours ago | hide | 13 comments":
+                - text: 33 points by
+                - link "ryeights":
+                  - /url: user?id=ryeights
+                - link "2 hours ago":
+                  - /url: item?id=50540836
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50540836&goto=news%3Fp%3D2
+                - text: "|"
+                - link "13 comments":
+                  - /url: item?id=50540836
+            - row
+            - 'row "36. upvote Show HN: TrnRT – An open-source LLM inference engine for AWS Trainium (github.com/runanywhereai)"':
+              - cell "36."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50533270&how=up&goto=news%3Fp%3D2
+              - 'cell "Show HN: TrnRT – An open-source LLM inference engine for AWS Trainium (github.com/runanywhereai)"':
+                - 'link "Show HN: TrnRT – An open-source LLM inference engine for AWS Trainium"':
+                  - /url: https://github.com/RunanywhereAI/trnrt
+                - text: (
+                - link "github.com/runanywhereai":
+                  - /url: from?site=github.com/runanywhereai
+                - text: )
+            - row "47 points by sanchitmonga22 12 hours ago | hide | 7 comments":
+              - cell
+              - cell "47 points by sanchitmonga22 12 hours ago | hide | 7 comments":
+                - text: 47 points by
+                - link "sanchitmonga22":
+                  - /url: user?id=sanchitmonga22
+                - link "12 hours ago":
+                  - /url: item?id=50533270
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50533270&goto=news%3Fp%3D2
+                - text: "|"
+                - link "7 comments":
+                  - /url: item?id=50533270
+            - row
+            - row "37. upvote First Photos of the Poles of a Rod-Shaped Bacterium (nautil.us)":
+              - cell "37."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50518328&how=up&goto=news%3Fp%3D2
+              - cell "First Photos of the Poles of a Rod-Shaped Bacterium (nautil.us)":
+                - link "First Photos of the Poles of a Rod-Shaped Bacterium":
+                  - /url: https://nautil.us/check-out-the-first-photos-of-the-poles-of-a-rod-shaped-bacterium-1286664
+                - text: (
+                - link "nautil.us":
+                  - /url: from?site=nautil.us
+                - text: )
+            - row "109 points by dustfinger 15 hours ago | hide | 23 comments":
+              - cell
+              - cell "109 points by dustfinger 15 hours ago | hide | 23 comments":
+                - text: 109 points by
+                - link "dustfinger":
+                  - /url: user?id=dustfinger
+                - link "15 hours ago":
+                  - /url: item?id=50518328
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50518328&goto=news%3Fp%3D2
+                - text: "|"
+                - link "23 comments":
+                  - /url: item?id=50518328
+            - row
+            - row "38. upvote Advancing computer-use agents for healthcare teams (openai.com)":
+              - cell "38."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50535898&how=up&goto=news%3Fp%3D2
+              - cell "Advancing computer-use agents for healthcare teams (openai.com)":
+                - link "Advancing computer-use agents for healthcare teams":
+                  - /url: https://openai.com/index/advancing-computer-use-for-healthcare-teams/
+                - text: (
+                - link "openai.com":
+                  - /url: from?site=openai.com
+                - text: )
+            - row "45 points by gmays 10 hours ago | hide | 30 comments":
+              - cell
+              - cell "45 points by gmays 10 hours ago | hide | 30 comments":
+                - text: 45 points by
+                - link "gmays":
+                  - /url: user?id=gmays
+                - link "10 hours ago":
+                  - /url: item?id=50535898
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50535898&goto=news%3Fp%3D2
+                - text: "|"
+                - link "30 comments":
+                  - /url: item?id=50535898
+            - row
+            - row "39. upvote Human.md (human-md.ai)":
+              - cell "39."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50537962&how=up&goto=news%3Fp%3D2
+              - cell "Human.md (human-md.ai)":
+                - link "Human.md":
+                  - /url: https://www.human-md.ai/
+                - text: (
+                - link "human-md.ai":
+                  - /url: from?site=human-md.ai
+                - text: )
+            - row "80 points by ray__ 7 hours ago | hide | 55 comments":
+              - cell
+              - cell "80 points by ray__ 7 hours ago | hide | 55 comments":
+                - text: 80 points by
+                - link "ray__":
+                  - /url: user?id=ray__
+                - link "7 hours ago":
+                  - /url: item?id=50537962
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50537962&goto=news%3Fp%3D2
+                - text: "|"
+                - link "55 comments":
+                  - /url: item?id=50537962
+            - row
+            - row "40. upvote Elephant-Goldfish Model (egm.dev)":
+              - cell "40."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50515291&how=up&goto=news%3Fp%3D2
+              - cell "Elephant-Goldfish Model (egm.dev)":
+                - link "Elephant-Goldfish Model":
+                  - /url: https://egm.dev/
+                - text: (
+                - link "egm.dev":
+                  - /url: from?site=egm.dev
+                - text: )
+            - row "82 points by _tk_ 13 hours ago | hide | 30 comments":
+              - cell
+              - cell "82 points by _tk_ 13 hours ago | hide | 30 comments":
+                - text: 82 points by
+                - link "_tk_":
+                  - /url: user?id=_tk_
+                - link "13 hours ago":
+                  - /url: item?id=50515291
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50515291&goto=news%3Fp%3D2
+                - text: "|"
+                - link "30 comments":
+                  - /url: item?id=50515291
+            - row
+            - row "41. upvote Zoltraak and the Dynamics of Military Innovation (jgeekstudies.org)":
+              - cell "41."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50511657&how=up&goto=news%3Fp%3D2
+              - cell "Zoltraak and the Dynamics of Military Innovation (jgeekstudies.org)":
+                - link "Zoltraak and the Dynamics of Military Innovation":
+                  - /url: https://jgeekstudies.org/2026/11/15/zoltraak-military-innovation-in-frieren/
+                - text: (
+                - link "jgeekstudies.org":
+                  - /url: from?site=jgeekstudies.org
+                - text: )
+            - row "47 points by zdw 7 hours ago | hide | 13 comments":
+              - cell
+              - cell "47 points by zdw 7 hours ago | hide | 13 comments":
+                - text: 47 points by
+                - link "zdw":
+                  - /url: user?id=zdw
+                - link "7 hours ago":
+                  - /url: item?id=50511657
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50511657&goto=news%3Fp%3D2
+                - text: "|"
+                - link "13 comments":
+                  - /url: item?id=50511657
+            - row
+            - 'row "42. upvote VisualBasic.World: A gallery of Planet Source Code programs from 1997 to 2012 (visualbasic.world)"':
+              - cell "42."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50511874&how=up&goto=news%3Fp%3D2
+              - 'cell "VisualBasic.World: A gallery of Planet Source Code programs from 1997 to 2012 (visualbasic.world)"':
+                - 'link "VisualBasic.World: A gallery of Planet Source Code programs from 1997 to 2012"':
+                  - /url: https://visualbasic.world/
+                - text: (
+                - link "visualbasic.world":
+                  - /url: from?site=visualbasic.world
+                - text: )
+            - row "215 points by broast 19 hours ago | hide | 88 comments":
+              - cell
+              - cell "215 points by broast 19 hours ago | hide | 88 comments":
+                - text: 215 points by
+                - link "broast":
+                  - /url: user?id=broast
+                - link "19 hours ago":
+                  - /url: item?id=50511874
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50511874&goto=news%3Fp%3D2
+                - text: "|"
+                - link "88 comments":
+                  - /url: item?id=50511874
+            - row
+            - row "43. upvote Munich Laser Emits a Beam of Matter Waves (1999) (sciencedaily.com)":
+              - cell "43."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50504105&how=up&goto=news%3Fp%3D2
+              - cell "Munich Laser Emits a Beam of Matter Waves (1999) (sciencedaily.com)":
+                - link "Munich Laser Emits a Beam of Matter Waves (1999)":
+                  - /url: https://www.sciencedaily.com/releases/1999/03/990317060831.htm
+                - text: (
+                - link "sciencedaily.com":
+                  - /url: from?site=sciencedaily.com
+                - text: )
+            - row "11 points by peter_d_sherman 4 hours ago | hide | 6 comments":
+              - cell
+              - cell "11 points by peter_d_sherman 4 hours ago | hide | 6 comments":
+                - text: 11 points by
+                - link "peter_d_sherman":
+                  - /url: user?id=peter_d_sherman
+                - link "4 hours ago":
+                  - /url: item?id=50504105
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50504105&goto=news%3Fp%3D2
+                - text: "|"
+                - link "6 comments":
+                  - /url: item?id=50504105
+            - row
+            - 'row "44. upvote Rows vs. Columns: How different are they, really? (spiraldb.com)"':
+              - cell "44."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50470523&how=up&goto=news%3Fp%3D2
+              - 'cell "Rows vs. Columns: How different are they, really? (spiraldb.com)"':
+                - 'link "Rows vs. Columns: How different are they, really?"':
+                  - /url: https://spiraldb.com/blog/rows-vs-columns
+                - text: (
+                - link "spiraldb.com":
+                  - /url: from?site=spiraldb.com
+                - text: )
+            - row "162 points by eatonphil 18 hours ago | hide | 54 comments":
+              - cell
+              - cell "162 points by eatonphil 18 hours ago | hide | 54 comments":
+                - text: 162 points by
+                - link "eatonphil":
+                  - /url: user?id=eatonphil
+                - link "18 hours ago":
+                  - /url: item?id=50470523
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50470523&goto=news%3Fp%3D2
+                - text: "|"
+                - link "54 comments":
+                  - /url: item?id=50470523
+            - row
+            - row "45. upvote Fixing a WebKit bug to see if promises are made of train tracks (alistair.sh)":
+              - cell "45."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50499520&how=up&goto=news%3Fp%3D2
+              - cell "Fixing a WebKit bug to see if promises are made of train tracks (alistair.sh)":
+                - link "Fixing a WebKit bug to see if promises are made of train tracks":
+                  - /url: https://alistair.sh/thenables
+                - text: (
+                - link "alistair.sh":
+                  - /url: from?site=alistair.sh
+                - text: )
+            - row "32 points by dverlaeckt80 9 hours ago | hide | 1 comment":
+              - cell
+              - cell "32 points by dverlaeckt80 9 hours ago | hide | 1 comment":
+                - text: 32 points by
+                - link "dverlaeckt80":
+                  - /url: user?id=dverlaeckt80
+                - link "9 hours ago":
+                  - /url: item?id=50499520
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50499520&goto=news%3Fp%3D2
+                - text: "|"
+                - link "1 comment":
+                  - /url: item?id=50499520
+            - row
+            - 'row "46. upvote Nozzle: A streaming library that emits when possible and buffers where necessary (github.com/robert-cunningham)"':
+              - cell "46."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50502957&how=up&goto=news%3Fp%3D2
+              - 'cell "Nozzle: A streaming library that emits when possible and buffers where necessary (github.com/robert-cunningham)"':
+                - 'link "Nozzle: A streaming library that emits when possible and buffers where necessary"':
+                  - /url: https://github.com/Robert-Cunningham/nozzle
+                - text: (
+                - link "github.com/robert-cunningham":
+                  - /url: from?site=github.com/robert-cunningham
+                - text: )
+            - row "10 points by robertvc 2 hours ago | hide | 1 comment":
+              - cell
+              - cell "10 points by robertvc 2 hours ago | hide | 1 comment":
+                - text: 10 points by
+                - link "robertvc":
+                  - /url: user?id=robertvc
+                - link "2 hours ago":
+                  - /url: item?id=50502957
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50502957&goto=news%3Fp%3D2
+                - text: "|"
+                - link "1 comment":
+                  - /url: item?id=50502957
+            - row
+            - row "47. upvote Did IBM originally plan to use the 68000 in the PC? (2020) (retrocomputing.stackexchange.com)":
+              - cell "47."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541023&how=up&goto=news%3Fp%3D2
+              - cell "Did IBM originally plan to use the 68000 in the PC? (2020) (retrocomputing.stackexchange.com)":
+                - link "Did IBM originally plan to use the 68000 in the PC? (2020)":
+                  - /url: https://retrocomputing.stackexchange.com/questions/16912
+                - text: (
+                - link "retrocomputing.stackexchange.com":
+                  - /url: from?site=retrocomputing.stackexchange.com
+                - text: )
+            - row "9 points by thamiltonsmith 2 hours ago | hide | 3 comments":
+              - cell
+              - cell "9 points by thamiltonsmith 2 hours ago | hide | 3 comments":
+                - text: 9 points by
+                - link "thamiltonsmith":
+                  - /url: user?id=thamiltonsmith
+                - link "2 hours ago":
+                  - /url: item?id=50541023
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541023&goto=news%3Fp%3D2
+                - text: "|"
+                - link "3 comments":
+                  - /url: item?id=50541023
+            - row
+            - 'row "48. upvote Nimony: A New Compiler for Nim (nimony.org)"':
+              - cell "48."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50512779&how=up&goto=news%3Fp%3D2
+              - 'cell "Nimony: A New Compiler for Nim (nimony.org)"':
+                - 'link "Nimony: A New Compiler for Nim"':
+                  - /url: https://nimony.org/
+                - text: (
+                - link "nimony.org":
+                  - /url: from?site=nimony.org
+                - text: )
+            - row "186 points by Fervicus 22 hours ago | hide | 99 comments":
+              - cell
+              - cell "186 points by Fervicus 22 hours ago | hide | 99 comments":
+                - text: 186 points by
+                - link "Fervicus":
+                  - /url: user?id=Fervicus
+                - link "22 hours ago":
+                  - /url: item?id=50512779
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50512779&goto=news%3Fp%3D2
+                - text: "|"
+                - link "99 comments":
+                  - /url: item?id=50512779
+            - row
+            - row "49. upvote Turbo Pascal Compiler Written in Turbo Pascal (turbo51.com)":
+              - cell "49."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50509456&how=up&goto=news%3Fp%3D2
+              - cell "Turbo Pascal Compiler Written in Turbo Pascal (turbo51.com)":
+                - link "Turbo Pascal Compiler Written in Turbo Pascal":
+                  - /url: https://turbo51.com/compiler-design/tpc16-turbo-pascal-compiler-written-in-turbo-pascal
+                - text: (
+                - link "turbo51.com":
+                  - /url: from?site=turbo51.com
+                - text: )
+            - row "108 points by andsoitis 18 hours ago | hide | 42 comments":
+              - cell
+              - cell "108 points by andsoitis 18 hours ago | hide | 42 comments":
+                - text: 108 points by
+                - link "andsoitis":
+                  - /url: user?id=andsoitis
+                - link "18 hours ago":
+                  - /url: item?id=50509456
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50509456&goto=news%3Fp%3D2
+                - text: "|"
+                - link "42 comments":
+                  - /url: item?id=50509456
+            - row
+            - row "50. upvote How the redacted Code team thinks about verification (redacted.dev)":
+              - cell "50."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50529612&how=up&goto=news%3Fp%3D2
+              - cell "How the redacted Code team thinks about verification (redacted.dev)":
+                - link "How the redacted Code team thinks about verification":
+                  - /url: https://redacted.dev/blog/how-the-redacted-code-team-thinks-about-verification/
+                - text: (
+                - link "redacted.dev":
+                  - /url: from?site=redacted.dev
+                - text: )
+            - row "275 points by craigmart 18 hours ago | hide | 220 comments":
+              - cell
+              - cell "275 points by craigmart 18 hours ago | hide | 220 comments":
+                - text: 275 points by
+                - link "craigmart":
+                  - /url: user?id=craigmart
+                - link "18 hours ago":
+                  - /url: item?id=50529612
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50529612&goto=news%3Fp%3D2
+                - text: "|"
+                - link "220 comments":
+                  - /url: item?id=50529612
+            - row
+            - row "51. upvote Performance of a formally-verified C compiler vs. GCC -O2 (ut-infraai.github.io)":
+              - cell "51."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50539947&how=up&goto=news%3Fp%3D2
+              - cell "Performance of a formally-verified C compiler vs. GCC -O2 (ut-infraai.github.io)":
+                - link "Performance of a formally-verified C compiler vs. GCC -O2":
+                  - /url: https://ut-infraai.github.io/2026/11/13/trying-to-make-compcert-as-fast-as-gcc-o2/
+                - text: (
+                - link "ut-infraai.github.io":
+                  - /url: from?site=ut-infraai.github.io
+                - text: )
+            - row "4 points by matt_d 4 hours ago | hide | 1 comment":
+              - cell
+              - cell "4 points by matt_d 4 hours ago | hide | 1 comment":
+                - text: 4 points by
+                - link "matt_d":
+                  - /url: user?id=matt_d
+                - link "4 hours ago":
+                  - /url: item?id=50539947
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50539947&goto=news%3Fp%3D2
+                - text: "|"
+                - link "1 comment":
+                  - /url: item?id=50539947
+            - row
+            - row "52. upvote Exploiting Replay Protected Monotonic Counters to Brute-Force Windows Hello PINs (arxiv.org)":
+              - cell "52."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50517375&how=up&goto=news%3Fp%3D2
+              - cell "Exploiting Replay Protected Monotonic Counters to Brute-Force Windows Hello PINs (arxiv.org)":
+                - link "Exploiting Replay Protected Monotonic Counters to Brute-Force Windows Hello PINs":
+                  - /url: https://arxiv.org/abs/2611.18126
+                - text: (
+                - link "arxiv.org":
+                  - /url: from?site=arxiv.org
+                - text: )
+            - row "59 points by cwerling 12 hours ago | hide | 4 comments":
+              - cell
+              - cell "59 points by cwerling 12 hours ago | hide | 4 comments":
+                - text: 59 points by
+                - link "cwerling":
+                  - /url: user?id=cwerling
+                - link "12 hours ago":
+                  - /url: item?id=50517375
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50517375&goto=news%3Fp%3D2
+                - text: "|"
+                - link "4 comments":
+                  - /url: item?id=50517375

@@ -1,0 +1,332 @@
+[
+  {
+    "id": "mdn_menus_search.s0.h1",
+    "step": 0,
+    "question": "What is the main heading of the page?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "Resources for Developers, by Developers",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "mdn_menus_search.s0.num_menus",
+    "step": 0,
+    "question": "How many top-level menu buttons are in the main navigation?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "8",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "mdn_menus_search.s0.js_expanded",
+    "step": 0,
+    "question": "Is the JavaScript menu expanded?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "false",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "mdn_menus_search.s0.css_link_href",
+    "step": 0,
+    "question": "Which path does the 'CSS' link in the intro sentence go to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "/en-US/docs/Web/CSS",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "mdn_menus_search.s0.first_featured",
+    "step": 0,
+    "question": "What is the title of the first featured article?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "Celebrating 20 years of MDN",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "mdn_menus_search.s1.open_menu",
+    "step": 1,
+    "question": "Which navigation menu is open?",
+    "kind": "change",
+    "answer_type": "choice",
+    "answer": "JavaScript",
+    "choices": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Web APIs",
+      "All",
+      "Learn",
+      "Tools",
+      "About",
+      "none"
+    ],
+    "error": null
+  },
+  {
+    "id": "mdn_menus_search.s1.js_ref_links",
+    "step": 1,
+    "question": "How many links are listed under 'JS reference' (including 'See all\u2026')?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "5",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "mdn_menus_search.s1.builtins_href",
+    "step": 1,
+    "question": "Which path does the 'Standard built-in objects' link go to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "/en-US/docs/Web/JavaScript/Reference/Global_Objects",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "mdn_menus_search.s1.js_first_guide",
+    "step": 1,
+    "question": "What is the first link listed under 'JS guides'?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "Control flow & error handling",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "mdn_menus_search.s2.open_menu",
+    "step": 2,
+    "question": "Which navigation menu is open?",
+    "kind": "state",
+    "answer_type": "choice",
+    "answer": "CSS",
+    "choices": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Web APIs",
+      "All",
+      "Learn",
+      "Tools",
+      "About",
+      "none"
+    ],
+    "error": null
+  },
+  {
+    "id": "mdn_menus_search.s2.js_still_open",
+    "step": 2,
+    "question": "Is the JavaScript menu still expanded?",
+    "kind": "change",
+    "answer_type": "bool",
+    "answer": "false",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "mdn_menus_search.s2.css_first_ref",
+    "step": 2,
+    "question": "What is the first link listed under 'CSS reference'?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "Properties",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "mdn_menus_search.s3.open_menu",
+    "step": 3,
+    "question": "Which navigation menu is open, if any?",
+    "kind": "change",
+    "answer_type": "choice",
+    "answer": "none",
+    "choices": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Web APIs",
+      "All",
+      "Learn",
+      "Tools",
+      "About",
+      "none"
+    ],
+    "error": null
+  },
+  {
+    "id": "mdn_menus_search.s4.search_open",
+    "step": 4,
+    "question": "Is a search dialog open?",
+    "kind": "change",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "mdn_menus_search.s4.search_empty",
+    "step": 4,
+    "question": "Is the search box empty?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "mdn_menus_search.s5.query",
+    "step": 5,
+    "question": "What text is in the search box?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "flexbox",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "mdn_menus_search.s5.num_results",
+    "step": 5,
+    "question": "How many results does the search status report?",
+    "kind": "feedback",
+    "answer_type": "int",
+    "answer": "7",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "mdn_menus_search.s5.selected",
+    "step": 5,
+    "question": "What is the title of the highlighted (selected) result?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "Flexbox",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "mdn_menus_search.s5.enter_target",
+    "step": 5,
+    "question": "Which page path would pressing Enter in the search box open?",
+    "kind": "affordance",
+    "answer_type": "string",
+    "answer": "/en-US/docs/Learn_web_development/Core/CSS_layout/Flexbox",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "mdn_menus_search.s5.first_href",
+    "step": 5,
+    "question": "Which path does the first search result link to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "/en-US/docs/Learn_web_development/Core/CSS_layout/Flexbox",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "mdn_menus_search.s5.glossary_rel",
+    "step": 5,
+    "question": "Which section of MDN does the 'Flexbox' glossary-style result belong to?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "Glossary",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "mdn_menus_search.s6.h1",
+    "step": 6,
+    "question": "What is the main heading of the page now shown?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Flexbox",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "mdn_menus_search.s6.toc_count",
+    "step": 6,
+    "question": "How many entries does the 'In this article' table of contents have?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "14",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "mdn_menus_search.s6.next_href",
+    "step": 6,
+    "question": "Which path does the 'Next' link go to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "/en-US/docs/Learn_web_development/Core/CSS_layout/Test_your_skills/Flexbox",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "mdn_menus_search.s6.see_also_first",
+    "step": 6,
+    "question": "What is the first link in the 'See also' section?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "Basic concepts of flexbox",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "mdn_menus_search.s6.last_modified",
+    "step": 6,
+    "question": "On what date was the page last modified?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "Jul 14, 2026",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "mdn_menus_search.s7.h1",
+    "step": 7,
+    "question": "What is the main heading (title) of the current page?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "Flexbox",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "mdn_menus_search.s7.h1_changed",
+    "step": 7,
+    "question": "Did the page's main heading change after the last action?",
+    "kind": "change",
+    "answer_type": "bool",
+    "answer": "false",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "mdn_menus_search.s7.last_h2",
+    "step": 7,
+    "question": "What is the last h2 section heading on the page?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "Help improve MDN",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "mdn_menus_search.s7.prereq_first",
+    "step": 7,
+    "question": "What is the first prerequisite linked in the prerequisites table?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "Structuring content with HTML",
+    "choices": null,
+    "error": null
+  }
+]

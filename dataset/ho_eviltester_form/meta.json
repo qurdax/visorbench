@@ -1,0 +1,62 @@
+{
+  "task": "ho_eviltester_form",
+  "url": "https://testpages.eviltester.com/pages/forms/html-form/",
+  "steps": [
+    {
+      "step": 0,
+      "action": "initial load",
+      "url": "https://testpages.eviltester.com/pages/forms/html-form/",
+      "error": null,
+      "viewport_hidden_roots": 52
+    },
+    {
+      "step": 1,
+      "action": "type username",
+      "url": "https://testpages.eviltester.com/pages/forms/html-form/",
+      "error": null,
+      "viewport_hidden_roots": 52
+    },
+    {
+      "step": 2,
+      "action": "type password",
+      "url": "https://testpages.eviltester.com/pages/forms/html-form/",
+      "error": null,
+      "viewport_hidden_roots": 52
+    },
+    {
+      "step": 3,
+      "action": "type comment",
+      "url": "https://testpages.eviltester.com/pages/forms/html-form/",
+      "error": null,
+      "viewport_hidden_roots": 52
+    },
+    {
+      "step": 4,
+      "action": "tick checkbox 1",
+      "url": "https://testpages.eviltester.com/pages/forms/html-form/",
+      "error": null,
+      "viewport_hidden_roots": 55
+    },
+    {
+      "step": 5,
+      "action": "pick radio 3",
+      "url": "https://testpages.eviltester.com/pages/forms/html-form/",
+      "error": null,
+      "viewport_hidden_roots": 55
+    },
+    {
+      "step": 6,
+      "action": "choose drop down item 5",
+      "url": "https://testpages.eviltester.com/pages/forms/html-form/",
+      "error": null,
+      "viewport_hidden_roots": 55
+    },
+    {
+      "step": 7,
+      "action": "submit form",
+      "url": "https://testpages.eviltester.com/pages/forms/html-form/submit",
+      "error": null,
+      "viewport_hidden_roots": 52
+    }
+  ]
+}

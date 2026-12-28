@@ -1,0 +1,171 @@
+- link "Skip to content":
+  - /url: "#start-of-content"
+- banner:
+  - heading "Navigation Menu" [level=2]
+  - link "Homepage":
+    - /url: /
+  - navigation "Global":
+    - list:
+      - listitem:
+        - button "Products"
+      - listitem:
+        - button "Developers"
+      - listitem:
+        - button "Businesses"
+      - listitem:
+        - button "Resources"
+      - listitem:
+        - link "Pricing":
+          - /url: https://github.com/pricing
+  - button "Search or jump to, type / to search": Search
+  - link "Sign in":
+    - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Fmicrosoft%2Fplaywright
+  - link "Sign up":
+    - /url: /signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=microsoft%2Fplaywright
+  - button "Appearance settings"
+- main:
+  - navigation "Breadcrumbs":
+    - list:
+      - listitem:
+        - link "microsoft":
+          - /url: /microsoft
+      - listitem:
+        - link "playwright":
+          - /url: /microsoft/playwright
+  - heading "Repository navigation" [level=2]
+  - navigation "Repository":
+    - list:
+      - listitem:
+        - link "Code":
+          - /url: /microsoft/playwright
+      - listitem:
+        - link "Issues (44)":
+          - /url: /microsoft/playwright/issues
+      - listitem:
+        - link "Pull requests (28)":
+          - /url: /microsoft/playwright/pulls
+      - listitem:
+        - link "Actions":
+          - /url: /microsoft/playwright/actions
+      - listitem:
+        - link "Security and quality":
+          - /url: /microsoft/playwright/security
+      - listitem:
+        - link "Insights":
+          - /url: /microsoft/playwright/insights
+  - heading "All pull requests" [level=1]
+  - link "Labels (29)":
+    - /url: /microsoft/playwright/labels
+  - link "Milestones (0)":
+    - /url: /microsoft/playwright/milestones
+  - link "New pull request":
+    - /url: /microsoft/playwright/compare
+  - search "Pull requests":
+    - form "Search pull requests":
+      - text: Search pull requests
+      - combobox "Search pull requests": is:pr state:open
+      - button "Clear filter"
+      - button "Search"
+  - heading "Pull requests" [level=2]
+  - link "Open (28)":
+    - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen
+  - link "Closed (21,941)":
+    - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aclosed
+  - toolbar "Pull request filters":
+    - button "Filter by author": Author
+    - button "Filter by label": Label
+    - button "Filter by projects": Projects
+    - button "Filter by milestones": Milestones
+    - button "Filter by reviews": Reviews
+    - button "Filter by assignee": Assignee
+    - button "Sort by Newest descending"
+  - list "Pull requests display density":
+    - listitem:
+      - button "Comfortable display density" [pressed]
+    - listitem:
+      - button "Compact display density"
+  - list "Pull requests":
+    - listitem "More information available below.":
+      - 'heading "feat(perf): cache URL globs and streamline in-memory uploads" [level=3]':
+        - 'link "feat(perf): cache URL globs and streamline in-memory uploads"':
+          - /url: https://github.com/microsoft/playwright/pull/44198
+      - img "Draft pull request"
+      - text: "#44198"
+      - link "Filter by author microsoft-playwright-automation[bot]":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Amicrosoft-playwright-automation%5Bbot%5D
+        - text: microsoft-playwright-automation[bot]
+      - text: opened Nov 18, 2026 Bot
+      - 'link "1 linked issue for pull request microsoft/playwright#44198: feat(perf): cache URL globs and streamline in-memory uploads"':
+        - /url: /microsoft/playwright/issues/44198/linked_closing_reference?reference_location=REPO_PULLS_INDEX
+      - text: "4"
+    - listitem "More information available below.":
+      - 'heading "feat(chromium): connect over CDP through the Playwright extension" [level=3]':
+        - 'link "feat(chromium): connect over CDP through the Playwright extension"':
+          - /url: https://github.com/microsoft/playwright/pull/44197
+      - img "Open pull request"
+      - text: "#44197"
+      - link "Filter by author Pavel Feldman (pavelfeldman)":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Apavelfeldman
+        - text: Pavel Feldman (pavelfeldman)
+      - text: opened Nov 18, 2026 Member 4
+    - listitem "More information available below.":
+      - 'heading "fix(ui-mode): show the trace viewer in a frame from its own server" [level=3]':
+        - 'link "fix(ui-mode): show the trace viewer in a frame from its own server"':
+          - /url: https://github.com/microsoft/playwright/pull/44196
+      - img "Open pull request"
+      - text: "#44196"
+      - link "Filter by author Pavel Feldman (pavelfeldman)":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Apavelfeldman
+        - text: Pavel Feldman (pavelfeldman)
+      - text: opened Nov 18, 2026 Member 9
+    - listitem "More information available below.":
+      - 'heading "feat(firefox): roll to r1579" [level=3]':
+        - 'link "feat(firefox): roll to r1579"':
+          - /url: https://github.com/microsoft/playwright/pull/44193
+      - button "Filter by label CQ1": CQ1
+      - img "Open pull request"
+      - text: "#44193"
+      - link "Filter by author microsoft-playwright-automation[bot]":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Amicrosoft-playwright-automation%5Bbot%5D
+        - text: microsoft-playwright-automation[bot]
+      - text: opened Nov 17, 2026 Bot 6
+    - listitem "More information available below.":
+      - 'heading "fix(cli): close headed sessions when their last page is closed" [level=3]':
+        - 'link "fix(cli): close headed sessions when their last page is closed"':
+          - /url: https://github.com/microsoft/playwright/pull/44191
+      - img "Draft pull request"
+      - text: "#44191"
+      - link "Filter by author microsoft-playwright-automation[bot]":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Amicrosoft-playwright-automation%5Bbot%5D
+        - text: microsoft-playwright-automation[bot]
+      - text: opened Nov 17, 2026 Bot
+      - 'link "1 linked issue for pull request microsoft/playwright#44191: fix(cli): close headed sessions when their last page is closed"':
+        - /url: /microsoft/playwright/issues/44191/linked_closing_reference?reference_location=REPO_PULLS_INDEX
+      - text: "8"
+    - listitem "More information available below.":
+      - 'heading "feat(perf): port safe Flashwright speed improvements" [level=3]':
+        - 'link "feat(perf): port safe Flashwright speed improvements"':
+          - /url: https://github.com/microsoft/playwright/pull/44187
+      - img "Open pull request"
+      - text: "#44187"
+      - link "Filter by author BhanuTeja Indla (bhanutejaindla)":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Abhanutejaindla
+        - text: BhanuTeja Indla (bhanutejaindla)
+      - text: opened Nov 17, 2026 Contributor
+      - 'link "1 linked issue for pull request microsoft/playwright#44187: feat(perf): port safe Flashwright speed improvements"':
+        - /url: /microsoft/playwright/issues/44187/linked_closing_reference?reference_location=REPO_PULLS_INDEX
+      - text: "1"
+    - listitem "More information available below.":
+      - 'heading "fix(cli): clean up failed video recording startup" [level=3]':
+        - 'link "fix(cli): clean up failed video recording startup"':
+          - /url: https://github.com/microsoft/playwright/pull/44185
+      - button "Filter by label agent-review": agent-review
+      - img "Open pull request"
+      - text: "#44185"
+      - link "Filter by author microsoft-playwright-automation[bot]":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Amicrosoft-playwright-automation%5Bbot%5D
+        - text: microsoft-playwright-automation[bot]
+      - text: opened Nov 17, 2026 Bot
+      - 'link "1 linked issue for pull request microsoft/playwright#44185: fix(cli): clean up failed video recording startup"':
+        - /url: /microsoft/playwright/issues/44185/linked_closing_reference?reference_location=REPO_PULLS_INDEX
+      - text: "8"

@@ -1,0 +1,239 @@
+- link "Skip to content":
+  - /url: "#start-of-content"
+- banner:
+  - navigation "Global":
+    - list:
+      - listitem
+      - listitem
+      - listitem
+      - listitem
+- main:
+  - heading "Collapse file tree" [level=2]:
+    - button "Collapse file tree" [expanded]
+  - heading "Files" [level=2]
+  - button "main branch": main
+  - button "Search this repository (forward slash)"
+  - combobox "Go to file"
+  - navigation "File Tree Navigation":
+    - tree "Files":
+      - treeitem "packages" [expanded] [level=1]:
+        - group "packages":
+          - treeitem "dashboard" [level=2]
+          - treeitem "extension" [level=2]
+          - treeitem "html-reporter" [level=2]
+          - treeitem "injected/src" [level=2]
+          - treeitem "isomorphic" [level=2]
+          - treeitem "playwright-browser-chromium" [level=2]
+          - treeitem "playwright-browser-firefox" [level=2]
+          - treeitem "playwright-browser-webkit" [level=2]
+          - treeitem "playwright-chromium" [level=2]
+          - treeitem "playwright-client" [level=2]
+          - treeitem "playwright-core" [expanded] [level=2]:
+            - text: playwright-core
+            - group "playwright-core":
+              - treeitem "bin" [level=3]
+              - treeitem "src" [level=3]
+              - treeitem "types" [level=3]
+              - treeitem ".npmignore" [level=3]
+              - treeitem "README.md" [level=3]
+              - treeitem "ThirdPartyNotices.txt" [level=3]
+              - treeitem "browsers.json" [level=3]
+              - treeitem "cli.js" [level=3]
+              - treeitem "index.d.ts" [level=3]
+              - treeitem "index.js" [level=3]
+  - slider "Draggable pane splitter"
+  - navigation "Breadcrumbs":
+    - heading "Breadcrumbs" [level=2]
+    - list:
+      - listitem:
+        - link "playwright":
+          - /url: /microsoft/playwright/tree/main
+      - listitem:
+        - link "packages":
+          - /url: /microsoft/playwright/tree/main/packages
+  - heading "playwright-core" [level=1]
+  - button "Copy path"
+  - heading "Directory actions" [level=2]
+  - heading "More options" [level=2]
+  - button "More options"
+  - heading "Latest commit" [level=2]
+  - link "pavelfeldman":
+    - /url: /pavelfeldman
+    - img "pavelfeldman"
+  - link "commits by pavelfeldman":
+    - /url: /microsoft/playwright/commits?author=pavelfeldman
+    - text: pavelfeldman
+  - 'link "feat(connect): add launchOptions option to browserType.connect ("':
+    - /url: /microsoft/playwright/commit/c2651d4867a0da1589fc2260c1a7fb7dfdd60272
+  - link "#44106":
+    - /url: https://github.com/microsoft/playwright/pull/44106
+  - link ")":
+    - /url: /microsoft/playwright/commit/c2651d4867a0da1589fc2260c1a7fb7dfdd60272
+  - button "failure"
+  - link "Commit c2651d4":
+    - /url: /microsoft/playwright/commit/c2651d4867a0da1589fc2260c1a7fb7dfdd60272
+    - text: c2651d4
+  - text: · 4 hours ago
+  - heading "History" [level=2]
+  - link "History":
+    - /url: /microsoft/playwright/commits/main/packages/playwright-core
+  - heading "Folders and files" [level=2]
+  - table "Folders and files":
+    - rowgroup:
+      - row "Name Last commit message Last commit date":
+        - columnheader "Name"
+        - columnheader "Last commit message"
+        - columnheader "Last commit date"
+    - rowgroup:
+      - row "parent directory Parent directory":
+        - cell "parent directory Parent directory":
+          - heading "parent directory" [level=3]
+          - link "Parent directory":
+            - /url: /microsoft/playwright/tree/main/packages
+            - text: ..
+      - 'row "bin, (Directory) feat(install): support stable Chrome on Linux arm64 (#44020) last week"':
+        - cell "bin, (Directory)":
+          - link "bin, (Directory)":
+            - /url: /microsoft/playwright/tree/main/packages/playwright-core/bin
+            - text: bin
+        - 'cell "feat(install): support stable Chrome on Linux arm64 (#44020)"':
+          - 'link "feat(install): support stable Chrome on Linux arm64 ("':
+            - /url: /microsoft/playwright/commit/b6110e409d2087143d5722fa47b4197f71654734
+          - link "#44020":
+            - /url: https://github.com/microsoft/playwright/pull/44020
+          - link ")":
+            - /url: /microsoft/playwright/commit/b6110e409d2087143d5722fa47b4197f71654734
+        - cell "last week"
+      - 'row "src, (Directory) feat(connect): add launchOptions option to browserType.connect ( 4 hours ago"':
+        - cell "src, (Directory)":
+          - link "src, (Directory)":
+            - /url: /microsoft/playwright/tree/main/packages/playwright-core/src
+            - text: src
+        - 'cell "feat(connect): add launchOptions option to browserType.connect ("':
+          - 'link "feat(connect): add launchOptions option to browserType.connect ("':
+            - /url: /microsoft/playwright/commit/c2651d4867a0da1589fc2260c1a7fb7dfdd60272
+        - cell "4 hours ago"
+      - 'row "types, (Directory) feat(connect): add launchOptions option to browserType.connect ( 4 hours ago"':
+        - cell "types, (Directory)":
+          - link "types, (Directory)":
+            - /url: /microsoft/playwright/tree/main/packages/playwright-core/types
+            - text: types
+        - 'cell "feat(connect): add launchOptions option to browserType.connect ("':
+          - 'link "feat(connect): add launchOptions option to browserType.connect ("':
+            - /url: /microsoft/playwright/commit/c2651d4867a0da1589fc2260c1a7fb7dfdd60272
+        - cell "4 hours ago"
+      - 'row ".npmignore, (File) feat(screenshot): add webp output format (#41152) 4 months ago"':
+        - cell ".npmignore, (File)":
+          - link ".npmignore, (File)":
+            - /url: /microsoft/playwright/blob/main/packages/playwright-core/.npmignore
+            - text: .npmignore
+        - 'cell "feat(screenshot): add webp output format (#41152)"':
+          - 'link "feat(screenshot): add webp output format ("':
+            - /url: /microsoft/playwright/commit/f3114b3e9f1aea9f0c123551ebf67ded08dddca2
+          - link "#41152":
+            - /url: https://github.com/microsoft/playwright/pull/41152
+          - link ")":
+            - /url: /microsoft/playwright/commit/f3114b3e9f1aea9f0c123551ebf67ded08dddca2
+        - cell "4 months ago"
+      - 'row "README.md, (File) chore: drop dependency on playwright-core in all our packages ( 6 years ago"':
+        - cell "README.md, (File)":
+          - link "README.md, (File)":
+            - /url: /microsoft/playwright/blob/main/packages/playwright-core/README.md
+            - text: README.md
+        - 'cell "chore: drop dependency on playwright-core in all our packages ("':
+          - 'link "chore: drop dependency on playwright-core in all our packages ("':
+            - /url: /microsoft/playwright/commit/505d94ab1ac1a5bec8a76492e5c1acbc5b100452
+        - cell "6 years ago"
+      - 'row "ThirdPartyNotices.txt, (File) chore: move aliased folders out (#40137) 7 months ago"':
+        - cell "ThirdPartyNotices.txt, (File)":
+          - link "ThirdPartyNotices.txt, (File)":
+            - /url: /microsoft/playwright/blob/main/packages/playwright-core/ThirdPartyNotices.txt
+            - text: ThirdPartyNotices.txt
+        - 'cell "chore: move aliased folders out (#40137)"':
+          - 'link "chore: move aliased folders out ("':
+            - /url: /microsoft/playwright/commit/8d36c695d0f85635ea65fa2b39e3252f8d5f3d8c
+          - link "#40137":
+            - /url: https://github.com/microsoft/playwright/pull/40137
+          - link ")":
+            - /url: /microsoft/playwright/commit/8d36c695d0f85635ea65fa2b39e3252f8d5f3d8c
+        - cell "7 months ago"
+      - 'row "browsers.json, (File) feat(webkit): roll to r2395 (#44165) 9 hours ago"':
+        - cell "browsers.json, (File)":
+          - link "browsers.json, (File)":
+            - /url: /microsoft/playwright/blob/main/packages/playwright-core/browsers.json
+            - text: browsers.json
+        - 'cell "feat(webkit): roll to r2395 (#44165)"':
+          - 'link "feat(webkit): roll to r2395 ("':
+            - /url: /microsoft/playwright/commit/765383d755f5e0f99e84ad26fd35537cb8e00898
+          - link "#44165":
+            - /url: https://github.com/microsoft/playwright/pull/44165
+          - link ")":
+            - /url: /microsoft/playwright/commit/765383d755f5e0f99e84ad26fd35537cb8e00898
+        - cell "9 hours ago"
+      - 'row "cli.js, (File) chore: start v8 profiler from bootstrap via PW_PROFILE_DIR (#43054 2 months ago"':
+        - cell "cli.js, (File)":
+          - link "cli.js, (File)":
+            - /url: /microsoft/playwright/blob/main/packages/playwright-core/cli.js
+            - text: cli.js
+        - 'cell "chore: start v8 profiler from bootstrap via PW_PROFILE_DIR (#43054"':
+          - 'link "chore: start v8 profiler from bootstrap via PW_PROFILE_DIR ("':
+            - /url: /microsoft/playwright/commit/c603e4a1f6524efdf211d0e40e9ed8e1027548ee
+          - link "#43054":
+            - /url: https://github.com/microsoft/playwright/pull/43054
+        - cell "2 months ago"
+      - 'row "index.d.ts, (File) chore: migrate to monorepo (#9421) 5 years ago"':
+        - cell "index.d.ts, (File)":
+          - link "index.d.ts, (File)":
+            - /url: /microsoft/playwright/blob/main/packages/playwright-core/index.d.ts
+            - text: index.d.ts
+        - 'cell "chore: migrate to monorepo (#9421)"':
+          - 'link "chore: migrate to monorepo ("':
+            - /url: /microsoft/playwright/commit/c89d5a50ddd860d03cf4798e36f3e47116ec26be
+          - link "#9421":
+            - /url: https://github.com/microsoft/playwright/pull/9421
+          - link ")":
+            - /url: /microsoft/playwright/commit/c89d5a50ddd860d03cf4798e36f3e47116ec26be
+        - cell "5 years ago"
+      - 'row "index.js, (File) fix(core): show friendly error for unsupported Node.js versions ( 6 months ago"':
+        - cell "index.js, (File)":
+          - link "index.js, (File)":
+            - /url: /microsoft/playwright/blob/main/packages/playwright-core/index.js
+            - text: index.js
+        - 'cell "fix(core): show friendly error for unsupported Node.js versions ("':
+          - 'link "fix(core): show friendly error for unsupported Node.js versions ("':
+            - /url: /microsoft/playwright/commit/ee5a51e730b5fefc98aed383b62bf5e7536047ee
+        - cell "6 months ago"
+      - 'row "index.mjs, (File) revert(locator): page-free by locators resolved with page.get() ( 3 months ago"':
+        - cell "index.mjs, (File)":
+          - link "index.mjs, (File)":
+            - /url: /microsoft/playwright/blob/main/packages/playwright-core/index.mjs
+            - text: index.mjs
+        - 'cell "revert(locator): page-free by locators resolved with page.get() ("':
+          - 'link "revert(locator): page-free"':
+            - /url: /microsoft/playwright/commit/d54966d6f3e84462e575553a3ced9e634e23e0e0
+          - code:
+            - link "by":
+              - /url: /microsoft/playwright/commit/d54966d6f3e84462e575553a3ced9e634e23e0e0
+          - link "locators resolved with page.get() (":
+            - /url: /microsoft/playwright/commit/d54966d6f3e84462e575553a3ced9e634e23e0e0
+        - cell "3 months ago"
+      - 'row "package.json, (File) chore: mark 1.66.0-next (#43890) 2 weeks ago"':
+        - cell "package.json, (File)":
+          - link "package.json, (File)":
+            - /url: /microsoft/playwright/blob/main/packages/playwright-core/package.json
+            - text: package.json
+        - 'cell "chore: mark 1.66.0-next (#43890)"':
+          - 'link "chore: mark 1.66.0-next ("':
+            - /url: /microsoft/playwright/commit/cbae73294152177d21bf3a1069785c505c05ac9f
+          - link "#43890":
+            - /url: https://github.com/microsoft/playwright/pull/43890
+          - link ")":
+            - /url: /microsoft/playwright/commit/cbae73294152177d21bf3a1069785c505c05ac9f
+        - cell "2 weeks ago"
+  - heading "README.md" [level=2]:
+    - link "README.md":
+      - /url: "#readme"
+  - article:
+    - heading "playwright-core" [level=1]
+    - 'link "Permalink: playwright-core"':
+      - /url: "#playwright-core"

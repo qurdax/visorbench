@@ -1,0 +1,3 @@
+LABELED_VERSION=labeled-v2
+sha256(src/visorbench/controls.py)=10efac8713fda1de51fb0ace93242c0119a07f9dd4f6ff5483015ccc626b697b
+The labeled controls view (src/visorbench/controls.py) is frozen at labeled-v2 and must not change from here on.

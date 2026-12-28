@@ -1,0 +1,142 @@
+- link "Press \"Enter\" to skip to content":
+  - /url: "#main-container"
+- banner:
+  - navigation
+  - link "Practice Test Automation":
+    - /url: https://practicetestautomation.com/
+    - img "Practice Test Automation"
+  - navigation:
+    - navigation:
+      - list:
+        - listitem:
+          - link "Home":
+            - /url: https://practicetestautomation.com/
+        - listitem:
+          - link "Practice":
+            - /url: https://practicetestautomation.com/practice/
+        - listitem:
+          - link "Courses":
+            - /url: https://practicetestautomation.com/courses/
+        - listitem:
+          - link "AI Workshop":
+            - /url: https://practicetestautomation.com/workshop
+        - listitem:
+          - link "Blog":
+            - /url: https://practicetestautomation.com/blog/
+        - listitem:
+          - link "Contact":
+            - /url: https://practicetestautomation.com/contact/
+- main:
+  - article:
+    - heading "Test Table" [level=1]
+    - paragraph:
+      - text: This page is created to practice building XPath locators for real-world tables. Use the table below to locate specific cells, rows, and links based on attributes like
+      - code: data-col
+      - text: ","
+      - code: headers
+      - text: ", or text content. Try writing locators for courses by language, level, or enrollment numbers, and verify that clicking a course link opens the correct page. If you want to learn how to master XPath and apply it in Selenium tests, check out my"
+      - link "XPath Locators for Selenium":
+        - /url: https://practicetestautomation.com/xpath-course-coupon
+      - text: program.
+    - heading "Automation Courses" [level=2]
+    - heading "Filters" [level=3]
+    - button "Reset filters": Reset
+    - group "Language":
+      - text: Language
+      - radio "Any"
+      - text: Any
+      - radio "Java"
+      - text: Java
+      - radio "Python" [checked]
+      - text: Python
+    - group "Level":
+      - text: Level
+      - checkbox "Beginner"
+      - text: Beginner
+      - checkbox "Intermediate" [checked]
+      - text: Intermediate
+      - checkbox "Advanced" [checked]
+      - text: Advanced
+    - group "Min enrollments":
+      - text: Min enrollments
+      - listbox "Minimum enrollments":
+        - button "10,000+"
+    - text: "Sort by:"
+    - combobox "Sort by:":
+      - option "ID"
+      - option "Course Name"
+      - option "Language"
+      - option "Level"
+      - option "Enrollments" [selected]
+    - text: No matching courses.
+    - separator
+    - 'heading "Test case 1: Language filter → Java" [level=5]'
+    - list:
+      - listitem: Open page
+      - listitem: Select Language = Java
+      - listitem: Verify only Java courses are visible
+    - paragraph: Fails if language filter is not reapplied on change
+    - separator
+    - 'heading "Test case 2: Level filter → Beginner only" [level=5]'
+    - list:
+      - listitem: Open page
+      - listitem: Uncheck Intermediate and Advanced
+      - listitem: Verify that only Beginner courses are visible
+    - paragraph: Fails if unchecked levels still pass the filter
+    - separator
+    - 'heading "Test case 3: Min enrollments → 10,000+" [level=5]'
+    - list:
+      - listitem: Open page
+      - listitem: Open “Min enrollments” dropdown and choose 10,000+
+      - listitem: Verify every visible row shows enrollments ≥ 10,000
+    - paragraph: Fails if numeric comparison is done as strings
+    - separator
+    - 'heading "Test case 4: Combined filters → Python + Beginner + 10,000+" [level=5]'
+    - list:
+      - listitem: Open page
+      - listitem: Select Language = Python
+      - listitem: Uncheck Intermediate and Advanced
+      - listitem: Set Min enrollments = 10,000+
+      - listitem: Verify only Python Beginner courses with ≥ 10,000 enrollments are visible
+    - paragraph: Fails if incorrect courses are visible
+    - separator
+    - 'heading "Test case 5: No results state" [level=5]'
+    - list:
+      - listitem: Open page
+      - listitem: Select a combination that yields no matches (e.g., Language with Level that does not exist)
+      - listitem: Verify “No matching courses.” is shown
+    - paragraph: Fails if no-data state does not toggle with filters
+    - separator
+    - 'heading "Test case 6: Reset button visibility and behavior" [level=5]'
+    - list:
+      - listitem: Open page
+      - listitem: Change any filter
+      - listitem: Verify the Reset button becomes visible
+      - listitem: Click Reset
+      - listitem: Verify Language = Any, all Levels checked, Min enrollments = Any
+      - listitem: Verify the Reset button is hidden and all rows are visible
+    - paragraph: Fails if defaults or visibility logic are not restored
+    - separator
+    - 'heading "Test case 7: Sort by Enrollments (ascending, numeric)" [level=5]'
+    - list:
+      - listitem: Open page
+      - listitem: Set Sort by = Enrollments
+      - listitem: Verify visible rows are ordered from smallest to largest enrollment
+      - listitem: Verify numbers with commas sort correctly
+    - paragraph: Fails if the sort is lexicographic
+    - separator
+    - 'heading "Test case 8: Sort by Course Name (alphabetical)" [level=5]'
+    - list:
+      - listitem: Open page
+      - listitem: Set Sort by = Course Name
+      - listitem: Verify visible rows are ordered A→Z by course name
+      - listitem: Verify order updates after changing filters
+    - paragraph: Fails if string compare ignores case/whitespace inconsistently
+    - paragraph
+- contentinfo:
+  - text: © Copyright 2020
+  - link "Practice Test Automation.":
+    - /url: https://practicetestautomation.com/
+  - text: All rights reserved |
+  - link "Privacy Policy":
+    - /url: https://practicetestautomation.com/privacy-policy/

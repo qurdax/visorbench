@@ -1,0 +1,4 @@
+# page https://the-internet.herokuapp.com/
+- 'listitem "Basic Auth (user and pass: admin) - Log in through the browser''s basic auth prompt"':
+  li Dropdown - Pick an option from a select list
+   a Dropdown

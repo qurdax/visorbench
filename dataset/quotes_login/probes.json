@@ -1,0 +1,289 @@
+[
+  {
+    "id": "quotes_login.s0.first_author",
+    "step": 0,
+    "question": "Who is the author of the first quote?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "Albert Einstein",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "quotes_login.s0.count",
+    "step": 0,
+    "question": "How many quotes are shown on the page?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "10",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "quotes_login.s0.first_tags",
+    "step": 0,
+    "question": "How many tags does the first quote have?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "4",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "quotes_login.s0.last_author",
+    "step": 0,
+    "question": "Who is the author of the last quote on the page?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "Steve Martin",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "quotes_login.s0.about_href",
+    "step": 0,
+    "question": "What URL path does the first quote's '(about)' link point to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "/author/Albert-Einstein",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "quotes_login.s0.login_link",
+    "step": 0,
+    "question": "Is there a 'Login' link?",
+    "kind": "affordance",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "quotes_login.s0.top_tag",
+    "step": 0,
+    "question": "What is the first tag in the 'Top Ten tags' list?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "love",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "quotes_login.s1.fields",
+    "step": 1,
+    "question": "How many text/password input fields does the login form have?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "2",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "quotes_login.s1.submit_label",
+    "step": 1,
+    "question": "What is the label of the form's submit button?",
+    "kind": "affordance",
+    "answer_type": "string",
+    "answer": "Login",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "quotes_login.s1.page",
+    "step": 1,
+    "question": "Which page is shown: the quote list or the login form?",
+    "kind": "change",
+    "answer_type": "choice",
+    "answer": "login form",
+    "choices": [
+      "quote list",
+      "login form"
+    ],
+    "error": null
+  },
+  {
+    "id": "quotes_login.s1.pwd_type",
+    "step": 1,
+    "question": "Is the password field masked (input type password)?",
+    "kind": "attribute",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "quotes_login.s2.username",
+    "step": 2,
+    "question": "What value is in the username field?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "agent",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "quotes_login.s2.changed_field",
+    "step": 2,
+    "question": "Which field changed since the previous step?",
+    "kind": "change",
+    "answer_type": "choice",
+    "answer": "username",
+    "choices": [
+      "username",
+      "password",
+      "none"
+    ],
+    "error": null
+  },
+  {
+    "id": "quotes_login.s2.password_empty",
+    "step": 2,
+    "question": "Is the password field still empty?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "quotes_login.s3.pwd_len",
+    "step": 3,
+    "question": "How many characters have been entered in the password field?",
+    "kind": "state",
+    "answer_type": "int",
+    "answer": "6",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "quotes_login.s3.username",
+    "step": 3,
+    "question": "What value is in the username field?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "agent",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "quotes_login.s4.logged_in",
+    "step": 4,
+    "question": "Is the user logged in (a Logout link is shown)?",
+    "kind": "feedback",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "quotes_login.s4.first_author",
+    "step": 4,
+    "question": "Who is the author of the first quote?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "Albert Einstein",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "quotes_login.s4.goodreads",
+    "step": 4,
+    "question": "Which external site does the footer credit with the quotes ('Quotes by: ...')?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "GoodReads.com",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "quotes_login.s5.url",
+    "step": 5,
+    "question": "What is the URL path of the current page?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "/page/2/",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "quotes_login.s5.prev",
+    "step": 5,
+    "question": "Is there a 'Previous' page link?",
+    "kind": "affordance",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "quotes_login.s5.third_author",
+    "step": 5,
+    "question": "Who is the author of the 3rd quote on the page?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "Albert Einstein",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "quotes_login.s5.last_author",
+    "step": 5,
+    "question": "Who is the author of the last quote on the page?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "Allen Saunders",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "quotes_login.s6.heading",
+    "step": 6,
+    "question": "Which tag is being viewed?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "love",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "quotes_login.s6.count",
+    "step": 6,
+    "question": "How many quotes are shown on the page?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "10",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "quotes_login.s6.first_author",
+    "step": 6,
+    "question": "Who is the author of the first quote?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "Andr\u00e9 Gide",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "quotes_login.s7.logged_in",
+    "step": 7,
+    "question": "Is the user logged in (a Logout link is shown)?",
+    "kind": "feedback",
+    "answer_type": "bool",
+    "answer": "false",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "quotes_login.s7.login_link",
+    "step": 7,
+    "question": "Is a 'Login' link shown?",
+    "kind": "change",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  }
+]

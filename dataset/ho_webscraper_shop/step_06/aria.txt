@@ -1,0 +1,161 @@
+- banner:
+  - link "Web Scraper Cloud replaces your complex scraping stack. Try it free for 7 days":
+    - /url: https://cloud.webscraper.io/register?utm_source=cloud-landing&utm_medium=announcement-bar
+    - text: Web Scraper Cloud replaces your complex scraping stack. Try it free for 7 days
+    - img
+  - button "Close":
+    - img
+  - navigation "Primary":
+    - link "Web Scraper":
+      - /url: /
+      - img "Web Scraper"
+    - list:
+      - listitem:
+        - link "Web Scraper Cloud":
+          - /url: /
+      - listitem:
+        - link "Extension":
+          - /url: /web-scraper-extension
+      - listitem:
+        - link "Pricing":
+          - /url: /pricing
+      - listitem:
+        - link "Marketplace":
+          - /url: /marketplace
+      - listitem:
+        - button "Solutions":
+          - text: Solutions
+          - img
+      - listitem:
+        - button "Learn":
+          - text: Learn
+          - img
+    - link "Install extension":
+      - /url: https://chromewebstore.google.com/detail/web-scraper/jnhgnonknehpejjnehehllkliplmbmhn?hl=en
+    - link "Cloud login":
+      - /url: https://cloud.webscraper.io/
+- main:
+  - heading "Test Sites" [level=1]
+  - navigation:
+    - list:
+      - listitem:
+        - link "Home":
+          - /url: /test-sites/e-commerce/static
+      - listitem:
+        - link "Navigation category":
+          - /url: /test-sites/e-commerce/static/computers
+          - text: Computers
+      - listitem:
+        - link "Navigation category":
+          - /url: /test-sites/e-commerce/static/phones
+          - text: Phones
+        - list:
+          - listitem:
+            - link "Navigation subcategory":
+              - /url: /test-sites/e-commerce/static/phones/touch
+              - text: Touch
+  - heading "Phones category" [level=2]
+  - heading "Top items being scraped right now" [level=3]
+  - img "item"
+  - heading "$57.99" [level=4]
+  - heading "LG Optimus" [level=4]:
+    - link "LG Optimus":
+      - /url: /test-sites/e-commerce/static/product/2
+  - paragraph: 3.2" screen
+  - paragraph: 11 reviews
+  - paragraph:   
+  - img "item"
+  - heading "$899.99" [level=4]
+  - heading "Iphone" [level=4]:
+    - link "Iphone":
+      - /url: /test-sites/e-commerce/static/product/9
+  - paragraph: Black
+  - paragraph: 1 reviews
+  - paragraph: 
+  - img "item"
+  - heading "$899.99" [level=4]
+  - heading "Iphone" [level=4]:
+    - link "Iphone":
+      - /url: /test-sites/e-commerce/static/product/8
+  - paragraph: Silver
+  - paragraph: 8 reviews
+  - paragraph:  
+- contentinfo:
+  - heading "Products" [level=2]:
+    - button "Products"
+  - list:
+    - listitem:
+      - link "Web Scraper browser extension":
+        - /url: /web-scraper-extension
+    - listitem:
+      - link "Web Scraper Cloud":
+        - /url: /
+  - heading "Company" [level=2]:
+    - button "Company"
+  - list:
+    - listitem:
+      - link "About us":
+        - /url: /about-us
+    - listitem:
+      - link "Contacts":
+        - /url: /contact
+    - listitem:
+      - link "Website Privacy Policy":
+        - /url: /privacy-policy
+    - listitem:
+      - link "Browser Extension Privacy Policy":
+        - /url: /extension-privacy-policy
+    - listitem:
+      - link "Media kit":
+        - /url: https://webscraper.io/downloads/Web_Scraper_Media_Kit.zip
+  - heading "Resources" [level=2]:
+    - button "Resources"
+  - list:
+    - listitem:
+      - link "Blog":
+        - /url: /blog
+    - listitem:
+      - link "Documentation":
+        - /url: /documentation
+    - listitem:
+      - link "Video Tutorials":
+        - /url: /tutorials
+    - listitem:
+      - link "Test Sites":
+        - /url: /test-sites
+    - listitem:
+      - link "Alternatives":
+        - /url: /alternatives
+    - listitem:
+      - link "Platform":
+        - /url: /platform
+    - listitem:
+      - link "Forum":
+        - /url: https://forum.webscraper.io/
+    - listitem:
+      - link "Status":
+        - /url: https://status.webscraper.io/
+  - heading "Contact us" [level=2]:
+    - button "Contact us"
+  - list:
+    - listitem:
+      - link "info@webscraper.io":
+        - /url: mailto:info@webscraper.io
+    - listitem: Ubelu 5-71, Adazi, Latvia, LV-2164
+  - link "Web Scraper on Facebook":
+    - /url: https://www.facebook.com/webscraperio/
+    - text: 
+  - link "Web Scraper on LinkedIn":
+    - /url: https://lv.linkedin.com/company/web-scraper
+    - text: 
+  - link "Web Scraper on Youtube":
+    - /url: https://youtube.com/@WebScraper/videos
+    - text: 
+  - link "Download the Web Scraper extension":
+    - /url: https://chromewebstore.google.com/detail/web-scraper/jnhgnonknehpejjnehehllkliplmbmhn?hl=en
+    - text: 
+  - link "Web Scraper":
+    - /url: /
+    - img "Web Scraper"
+  - paragraph: Copyright © 2026 Web Scraper | All rights reserved
+- button "Customer support"

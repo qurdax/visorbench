@@ -1,0 +1,89 @@
+# E2: predicted change vs surprises
+
+**Pre-registered decision rule: if >= 60% of change units are predicted (lexical scorer) the hypothesis has a strong signal; if < 30% it fails; in between it is inconclusive.**
+
+## Scorer: lexical
+
+Verdict (lexical): **FAILS** (22.4% of 1140 change units predicted)
+
+| Group | Steps | Units | Units predicted | Token-weighted | Steps ✓ | Pred tok | Protocol tok | Delta tok | Full tok | Saving vs delta | Saving vs full |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| ALL | 99 | 1140 | 22.4% | 5.5% | 27.3% | 58.7 | 1951.8 | 1995.8 | 3426.0 | 2.2% | 43.0% |
+| type: in_page | 52 | 158 | 55.7% | 67.6% | 46.2% | 50.3 | 85.9 | 108.2 | 2675.1 | 20.6% | 96.8% |
+| type: navigation | 47 | 982 | 17.0% | 3.7% | 6.4% | 68.1 | 4016.2 | 4084.2 | 4256.8 | 1.7% | 5.7% |
+
+By task:
+
+| Group | Steps | Units | Units predicted | Token-weighted | Steps ✓ | Pred tok | Protocol tok | Delta tok | Full tok | Saving vs delta | Saving vs full |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| bookstore | 7 | 390 | 5.4% | 3.1% | 0.0% | 91.3 | 2514.6 | 2522.6 | 2781.0 | 0.3% | 9.6% |
+| demoqa_widgets | 7 | 10 | 30.0% | 19.0% | 14.3% | 48.7 | 155.0 | 129.6 | 359.7 | -19.6% | 56.9% |
+| github_repo | 6 | 158 | 32.9% | 13.7% | 0.0% | 59.3 | 4264.3 | 4875.8 | 5209.0 | 12.5% | 18.1% |
+| hackernews | 5 | 10 | 10.0% | 0.0% | 0.0% | 55.8 | 8393.4 | 8328.0 | 8328.0 | -0.8% | -0.8% |
+| internet_dialogs | 7 | 16 | 25.0% | 14.4% | 28.6% | 51.4 | 91.9 | 44.1 | 157.7 | -108.1% | 41.8% |
+| internet_dynamic | 6 | 9 | 44.4% | 20.2% | 66.7% | 56.0 | 69.8 | 13.5 | 94.7 | -417.3% | 26.2% |
+| internet_widgets | 6 | 12 | 66.7% | 3.6% | 33.3% | 53.8 | 588.0 | 548.2 | 603.5 | -7.3% | 2.6% |
+| mdn_menus_search | 7 | 26 | 80.8% | 6.6% | 57.1% | 59.3 | 2908.7 | 3047.7 | 8172.4 | 4.6% | 64.4% |
+| playwright_docs | 6 | 214 | 17.3% | 11.0% | 16.7% | 55.2 | 2500.3 | 2672.5 | 5252.7 | 6.4% | 52.4% |
+| quotes_login | 7 | 139 | 23.0% | 9.1% | 14.3% | 58.9 | 705.3 | 692.9 | 863.7 | -1.8% | 18.3% |
+| react_docs | 6 | 65 | 46.2% | 9.4% | 16.7% | 56.3 | 2659.0 | 2872.3 | 6288.5 | 7.4% | 57.7% |
+| saucedemo_checkout | 8 | 31 | 48.4% | 21.0% | 50.0% | 58.8 | 174.2 | 139.0 | 362.9 | -25.4% | 52.0% |
+| saucedemo_menu | 8 | 29 | 48.3% | 20.3% | 50.0% | 52.9 | 195.1 | 172.9 | 360.4 | -12.9% | 45.9% |
+| todomvc | 8 | 23 | 47.8% | 43.2% | 25.0% | 57.1 | 81.0 | 36.6 | 183.2 | -121.2% | 55.8% |
+| wikipedia | 5 | 8 | 25.0% | 0.0% | 20.0% | 66.6 | 8508.6 | 8440.8 | 19850.2 | -0.8% | 57.1% |
+
+## Scorer: judge
+
+Verdict (judge): **INCONCLUSIVE** (30.0% of 1140 change units predicted)
+
+| Group | Steps | Units | Units predicted | Token-weighted | Steps ✓ | Pred tok | Protocol tok | Delta tok | Full tok | Saving vs delta | Saving vs full |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| ALL | 99 | 1140 | 30.0% | 7.1% | 32.3% | 58.7 | 1919.4 | 1995.8 | 3426.0 | 3.8% | 44.0% |
+| type: in_page | 52 | 158 | 60.1% | 76.4% | 53.8% | 50.3 | 76.6 | 108.2 | 2675.1 | 29.2% | 97.1% |
+| type: navigation | 47 | 982 | 25.2% | 5.1% | 8.5% | 68.1 | 3958.2 | 4084.2 | 4256.8 | 3.1% | 7.0% |
+
+By task:
+
+| Group | Steps | Units | Units predicted | Token-weighted | Steps ✓ | Pred tok | Protocol tok | Delta tok | Full tok | Saving vs delta | Saving vs full |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| bookstore | 7 | 390 | 7.9% | 4.2% | 0.0% | 91.3 | 2485.4 | 2522.6 | 2781.0 | 1.5% | 10.6% |
+| demoqa_widgets | 7 | 10 | 50.0% | 50.2% | 42.9% | 48.7 | 114.7 | 129.6 | 359.7 | 11.5% | 68.1% |
+| github_repo | 6 | 158 | 38.0% | 13.3% | 16.7% | 59.3 | 4281.5 | 4875.8 | 5209.0 | 12.2% | 17.8% |
+| hackernews | 5 | 10 | 10.0% | 0.0% | 0.0% | 55.8 | 8393.4 | 8328.0 | 8328.0 | -0.8% | -0.8% |
+| internet_dialogs | 7 | 16 | 75.0% | 85.0% | 42.9% | 51.4 | 59.3 | 44.1 | 157.7 | -34.3% | 62.4% |
+| internet_dynamic | 6 | 9 | 44.4% | 20.2% | 66.7% | 56.0 | 69.8 | 13.5 | 94.7 | -417.3% | 26.2% |
+| internet_widgets | 6 | 12 | 66.7% | 3.4% | 33.3% | 53.8 | 589.0 | 548.2 | 603.5 | -7.4% | 2.4% |
+| mdn_menus_search | 7 | 26 | 92.3% | 7.3% | 71.4% | 59.3 | 2886.7 | 3047.7 | 8172.4 | 5.3% | 64.7% |
+| playwright_docs | 6 | 214 | 26.2% | 20.6% | 16.7% | 55.2 | 2237.5 | 2672.5 | 5252.7 | 16.3% | 57.4% |
+| quotes_login | 7 | 139 | 32.4% | 9.4% | 28.6% | 58.9 | 703.3 | 692.9 | 863.7 | -1.5% | 18.6% |
+| react_docs | 6 | 65 | 61.5% | 11.7% | 0.0% | 56.3 | 2593.7 | 2872.3 | 6288.5 | 9.7% | 58.8% |
+| saucedemo_checkout | 8 | 31 | 51.6% | 21.6% | 50.0% | 58.8 | 173.4 | 139.0 | 362.9 | -24.7% | 52.2% |
+| saucedemo_menu | 8 | 29 | 82.8% | 51.7% | 50.0% | 52.9 | 139.5 | 172.9 | 360.4 | 19.3% | 61.3% |
+| todomvc | 8 | 23 | 60.9% | 47.7% | 25.0% | 57.1 | 79.1 | 36.6 | 183.2 | -116.0% | 56.8% |
+| wikipedia | 5 | 8 | 25.0% | 0.0% | 20.0% | 66.6 | 8508.6 | 8440.8 | 19850.2 | -0.8% | 57.1% |
+
+## 10 biggest surprises (lexical)
+
+| Task | Step | Action | Kind | Tokens | Unit text (head) |
+|---|---|---|---|---|---|
+| wikipedia | 3 | submit search | keyframe | 26,899 | `a Jump to content \|  @"#bodyContent" \| header \|  nav Site \|   btn Main menu \|  a Wikipedia The Free Encyclopedia \|   @/wiki/Main_Page \|   img Wikipedia \|   img ` |
+| mdn_menus_search | 6 | open first suggestion | keyframe | 19,759 | `ul \|  li \|   a Skip to main content \|    @"#content" \|  li \|   a Skip to search \|    @"#mdn-search" \| a Otari Meet Otari, the open source LLM Control Plane that` |
+| wikipedia | 5 | back to previous article | keyframe | 15,092 | `a Jump to content \|  @"#bodyContent" \| header \|  nav Site \|   btn Main menu \|  a Wikipedia The Free Encyclopedia \|   @/wiki/Main_Page \|   img Wikipedia \|   img ` |
+| playwright_docs | 5 | open first suggestion | keyframe | 11,583 | `sec Skip to main content \|  a Skip to main content \|   @"#__docusaurus_skipToContent_fallback" \| nav Main \|  a Playwright logo Playwright \|   @/ \|   img Playwri` |
+| github_repo | 4 | back to repo root | keyframe | 10,553 | `a Skip to content \|  @"#start-of-content" \| header \|  h Navigation Menu [level=2] \|  a Homepage \|   @/ \|  nav Global \|   ul \|    li \|     btn Products \|    li \|` |
+| hackernews | 1 | open 'new' | keyframe | 10,059 | `table \|  tbody \|   tr Hacker Newsnew \| past \| comments \| ask \| show \| jobs \| submit login \|    td Hacker Newsnew \| past \| comments \| ask \| show \| jobs \| submit ` |
+| react_docs | 4 | open first suggestion | keyframe | 9,725 | `nav \|  a React \|   @/ \|   img \|   React \|  a v19.3 \|   @/versions \|  btn Search ⌘ K \|   img \|   Search ⌘ K \|  a Learn \|   @/learn \|  a Reference \|   @/reference` |
+| hackernews | 4 | load more | keyframe | 8,615 | `table \|  tbody \|   tr Hacker Newsnew \| past \| comments \| ask \| show \| jobs \| submit login \|    td Hacker Newsnew \| past \| comments \| ask \| show \| jobs \| submit ` |
+| hackernews | 3 | open front page | keyframe | 7,777 | `table \|  tbody \|   tr Hacker Newsnew \| past \| comments \| ask \| show \| jobs \| submit login \|    td Hacker Newsnew \| past \| comments \| ask \| show \| jobs \| submit ` |
+| hackernews | 5 | back | keyframe | 7,777 | `table \|  tbody \|   tr Hacker Newsnew \| past \| comments \| ask \| show \| jobs \| submit login \|    td Hacker Newsnew \| past \| comments \| ask \| show \| jobs \| submit ` |
+
+## Notes
+
+- judge ollama:qwen3-vl:8b-instruct: 99 of 99 steps judged (0 errors); judge tables cover only judged steps.
+- 99 steps scored from results/e2_predictions.jsonl; 0 prediction records skipped (no matching dataset step); 0 had no parsable prediction (scored as predicting nothing).
+- Change units: line diff of compact snapshots (urls='short'); ops separated by <= 0 unchanged line(s) are one unit. A URL change adds a 'navigation' unit; a delta not cheaper than the new snapshot makes the snapshot one 'keyframe' unit.
+- Protocol tokens = prediction output tokens + residual (uncovered units' delta tokens, or 2 for '✓'). Delta = measure.observation on compact snapshots; full = compact snapshot.
+- Inserted/deleted blocks are split into top-level subtrees (consecutive childless lines stay together), so e.g. a new footer is its own unit.
+- Keyframe units are never covered by the lexical scorer (a predicted page type does not supply the page content); use --keyframe-coverable to change this.
+- Steps with no change and no URL change have zero units and count as '✓'.
+- Lexical: phrase covers a unit if it shares >= min(2, ceil(50% of unit's distinctive tokens)) content tokens (stopwords and role words dropped); numbers in the phrase must appear in the unit. Coverage is all-or-nothing per unit. No-op phrases (remains/unchanged/stays/same/no change) are dropped before matching but still paid for in prediction tokens (eval_count). The confidence field is ignored.

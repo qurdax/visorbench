@@ -1,0 +1,1123 @@
+- list:
+  - listitem:
+    - link "Skip to main content":
+      - /url: "#content"
+  - listitem:
+    - link "Skip to search":
+      - /url: "#mdn-search"
+- link "Otari Meet Otari, the open source LLM Control Plane that helps developers control LLM infrastructure. Discover Otari":
+  - /url: /pong/click?code=aHR0cHM6Ly9zcnYuYnV5c2VsbGFkcy5jb20vYWRzL2NsaWNrL3gvR1RORDQyNzdDV1lENjIzSkNLQTRZS1FVRjZCRFZLUUxGNkFENFozSkNBQUlWMlFORjZZSTRLN0tDRVNEQzI3VUNZWUlUMjdKQ0tBSUtLSjdDQTdJS0szS0M2U0lMMjM3Q0FCRFZLM0VISk5DTFNJWg%3D%3D.kCz%2Fe62KSsHKPz7oJ2QxsorV2S54X4zWnHk8oCkZLv0%3D&version=2
+  - img "Otari"
+  - text: Meet Otari, the open source LLM Control Plane that helps developers control LLM infrastructure. Discover Otari
+- link "Ad":
+  - /url: /en-US/advertising
+- link "Don't want to see ads?":
+  - /url: /en-US/plus?ref=nope
+- banner:
+  - navigation:
+    - link "MDN":
+      - /url: /en-US/
+      - img "MDN"
+    - navigation:
+      - button "HTML"
+      - button "CSS"
+      - button "JavaScript"
+      - button "Web APIs"
+      - button "All"
+      - button "Learn"
+      - button "Tools"
+      - button "About"
+      - link "Blog":
+        - /url: /en-US/blog/
+    - button "Search the site":
+      - img
+    - link "Log in":
+      - /url: https://developer.mozilla.org/users/fxa/login/authenticate/?next=%2Fen-US%2Fdocs%2FLearn_web_development%2FCore%2FCSS_layout%2FFlexbox
+      - img
+      - text: Log in
+  - list:
+    - listitem:
+      - link "Learn":
+        - /url: /en-US/docs/Learn_web_development
+    - listitem:
+      - link "Core learning modules":
+        - /url: /en-US/docs/Learn_web_development/Core
+    - listitem:
+      - link "CSS layout":
+        - /url: /en-US/docs/Learn_web_development/Core/CSS_layout
+    - listitem:
+      - link "Flexbox":
+        - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Flexbox
+  - button "Switch color theme": Theme
+  - button "English (US)"
+- main:
+  - heading "Flexbox" [level=1]
+  - list:
+    - listitem:
+      - link "Previous":
+        - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Test_your_skills/Position
+    - listitem:
+      - 'link "Overview: CSS layout"':
+        - /url: /en-US/docs/Learn_web_development/Core/CSS_layout
+    - listitem:
+      - link "Next":
+        - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Test_your_skills/Flexbox
+  - paragraph:
+    - link "Flexbox":
+      - /url: /en-US/docs/Web/CSS/Guides/Flexible_box_layout
+    - text: is a one-dimensional layout method for arranging items in rows or columns. Items
+    - emphasis: flex
+    - text: (expand) to fill additional space or shrink to fit into smaller spaces. This article explains all the fundamentals.
+  - figure:
+    - table:
+      - rowgroup:
+        - 'row "Prerequisites: Structuring content with HTML, CSS Styling basics, Fundamental text and font styling, familiarity with CSS layout fundamental concepts."':
+          - rowheader "Prerequisites:"
+          - cell "Structuring content with HTML, CSS Styling basics, Fundamental text and font styling, familiarity with CSS layout fundamental concepts.":
+            - link "Structuring content with HTML":
+              - /url: /en-US/docs/Learn_web_development/Core/Structuring_content
+            - text: ","
+            - link "CSS Styling basics":
+              - /url: /en-US/docs/Learn_web_development/Core/Styling_basics
+            - text: ","
+            - link "Fundamental text and font styling":
+              - /url: /en-US/docs/Learn_web_development/Core/Text_styling/Fundamentals
+            - text: ", familiarity with"
+            - link "CSS layout fundamental concepts":
+              - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Introduction
+            - text: .
+        - 'row "Learning outcomes: The purpose of flexbox — flexibly lay out a set of block or inline elements in one dimension. Flex terminology — flex container, flex item, main axis, and cross axis. Understand what display: flex gives you by default. How to wrap content onto new rows and columns. Flexible sizing and ordering of flex items. Justifying and aligning content."':
+          - rowheader "Learning outcomes:"
+          - 'cell "The purpose of flexbox — flexibly lay out a set of block or inline elements in one dimension. Flex terminology — flex container, flex item, main axis, and cross axis. Understand what display: flex gives you by default. How to wrap content onto new rows and columns. Flexible sizing and ordering of flex items. Justifying and aligning content."':
+            - list:
+              - listitem: The purpose of flexbox — flexibly lay out a set of block or inline elements in one dimension.
+              - listitem: Flex terminology — flex container, flex item, main axis, and cross axis.
+              - listitem:
+                - text: Understand what
+                - code: "display: flex"
+                - text: gives you by default.
+              - listitem: How to wrap content onto new rows and columns.
+              - listitem: Flexible sizing and ordering of flex items.
+              - listitem: Justifying and aligning content.
+  - complementary:
+    - navigation:
+      - heading "In this article" [level=2]
+      - list:
+        - listitem:
+          - link "Why flexbox?":
+            - /url: "#why_flexbox"
+        - listitem:
+          - link "Introducing a simple example":
+            - /url: "#introducing_a_simple_example"
+        - listitem:
+          - link "Specifying what elements to lay out as flexible boxes":
+            - /url: "#specifying_what_elements_to_lay_out_as_flexible_boxes"
+        - listitem:
+          - link "The flex model":
+            - /url: "#the_flex_model"
+        - listitem:
+          - link "Columns or rows?":
+            - /url: "#columns_or_rows"
+        - listitem:
+          - link "Wrapping":
+            - /url: "#wrapping"
+        - listitem:
+          - link "flex-flow shorthand":
+            - /url: "#flex-flow_shorthand"
+        - listitem:
+          - link "Flexible sizing of flex items":
+            - /url: "#flexible_sizing_of_flex_items"
+        - listitem:
+          - 'link "flex: shorthand versus longhand"':
+            - /url: "#flex_shorthand_versus_longhand"
+        - listitem:
+          - link "Horizontal and vertical alignment":
+            - /url: "#horizontal_and_vertical_alignment"
+        - listitem:
+          - link "Ordering flex items":
+            - /url: "#ordering_flex_items"
+        - listitem:
+          - link "Nested flex boxes":
+            - /url: "#nested_flex_boxes"
+        - listitem:
+          - link "Summary":
+            - /url: "#summary"
+        - listitem:
+          - link "See also":
+            - /url: "#see_also"
+    - link "Otari Control Your LLM Infrastructure Meet Otari, the open source LLM Control Plane built by Mozilla AI. Discover Otari":
+      - /url: /pong/click?code=aHR0cHM6Ly9zcnYuYnV5c2VsbGFkcy5jb20vYWRzL2NsaWNrL3gvR1RORDQyNzdDV1lENjIzSkNLU0xZS1FVRjZCRFZLUUxGNkFEVFozSkNBQUlWMlFORjZZSTRLSktDNkJENUszTkNLWURQMjNMQ1lCREM1M1VDNkFENUtRVUhFWUk1NVFXRjZTSVYyM0VDVE5DWUJaNTJL.6bCvoEKDsZJVLAFpJZoxSBpVLR6ryA1uyarDyDppA0E%3D&version=2
+      - img "Otari"
+      - strong: Control Your LLM Infrastructure
+      - text: Meet Otari, the open source LLM Control Plane built by Mozilla AI. Discover Otari
+    - link "Ad":
+      - /url: /en-US/advertising
+    - link "Don't want to see ads?":
+      - /url: /en-US/plus?ref=nope
+  - region "Why flexbox?":
+    - heading "Why flexbox?" [level=2]:
+      - link "Why flexbox?":
+        - /url: "#why_flexbox"
+    - paragraph: "CSS flexible box layout enables you to:"
+    - list:
+      - listitem: Vertically center a block of content inside its parent.
+      - listitem: Make all the children of a container take up an equal amount of the available width/height, regardless of how much width/height is available.
+      - listitem: Make all columns in a multiple-column layout adopt the same height even if they contain a different amount of content.
+    - paragraph: Flexbox features may be the perfect solution for your one dimensional layout needs. Let's dig in and find out!
+    - paragraph:
+      - strong: "Note:"
+      - text: Scrimba's introductory
+      - link "Flexbox (external)":
+        - /url: https://scrimba.com/learn-html-and-css-c0p/~017?via=mdn
+      - superscript:
+        - link "MDN learning partner":
+          - /url: /en-US/docs/MDN/Writing_guidelines/Learning_content#partner_links_and_embeds
+          - emphasis: MDN learning partner
+      - text: scrim provides an interactive guide covering how common flexbox is on the web and therefore why it is so important to learn, and walks you through a typical use case that demonstrates the power of flexbox.
+  - region "Introducing a simple example":
+    - heading "Introducing a simple example" [level=2]:
+      - link "Introducing a simple example":
+        - /url: "#introducing_a_simple_example"
+    - paragraph: In this article, you'll work through a series of exercises to help you understand how flexbox works. To get started, you should make a local copy of the HTML and CSS. Load it in a modern browser (like Firefox or Chrome) and have a look at the code in your code editor. Alternatively click the "Play" button to open it in the playground.
+    - text: html
+    - button "Copy"
+    - link "Play":
+      - /url: https://developer.mozilla.org/en-US/play?uuid=796546053124166f4f4a85eb63ac6d3686b62130&state=rZJBTsMwEEWvMvISNTjpCrlWJFSJC4RlNk48iQ2OHRxHTakqcRoOxklQ4lKqwgqxnPnzn%2BaP5kBU6AxhhCsUEn1eWgCusrwQXW8QGoNT5SbAaak5VVleWk7P03zAOmhno1H4oGuDSzFz1vmD9kOAU59Ttf7S%2BnzrbEAbPt7eOe2jn14CfqEVWDsr%2Fw33qLT%2FE43T79hkRephIIxUTu7hMI82zoakEZ02ewaDsEMyoNfNZtY64VttGaSb0h5LGw8ZbZWon1vvRisZ9KPvDS4OhbpVgUGWpv10cmXREXAKiTC6tQxqtAH94qidcZ7BTukQEUZbTK45P3Y5ZYroV%2Bc6BuntXdRO2aPWCym1bWfUFencuMwiXkYRKfQG7qWEvRv9%2BbW2RQEVGrcDhR7hhi4nfZovSlYkKOyQMGLm3cnxEw%3D%3D&srcPrefix=%2Fen-US%2Fdocs%2FLearn_web_development%2FCore%2FCSS_layout%2FFlexbox%2F
+    - code: <header> <h1>Sample flexbox example</h1> </header> <section> <article> <h2>First article</h2> <p>Content…</p> </article> <article> <h2>Second article</h2> <p>Content…</p> </article> <article> <h2>Third article</h2> <p>Content…</p> </article> </section>
+    - text: css
+    - button "Copy"
+    - link "Play":
+      - /url: https://developer.mozilla.org/en-US/play?uuid=796546053124166f4f4a85eb63ac6d3686b62130&state=rZJBTsMwEEWvMvISNTjpCrlWJFSJC4RlNk48iQ2OHRxHTakqcRoOxklQ4lKqwgqxnPnzn%2BaP5kBU6AxhhCsUEn1eWgCusrwQXW8QGoNT5SbAaak5VVleWk7P03zAOmhno1H4oGuDSzFz1vmD9kOAU59Ttf7S%2BnzrbEAbPt7eOe2jn14CfqEVWDsr%2Fw33qLT%2FE43T79hkRephIIxUTu7hMI82zoakEZ02ewaDsEMyoNfNZtY64VttGaSb0h5LGw8ZbZWon1vvRisZ9KPvDS4OhbpVgUGWpv10cmXREXAKiTC6tQxqtAH94qidcZ7BTukQEUZbTK45P3Y5ZYroV%2Bc6BuntXdRO2aPWCym1bWfUFencuMwiXkYRKfQG7qWEvRv9%2BbW2RQEVGrcDhR7hhi4nfZovSlYkKOyQMGLm3cnxEw%3D%3D&srcPrefix=%2Fen-US%2Fdocs%2FLearn_web_development%2FCore%2FCSS_layout%2FFlexbox%2F
+    - code: "body { font-family: sans-serif; margin: 0; } header { background: purple; height: 100px; } h1 { text-align: center; color: white; line-height: 100px; margin: 0; } section { zoom: 0.8; } article { padding: 10px; margin: 10px; background: aqua; } /* Add your flexbox CSS below here */"
+    - link "Play":
+      - /url: https://developer.mozilla.org/en-US/play?uuid=796546053124166f4f4a85eb63ac6d3686b62130&state=rZJBTsMwEEWvMvISNTjpCrlWJFSJC4RlNk48iQ2OHRxHTakqcRoOxklQ4lKqwgqxnPnzn%2BaP5kBU6AxhhCsUEn1eWgCusrwQXW8QGoNT5SbAaak5VVleWk7P03zAOmhno1H4oGuDSzFz1vmD9kOAU59Ttf7S%2BnzrbEAbPt7eOe2jn14CfqEVWDsr%2Fw33qLT%2FE43T79hkRephIIxUTu7hMI82zoakEZ02ewaDsEMyoNfNZtY64VttGaSb0h5LGw8ZbZWon1vvRisZ9KPvDS4OhbpVgUGWpv10cmXREXAKiTC6tQxqtAH94qidcZ7BTukQEUZbTK45P3Y5ZYroV%2Bc6BuntXdRO2aPWCym1bWfUFencuMwiXkYRKfQG7qWEvRv9%2BbW2RQEVGrcDhR7hhi4nfZovSlYkKOyQMGLm3cnxEw%3D%3D&srcPrefix=%2Fen-US%2Fdocs%2FLearn_web_development%2FCore%2FCSS_layout%2FFlexbox%2F
+    - iframe
+    - paragraph:
+      - text: You'll see that we have a
+      - link "<header>":
+        - /url: /en-US/docs/Web/HTML/Reference/Elements/header
+        - code: <header>
+      - text: element with a top level heading inside it and a
+      - link "<section>":
+        - /url: /en-US/docs/Web/HTML/Reference/Elements/section
+        - code: <section>
+      - text: element containing three
+      - link "<article>":
+        - /url: /en-US/docs/Web/HTML/Reference/Elements/article
+        - code: <article>
+      - text: s. We're going to use these to create a fairly standard three column layout.
+  - region "Specifying what elements to lay out as flexible boxes":
+    - heading "Specifying what elements to lay out as flexible boxes" [level=2]:
+      - link "Specifying what elements to lay out as flexible boxes":
+        - /url: "#specifying_what_elements_to_lay_out_as_flexible_boxes"
+    - paragraph:
+      - text: To start with, we need to select which elements are to be laid out as flexible boxes. To do this, we set a special value of
+      - link "display":
+        - /url: /en-US/docs/Web/CSS/Reference/Properties/display
+        - code: display
+      - text: on the parent element of the elements you want to affect. In this case we want to lay out the
+      - link "<article>":
+        - /url: /en-US/docs/Web/HTML/Reference/Elements/article
+        - code: <article>
+      - text: elements, so we set this on the
+      - link "<section>":
+        - /url: /en-US/docs/Web/HTML/Reference/Elements/section
+        - code: <section>
+      - text: ":"
+    - text: css
+    - button "Copy"
+    - link "Play":
+      - /url: https://developer.mozilla.org/en-US/play?uuid=4528e71c95420ff859e9481b3846f45a081f7fe5&state=rZJPToQwFIev8tKlGQRmZToNiZnEC%2BCSTaEPWi0tlpIBJ5N4Gg%2FmSQwUx8noyrh8f74v%2Fb30SKRvNaGESeQCXVYYACbTLOdtpxFqjWNpR8BxqVks06wwLD5vsx4rr6wJIHdeVRqXYvZsswfleg9rn8Vy%2BzXrsr01Ho3%2FeHtncRf4%2BFLwiy3Hyhrxb7pHqdyfbCz%2Bjk02pOp7QklpxQTHebW2xkc1b5WeKPTc9FGPTtW7edZy1yhDIdkV5lSYcMiAlbx6bpwdjKDQDa7TuBASVSM9hTRJunGl0kB4HH3EtWoMhQqNR7cQldXWUThI5YNCK4PRtefHW9ZMQf1qbUshub0LszV7mHVcCGWaWXVlOjcus%2FCXgQdLfAP3QsBkB3f%2BWvs8hxK1PYBEh3ATXz1EqL7TfKILEDRkQ57mi5MN8RJbJJToORs5fQI%3D&srcPrefix=%2Fen-US%2Fdocs%2FLearn_web_development%2FCore%2FCSS_layout%2FFlexbox%2F
+    - code: "section { display: flex; }"
+    - paragraph:
+      - text: This causes the
+      - code: <section>
+      - text: element to become a
+      - strong: flex container
+      - text: and its children become
+      - strong: flex items
+      - text: ". This is what it looks like:"
+    - link "Play":
+      - /url: https://developer.mozilla.org/en-US/play?uuid=4528e71c95420ff859e9481b3846f45a081f7fe5&state=rZJPToQwFIev8tKlGQRmZToNiZnEC%2BCSTaEPWi0tlpIBJ5N4Gg%2FmSQwUx8noyrh8f74v%2Fb30SKRvNaGESeQCXVYYACbTLOdtpxFqjWNpR8BxqVks06wwLD5vsx4rr6wJIHdeVRqXYvZsswfleg9rn8Vy%2BzXrsr01Ho3%2FeHtncRf4%2BFLwiy3Hyhrxb7pHqdyfbCz%2Bjk02pOp7QklpxQTHebW2xkc1b5WeKPTc9FGPTtW7edZy1yhDIdkV5lSYcMiAlbx6bpwdjKDQDa7TuBASVSM9hTRJunGl0kB4HH3EtWoMhQqNR7cQldXWUThI5YNCK4PRtefHW9ZMQf1qbUshub0LszV7mHVcCGWaWXVlOjcus%2FCXgQdLfAP3QsBkB3f%2BWvs8hxK1PYBEh3ATXz1EqL7TfKILEDRkQ57mi5MN8RJbJJToORs5fQI%3D&srcPrefix=%2Fen-US%2Fdocs%2FLearn_web_development%2FCore%2FCSS_layout%2FFlexbox%2F
+    - iframe
+    - paragraph: This single declaration gives us everything we need. Incredible, right? We have a multiple column layout with equal-sized columns, and the columns are all the same height. This is because the default values given to flex items (the children of the flex container) are set up to solve common problems such as this.
+    - paragraph:
+      - text: Let's recap what's happening here. Adding a
+      - link "display":
+        - /url: /en-US/docs/Web/CSS/Reference/Properties/display
+        - code: display
+      - text: value of
+      - code: flex
+      - text: to an element makes it a flex container. The container is displayed as
+      - link "Block-level content":
+        - /url: /en-US/docs/Glossary/Block-level_content
+      - text: in terms of how it interacts with the rest of the page. When the element is converted to a flex container, its children are converted to (and laid out as) flex items.
+    - paragraph:
+      - text: You can make the container inline using an
+      - link "outside display value":
+        - /url: /en-US/docs/Web/CSS/Reference/Properties/display#outside
+        - text: outside
+        - code: display
+        - text: value
+      - text: (e.g.,
+      - code: "display: inline flex"
+      - text: ), which affects how the container itself is laid out in the page. The legacy
+      - code: inline-flex
+      - text: display value displays the container as inline as well. We'll focus on how the contents of the container behave in this tutorial, but if you want to see the effect of inline versus block layout, you can have a look at the
+      - link "value comparison":
+        - /url: /en-US/docs/Web/CSS/Reference/Properties/display#display_value_comparison
+      - text: on the
+      - code: display
+      - text: property page.
+    - paragraph: The next sections explain in more detail what flex items are and what happens inside an element when you make it a flex container.
+  - region "The flex model":
+    - heading "The flex model" [level=2]:
+      - link "The flex model":
+        - /url: "#the_flex_model"
+    - paragraph: "When elements are laid out as flex items, they are laid out along two axes:"
+    - paragraph:
+      - img "Three flex items in a left-to-right language are laid out side-by-side in a flex container. The main axis — the axis of the flex container in the direction in which the flex items are laid out — is horizontal. The ends of the axis are main-start and main-end and are on the left and right respectively. The cross axis is vertical; perpendicular to the main axis. The cross-start and cross-end are at the top and bottom respectively. The length of the flex item along the main axis, in this case, the width, is called the main size, and the length of the flex item along the cross axis, in this case, the height, is called the cross size."
+    - list:
+      - listitem:
+        - text: The
+        - strong: main axis
+        - text: is the axis running in the direction the flex items are laid out in (for example, as a row across the page, or a column down the page.) The start and end points of this axis are called the
+        - strong: main start
+        - text: and
+        - strong: main end
+        - text: . The length of a flex item along the main axis is the
+        - strong: main size
+        - text: .
+      - listitem:
+        - text: The
+        - strong: cross axis
+        - text: is the axis running perpendicular to the direction the flex items are laid out in. The start and end points of this axis are called the
+        - strong: cross start
+        - text: and
+        - strong: cross end
+        - text: . The length of a flex item along the cross axis is the
+        - strong: cross size
+        - text: .
+      - listitem:
+        - text: The parent element that has
+        - code: "display: flex"
+        - text: set on it (the
+        - link "<section>":
+          - /url: /en-US/docs/Web/HTML/Reference/Elements/section
+          - code: <section>
+        - text: in our example) is called the
+        - strong: flex container
+        - text: .
+      - listitem:
+        - text: The items laid out as flexible boxes inside the flex container are called
+        - strong: flex items
+        - text: (the
+        - link "<article>":
+          - /url: /en-US/docs/Web/HTML/Reference/Elements/article
+          - code: <article>
+        - text: elements in our example).
+    - paragraph: Bear this terminology in mind as you go through subsequent sections. You can always refer back to it if you get confused about any of the terms being used.
+  - region "Columns or rows?":
+    - heading "Columns or rows?" [level=2]:
+      - link "Columns or rows?":
+        - /url: "#columns_or_rows"
+    - paragraph:
+      - text: Flexbox provides a property called
+      - link "flex-direction":
+        - /url: /en-US/docs/Web/CSS/Reference/Properties/flex-direction
+        - code: flex-direction
+      - text: that specifies which direction the main axis runs (which direction the flexbox children are laid out in). By default this is set to
+      - code: row
+      - text: ", which causes them to be laid out in a row in the direction your browser's default language works in (left to right, in the case of an English browser)."
+    - paragraph:
+      - text: Try adding the following declaration to your
+      - link "<section>":
+        - /url: /en-US/docs/Web/HTML/Reference/Elements/section
+        - code: <section>
+      - text: "rule:"
+    - text: css
+    - button "Copy"
+    - code: "flex-direction: column;"
+    - paragraph: You'll see that this puts the items back in a column layout, much like they were before we added any CSS. Before you move on, delete this declaration from your example.
+    - paragraph:
+      - strong: "Note:"
+      - text: You can also lay out flex items in a reverse direction using the
+      - code: row-reverse
+      - text: and
+      - code: column-reverse
+      - text: values. Experiment with these values too!
+  - region "Wrapping":
+    - heading "Wrapping" [level=2]:
+      - link "Wrapping":
+        - /url: "#wrapping"
+    - paragraph:
+      - text: One issue that arises when you have a fixed width or height in your layout is that eventually your flexbox children will overflow their container, breaking the layout. In the following example we have 5
+      - link "<article>":
+        - /url: /en-US/docs/Web/HTML/Reference/Elements/article
+        - code: <article>
+      - text: s, which don't fit, because they have a
+      - code: min-width
+      - text: of
+      - code: 400px
+      - text: ", so there is a horizontal scroll."
+    - link "Play":
+      - /url: https://developer.mozilla.org/en-US/play?uuid=4602f61247d5b9f969eae1720578422fc15c6778&state=rZJLTsMwEECvYnndkKZigdwoG6ReoCyzceNJPOCMjeOoKVUlTsPBOAlKHEpVWKHuPJ%2F35Bn7yHVoDRc81yAV%2BKIkxnKdFVvZOgOsNjDs7MBgmOI81VlRUp6eu%2FMOqoCWIih9wMrAFIyeVbFB3wU25%2FNUr75rrni0FIDC5%2FtHnrrIp5eCP2xbqCypm%2BmeNPrb2Ta290HfTof1%2F2x5%2BvMmfMGrruOC76w6sOPYWlsKSS1bNAfBOkld0oHHej3WWukbJMGW65JOJcVXjthOVi%2BNtz0pwVzvnYGJ0ICNDoJly6UbZiqLRIAhJNJgQ4JVQAH8RFTWWC%2FYXmOICoMEybXn113m%2BaK6RUr2qIIW7P4MOKkUUjM6rhTnxOUQ8rWXUT2vK6oVds7Ig5i%2B%2FgSNh0Shj12Cebuf8m%2FWtoIt7x6ihS%2F487hpvuBBQwtccDPOxE9f&srcPrefix=%2Fen-US%2Fdocs%2FLearn_web_development%2FCore%2FCSS_layout%2FFlexbox%2F
+    - iframe
+    - paragraph:
+      - text: Here we see that the children are indeed breaking out of their container. By default, the browser tries to place all the flex items in a single row if the
+      - code: flex-direction
+      - text: is set to
+      - code: row
+      - text: or a single column if the
+      - code: flex-direction
+      - text: is set to
+      - code: column
+      - text: .
+    - paragraph:
+      - text: One way in which you can fix this is to add the following declaration to your
+      - link "<section>":
+        - /url: /en-US/docs/Web/HTML/Reference/Elements/section
+        - code: <section>
+      - text: "rule:"
+    - text: css
+    - button "Copy"
+    - link "Play":
+      - /url: https://developer.mozilla.org/en-US/play?uuid=93e7faa02200098175c5fffc84b0e25efdc986ec&state=rZLBbsMgDEB%2FBXFulqbaYaJRLpP6A92xFxqc4I0YRoiarqq0r9mH7UumQNdV3U5TLwhsvyeMOXAdOsMFLzVIBb7aEGOlLqq17JwB1hgYt3ZkMMZzmeui2lCZn6vLHuqAlhIofcDaQDxMnkW1Qt8HdoqXuV5851z1aCkAhc%2F3jzJ3ic8vBX%2FY1lBbUjfTPWn0t7Ot7OCDvp0Om%2F%2FZyvxnJnzG677ngm%2Bt2rPDVNpYClkjOzR7wXpJfdaDx2Y55TrpWyTB5ssNHTeUppywraxfWm8HUoK5wTsDkdCArQ6CFfO5G09UkYgAY8ikwZYEq4EC%2BEjU1lgv2E5jSAqDBNm159ddTv0ldYeU7VAFLdj9GXBSKaR2clwpzoHLJuTrIJP69FxJrbB3Ru5F%2FPoRmjaZQp%2BqBPN2F%2BNv1naCze8e%2FrBEZuelE2xaUwWf8edpFnzGg4YOuOBm6pofvwA%3D&srcPrefix=%2Fen-US%2Fdocs%2FLearn_web_development%2FCore%2FCSS_layout%2FFlexbox%2F
+    - code: "section { flex-wrap: wrap; }"
+    - paragraph: "You'll see that the layout looks much better with this included:"
+    - link "Play":
+      - /url: https://developer.mozilla.org/en-US/play?uuid=93e7faa02200098175c5fffc84b0e25efdc986ec&state=rZLBbsMgDEB%2FBXFulqbaYaJRLpP6A92xFxqc4I0YRoiarqq0r9mH7UumQNdV3U5TLwhsvyeMOXAdOsMFLzVIBb7aEGOlLqq17JwB1hgYt3ZkMMZzmeui2lCZn6vLHuqAlhIofcDaQDxMnkW1Qt8HdoqXuV5851z1aCkAhc%2F3jzJ3ic8vBX%2FY1lBbUjfTPWn0t7Ot7OCDvp0Om%2F%2FZyvxnJnzG677ngm%2Bt2rPDVNpYClkjOzR7wXpJfdaDx2Y55TrpWyTB5ssNHTeUppywraxfWm8HUoK5wTsDkdCArQ6CFfO5G09UkYgAY8ikwZYEq4EC%2BEjU1lgv2E5jSAqDBNm159ddTv0ldYeU7VAFLdj9GXBSKaR2clwpzoHLJuTrIJP69FxJrbB3Ru5F%2FPoRmjaZQp%2BqBPN2F%2BNv1naCze8e%2FrBEZuelE2xaUwWf8edpFnzGg4YOuOBm6pofvwA%3D&srcPrefix=%2Fen-US%2Fdocs%2FLearn_web_development%2FCore%2FCSS_layout%2FFlexbox%2F
+    - iframe
+    - paragraph: We now have multiple rows. Each row has as many flexbox children fitted into it as is sensible. Any overflow is moved down to the next line.
+    - paragraph:
+      - text: But there's more we can do here. First of all, try changing your
+      - link "flex-direction":
+        - /url: /en-US/docs/Web/CSS/Reference/Properties/flex-direction
+        - code: flex-direction
+      - text: property value to
+      - code: row-reverse
+      - text: . Now you'll see that you still have your multiple row layout, but it starts from the opposite corner of the browser window and flows in reverse.
+  - region "flex-flow shorthand":
+    - heading "flex-flow shorthand" [level=2]:
+      - link "flex-flow shorthand":
+        - /url: "#flex-flow_shorthand"
+    - paragraph:
+      - text: At this point it's worth noting that a shorthand exists for
+      - link "flex-direction":
+        - /url: /en-US/docs/Web/CSS/Reference/Properties/flex-direction
+        - code: flex-direction
+      - text: and
+      - link "flex-wrap":
+        - /url: /en-US/docs/Web/CSS/Reference/Properties/flex-wrap
+        - code: flex-wrap
+      - text: ":"
+      - link "flex-flow":
+        - /url: /en-US/docs/Web/CSS/Reference/Properties/flex-flow
+        - code: flex-flow
+      - text: . So, for example, you can replace
+    - text: css
+    - button "Copy"
+    - code: "flex-direction: row; flex-wrap: wrap;"
+    - paragraph: with
+    - text: css
+    - button "Copy"
+    - code: "flex-flow: row wrap;"
+  - region "Flexible sizing of flex items":
+    - heading "Flexible sizing of flex items" [level=2]:
+      - link "Flexible sizing of flex items":
+        - /url: "#flexible_sizing_of_flex_items"
+    - paragraph: Let's now return to our first example and look at how we can control what proportion of space flex items take up compared to the other flex items.
+    - paragraph: "In your local copy, add the following rule to the bottom of your CSS:"
+    - text: css
+    - button "Copy"
+    - link "Play":
+      - /url: https://developer.mozilla.org/en-US/play?uuid=047a7a9050096d631481acecbaa187fffe5b6ad6&state=rZJLTsMwEECvYnndkKQr5FrZIHGBsszGdSaxwRkb2xUpVSVOw8E4CXIcSlVYIZbzec8zIx%2BpiqOhjHIFogPftEgIV3WzFaMzQHoD085OBKY55qWqmxZ5ee7mAWTUFjMofNTSwBwkz7q51z5EsuR5qdZfNdfcWYyA8ePtnZcu8%2BWl4BfbFqTF7t90D0r7P9l4%2Bb02XVEZAmV0Z7sDOabW3mIsejFqc2AkCAxFAK%2F7TaqNwg8aGak2LZ5azIfM2E7Ip8HbPXaMuL13BmZCgR5UZKSuKjctVJ2JCFMshNEDMiIBI%2FiZkNZYz8iL0jErjEYorj0%2FZln2y2onuk7jkNqvus%2BJy3nF815ky3KZbHm1dmSkurmdgU4HZ8SBzd%2FqlzdTmpE6V%2BiKPqaz0hWNCkagjJq0AD19Ag%3D%3D&srcPrefix=%2Fen-US%2Fdocs%2FLearn_web_development%2FCore%2FCSS_layout%2FFlexbox%2F
+    - code: "article { flex: 1; }"
+    - link "Play":
+      - /url: https://developer.mozilla.org/en-US/play?uuid=047a7a9050096d631481acecbaa187fffe5b6ad6&state=rZJLTsMwEECvYnndkKQr5FrZIHGBsszGdSaxwRkb2xUpVSVOw8E4CXIcSlVYIZbzec8zIx%2BpiqOhjHIFogPftEgIV3WzFaMzQHoD085OBKY55qWqmxZ5ee7mAWTUFjMofNTSwBwkz7q51z5EsuR5qdZfNdfcWYyA8ePtnZcu8%2BWl4BfbFqTF7t90D0r7P9l4%2Bb02XVEZAmV0Z7sDOabW3mIsejFqc2AkCAxFAK%2F7TaqNwg8aGak2LZ5azIfM2E7Ip8HbPXaMuL13BmZCgR5UZKSuKjctVJ2JCFMshNEDMiIBI%2FiZkNZYz8iL0jErjEYorj0%2FZln2y2onuk7jkNqvus%2BJy3nF815ky3KZbHm1dmSkurmdgU4HZ8SBzd%2FqlzdTmpE6V%2BiKPqaz0hWNCkagjJq0AD19Ag%3D%3D&srcPrefix=%2Fen-US%2Fdocs%2FLearn_web_development%2FCore%2FCSS_layout%2FFlexbox%2F
+    - iframe
+    - paragraph:
+      - text: This is a unitless proportion value that dictates how much available space along the main axis each flex item will take up compared to other flex items. In this case, we're giving each
+      - link "<article>":
+        - /url: /en-US/docs/Web/HTML/Reference/Elements/article
+        - code: <article>
+      - text: element the same value (a value of
+      - code: "1"
+      - text: "), which means they'll all take up an equal amount of the spare space left after properties like padding and margin have been set. This value is proportionally shared among the flex items: giving each flex item a value of"
+      - code: "400000"
+      - text: would have exactly the same effect.
+    - paragraph: "Now add the following rule below the previous one:"
+    - text: css
+    - button "Copy"
+    - link "Play":
+      - /url: https://developer.mozilla.org/en-US/play?uuid=55756f24d9138adb6c634a0816261724f72a4f92&state=rZJBTsMwEEWvYnkFUkOSskGulQ0SFyjLbNxkErs4Y2O7IqGqxGk4GCdBiUMppSvE0jP%2FPXtG3lMZOk0Z5RJEDa4okRAu82ItOquBNBr6jekJ9NOZpzIvSuTpMc09VEEZjKBwQVUapsPoWRYPyvlA5jpP5fKrZ4t7gwEwfLy989RGPj0VXLCtoTJY%2F5vuUSr3JxtPv8emC1p5TxndmHog%2BzHaGAxJIzqlB0a8QJ94cKpZjb1OuFYhI9mqxEOJcZER24jqqXVmhzUjdueshomQoFoZGMmzzPYzlUciQB8SoVWLjFSAAdxEVEYbx8iLVCEqtEJIzj2%2F3jLPF9VW1LXCdoyfpY%2BF0%2FeK552Ilnkz0fJqTMdIdnM3AbXyVouBTd%2Fqwp1jmZH8R4dhkIlpkjBYuLq9Pg0uY5Au6HbcP13QIKEDyqgeJ6WHTw%3D%3D&srcPrefix=%2Fen-US%2Fdocs%2FLearn_web_development%2FCore%2FCSS_layout%2FFlexbox%2F
+    - code: "article:nth-of-type(3) { flex: 2; }"
+    - link "Play":
+      - /url: https://developer.mozilla.org/en-US/play?uuid=55756f24d9138adb6c634a0816261724f72a4f92&state=rZJBTsMwEEWvYnkFUkOSskGulQ0SFyjLbNxkErs4Y2O7IqGqxGk4GCdBiUMppSvE0jP%2FPXtG3lMZOk0Z5RJEDa4okRAu82ItOquBNBr6jekJ9NOZpzIvSuTpMc09VEEZjKBwQVUapsPoWRYPyvlA5jpP5fKrZ4t7gwEwfLy989RGPj0VXLCtoTJY%2F5vuUSr3JxtPv8emC1p5TxndmHog%2BzHaGAxJIzqlB0a8QJ94cKpZjb1OuFYhI9mqxEOJcZER24jqqXVmhzUjdueshomQoFoZGMmzzPYzlUciQB8SoVWLjFSAAdxEVEYbx8iLVCEqtEJIzj2%2F3jLPF9VW1LXCdoyfpY%2BF0%2FeK552Ilnkz0fJqTMdIdnM3AbXyVouBTd%2Fqwp1jmZH8R4dhkIlpkjBYuLq9Pg0uY5Au6HbcP13QIKEDyqgeJ6WHTw%3D%3D&srcPrefix=%2Fen-US%2Fdocs%2FLearn_web_development%2FCore%2FCSS_layout%2FFlexbox%2F
+    - iframe
+    - paragraph:
+      - text: Now when you refresh, you'll see that the third
+      - link "<article>":
+        - /url: /en-US/docs/Web/HTML/Reference/Elements/article
+        - code: <article>
+      - text: takes up twice as much of the available width as the other two. There are now four proportion units available in total (since 1 + 1 + 2 = 4). The first two flex items have one unit each, so they each take 1/4 of the available space. The third one has two units, so it takes up 2/4 of the available space (or one-half).
+    - paragraph: "You can also specify a minimum size value within the flex value. Try updating your existing article rules like so:"
+    - text: css
+    - button "Copy"
+    - link "Play":
+      - /url: https://developer.mozilla.org/en-US/play?uuid=3a09f334d94f6ede5462be7ffa2f26097e0585b9&state=rZLBTsQgEIZfhXDSZGvb9WJY0ouJL7Aee2HbaUHpgMDG1s0mPo0P5pOYlro2656MR4b%2F%2B5gBDlSGTlNGuQRRgytKJITLvNiKzmogjYZ%2BZ3oC%2FbTmqcyLEnl6SnMPVVAGIyhcUJWGaTF61sWDcj6Quc5Tuf7es8W9wQAYPt8%2FeGojny4FF2xbqAzW%2F6Z7lMr9ycbTn7HpilbeU0Z3ph7IYYw2BkPSiE7pgREv0CcenGo2414nXKuQkWxT4rHEeJER24nquXVmjzUjdu%2BshomQoFoZGMmzzPYzlUciQB8SoVWLjFSAAdxEVEYbx8irVCEqtEJIzj2%2Fepnni2or6lphO8bP0qfCsl%2FxshfRMt9MtLwZ0zGS3dxNQK281WJg07e6cOZYZiRfTnpKMAwyMU0SBgtXt9dLYL0E6Io%2Bja9BVzRI6IAyqse56fEL&srcPrefix=%2Fen-US%2Fdocs%2FLearn_web_development%2FCore%2FCSS_layout%2FFlexbox%2F
+    - code: "article { flex: 1 100px; } article:nth-of-type(3) { flex: 2 100px; }"
+    - paragraph:
+      - text: This basically states, "Each flex item will first be given
+      - code: 100px
+      - text: of the available space. After that, the rest of the available space will be shared according to the proportion units." You'll see a difference in how the space is shared.
+    - link "Play":
+      - /url: https://developer.mozilla.org/en-US/play?uuid=3a09f334d94f6ede5462be7ffa2f26097e0585b9&state=rZLBTsQgEIZfhXDSZGvb9WJY0ouJL7Aee2HbaUHpgMDG1s0mPo0P5pOYlro2656MR4b%2F%2B5gBDlSGTlNGuQRRgytKJITLvNiKzmogjYZ%2BZ3oC%2FbTmqcyLEnl6SnMPVVAGIyhcUJWGaTF61sWDcj6Quc5Tuf7es8W9wQAYPt8%2FeGojny4FF2xbqAzW%2F6Z7lMr9ycbTn7HpilbeU0Z3ph7IYYw2BkPSiE7pgREv0CcenGo2414nXKuQkWxT4rHEeJER24nquXVmjzUjdu%2BshomQoFoZGMmzzPYzlUciQB8SoVWLjFSAAdxEVEYbx8irVCEqtEJIzj2%2Fepnni2or6lphO8bP0qfCsl%2FxshfRMt9MtLwZ0zGS3dxNQK281WJg07e6cOZYZiRfTnpKMAwyMU0SBgtXt9dLYL0E6Io%2Bja9BVzRI6IAyqse56fEL&srcPrefix=%2Fen-US%2Fdocs%2FLearn_web_development%2FCore%2FCSS_layout%2FFlexbox%2F
+    - iframe
+    - paragraph: All the flex items have a minimum width of 100 pixels—set using 'flex'. The value of flex for first two flex items is 1 and for the third item is 2. This splits the remaining space in the flex container into 4 proportion units. One unit is assigned to each of the first two flex items and 2 units are assigned to the third flex item, making the third flex item wider than the other two, which are of the same width.
+    - paragraph:
+      - text: The real value of flexbox can be seen in its flexibility/responsiveness. If you resize the browser window or add another
+      - link "<article>":
+        - /url: /en-US/docs/Web/HTML/Reference/Elements/article
+        - code: <article>
+      - text: element, the layout continues to work just fine.
+  - 'region "flex: shorthand versus longhand"':
+    - 'heading "flex: shorthand versus longhand" [level=2]':
+      - 'link "flex: shorthand versus longhand"':
+        - /url: "#flex_shorthand_versus_longhand"
+    - paragraph:
+      - link "flex":
+        - /url: /en-US/docs/Web/CSS/Reference/Properties/flex
+        - code: flex
+      - text: "is a shorthand property that can specify up to three different values:"
+    - list:
+      - listitem:
+        - text: The unitless proportion value we discussed above. This can be specified separately using the
+        - link "flex-grow":
+          - /url: /en-US/docs/Web/CSS/Reference/Properties/flex-grow
+          - code: flex-grow
+        - text: longhand property.
+      - listitem:
+        - text: A second unitless proportion value,
+        - link "flex-shrink":
+          - /url: /en-US/docs/Web/CSS/Reference/Properties/flex-shrink
+          - code: flex-shrink
+        - text: ", which comes into play when the flex items are overflowing their container. This value specifies how much an item will shrink in order to prevent overflow. This is quite an advanced flexbox feature and we won't be covering it any further in this article."
+      - listitem:
+        - text: The minimum size value we discussed above. This can be specified separately using the
+        - link "flex-basis":
+          - /url: /en-US/docs/Web/CSS/Reference/Properties/flex-basis
+          - code: flex-basis
+        - text: longhand value.
+    - paragraph: We'd advise against using the longhand flex properties unless you really have to (for example, to override something previously set). They lead to a lot of extra code being written and can be somewhat confusing.
+  - region "Horizontal and vertical alignment":
+    - heading "Horizontal and vertical alignment" [level=2]:
+      - link "Horizontal and vertical alignment":
+        - /url: "#horizontal_and_vertical_alignment"
+    - paragraph: "You can also use flexbox features to align flex items along the main or cross axis. Let's explore this by looking at a new example:"
+    - text: html
+    - button "Copy"
+    - link "Play":
+      - /url: https://developer.mozilla.org/en-US/play?uuid=8029d3c45e2ba4197f7661f7be0683208a84a376&state=bZCxboMwFEV%2F5clSligUGFK1DorUdu3G0IXFjg1%2BibGRbRLTKP9eEUjFkPHdo3t09a5EhVYTSgqB531lAAreh2DNvmxRyyKdryX5Zn2jnpIfNKenoFSub56ST937paxIpyFkQw7eE0q4FQNcx0ptTUhq1qIeKHhmfOKlw3o3sguKoCi8Z6v72bKYPKLXrItz6Bo0FPKsi8D6YHeVuVVG4HnyK4mNCiN%2FNLh1QjoKeRfBW40CuGaH09SbJi%2BmefyVFPK3uazRyOTf%2BbJd7sy3q0mSruFDCBhs76DWMnIb4assgUttL6Ckk7BO7984js8gGxKUbCWhRI9icvsD&srcPrefix=%2Fen-US%2Fdocs%2FLearn_web_development%2FCore%2FCSS_layout%2FFlexbox%2F
+    - code: <div> <button>Smile</button> <button>Laugh</button> <button>Wink</button> <button>Shrug</button> <button>Blush</button> </div>
+    - text: css
+    - button "Copy"
+    - link "Play":
+      - /url: https://developer.mozilla.org/en-US/play?uuid=8029d3c45e2ba4197f7661f7be0683208a84a376&state=bZCxboMwFEV%2F5clSligUGFK1DorUdu3G0IXFjg1%2BibGRbRLTKP9eEUjFkPHdo3t09a5EhVYTSgqB531lAAreh2DNvmxRyyKdryX5Zn2jnpIfNKenoFSub56ST937paxIpyFkQw7eE0q4FQNcx0ptTUhq1qIeKHhmfOKlw3o3sguKoCi8Z6v72bKYPKLXrItz6Bo0FPKsi8D6YHeVuVVG4HnyK4mNCiN%2FNLh1QjoKeRfBW40CuGaH09SbJi%2BmefyVFPK3uazRyOTf%2BbJd7sy3q0mSruFDCBhs76DWMnIb4assgUttL6Ckk7BO7984js8gGxKUbCWhRI9icvsD&srcPrefix=%2Fen-US%2Fdocs%2FLearn_web_development%2FCore%2FCSS_layout%2FFlexbox%2F
+    - code: "body { font-family: sans-serif; width: 90%; max-width: 960px; margin: 10px auto; } div { height: 100px; border: 1px solid black; } button { font-size: 18px; line-height: 1.5; width: 15%; } /* Add your flexbox CSS below here */"
+    - paragraph: We're going to turn this into a neat, flexible button/toolbar. At the moment you'll see a horizontal menu bar with some buttons jammed into the top left-hand corner.
+    - link "Play":
+      - /url: https://developer.mozilla.org/en-US/play?uuid=8029d3c45e2ba4197f7661f7be0683208a84a376&state=bZCxboMwFEV%2F5clSligUGFK1DorUdu3G0IXFjg1%2BibGRbRLTKP9eEUjFkPHdo3t09a5EhVYTSgqB531lAAreh2DNvmxRyyKdryX5Zn2jnpIfNKenoFSub56ST937paxIpyFkQw7eE0q4FQNcx0ptTUhq1qIeKHhmfOKlw3o3sguKoCi8Z6v72bKYPKLXrItz6Bo0FPKsi8D6YHeVuVVG4HnyK4mNCiN%2FNLh1QjoKeRfBW40CuGaH09SbJi%2BmefyVFPK3uazRyOTf%2BbJd7sy3q0mSruFDCBhs76DWMnIb4assgUttL6Ckk7BO7984js8gGxKUbCWhRI9icvsD&srcPrefix=%2Fen-US%2Fdocs%2FLearn_web_development%2FCore%2FCSS_layout%2FFlexbox%2F
+    - iframe
+    - paragraph: First, take a local copy of this example.
+    - paragraph: "Now, add the following to the bottom of the example's CSS:"
+    - text: css
+    - button "Copy"
+    - link "Play":
+      - /url: https://developer.mozilla.org/en-US/play?uuid=62b13ca83e5c092af44b9f4d7f5d36681df0e45f&state=bZA9b8IwEIb%2FyskSCyINGahaEyG1Xbtl6MLixJf4wLEjf0BSxH%2BvQqDKwHj3%2BH396C5MhVYzznJJp93eAORlDMGaXdGSxjy9T3PyLWKjnpIfMsenoFAuNk%2FJp45%2BXpankwhbscp7xllp5QCXMVJbE5JatKQHDl4Yn3h0VG9HdiYZFIf39eI2tqJPHqvXddffl64hwyFbdz2IGOx2b657I%2Bk09SukRoWRPxKldRIdh6zrwVtNEkotquOUm5Rnap5%2BkUP2dg9rMpj8d75s5p7ZZjGVpEv4kBIGGx3UGvvS9vBVFFCitmdQ6BCW6cxRku%2B0GPjt8a1RaGpMQgFbz6FCE9Dd9ofoA9VDUlkT0AQOvhMVJsLZaOT0OVuxw3hitmJBYYuMMz3qsusf&srcPrefix=%2Fen-US%2Fdocs%2FLearn_web_development%2FCore%2FCSS_layout%2FFlexbox%2F
+    - code: "div { display: flex; align-items: center; justify-content: space-around; }"
+    - link "Play":
+      - /url: https://developer.mozilla.org/en-US/play?uuid=62b13ca83e5c092af44b9f4d7f5d36681df0e45f&state=bZA9b8IwEIb%2FyskSCyINGahaEyG1Xbtl6MLixJf4wLEjf0BSxH%2BvQqDKwHj3%2BH396C5MhVYzznJJp93eAORlDMGaXdGSxjy9T3PyLWKjnpIfMsenoFAuNk%2FJp45%2BXpankwhbscp7xllp5QCXMVJbE5JatKQHDl4Yn3h0VG9HdiYZFIf39eI2tqJPHqvXddffl64hwyFbdz2IGOx2b657I%2Bk09SukRoWRPxKldRIdh6zrwVtNEkotquOUm5Rnap5%2BkUP2dg9rMpj8d75s5p7ZZjGVpEv4kBIGGx3UGvvS9vBVFFCitmdQ6BCW6cxRku%2B0GPjt8a1RaGpMQgFbz6FCE9Dd9ofoA9VDUlkT0AQOvhMVJsLZaOT0OVuxw3hitmJBYYuMMz3qsusf&srcPrefix=%2Fen-US%2Fdocs%2FLearn_web_development%2FCore%2FCSS_layout%2FFlexbox%2F
+    - iframe
+    - paragraph:
+      - text: Refresh the page and you'll see that the buttons are now nicely centered horizontally and vertically. We've done this via two new properties. The flex items are positioned at the center of the cross-axis by setting the
+      - code: align-items
+      - text: property to
+      - code: center
+      - text: . The flex items are spaced evenly along the main-axis by setting the
+      - code: justify-content
+      - text: property to
+      - code: space-around
+      - text: .
+    - paragraph:
+      - text: The
+      - link "align-items":
+        - /url: /en-US/docs/Web/CSS/Reference/Properties/align-items
+        - code: align-items
+      - text: property controls where the flex items sit on the cross axis.
+    - list:
+      - listitem:
+        - text: By default, the value
+        - code: normal
+        - text: which behaves as
+        - code: stretch
+        - text: in flexbox. This stretches all flex items to fill the parent in the direction of the cross axis. If the parent doesn't have a fixed size in the cross axis direction, then all flex items will become as tall (or wide) as the tallest (or widest) flex item. This is how our first example had columns of equal height by default.
+      - listitem:
+        - text: The
+        - code: center
+        - text: value that we used in our above code causes the items to maintain their intrinsic dimensions, but be centered along the cross axis. This is why our current example's buttons are centered vertically.
+      - listitem:
+        - text: You can also have values like
+        - code: flex-start
+        - text: ","
+        - code: self-start
+        - text: or
+        - code: start
+        - text: and
+        - code: flex-end
+        - text: ","
+        - code: self-end
+        - text: or
+        - code: end
+        - text: ", which will align all items at the start and end of the cross axis respectively. The"
+        - code: baseline
+        - text: values will line up the flex items by their baseline; basically the bottom of each flex items first line of text will be lined up with the bottom of the first line of the element with the greatest distance between the cross start and that baseline. See
+        - link "align-items":
+          - /url: /en-US/docs/Web/CSS/Reference/Properties/align-items
+          - code: align-items
+        - text: for the full details.
+    - paragraph:
+      - text: You can override the
+      - link "align-items":
+        - /url: /en-US/docs/Web/CSS/Reference/Properties/align-items
+        - code: align-items
+      - text: behavior for individual flex items by applying the
+      - link "align-self":
+        - /url: /en-US/docs/Web/CSS/Reference/Properties/align-self
+        - code: align-self
+      - text: "property to them. For example, try adding the following to your CSS:"
+    - text: css
+    - button "Copy"
+    - link "Play":
+      - /url: https://developer.mozilla.org/en-US/play?uuid=44b311f4a49e9ed7db7dad915b13ea7cb8bf1250&state=bZExb8IwEIX%2FyslSF4QLDFStiZDart0ydGFx4kt84NiR7UBSxH%2BvgkmFKsZ7T%2B%2Fdd7oz07ExTLBM0XG7swBZ0cXo7DZvyGC2uE33zpfsav3Q%2BSZ7eGjk2nf1Q%2BfDdOG%2BLFskEDZnZQhMsMKpAc5jpHI28ko2ZAYBQdrAA3qqNqN3IhW1gLfl03VsZM8n6WXZ9jfR12QFrJZtD7KLbrOzl51VdEz9GqnWcfSnROG8Qi9g1fYQnCEFhZHlIeUS8h1aoB8UsHq9hQ1Z5H%2Bdz%2Bt7ztX66d9yRaE1chBQGUx5aai2nCI2QUCJNqK%2F6vsuRKoGXjob0UYBoZUlculdZ1VqXczgXSkYXOevfYXr4TPPoUDjTqDRI8wW0wWiIh8iLzUZlVjS5oCmSjgcp2I2Z%2FvxKWzOosYGmWBmPJBdfgE%3D&srcPrefix=%2Fen-US%2Fdocs%2FLearn_web_development%2FCore%2FCSS_layout%2FFlexbox%2F
+    - code: "button:first-child { align-self: flex-end; }"
+    - link "Play":
+      - /url: https://developer.mozilla.org/en-US/play?uuid=44b311f4a49e9ed7db7dad915b13ea7cb8bf1250&state=bZExb8IwEIX%2FyslSF4QLDFStiZDart0ydGFx4kt84NiR7UBSxH%2BvgkmFKsZ7T%2B%2Fdd7oz07ExTLBM0XG7swBZ0cXo7DZvyGC2uE33zpfsav3Q%2BSZ7eGjk2nf1Q%2BfDdOG%2BLFskEDZnZQhMsMKpAc5jpHI28ko2ZAYBQdrAA3qqNqN3IhW1gLfl03VsZM8n6WXZ9jfR12QFrJZtD7KLbrOzl51VdEz9GqnWcfSnROG8Qi9g1fYQnCEFhZHlIeUS8h1aoB8UsHq9hQ1Z5H%2Bdz%2Bt7ztX66d9yRaE1chBQGUx5aai2nCI2QUCJNqK%2F6vsuRKoGXjob0UYBoZUlculdZ1VqXczgXSkYXOevfYXr4TPPoUDjTqDRI8wW0wWiIh8iLzUZlVjS5oCmSjgcp2I2Z%2FvxKWzOosYGmWBmPJBdfgE%3D&srcPrefix=%2Fen-US%2Fdocs%2FLearn_web_development%2FCore%2FCSS_layout%2FFlexbox%2F
+    - iframe
+    - paragraph: Have a look at what effect this has and remove it again when you've finished.
+    - paragraph:
+      - link "justify-content":
+        - /url: /en-US/docs/Web/CSS/Reference/Properties/justify-content
+        - code: justify-content
+      - text: controls where the flex items sit on the main axis.
+    - list:
+      - listitem:
+        - text: The default value is
+        - code: normal
+        - text: ", which behaves as"
+        - code: start
+        - text: ", which makes all the items sit at the start of the main axis."
+      - listitem:
+        - text: You can use
+        - code: end
+        - text: or
+        - code: flex-end
+        - text: to make them sit at the end.
+      - listitem:
+        - text: The
+        - code: left
+        - text: and
+        - code: right
+        - text: values behave as
+        - code: start
+        - text: or
+        - code: end
+        - text: depending on the writing mode direction.
+      - listitem:
+        - code: center
+        - text: is also a value for
+        - code: justify-content
+        - text: . It'll make the flex items sit in the center of the main axis.
+      - listitem:
+        - text: The value we've used above,
+        - code: space-around
+        - text: ", is useful — it distributes all the items evenly along the main axis with a bit of space left at either end."
+      - listitem:
+        - text: There is another value,
+        - code: space-between
+        - text: ", which is very similar to"
+        - code: space-around
+        - text: except that it doesn't leave any space at either end.
+    - paragraph:
+      - text: The
+      - link "justify-items":
+        - /url: /en-US/docs/Web/CSS/Reference/Properties/justify-items
+        - code: justify-items
+      - text: property is ignored in flexbox layouts.
+    - paragraph: We'd like to encourage you to play with these values to see how they work before you continue.
+  - region "Ordering flex items":
+    - heading "Ordering flex items" [level=2]:
+      - link "Ordering flex items":
+        - /url: "#ordering_flex_items"
+    - paragraph: Flexbox also has a feature for changing the layout order of flex items without affecting the source order. This is another thing that is impossible to do with traditional layout methods.
+    - paragraph: "Try adding the following CSS to your button bar example code:"
+    - text: css
+    - button "Copy"
+    - code: "button:first-child { order: 1; }"
+    - paragraph: "Refresh and you'll see that the \"Smile\" button has moved to the end of the main axis. Let's talk about how this works in a bit more detail:"
+    - list:
+      - listitem:
+        - text: By default, all flex items have an
+        - link "order":
+          - /url: /en-US/docs/Web/CSS/Reference/Properties/order
+          - code: order
+        - text: value of
+        - code: "0"
+        - text: .
+      - listitem: Flex items with higher specified order values will appear later in the display order than items with lower order values.
+      - listitem:
+        - text: Flex items with the same order value will appear in their source order. So if you have four items whose order values have been set as
+        - code: "2"
+        - text: ","
+        - code: "1"
+        - text: ","
+        - code: "1"
+        - text: ", and"
+        - code: "0"
+        - text: respectively, their display order would be 4th, 2nd, 3rd, then 1st.
+      - listitem: The 3rd item appears after the 2nd because it has the same order value and is after it in the source order.
+    - paragraph:
+      - text: You can set negative order values to make items appear earlier than items whose value is
+      - code: "0"
+      - text: ". For example, you could make the \"Blush\" button appear at the start of the main axis using the following rule:"
+    - text: css
+    - button "Copy"
+    - code: "button:last-child { order: -1; }"
+    - paragraph:
+      - text: While you can change the order using
+      - code: order
+      - text: ", the tabbing order remains the same as the code order. Changing the order of focusable elements can negatively impact usability for your keyboard users!"
+  - region "Nested flex boxes":
+    - heading "Nested flex boxes" [level=2]:
+      - link "Nested flex boxes":
+        - /url: "#nested_flex_boxes"
+    - paragraph: It's possible to create some pretty complex layouts with flexbox. It's perfectly OK to set a flex item to also be a flex container, so that its children are also laid out like flexible boxes.
+    - link "Play":
+      - /url: https://developer.mozilla.org/en-US/play?uuid=6480208d5ae296ec5cedebc88e846dd90e9e7dc3&state=rVOxbtswEP2VA6cGMCMrQdCAETQ0QKcOBTx08UJLJ5EJRbIkFcsJAvRr%2BmH9koKi4tiO3WbIRt699%2B7x7vhEROgUYaQQyGt05VIDFCIvb01nFQ7QKBxWZgAceAwUmcjLpS6yLbzwWAVpdGJyF2SlcLxEoYvyq3Q%2BwBQvMnHxkrPlrdEBdfjz63eR2cTPdgWOqC2wMrr%2BGLlaPkxHgGLVh2B0uehklJ1uh9lvvG%2FFyewPqe9PJhfC9e3J7BfV%2B0PhIns1uO%2FVlt%2B5463jVoDRCNWbh7%2BXHdbmP%2BzdFhbZ66zJjFTeE0ZWpt7AU4Q2Rgfa8E6qDQPPtacenWxuYq7jrpWawfxmqZ%2BXOm1Poq14dd860%2Buage2dVTgyBMpWBAb5fG6HiZUnRsAhUK5kqxlUqAO6kVEZZRyDtZAhSSipkR7qvPEyvS9JW17XUrcRfoDeBnb98p89TypTZ5JKLb1VfMPG3zOSHo3pGMzPr4%2FUjCAGOeSfty%2Bd8kwHQU1Dw8bip8uzXfjlFn6sXDzQRpk1i13pO%2F1P2Vo%2BsCZ%2BU1oJqeoDV%2FN3lXFmDWvH7RgfZ0NlwM7vTeiu90E2GzqtHANveYWUj91MFtMX2LfA%2B2D2ZnE1ORo3zstHZJBfT7H9oZ9fJVkyI3dxW8mMBIEdEkZUhJDnvw%3D%3D&srcPrefix=%2Fen-US%2Fdocs%2FLearn_web_development%2FCore%2FCSS_layout%2FFlexbox%2F
+    - iframe
+    - paragraph:
+      - text: This complex layout has a few flex items that are also flex containers. The HTML for this is fairly straightforward. We've got a
+      - link "<section>":
+        - /url: /en-US/docs/Web/HTML/Reference/Elements/section
+        - code: <section>
+      - text: element containing three
+      - link "<article>":
+        - /url: /en-US/docs/Web/HTML/Reference/Elements/article
+        - code: <article>
+      - text: s. The third
+      - link "<article>":
+        - /url: /en-US/docs/Web/HTML/Reference/Elements/article
+        - code: <article>
+      - text: contains three
+      - link "<div>":
+        - /url: /en-US/docs/Web/HTML/Reference/Elements/div
+        - code: <div>
+      - text: s, and the first
+      - link "<div>":
+        - /url: /en-US/docs/Web/HTML/Reference/Elements/div
+        - code: <div>
+      - text: contains five
+      - link "<button>":
+        - /url: /en-US/docs/Web/HTML/Reference/Elements/button
+        - code: <button>
+      - text: "s:"
+    - text: section - article article article - div - button div button div button button button
+    - paragraph: Let's look at the code we've used for the layout.
+    - paragraph:
+      - text: First of all, we set the children of the
+      - link "<section>":
+        - /url: /en-US/docs/Web/HTML/Reference/Elements/section
+        - code: <section>
+      - text: to be laid out as flexible boxes.
+    - text: css
+    - button "Copy"
+    - code: "section { display: flex; }"
+    - paragraph:
+      - text: Next, we set some flex values on the
+      - link "<article>":
+        - /url: /en-US/docs/Web/HTML/Reference/Elements/article
+        - code: <article>
+      - text: "s themselves. Take special note of the second rule here: we're setting the third"
+      - link "<article>":
+        - /url: /en-US/docs/Web/HTML/Reference/Elements/article
+        - code: <article>
+      - text: to have its children laid out like flex items too, but this time we're laying them out like a column.
+    - text: css
+    - button "Copy"
+    - code: "article { flex: 1 100px; } article:nth-of-type(3) { flex: 3 100px; display: flex; flex-flow: column; }"
+    - paragraph:
+      - text: Next, we select the first
+      - link "<div>":
+        - /url: /en-US/docs/Web/HTML/Reference/Elements/div
+        - code: <div>
+      - text: . We first use
+      - code: "flex: 1 100px;"
+      - text: to effectively give it a minimum height of
+      - code: 100px
+      - text: ", then we set its children (the"
+      - link "<button>":
+        - /url: /en-US/docs/Web/HTML/Reference/Elements/button
+        - code: <button>
+      - text: elements) to also be laid out like flex items. Here we lay them out in a wrapping row and align them in the center of the available space as we did with the individual button example we saw earlier.
+    - text: css
+    - button "Copy"
+    - code: "article:nth-of-type(3) div:first-child { flex: 1 100px; display: flex; flex-flow: row wrap; align-items: center; justify-content: space-around; }"
+    - paragraph:
+      - text: Finally, we set some sizing on the button. This time by giving it a flex value of
+      - code: 1 auto
+      - text: . This has a very interesting effect, which you'll see if you try resizing your browser window width. The buttons will take up as much space as they can. As many will fit on a line as is comfortable; beyond that, they'll drop to a new line.
+    - text: css
+    - button "Copy"
+    - code: "button { flex: 1 auto; margin: 5px; font-size: 18px; line-height: 1.5; }"
+  - region "Summary":
+    - heading "Summary" [level=2]:
+      - link "Summary":
+        - /url: "#summary"
+    - paragraph: That concludes our tour of the basics of flexbox. We hope you had fun and will have a good play around with it as you proceed further with your learning. In the next article, we'll give you some tests that you can use to check how well you've understood and retained all this information.
+  - region "See also":
+    - heading "See also" [level=2]:
+      - link "See also":
+        - /url: "#see_also"
+    - list:
+      - listitem:
+        - link "Basic concepts of flexbox":
+          - /url: /en-US/docs/Web/CSS/Guides/Flexible_box_layout/Basic_concepts
+      - listitem:
+        - link "Aligning items in a flex container":
+          - /url: /en-US/docs/Web/CSS/Guides/Flexible_box_layout/Aligning_items
+      - listitem:
+        - link "Ordering flex items":
+          - /url: /en-US/docs/Web/CSS/Guides/Flexible_box_layout/Ordering_items
+      - listitem:
+        - link "Controlling ratios of flex items along the main axis":
+          - /url: /en-US/docs/Web/CSS/Guides/Flexible_box_layout/Controlling_flex_item_ratios
+      - listitem:
+        - link "CSS flexible box layout":
+          - /url: /en-US/docs/Web/CSS/Guides/Flexible_box_layout
+        - text: module
+      - listitem:
+        - link "CSS-Tricks guide to flexbox (external)":
+          - /url: https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+        - text: — an article explaining everything about flexbox in a visually appealing way
+      - listitem:
+        - link "Flexbox Froggy (external)":
+          - /url: https://flexboxfroggy.com/
+        - text: — an educational game to learn and better understand the basics of flexbox
+    - list:
+      - listitem:
+        - link "Previous":
+          - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Test_your_skills/Position
+      - listitem:
+        - 'link "Overview: CSS layout"':
+          - /url: /en-US/docs/Learn_web_development/Core/CSS_layout
+      - listitem:
+        - link "Next":
+          - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Test_your_skills/Flexbox
+  - region "Help improve MDN":
+    - img
+    - heading "Help improve MDN" [level=2]
+    - group:
+      - text: Was this page helpful to you?
+      - button "Yes":
+        - img
+        - text: "Yes"
+      - button "No":
+        - img
+        - text: "No"
+    - link "Learn how to contribute":
+      - /url: /en-US/docs/MDN/Community/Getting_started
+    - paragraph:
+      - text: This page was last modified on
+      - time: Jul 14, 2026
+      - text: by
+      - link "MDN contributors":
+        - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Flexbox/contributors.txt
+      - text: .
+    - link "View this page on GitHub (external)":
+      - /url: https://github.com/mdn/content/blob/main/files/en-us/learn_web_development/core/css_layout/flexbox/index.md?plain=1
+    - text: •
+    - link "Report a problem with this content (external)":
+      - /url: https://github.com/mdn/content/issues/new?template=page-report.yml&mdn-url=https%3A%2F%2Fdeveloper.mozilla.org%2Fen-US%2Fdocs%2FLearn_web_development%2FCore%2FCSS_layout%2FFlexbox&metadata=%3C%21--+Do+not+make+changes+below+this+line+--%3E%0A%3Cdetails%3E%0A%3Csummary%3EPage+report+details%3C%2Fsummary%3E%0A%0A*+Folder%3A+%60en-us%2Flearn_web_development%2Fcore%2Fcss_layout%2Fflexbox%60%0A*+MDN+URL%3A+https%3A%2F%2Fdeveloper.mozilla.org%2Fen-US%2Fdocs%2FLearn_web_development%2FCore%2FCSS_layout%2FFlexbox%0A*+GitHub+URL%3A+https%3A%2F%2Fgithub.com%2Fmdn%2Fcontent%2Fblob%2Fmain%2Ffiles%2Fen-us%2Flearn_web_development%2Fcore%2Fcss_layout%2Fflexbox%2Findex.md%0A*+Last+commit%3A+https%3A%2F%2Fgithub.com%2Fmdn%2Fcontent%2Fcommit%2Fc55a38c71a356502e6d3df5e246b6e89f9e83498%0A*+Document+last+modified%3A+2026-07-14T06%3A31%3A38.000Z%0A%0A%3C%2Fdetails%3E
+- complementary:
+  - navigation:
+    - text: Filter sidebar
+    - textbox "Filter sidebar":
+      - /placeholder: Filter
+    - list:
+      - listitem:
+        - link "Learn web development":
+          - /url: /en-US/docs/Learn_web_development
+      - listitem:
+        - link "MDN curriculum":
+          - /url: /en-US/curriculum/
+      - listitem:
+        - link "Getting started modules":
+          - /url: /en-US/docs/Learn_web_development/Getting_started
+      - listitem:
+        - group:
+          - link "Environment setup":
+            - /url: /en-US/docs/Learn_web_development/Getting_started/Environment_setup
+      - listitem:
+        - group:
+          - link "Your first website":
+            - /url: /en-US/docs/Learn_web_development/Getting_started/Your_first_website
+      - listitem:
+        - group:
+          - link "Web standards":
+            - /url: /en-US/docs/Learn_web_development/Getting_started/Web_standards
+      - listitem:
+        - group:
+          - link "Soft skills":
+            - /url: /en-US/docs/Learn_web_development/Getting_started/Soft_skills
+      - listitem:
+        - link "Core modules":
+          - /url: /en-US/docs/Learn_web_development/Core
+      - listitem:
+        - group:
+          - link "Structuring content with HTML":
+            - /url: /en-US/docs/Learn_web_development/Core/Structuring_content
+      - listitem:
+        - group:
+          - link "CSS styling basics":
+            - /url: /en-US/docs/Learn_web_development/Core/Styling_basics
+      - listitem:
+        - group:
+          - link "CSS text styling":
+            - /url: /en-US/docs/Learn_web_development/Core/Text_styling
+      - listitem:
+        - group:
+          - link "CSS layout":
+            - /url: /en-US/docs/Learn_web_development/Core/CSS_layout
+          - list:
+            - listitem:
+              - link "Introduction":
+                - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Introduction
+            - listitem:
+              - link "Floats":
+                - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Floats
+            - listitem:
+              - 'link "Test: Floats"':
+                - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Test_your_skills/Floats
+            - listitem:
+              - link "Positioning":
+                - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Positioning
+            - listitem:
+              - 'link "Test: Positioning"':
+                - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Test_your_skills/Position
+            - listitem:
+              - emphasis:
+                - link "Flexbox":
+                  - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Flexbox
+            - listitem:
+              - 'link "Test: Flexbox"':
+                - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Test_your_skills/Flexbox
+            - listitem:
+              - link "CSS grid layout":
+                - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Grids
+            - listitem:
+              - 'link "Test: CSS grid"':
+                - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Test_your_skills/Grid
+            - listitem:
+              - 'link "Challenge: Fundamental layout"':
+                - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Fundamental_Layout_Comprehension
+            - listitem:
+              - link "Responsive web design":
+                - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design
+            - listitem:
+              - link "Media queries":
+                - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Media_queries
+            - listitem:
+              - 'link "Test: RWD & media queries"':
+                - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Test_your_skills/Responsive_design
+            - listitem:
+              - 'link "Challenge: mobile-first"':
+                - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Mobile-first_challenge
+            - listitem:
+              - 'link "Test: Layout tests index"':
+                - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Test_your_skills
+            - listitem:
+              - group: Additional tutorials
+      - listitem:
+        - group:
+          - link "Dynamic scripting with JavaScript":
+            - /url: /en-US/docs/Learn_web_development/Core/Scripting
+      - listitem:
+        - group:
+          - link "JavaScript frameworks and libraries":
+            - /url: /en-US/docs/Learn_web_development/Core/Frameworks_libraries
+      - listitem:
+        - group:
+          - link "Accessibility":
+            - /url: /en-US/docs/Learn_web_development/Core/Accessibility
+      - listitem:
+        - link "Design for developers":
+          - /url: /en-US/docs/Learn_web_development/Core/Design_for_developers
+      - listitem:
+        - link "Version control":
+          - /url: /en-US/docs/Learn_web_development/Core/Version_control
+      - listitem:
+        - link "Extension modules":
+          - /url: /en-US/docs/Learn_web_development/Extensions
+      - listitem:
+        - group:
+          - link "Advanced JavaScript objects":
+            - /url: /en-US/docs/Learn_web_development/Extensions/Advanced_JavaScript_objects
+      - listitem:
+        - group:
+          - link "Client-side web APIs":
+            - /url: /en-US/docs/Learn_web_development/Extensions/Client-side_APIs
+      - listitem:
+        - group:
+          - link "Asynchronous JavaScript":
+            - /url: /en-US/docs/Learn_web_development/Extensions/Async_JS
+      - listitem:
+        - group:
+          - link "Web forms":
+            - /url: /en-US/docs/Learn_web_development/Extensions/Forms
+      - listitem:
+        - group:
+          - link "Understanding client-side tools":
+            - /url: /en-US/docs/Learn_web_development/Extensions/Client-side_tools
+      - listitem:
+        - group:
+          - link "Server-side websites":
+            - /url: /en-US/docs/Learn_web_development/Extensions/Server-side
+      - listitem:
+        - group:
+          - link "Web performance":
+            - /url: /en-US/docs/Learn_web_development/Extensions/Performance
+      - listitem:
+        - group:
+          - link "Testing":
+            - /url: /en-US/docs/Learn_web_development/Extensions/Testing
+      - listitem: Further resources
+      - listitem:
+        - group:
+          - link "How to solve common problems":
+            - /url: /en-US/docs/Learn_web_development/Howto
+      - listitem:
+        - link "About":
+          - /url: /en-US/docs/Learn_web_development/About
+      - listitem:
+        - link "Resources for educators":
+          - /url: /en-US/docs/Learn_web_development/Educators
+      - listitem:
+        - link "Changelog":
+          - /url: /en-US/docs/Learn_web_development/Changelog
+- link "MongoDB":
+  - /url: /pong/click?code=aHR0cHM6Ly9zcnYuYnV5c2VsbGFkcy5jb20vYWRzL2NsaWNrL3gvR1RORDQyNzdDV1lENjJRTkM2N0xZS1FVRjZCRFZLSkpDRUJJVlozSkNBQUlWS1E3Q1RZSVQyM0tGVFlENjJKSUNZWUQ0MkpKQ1ZTRFAyN0VDWVNJVDJKS0M2U0lMMjM3Q0FCRFZLM0VISk5DTFNJWg%3D%3D.OjAuybsF1U%2BuDbQ0ieep%2FlRJA%2BcuN9lKeAvEdfQyIXI%3D&version=2
+  - img "MongoDB"
+- link "Ad":
+  - /url: /en-US/advertising
+- contentinfo:
+  - link "MDN logo":
+    - /url: /
+    - img "MDN"
+  - paragraph: Your blueprint for a better internet.
+  - list:
+    - listitem:
+      - link "MDN on GitHub":
+        - /url: https://github.com/mdn/
+    - listitem:
+      - link "MDN on Bluesky":
+        - /url: https://bsky.app/profile/developer.mozilla.org
+    - listitem:
+      - link "MDN on X":
+        - /url: https://x.com/mozdevnet
+    - listitem:
+      - link "MDN on Mastodon":
+        - /url: https://mastodon.social/@mdn
+    - listitem:
+      - link "MDN blog RSS feed":
+        - /url: /en-US/blog/rss.xml
+  - term: MDN
+  - definition:
+    - list:
+      - listitem:
+        - link "About":
+          - /url: /en-US/about
+      - listitem:
+        - link "Blog":
+          - /url: /en-US/blog/
+      - listitem:
+        - link "Mozilla careers (external)":
+          - /url: https://www.mozilla.org/en-US/careers/listings/
+      - listitem:
+        - link "Advertise with us":
+          - /url: /en-US/advertising
+      - listitem:
+        - link "MDN Plus":
+          - /url: /en-US/plus
+      - listitem:
+        - link "Product help (external)":
+          - /url: https://support.mozilla.org/products/mdn-plus
+  - term: Contribute
+  - definition:
+    - list:
+      - listitem:
+        - link "MDN Community":
+          - /url: /en-US/community
+      - listitem:
+        - link "Community resources":
+          - /url: /en-US/docs/MDN/Community
+      - listitem:
+        - link "Writing guidelines":
+          - /url: /en-US/docs/MDN/Writing_guidelines
+      - listitem:
+        - link "MDN Discord (external)":
+          - /url: /discord
+      - listitem:
+        - link "MDN on GitHub (external)":
+          - /url: https://github.com/mdn
+  - term: Developers
+  - definition:
+    - list:
+      - listitem:
+        - link "Web technologies":
+          - /url: /en-US/docs/Web
+      - listitem:
+        - link "Learn web development":
+          - /url: /en-US/docs/Learn_web_development
+      - listitem:
+        - link "Guides":
+          - /url: /en-US/docs/MDN/Guides
+      - listitem:
+        - link "Tutorials":
+          - /url: /en-US/docs/MDN/Tutorials
+      - listitem:
+        - link "Glossary":
+          - /url: /en-US/docs/Glossary
+      - listitem:
+        - link "Hacks blog (external)":
+          - /url: https://hacks.mozilla.org/
+  - link "Mozilla logo":
+    - /url: https://www.mozilla.org/
+    - img "Mozilla"
+  - list:
+    - listitem:
+      - link "Website Privacy Notice (external)":
+        - /url: https://www.mozilla.org/privacy/websites/
+    - listitem:
+      - link "Telemetry Settings (external)":
+        - /url: https://www.mozilla.org/en-US/privacy/websites/data-preferences/
+    - listitem:
+      - link "Legal (external)":
+        - /url: https://www.mozilla.org/about/legal/terms/mozilla
+    - listitem:
+      - link "Community Participation Guidelines (external)":
+        - /url: https://www.mozilla.org/about/governance/policies/participation/
+  - paragraph:
+    - text: Portions of this content are ©1998–2026 by individual mozilla.org contributors. Content available under
+    - link "a Creative Commons license":
+      - /url: /docs/MDN/Writing_guidelines/Attrib_copyright_license
+    - text: .

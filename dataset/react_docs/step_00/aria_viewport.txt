@@ -1,0 +1,36 @@
+- navigation:
+  - link "React":
+    - /url: /
+    - img
+    - text: React
+  - link "v19.3":
+    - /url: /versions
+  - button "Search ⌘ K":
+    - img
+    - text: Search ⌘ K
+  - link "Learn":
+    - /url: /learn
+  - link "Reference":
+    - /url: /reference/react
+  - link "Community":
+    - /url: /community
+  - link "Blog":
+    - /url: /blog
+  - button "Use Dark Mode":
+    - img
+  - link "Translations":
+    - /url: /community/translations
+    - img
+  - link "Open on GitHub":
+    - /url: https://github.com/react/react/releases
+    - img
+- main:
+  - article:
+    - img
+    - heading "React" [level=1]
+    - paragraph: The library for web and native user interfaces
+    - link "Learn React":
+      - /url: /learn
+    - link "API Reference":
+      - /url: /reference/react
+    - heading "Create user interfaces from components" [level=2]

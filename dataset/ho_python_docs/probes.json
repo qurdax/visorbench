@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ho_python_docs.s0.heading",
+    "step": 0,
+    "question": "What is the main heading of the page?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "The Python Tutorial",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_python_docs.s0.n_chapters",
+    "step": 0,
+    "question": "How many numbered chapters does the tutorial's table of contents list?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "16",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_python_docs.s0.chapter_after_ds",
+    "step": 0,
+    "question": "Which chapter comes right after '5. Data Structures'?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "6. Modules",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_python_docs.s0.next_href",
+    "step": 0,
+    "question": "Which page does the 'next' link in the top navigation bar point to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "appetite.html",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_python_docs.s0.version",
+    "step": 0,
+    "question": "Which Python version is selected in the version switcher?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "3.15.3",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_python_docs.s0.theme",
+    "step": 0,
+    "question": "Which colour theme is selected?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "Auto",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_python_docs.s0.last_chapter",
+    "step": 0,
+    "question": "What is the last chapter listed in the table of contents?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "16. Appendix",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_python_docs.s0.copyright",
+    "step": 0,
+    "question": "Which organisation holds the copyright, per the page footer?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "Python Software Foundation",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_python_docs.s1.heading",
+    "step": 1,
+    "question": "What is the main heading of the page now?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "5. Data Structures",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_python_docs.s1.first_section",
+    "step": 1,
+    "question": "What is the title of the first numbered section of this chapter?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "5.1. More on Lists",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_python_docs.s1.n_list_methods",
+    "step": 1,
+    "question": "How many list methods are documented in the 'More on Lists' section?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "11",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_python_docs.s2.url_fragment",
+    "step": 2,
+    "question": "Which section anchor does the page URL point to now (the part after #)?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "using-lists-as-stacks",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_python_docs.s3.query",
+    "step": 3,
+    "question": "What text is in the quick search box?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "enumerate",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_python_docs.s4.heading",
+    "step": 4,
+    "question": "What is the main heading of the page now?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Search",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_python_docs.s4.first_result",
+    "step": 4,
+    "question": "What is the first search result?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "enumerate",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_python_docs.s5.heading",
+    "step": 5,
+    "question": "What is the main heading of the page now?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Built-in functions",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_python_docs.s6.heading",
+    "step": 6,
+    "question": "What is the main heading of the page now?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Built-in Exceptions",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_python_docs.s7.theme",
+    "step": 7,
+    "question": "Which colour theme is selected now?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Dark",
+    "choices": null,
+    "error": null
+  }
+]

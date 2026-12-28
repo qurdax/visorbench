@@ -1,0 +1,62 @@
+{
+  "task": "internet_dialogs",
+  "url": "https://the-internet.herokuapp.com/javascript_alerts",
+  "steps": [
+    {
+      "step": 0,
+      "action": "initial load",
+      "url": "https://the-internet.herokuapp.com/javascript_alerts",
+      "error": null,
+      "viewport_hidden_roots": 3
+    },
+    {
+      "step": 1,
+      "action": "trigger JS alert",
+      "url": "https://the-internet.herokuapp.com/javascript_alerts",
+      "error": null,
+      "viewport_hidden_roots": 3
+    },
+    {
+      "step": 2,
+      "action": "trigger JS confirm",
+      "url": "https://the-internet.herokuapp.com/javascript_alerts",
+      "error": null,
+      "viewport_hidden_roots": 3
+    },
+    {
+      "step": 3,
+      "action": "trigger JS prompt",
+      "url": "https://the-internet.herokuapp.com/javascript_alerts",
+      "error": null,
+      "viewport_hidden_roots": 3
+    },
+    {
+      "step": 4,
+      "action": "open login page",
+      "url": "https://the-internet.herokuapp.com/login",
+      "error": null,
+      "viewport_hidden_roots": 2
+    },
+    {
+      "step": 5,
+      "action": "type username",
+      "url": "https://the-internet.herokuapp.com/login",
+      "error": null,
+      "viewport_hidden_roots": 2
+    },
+    {
+      "step": 6,
+      "action": "type password",
+      "url": "https://the-internet.herokuapp.com/login",
+      "error": null,
+      "viewport_hidden_roots": 2
+    },
+    {
+      "step": 7,
+      "action": "submit login",
+      "url": "https://the-internet.herokuapp.com/secure",
+      "error": null,
+      "viewport_hidden_roots": 2
+    }
+  ]
+}

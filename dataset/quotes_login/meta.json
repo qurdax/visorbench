@@ -1,0 +1,62 @@
+{
+  "task": "quotes_login",
+  "url": "https://quotes.toscrape.com/",
+  "steps": [
+    {
+      "step": 0,
+      "action": "initial load",
+      "url": "https://quotes.toscrape.com/",
+      "error": null,
+      "viewport_hidden_roots": 9
+    },
+    {
+      "step": 1,
+      "action": "open login",
+      "url": "https://quotes.toscrape.com/login",
+      "error": null,
+      "viewport_hidden_roots": 0
+    },
+    {
+      "step": 2,
+      "action": "type username",
+      "url": "https://quotes.toscrape.com/login",
+      "error": null,
+      "viewport_hidden_roots": 0
+    },
+    {
+      "step": 3,
+      "action": "type password",
+      "url": "https://quotes.toscrape.com/login",
+      "error": null,
+      "viewport_hidden_roots": 0
+    },
+    {
+      "step": 4,
+      "action": "submit login",
+      "url": "https://quotes.toscrape.com/",
+      "error": null,
+      "viewport_hidden_roots": 9
+    },
+    {
+      "step": 5,
+      "action": "next page",
+      "url": "https://quotes.toscrape.com/page/2/",
+      "error": null,
+      "viewport_hidden_roots": 9
+    },
+    {
+      "step": 6,
+      "action": "open tag 'love'",
+      "url": "https://quotes.toscrape.com/tag/love/page/1/",
+      "error": null,
+      "viewport_hidden_roots": 11
+    },
+    {
+      "step": 7,
+      "action": "logout",
+      "url": "https://quotes.toscrape.com/",
+      "error": null,
+      "viewport_hidden_roots": 9
+    }
+  ]
+}

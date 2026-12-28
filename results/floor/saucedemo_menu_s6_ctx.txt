@@ -1,0 +1,36 @@
+# page https://www.saucedemo.com/inventory.html
+header
+ btn Open Menu
+ btn Cart, 1 items "1"
+ select Sort products
+  opt Name (A to Z) [selected]
+  opt Name (Z to A)
+  opt Price (low to high)
+  opt Price (high to low)
+main
+ btn View details for Sauce Labs Backpack
+ btn View details for Sauce Labs Backpack Sauce Labs Backpack
+ btn Remove
+ btn View details for Sauce Labs Bike Light
+ btn View details for Sauce Labs Bike Light Sauce Labs Bike Light
+ btn Add to cart
+ btn View details for Sauce Labs Bolt T-Shirt
+ btn View details for Sauce Labs Bolt T-Shirt Sauce Labs Bolt T-Shirt
+ btn Add to cart
+ btn View details for Sauce Labs Fleece Jacket
+ btn View details for Sauce Labs Fleece Jacket Sauce Labs Fleece Jacket
+ btn Add to cart
+ btn View details for Sauce Labs Onesie
+ btn View details for Sauce Labs Onesie Sauce Labs Onesie
+ btn Add to cart
+ btn View details for Test.allTheThings() T-Shirt (Red)
+ btn View details for Test.allTheThings() T-Shirt (Red) Test.allTheThings() T-Shirt (Red)
+ btn Add to cart
+footer
+ ul
+  li
+   a X
+  li
+   a Facebook
+  li
+   a LinkedIn

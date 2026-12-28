@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="t d">
+<title id="t">Same accuracy, a third of the tokens</title>
+<desc id="d">Scatter plot of tokens per step against LLM accuracy. On 8 held-out sites, the change list plus current compact page scores 87.4% at 2,318 tokens per step, versus 88.9% at 7,401 tokens for a full snapshot of every step.</desc>
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .title { font-size: 24px; font-weight: 700; fill: #191919; }
+  .sub { font-size: 14px; fill: #555; }
+  .axis { font-size: 12px; fill: #555; }
+  .axt { font-size: 13px; fill: #333; font-weight: 600; }
+  .grid { stroke: #000; stroke-opacity: .09; stroke-width: 1; }
+  .base { stroke: #000; stroke-opacity: .35; stroke-width: 1; }
+  .held { fill: #257de0; stroke: #fff; stroke-width: 2; }
+  .dev { fill: #fff; fill-opacity: 0; stroke: #8a8a8a; stroke-width: 2; }
+  .lh { font-size: 13px; fill: #191919; font-weight: 600; }
+  .lhv { font-size: 12px; fill: #555; }
+  .ld { font-size: 12px; fill: #6b6b6b; }
+  .lead { stroke: #8a8a8a; stroke-width: 1; }
+  .star { font-size: 14px; font-weight: 700; fill: #1b64be; }
+  .arrow { stroke: #1b64be; stroke-width: 2.2; fill: none; }
+  .ahead { fill: #1b64be; }
+  .ring { fill: none; stroke: #1b64be; stroke-width: 2; }
+  .leg { font-size: 12px; fill: #333; }
+  @media (prefers-color-scheme: dark) {
+    .title { fill: #efefef; }
+    .sub, .axis, .lhv { fill: #a8a8a8; }
+    .axt, .leg { fill: #d6d6d6; }
+    .grid { stroke: #fff; stroke-opacity: .12; }
+    .base { stroke: #fff; stroke-opacity: .4; }
+    .held { fill: #4c9bf0; stroke: #0d1117; }
+    .dev { stroke: #9a9a9a; }
+    .lh { fill: #efefef; }
+    .ld { fill: #a0a0a0; }
+    .lead { stroke: #8a8a8a; }
+    .star { fill: #7db8f7; }
+    .arrow { stroke: #7db8f7; }
+    .ahead { fill: #7db8f7; }
+    .ring { stroke: #7db8f7; }
+  }
+</style>
+<text class="title" x="24" y="40">Same accuracy, a third of the tokens</text>
+<text class="sub" x="24" y="64">qwen3-vl:8b-instruct, held-out sites, pre-registered</text>
+<circle class="held" cx="600" cy="59" r="6"/>
+<text class="leg" x="612" y="63">Held-out (8 sites, 135 probes)</text>
+<circle class="dev" cx="600" cy="80" r="5"/>
+<text class="leg" x="612" y="84">Development (15 sites, 327 probes)</text>
+<line class="grid" x1="78" x2="868" y1="444.0" y2="444.0"/>
+<text class="axis" x="70" y="448.0" text-anchor="end">65%</text>
+<line class="grid" x1="78" x2="868" y1="381.0" y2="381.0"/>
+<text class="axis" x="70" y="385.0" text-anchor="end">70%</text>
+<line class="grid" x1="78" x2="868" y1="318.1" y2="318.1"/>
+<text class="axis" x="70" y="322.1" text-anchor="end">75%</text>
+<line class="grid" x1="78" x2="868" y1="255.1" y2="255.1"/>
+<text class="axis" x="70" y="259.1" text-anchor="end">80%</text>
+<line class="grid" x1="78" x2="868" y1="192.1" y2="192.1"/>
+<text class="axis" x="70" y="196.1" text-anchor="end">85%</text>
+<line class="grid" x1="78" x2="868" y1="129.2" y2="129.2"/>
+<text class="axis" x="70" y="133.2" text-anchor="end">90%</text>
+<line class="grid" x1="78.0" x2="78.0" y1="104" y2="444"/>
+<text class="axis" x="78.0" y="462" text-anchor="middle">0</text>
+<line class="grid" x1="176.8" x2="176.8" y1="104" y2="444"/>
+<text class="axis" x="176.8" y="462" text-anchor="middle">1,000</text>
+<line class="grid" x1="275.5" x2="275.5" y1="104" y2="444"/>
+<text class="axis" x="275.5" y="462" text-anchor="middle">2,000</text>
+<line class="grid" x1="374.2" x2="374.2" y1="104" y2="444"/>
+<text class="axis" x="374.2" y="462" text-anchor="middle">3,000</text>
+<line class="grid" x1="473.0" x2="473.0" y1="104" y2="444"/>
+<text class="axis" x="473.0" y="462" text-anchor="middle">4,000</text>
+<line class="grid" x1="571.8" x2="571.8" y1="104" y2="444"/>
+<text class="axis" x="571.8" y="462" text-anchor="middle">5,000</text>
+<line class="grid" x1="670.5" x2="670.5" y1="104" y2="444"/>
+<text class="axis" x="670.5" y="462" text-anchor="middle">6,000</text>
+<line class="grid" x1="769.2" x2="769.2" y1="104" y2="444"/>
+<text class="axis" x="769.2" y="462" text-anchor="middle">7,000</text>
+<line class="grid" x1="868.0" x2="868.0" y1="104" y2="444"/>
+<text class="axis" x="868.0" y="462" text-anchor="middle">8,000</text>
+<line class="base" x1="78" x2="868" y1="444" y2="444"/>
+<text class="axt" x="473" y="488" text-anchor="middle">Tokens per step (lower is cheaper)</text>
+<text class="axt" transform="translate(22 274) rotate(-90)" text-anchor="middle">LLM accuracy</text>
+<path class="arrow" d="M798.8,149.0 Q558.9,222.4 326.9,168.9"/>
+<path class="ahead" d="M318.9,165.9 l13,-1 l-6,10 z"/>
+<text class="star" x="558.9" y="217.3" text-anchor="middle">≈ same accuracy, ~1/3 the tokens (held-out)</text>
+<circle class="ring" cx="306.9" cy="161.9" r="11"/>
+<circle class="dev" cx="594.3" cy="134.2" r="5"><title>Dev: Full snapshot every step, 5,228 tokens, 89.6%</title></circle>
+<circle class="dev" cx="292.9" cy="134.2" r="5"><title>Dev: Change list + current page, 2,176 tokens, 89.6%</title></circle>
+<circle class="dev" cx="276.3" cy="184.6" r="5"><title>Dev: Full current snapshot, 2,008 tokens, 85.6%</title></circle>
+<circle class="dev" cx="233.3" cy="207.3" r="5"><title>Dev: Compact current page, 1,573 tokens, 83.8%</title></circle>
+<circle class="dev" cx="342.6" cy="261.4" r="5"><title>Dev: Line-diff history, 2,679 tokens, 79.5%</title></circle>
+<circle class="dev" cx="154.2" cy="304.2" r="5"><title>Dev: Viewport only, 772 tokens, 76.1%</title></circle>
+<circle class="dev" cx="212.9" cy="360.9" r="5"><title>Dev: Screenshot, 1,366 tokens, 71.6%</title></circle>
+<text class="ld" x="594.3" y="154.2" text-anchor="middle">Full snapshot every step</text>
+<line class="lead" x1="292.9" y1="134.2" x2="316.9" y2="108.2"/>
+<text class="ld" x="318.9" y="112.2" text-anchor="start">Change list + current page</text>
+<text class="ld" x="266.3" y="188.6" text-anchor="end">Full current snapshot</text>
+<text class="ld" x="223.3" y="211.3" text-anchor="end">Compact current page</text>
+<text class="ld" x="352.6" y="265.4" text-anchor="start">Line-diff history</text>
+<text class="ld" x="164.2" y="308.2" text-anchor="start">Viewport only</text>
+<text class="ld" x="222.9" y="364.9" text-anchor="start">Screenshot</text>
+<circle class="held" cx="808.8" cy="143.0" r="7"><title>Held-out: Full snapshot of every step, 7,401 tokens, 88.9%</title></circle>
+<circle class="held" cx="306.9" cy="161.9" r="7"><title>Held-out: Change list + current compact page, 2,318 tokens, 87.4%</title></circle>
+<circle class="held" cx="253.1" cy="153.1" r="7"><title>Held-out: Compact current page, 1,773 tokens, 88.1%</title></circle>
+<circle class="held" cx="193.9" cy="255.1" r="7"><title>Held-out: Labeled controls + changes, 1,174 tokens, 80.0%</title></circle>
+<text class="lh" x="814.8" y="113.0" text-anchor="end">Full snapshot of every step</text>
+<text class="lhv" x="814.8" y="128.0" text-anchor="end">7,401 tok · 88.9%</text>
+<text class="lh" x="332.9" y="133.9" text-anchor="start">Change list + current compact page</text>
+<text class="lhv" x="332.9" y="148.9" text-anchor="start">2,318 tok · 87.4%</text>
+<line class="lead" x1="253.1" y1="153.1" x2="225.1" y2="123.1"/>
+<text class="lh" x="223.1" y="127.1" text-anchor="end">Compact current page</text>
+<text class="lhv" x="223.1" y="142.1" text-anchor="end">1,773 tok · 88.1%</text>
+<text class="lh" x="203.9" y="243.1" text-anchor="start">Labeled controls + changes</text>
+<text class="lhv" x="203.9" y="258.1" text-anchor="start">1,174 tok · 80.0%</text>
+</svg>

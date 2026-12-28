@@ -1,0 +1,308 @@
+[
+  {
+    "id": "internet_dialogs.s0.heading",
+    "step": 0,
+    "question": "What is the main heading of the page?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "JavaScript Alerts",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dialogs.s0.num_buttons",
+    "step": 0,
+    "question": "How many buttons are there that trigger JavaScript dialogs?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "3",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dialogs.s0.result_empty",
+    "step": 0,
+    "question": "Is the Result area currently empty?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dialogs.s0.confirm_handler",
+    "step": 0,
+    "question": "What JavaScript function does the 'Click for JS Confirm' button call on click?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "jsConfirm()",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dialogs.s0.footer_link_url",
+    "step": 0,
+    "question": "What URL does the 'Elemental Selenium' footer link point to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "https://elementalselenium.com/",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dialogs.s1.alert_result",
+    "step": 1,
+    "question": "What message does the Result area show after the alert was accepted?",
+    "kind": "feedback",
+    "answer_type": "string",
+    "answer": "You successfully clicked an alert",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dialogs.s1.result_color",
+    "step": 1,
+    "question": "What color is the Result text styled with (from its inline style)?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "green",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dialogs.s1.result_appeared",
+    "step": 1,
+    "question": "Did a result message appear after the last action?",
+    "kind": "change",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dialogs.s2.confirm_result",
+    "step": 2,
+    "question": "What does the Result area show after the confirm dialog was accepted?",
+    "kind": "feedback",
+    "answer_type": "string",
+    "answer": "You clicked: Ok",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dialogs.s2.which_button",
+    "step": 2,
+    "question": "Which button produced the result currently shown?",
+    "kind": "relation",
+    "answer_type": "choice",
+    "answer": "Click for JS Confirm",
+    "choices": [
+      "Click for JS Alert",
+      "Click for JS Confirm",
+      "Click for JS Prompt"
+    ],
+    "error": null
+  },
+  {
+    "id": "internet_dialogs.s2.confirm_choice",
+    "step": 2,
+    "question": "According to the result, which confirm-dialog button was pressed?",
+    "kind": "change",
+    "answer_type": "choice",
+    "answer": "Ok",
+    "choices": [
+      "Ok",
+      "Cancel"
+    ],
+    "error": null
+  },
+  {
+    "id": "internet_dialogs.s3.prompt_result",
+    "step": 3,
+    "question": "What does the Result area show after the prompt was answered?",
+    "kind": "feedback",
+    "answer_type": "string",
+    "answer": "You entered: hello agent",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dialogs.s3.prompt_text",
+    "step": 3,
+    "question": "What text was entered into the prompt, according to the result?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "hello agent",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dialogs.s4.login_heading",
+    "step": 4,
+    "question": "What is the heading of the page now shown?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Login Page",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dialogs.s4.form_action",
+    "step": 4,
+    "question": "To which path does the login form submit (its action)?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "/authenticate",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dialogs.s4.form_method",
+    "step": 4,
+    "question": "Which HTTP method does the login form use?",
+    "kind": "attribute",
+    "answer_type": "choice",
+    "answer": "POST",
+    "choices": [
+      "GET",
+      "POST"
+    ],
+    "error": null
+  },
+  {
+    "id": "internet_dialogs.s4.num_inputs",
+    "step": 4,
+    "question": "How many text-entry fields does the login form have?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "2",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dialogs.s4.hint_username",
+    "step": 4,
+    "question": "Which username does the page tell you to use?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "tomsmith",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dialogs.s4.submit_label",
+    "step": 4,
+    "question": "What is the label of the button that submits the login form?",
+    "kind": "affordance",
+    "answer_type": "string",
+    "answer": "Login",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dialogs.s5.username_value",
+    "step": 5,
+    "question": "What value is currently in the Username field?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "tomsmith",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dialogs.s5.password_empty",
+    "step": 5,
+    "question": "Is the Password field still empty?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dialogs.s6.password_value",
+    "step": 6,
+    "question": "What value is currently in the Password field?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "SuperSecretPassword!",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dialogs.s6.field_filled",
+    "step": 6,
+    "question": "Which field was filled in by the last action?",
+    "kind": "change",
+    "answer_type": "choice",
+    "answer": "Password",
+    "choices": [
+      "Username",
+      "Password"
+    ],
+    "error": null
+  },
+  {
+    "id": "internet_dialogs.s7.flash",
+    "step": 7,
+    "question": "What confirmation message is shown after logging in?",
+    "kind": "feedback",
+    "answer_type": "string",
+    "answer": "You logged into a secure area!",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dialogs.s7.flash_kind",
+    "step": 7,
+    "question": "Is the flash message styled as a success or an error (its CSS class)?",
+    "kind": "attribute",
+    "answer_type": "choice",
+    "answer": "success",
+    "choices": [
+      "success",
+      "error"
+    ],
+    "error": null
+  },
+  {
+    "id": "internet_dialogs.s7.secure_heading",
+    "step": 7,
+    "question": "What is the heading of the page reached after login?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Secure Area",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dialogs.s7.logged_user",
+    "step": 7,
+    "question": "Which user is shown as logged in?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "tomsmith",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dialogs.s7.logout_href",
+    "step": 7,
+    "question": "Which path does the Logout link go to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "/logout",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dialogs.s7.logout_label",
+    "step": 7,
+    "question": "Which link should you click to log out?",
+    "kind": "affordance",
+    "answer_type": "string",
+    "answer": "Logout",
+    "choices": null,
+    "error": null
+  }
+]

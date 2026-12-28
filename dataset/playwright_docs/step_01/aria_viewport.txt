@@ -1,0 +1,174 @@
+- navigation "Main":
+  - link "Playwright logo Playwright":
+    - /url: /
+    - img "Playwright logo"
+    - text: Playwright
+  - link "Docs":
+    - /url: /docs/intro
+  - link "MCP":
+    - /url: /mcp/introduction
+  - link "CLI":
+    - /url: /agent-cli/introduction
+  - link "API":
+    - /url: /docs/api/class-playwright
+  - button "Node.js"
+  - link "GitHub repository":
+    - /url: https://github.com/microsoft/playwright
+  - link "Discord server":
+    - /url: https://aka.ms/playwright/discord
+  - button "Switch between dark and light mode (currently system mode)"
+  - button "Search (Meta+k)": Search ⌘ K
+- complementary:
+  - navigation "Docs sidebar":
+    - list:
+      - listitem:
+        - button "Getting Started" [expanded]
+        - list:
+          - listitem:
+            - link "Installation":
+              - /url: /docs/intro
+          - listitem:
+            - link "Writing tests":
+              - /url: /docs/writing-tests
+          - listitem:
+            - link "Generating tests":
+              - /url: /docs/codegen-intro
+          - listitem:
+            - link "Running and debugging tests":
+              - /url: /docs/running-tests
+          - listitem:
+            - link "Trace viewer":
+              - /url: /docs/trace-viewer-intro
+          - listitem:
+            - link "Setting up CI":
+              - /url: /docs/ci-intro
+          - listitem:
+            - link "VS Code":
+              - /url: /docs/getting-started-vscode
+      - listitem:
+        - link "Release notes":
+          - /url: /docs/release-notes
+      - listitem:
+        - link "Canary releases":
+          - /url: /docs/canary-releases
+      - listitem:
+        - button "Playwright Test" [expanded]
+        - list:
+          - listitem:
+            - link "Agents":
+              - /url: /docs/test-agents
+          - listitem:
+            - link "Annotations":
+              - /url: /docs/test-annotations
+          - listitem:
+            - link "Command line":
+              - /url: /docs/test-cli
+          - listitem:
+            - link "Configuration":
+              - /url: /docs/test-configuration
+          - listitem:
+            - link "Configuration (use)":
+              - /url: /docs/test-use-options
+          - listitem:
+            - link "Emulation":
+              - /url: /docs/emulation
+          - listitem:
+            - link "Fixtures":
+              - /url: /docs/test-fixtures
+          - listitem:
+            - link "Global setup and teardown":
+              - /url: /docs/test-global-setup-teardown
+          - listitem:
+            - link "Parallelism":
+              - /url: /docs/test-parallel
+          - listitem:
+            - link "Parameterize tests":
+              - /url: /docs/test-parameterize
+- main:
+  - article:
+    - list:
+      - listitem:
+        - link "How to install Playwright":
+          - /url: /docs/intro#installing-playwright
+      - listitem:
+        - link "What's installed":
+          - /url: /docs/intro#whats-installed
+      - listitem:
+        - link "How to run the example test":
+          - /url: /docs/intro#running-the-example-test
+      - listitem:
+        - link "How to open the HTML test report":
+          - /url: /docs/intro#html-test-reports
+    - heading "Installing PlaywrightDirect link to Installing Playwright" [level=2]:
+      - text: Installing Playwright
+      - link "Direct link to Installing Playwright":
+        - /url: "#installing-playwright"
+        - text: "#"
+    - paragraph: Get started by installing Playwright using one of the following methods.
+    - heading "Using npm, yarn or pnpmDirect link to Using npm, yarn or pnpm" [level=3]:
+      - text: Using npm, yarn or pnpm
+      - link "Direct link to Using npm, yarn or pnpm":
+        - /url: "#using-npm-yarn-or-pnpm"
+        - text: "#"
+    - paragraph: The command below either initializes a new project or adds Playwright to an existing one.
+    - tablist:
+      - tab "npm"
+      - tab "yarn"
+      - tab "pnpm" [selected]
+    - tabpanel:
+      - code: pnpm create playwright
+      - button "Copy code to clipboard"
+    - paragraph: "When prompted, choose / confirm:"
+    - list:
+      - listitem: "TypeScript or JavaScript (default: TypeScript)"
+      - listitem:
+        - text: "Tests folder name (default:"
+        - code: tests
+        - text: ", or"
+        - code: e2e
+        - text: if
+        - code: tests
+        - text: already exists)
+      - listitem: Add a GitHub Actions workflow (recommended for CI)
+      - listitem: "Install Playwright browsers (default: yes)"
+    - paragraph: You can re-run the command later; it does not overwrite existing tests.
+    - heading "Using the VS Code ExtensionDirect link to Using the VS Code Extension" [level=3]:
+      - text: Using the VS Code Extension
+      - link "Direct link to Using the VS Code Extension":
+        - /url: "#using-the-vs-code-extension"
+        - text: "#"
+  - list:
+    - listitem:
+      - link "Introduction":
+        - /url: "#introduction"
+    - listitem:
+      - link "Installing Playwright":
+        - /url: "#installing-playwright"
+      - list:
+        - listitem:
+          - link "Using npm, yarn or pnpm":
+            - /url: "#using-npm-yarn-or-pnpm"
+        - listitem:
+          - link "Using the VS Code Extension":
+            - /url: "#using-the-vs-code-extension"
+    - listitem:
+      - link "What's Installed":
+        - /url: "#whats-installed"
+    - listitem:
+      - link "Running the Example Test":
+        - /url: "#running-the-example-test"
+    - listitem:
+      - link "HTML Test Reports":
+        - /url: "#html-test-reports"
+    - listitem:
+      - link "Running the Example Test in UI Mode":
+        - /url: "#running-the-example-test-in-ui-mode"
+    - listitem:
+      - link "Updating Playwright":
+        - /url: "#updating-playwright"
+    - listitem:
+      - link "System requirements":
+        - /url: "#system-requirements"
+    - listitem:
+      - link "What's next":
+        - /url: "#whats-next"

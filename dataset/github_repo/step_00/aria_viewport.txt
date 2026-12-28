@@ -1,0 +1,266 @@
+- link "Skip to content":
+  - /url: "#start-of-content"
+- banner:
+  - heading "Navigation Menu" [level=2]
+  - link "Homepage":
+    - /url: /
+  - navigation "Global":
+    - list:
+      - listitem:
+        - button "Products"
+      - listitem:
+        - button "Developers"
+      - listitem:
+        - button "Businesses"
+      - listitem:
+        - button "Resources"
+      - listitem:
+        - link "Pricing":
+          - /url: https://github.com/pricing
+  - button "Search or jump to, type / to search": Search
+  - link "Sign in":
+    - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Fmicrosoft%2Fplaywright
+  - link "Sign up":
+    - /url: /signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=microsoft%2Fplaywright
+  - button "Appearance settings"
+- main:
+  - navigation "Breadcrumbs":
+    - list:
+      - listitem:
+        - link "microsoft":
+          - /url: /microsoft
+      - listitem:
+        - link "playwright":
+          - /url: /microsoft/playwright
+  - heading "Repository navigation" [level=2]
+  - navigation "Repository":
+    - list:
+      - listitem:
+        - link "Code":
+          - /url: /microsoft/playwright
+      - listitem:
+        - link "Issues (44)":
+          - /url: /microsoft/playwright/issues
+      - listitem:
+        - link "Pull requests (28)":
+          - /url: /microsoft/playwright/pulls
+      - listitem:
+        - link "Actions":
+          - /url: /microsoft/playwright/actions
+      - listitem:
+        - link "Security and quality":
+          - /url: /microsoft/playwright/security
+      - listitem:
+        - link "Insights":
+          - /url: /microsoft/playwright/insights
+  - img "microsoft"
+  - strong:
+    - link "playwright":
+      - /url: /microsoft/playwright
+  - text: Public
+  - list:
+    - listitem:
+      - link "You must be signed in to change notification settings":
+        - /url: /login?return_to=%2Fmicrosoft%2Fplaywright
+        - text: Notifications
+    - listitem:
+      - link "You must be signed in to fork a repository":
+        - /url: /login?return_to=%2Fmicrosoft%2Fplaywright
+        - text: Fork ()
+    - listitem:
+      - link "Star ()":
+        - /url: /login?return_to=%2Fmicrosoft%2Fplaywright
+  - button "main branch": main
+  - link "250 Branches":
+    - /url: /microsoft/playwright/branches
+    - strong: "250"
+    - text: Branches
+  - link "170 Tags":
+    - /url: /microsoft/playwright/tags
+    - strong: "170"
+    - text: Tags
+  - combobox "Go to file"
+  - button "Code"
+  - heading "Latest commit" [level=2]
+  - link "yury-s":
+    - /url: /yury-s
+    - img "yury-s"
+  - link "commits by yury-s":
+    - /url: /microsoft/playwright/commits?author=yury-s
+    - text: Yury Semikhatsky (yury-s)
+  - 'link "test: accept the context destroyed error in the worker evaluate test ("':
+    - /url: /microsoft/playwright/commit/8124fc39233c4c349b9dbebd4abc4103738eae81
+  - button "Open commit details"
+  - button "failure"
+  - link "Commit 8124fc3":
+    - /url: /microsoft/playwright/commit/8124fc39233c4c349b9dbebd4abc4103738eae81
+    - text: 8124fc3
+  - text: · 3 hours ago
+  - heading "History" [level=2]
+  - link "18,508 Commits":
+    - /url: /microsoft/playwright/commits/main/
+  - heading "Folders and files" [level=2]
+  - table "Folders and files":
+    - rowgroup:
+      - 'row ".azure-pipelines, (Directory) devops: update pipelines checkout (#43882) 2 weeks ago"':
+        - cell ".azure-pipelines, (Directory)":
+          - link ".azure-pipelines, (Directory)":
+            - /url: /microsoft/playwright/tree/main/.azure-pipelines
+            - text: .azure-pipelines
+        - 'cell "devops: update pipelines checkout (#43882)"':
+          - 'link "devops: update pipelines checkout ("':
+            - /url: /microsoft/playwright/commit/b2f7011c5653c9acb4269eacc617dfce3c7b1545
+          - link "#43882":
+            - /url: https://github.com/microsoft/playwright/pull/43882
+          - link ")":
+            - /url: /microsoft/playwright/commit/b2f7011c5653c9acb4269eacc617dfce3c7b1545
+        - cell "2 weeks ago"
+      - 'row ".redacted/skills, (Directory) devops: add daily workflow that rolls npm dependencies with advisories ( 4 days ago"':
+        - cell ".redacted/skills, (Directory)":
+          - link ".redacted/skills, (Directory)":
+            - /url: /microsoft/playwright/tree/main/.redacted/skills
+            - text: .redacted/skills
+        - 'cell "devops: add daily workflow that rolls npm dependencies with advisories ("':
+          - 'link "devops: add daily workflow that rolls npm dependencies with advisories ("':
+            - /url: /microsoft/playwright/commit/b5b158ae5cbc88324885505816221bca5e5f967c
+        - cell "4 days ago"
+      - 'row ".github, (Directory) chore: start the review bot on pull_request, not pull_request_target ( 6 hours ago"':
+        - cell ".github, (Directory)":
+          - link ".github, (Directory)":
+            - /url: /microsoft/playwright/tree/main/.github
+            - text: .github
+        - 'cell "chore: start the review bot on pull_request, not pull_request_target ("':
+          - 'link "chore: start the review bot on pull_request, not pull_request_target ("':
+            - /url: /microsoft/playwright/commit/cb59312a92105f477a18ba3d28b2a89bab9b3823
+        - cell "6 hours ago"
+      - 'row "browser_patches, (Directory) feat(firefox): roll to r1578 (#44045) last week"':
+        - cell "browser_patches, (Directory)":
+          - link "browser_patches, (Directory)":
+            - /url: /microsoft/playwright/tree/main/browser_patches
+            - text: browser_patches
+        - 'cell "feat(firefox): roll to r1578 (#44045)"':
+          - 'link "feat(firefox): roll to r1578 ("':
+            - /url: /microsoft/playwright/commit/7f43bf807c31f13bfefc6e573493fe9fc86bab92
+          - link "#44045":
+            - /url: https://github.com/microsoft/playwright/pull/44045
+          - link ")":
+            - /url: /microsoft/playwright/commit/7f43bf807c31f13bfefc6e573493fe9fc86bab92
+        - cell "last week"
+      - 'row "docs/src, (Directory) feat(connect): add launchOptions option to browserType.connect ( 4 hours ago"':
+        - cell "docs/src, (Directory)":
+          - link "docs/src, (Directory)":
+            - /url: /microsoft/playwright/tree/main/docs/src
+            - text: docs/src
+        - 'cell "feat(connect): add launchOptions option to browserType.connect ("':
+          - 'link "feat(connect): add launchOptions option to browserType.connect ("':
+            - /url: /microsoft/playwright/commit/c2651d4867a0da1589fc2260c1a7fb7dfdd60272
+        - cell "4 hours ago"
+      - 'row "examples, (Directory) test(components): restore web and html-reporter component tests ( 4 months ago"':
+        - cell "examples, (Directory)":
+          - link "examples, (Directory)":
+            - /url: /microsoft/playwright/tree/main/examples
+            - text: examples
+        - 'cell "test(components): restore web and html-reporter component tests ("':
+          - 'link "test(components): restore web and html-reporter component tests ("':
+            - /url: /microsoft/playwright/commit/58cf15c7c0edb170ecb704960d4cb7e77f1c199a
+        - cell "4 months ago"
+      - 'row "packages, (Directory) feat(connect): add launchOptions option to browserType.connect ( 4 hours ago"':
+        - cell "packages, (Directory)":
+          - link "packages, (Directory)":
+            - /url: /microsoft/playwright/tree/main/packages
+            - text: packages
+        - 'cell "feat(connect): add launchOptions option to browserType.connect ("':
+          - 'link "feat(connect): add launchOptions option to browserType.connect ("':
+            - /url: /microsoft/playwright/commit/c2651d4867a0da1589fc2260c1a7fb7dfdd60272
+        - cell "4 hours ago"
+      - 'row "tests, (Directory) test: accept the context destroyed error in the worker evaluate test ( 3 hours ago"':
+        - cell "tests, (Directory)":
+          - link "tests, (Directory)":
+            - /url: /microsoft/playwright/tree/main/tests
+            - text: tests
+        - 'cell "test: accept the context destroyed error in the worker evaluate test ("':
+          - 'link "test: accept the context destroyed error in the worker evaluate test ("':
+            - /url: /microsoft/playwright/commit/8124fc39233c4c349b9dbebd4abc4103738eae81
+        - cell "3 hours ago"
+      - 'row "utils, (Directory) chore(docker): scan the image for secrets with Trivy, remove check_la… 6 hours ago"':
+        - cell "utils, (Directory)":
+          - link "utils, (Directory)":
+            - /url: /microsoft/playwright/tree/main/utils
+            - text: utils
+        - 'cell "chore(docker): scan the image for secrets with Trivy, remove check_la…"':
+          - 'link "chore(docker): scan the image for secrets with Trivy, remove check_la…"':
+            - /url: /microsoft/playwright/commit/e8d3eb29e1a3e83e0bb51a7abe2926f2c5136167
+        - cell "6 hours ago"
+      - row ".editorconfig, (File) Initial commit 7 years ago":
+        - cell ".editorconfig, (File)":
+          - link ".editorconfig, (File)":
+            - /url: /microsoft/playwright/blob/main/.editorconfig
+            - text: .editorconfig
+        - cell "Initial commit":
+          - link "Initial commit":
+            - /url: /microsoft/playwright/commit/9ba375c06344835d783fe60bf33f857f9bc208a4
+        - cell "7 years ago"
+      - 'row ".gitattributes, (File) feat: implement a new image comparison function (#19166) 4 years ago"':
+        - cell ".gitattributes, (File)":
+          - link ".gitattributes, (File)":
+            - /url: /microsoft/playwright/blob/main/.gitattributes
+            - text: .gitattributes
+        - 'cell "feat: implement a new image comparison function (#19166)"':
+          - 'link "feat: implement a new image comparison function ("':
+            - /url: /microsoft/playwright/commit/6d82460a02dec3393490bcab7b619f668f03e6c6
+          - link "#19166":
+            - /url: https://github.com/microsoft/playwright/pull/19166
+          - link ")":
+            - /url: /microsoft/playwright/commit/6d82460a02dec3393490bcab7b619f668f03e6c6
+        - cell "4 years ago"
+  - heading "About" [level=2]
+  - paragraph: Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.
+  - link "playwright.dev":
+    - /url: https://playwright.dev
+  - heading [level=3]
+  - link "automation":
+    - /url: /topics/automation
+  - link "chrome":
+    - /url: /topics/chrome
+  - link "chromium":
+    - /url: /topics/chromium
+  - link "e2e-testing":
+    - /url: /topics/e2e-testing
+  - link "electron":
+    - /url: /topics/electron
+  - link "end-to-end-testing":
+    - /url: /topics/end-to-end-testing
+  - link "firefox":
+    - /url: /topics/firefox
+  - link "javascript":
+    - /url: /topics/javascript
+  - link "playwright":
+    - /url: /topics/playwright
+  - link "test":
+    - /url: /topics/test
+  - link "test-automation":
+    - /url: /topics/test-automation
+  - link "testing":
+    - /url: /topics/testing
+  - link "testing-tools":
+    - /url: /topics/testing-tools
+  - link "web":
+    - /url: /topics/web
+  - link "webkit":
+    - /url: /topics/webkit
+  - heading [level=3]
+  - link "Readme":
+    - /url: "#readme-ov-file"
+  - link "Apache-2.0 license":
+    - /url: "#Apache-2.0-1-ov-file"
+  - heading [level=3]
+  - link "Code of conduct":
+    - /url: /microsoft/playwright#coc-ov-file
+  - heading [level=3]
+  - link "Contributing":
+    - /url: "#contributing-ov-file"
+  - heading [level=3]
+  - link "Security policy":
+    - /url: "#security-ov-file"
+  - link "Activity":
+    - /url: /microsoft/playwright/activity

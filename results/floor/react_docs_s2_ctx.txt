@@ -1,0 +1,46 @@
+# page https://react.dev/learn
+nav
+ a React
+ a v19.3
+ btn Search ⌘ K
+ a Learn
+ a Reference
+ a Community
+ a Blog
+ btn Use Dark Mode
+ a Translations
+ a Open on GitHub
+complementary
+ nav
+  ul
+   li
+    a Quick Start
+- 'link "Tutorial: Tic-Tac-Toe"':
+      li
+       a Thinking in React
+   li
+    a Installation
+   li
+    a Setup
+   li
+    a React Compiler
+   li
+    a Describing the UI
+   li
+    a Adding Interactivity
+   li
+    a Managing State
+   li
+    a Escape Hatches
+main
+ art
+  a Learn React
+  btn Copy page
+  h Creating and nesting components Link for Creating and nesting components [level=2]
+   a Link for Creating and nesting components
+btn Search [expanded]
+ header
+  Search
+  search Search
+ footer
+  a Search by Algolia

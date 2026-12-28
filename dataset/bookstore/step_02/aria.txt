@@ -1,0 +1,128 @@
+- banner:
+  - link "Books to Scrape":
+    - /url: ../../index.html
+  - text: We love being scraped!
+- list:
+  - listitem:
+    - link "Home":
+      - /url: ../../index.html
+  - listitem:
+    - text: /
+    - link "Books":
+      - /url: ../category/books_1/index.html
+  - listitem:
+    - text: /
+    - link "Travel":
+      - /url: ../category/books/travel_2/index.html
+  - listitem: / It's Only the Himalayas
+- article:
+  - img "It's Only the Himalayas"
+  - heading "It's Only the Himalayas" [level=1]
+  - paragraph: £45.17
+  - paragraph:  In stock (19 available)
+  - paragraph:     
+  - separator
+  - alert:
+    - strong: Warning!
+    - text: This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning.
+  - heading "Product Description" [level=2]
+  - paragraph: “Wherever you go, whatever you do, just . . . don’t do anything stupid.” —My MotherDuring her yearlong adventure backpacking from South Africa to Singapore, S. Bedford definitely did a few things her mother might classify as "stupid." She swam with great white sharks in South Africa, ran from lions in Zimbabwe, climbed a Himalayan mountain without training in Nepal, and wa “Wherever you go, whatever you do, just . . . don’t do anything stupid.” —My MotherDuring her yearlong adventure backpacking from South Africa to Singapore, S. Bedford definitely did a few things her mother might classify as "stupid." She swam with great white sharks in South Africa, ran from lions in Zimbabwe, climbed a Himalayan mountain without training in Nepal, and watched as her friend was attacked by a monkey in Indonesia.But interspersed in those slightly more crazy moments, Sue Bedfored and her friend "Sara the Stoic" experienced the sights, sounds, life, and culture of fifteen countries. Joined along the way by a few friends and their aging fathers here and there, Sue and Sara experience the trip of a lifetime. They fall in love with the world, cultivate an appreciation for home, and discover who, or what, they want to become.It's Only the Himalayas is the incredibly funny, sometimes outlandish, always entertaining confession of a young backpacker that will inspire you to take your own adventure. ...more
+  - heading "Product Information" [level=2]
+  - table:
+    - rowgroup:
+      - row "UPC a22124811bfa8350":
+        - rowheader "UPC"
+        - cell "a22124811bfa8350"
+      - row "Product Type Books":
+        - rowheader "Product Type"
+        - cell "Books"
+      - row "Price (excl. tax) £45.17":
+        - rowheader "Price (excl. tax)"
+        - cell "£45.17"
+      - row "Price (incl. tax) £45.17":
+        - rowheader "Price (incl. tax)"
+        - cell "£45.17"
+      - row "Tax £0.00":
+        - rowheader "Tax"
+        - cell "£0.00"
+      - row "Availability In stock (19 available)":
+        - rowheader "Availability"
+        - cell "In stock (19 available)"
+      - row "Number of reviews 0":
+        - rowheader "Number of reviews"
+        - cell "0"
+  - heading "Products you recently viewed" [level=2]
+  - list:
+    - listitem:
+      - article:
+        - link "Libertarianism for Beginners":
+          - /url: ../libertarianism-for-beginners_982/index.html
+          - img "Libertarianism for Beginners"
+        - paragraph:     
+        - heading "Libertarianism for Beginners" [level=3]:
+          - link "Libertarianism for Beginners":
+            - /url: ../libertarianism-for-beginners_982/index.html
+        - paragraph: £51.33
+        - paragraph:  In stock
+        - button "Add to basket"
+    - listitem:
+      - article:
+        - 'link "Mesaerion: The Best Science Fiction Stories 1800-1849"':
+          - /url: ../mesaerion-the-best-science-fiction-stories-1800-1849_983/index.html
+          - 'img "Mesaerion: The Best Science Fiction Stories 1800-1849"'
+        - paragraph:     
+        - 'heading "Mesaerion: The Best Science ..." [level=3]':
+          - 'link "Mesaerion: The Best Science ..."':
+            - /url: ../mesaerion-the-best-science-fiction-stories-1800-1849_983/index.html
+        - paragraph: £37.59
+        - paragraph:  In stock
+        - button "Add to basket"
+    - listitem:
+      - article:
+        - link "Olio":
+          - /url: ../olio_984/index.html
+          - img "Olio"
+        - paragraph:     
+        - heading "Olio" [level=3]:
+          - link "Olio":
+            - /url: ../olio_984/index.html
+        - paragraph: £23.88
+        - paragraph:  In stock
+        - button "Add to basket"
+    - listitem:
+      - article:
+        - 'link "Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991"':
+          - /url: ../our-band-could-be-your-life-scenes-from-the-american-indie-underground-1981-1991_985/index.html
+          - 'img "Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991"'
+        - paragraph:     
+        - heading "Our Band Could Be ..." [level=3]:
+          - link "Our Band Could Be ...":
+            - /url: ../our-band-could-be-your-life-scenes-from-the-american-indie-underground-1981-1991_985/index.html
+        - paragraph: £57.25
+        - paragraph:  In stock
+        - button "Add to basket"
+    - listitem:
+      - article:
+        - link "Rip it Up and Start Again":
+          - /url: ../rip-it-up-and-start-again_986/index.html
+          - img "Rip it Up and Start Again"
+        - paragraph:     
+        - heading "Rip it Up and ..." [level=3]:
+          - link "Rip it Up and ...":
+            - /url: ../rip-it-up-and-start-again_986/index.html
+        - paragraph: £35.02
+        - paragraph:  In stock
+        - button "Add to basket"
+    - listitem:
+      - article:
+        - 'link "Scott Pilgrim''s Precious Little Life (Scott Pilgrim #1)"':
+          - /url: ../scott-pilgrims-precious-little-life-scott-pilgrim-1_987/index.html
+          - 'img "Scott Pilgrim''s Precious Little Life (Scott Pilgrim #1)"'
+        - paragraph:     
+        - heading "Scott Pilgrim's Precious Little ..." [level=3]:
+          - link "Scott Pilgrim's Precious Little ...":
+            - /url: ../scott-pilgrims-precious-little-life-scott-pilgrim-1_987/index.html
+        - paragraph: £52.29
+        - paragraph:  In stock
+        - button "Add to basket"
+- contentinfo

@@ -1,0 +1,207 @@
+- navigation "Contents":
+  - heading "Contents" [level=2]
+  - button "Hide Contents": hide
+  - list:
+    - listitem:
+      - link "(Top)":
+        - /url: "#"
+    - listitem:
+      - link "Functional description":
+        - /url: "#Functional_description"
+    - listitem:
+      - link "Types":
+        - /url: "#Types"
+    - listitem:
+      - link "Retinomorphic sensors":
+        - /url: "#Retinomorphic_sensors"
+    - listitem:
+      - link "Algorithms":
+        - /url: "#Algorithms"
+      - button "Toggle Algorithms subsection" [expanded]
+      - list:
+        - listitem:
+          - link "Image reconstruction":
+            - /url: "#Image_reconstruction"
+        - listitem:
+          - link "Spatial convolutions":
+            - /url: "#Spatial_convolutions"
+        - listitem:
+          - link "Motion detection and tracking":
+            - /url: "#Motion_detection_and_tracking"
+    - listitem:
+      - link "Potential applications":
+        - /url: "#Potential_applications"
+    - listitem:
+      - link "See also":
+        - /url: "#See_also"
+    - listitem:
+      - link "References":
+        - /url: "#References"
+- main:
+  - navigation "Appearance":
+    - text: Appearance
+    - button "Hide Appearance": hide
+    - text: Text
+    - list:
+      - listitem:
+        - radio "Small"
+        - text: Small
+        - radio "Standard" [checked]
+        - text: Standard
+        - radio "Large"
+        - text: Large
+    - text: Width
+    - list:
+      - listitem:
+        - radio "Standard" [checked]
+        - text: Standard
+        - radio "Wide"
+        - text: Wide
+    - text: Color
+    - list:
+      - listitem:
+        - radio "Automatic"
+        - text: Automatic
+        - radio "Light" [checked]
+        - text: Light
+        - radio "Dark"
+        - text: Dark
+  - region "Algorithms":
+    - 'figure "A pedestrian runs in front of car headlights at night. Left: an image taken with a conventional camera, exhibiting severe motion blur and underexposure. Right: an image reconstructed by combining the left image with events from an event camera.[24]"':
+      - link "Night run reconstruction":
+        - /url: https://en.wikipedia.org/wiki/File:Night_run_reconstruction.png
+        - img "Night run reconstruction"
+      - text: "A pedestrian runs in front of car headlights at night. Left: an image taken with a conventional camera, exhibiting severe motion blur and underexposure. Right: an image reconstructed by combining the left image with events from an event camera."
+      - superscript:
+        - link "[24]":
+          - /url: "#cite_note-:1-24"
+    - region "Image reconstruction":
+      - paragraph:
+        - text: Image reconstruction from events has the potential to create images and video with high dynamic range, high temporal resolution, and reduced motion blur. Image reconstruction can be achieved using temporal smoothing, e.g.
+        - link "high-pass":
+          - /url: https://en.wikipedia.org/wiki/High-pass_filter
+        - text: or complementary filter.
+        - superscript:
+          - link "[24]":
+            - /url: "#cite_note-:1-24"
+        - text: Alternative methods include
+        - link "optimization":
+          - /url: https://en.wikipedia.org/wiki/Mathematical_optimization
+        - superscript:
+          - link "[25]":
+            - /url: "#cite_note-25"
+        - text: and gradient estimation
+        - superscript:
+          - link "[26]":
+            - /url: "#cite_note-26"
+        - text: followed by
+        - link "Poisson integration":
+          - /url: https://en.wikipedia.org/wiki/Gradient-domain_image_processing
+        - text: . It has been also shown that the image of a static scene can also be recovered from noise events only by analyzing their correlation with scene brightness.
+        - superscript:
+          - link "[27]":
+            - /url: "#cite_note-27"
+    - region "Spatial convolutions":
+      - heading "Spatial convolutions" [level=3]
+      - link "edit":
+        - /url: /w/index.php?title=Event_camera&action=edit&section=6
+      - paragraph:
+        - text: The concept of spatial event-driven convolution was postulated in 1999
+        - superscript:
+          - link "[28]":
+            - /url: "#cite_note-:21-28"
+        - text: (before the DVS), but later generalized during EU project CAVIAR
+        - superscript:
+          - link "[29]":
+            - /url: "#cite_note-:22-29"
+        - text: (during which the DVS was invented) by projecting event-by-event an arbitrary
+        - link "convolution kernel":
+          - /url: https://en.wikipedia.org/wiki/Convolution
+        - text: around the event coordinate in an array of integrate-and-fire pixels.
+        - superscript:
+          - link "[30]":
+            - /url: "#cite_note-:23-30"
+        - text: Extension to multi-kernel event-driven convolutions
+        - superscript:
+          - link "[31]":
+            - /url: "#cite_note-:24-31"
+        - text: allows for event-driven deep
+        - link "convolutional neural networks":
+          - /url: https://en.wikipedia.org/wiki/Convolutional_neural_networks
+        - text: .
+        - superscript:
+          - link "[32]":
+            - /url: "#cite_note-:25-32"
+    - region "Motion detection and tracking":
+      - heading "Motion detection and tracking" [level=3]
+      - link "edit":
+        - /url: /w/index.php?title=Event_camera&action=edit&section=7
+      - paragraph:
+        - link "Segmentation":
+          - /url: https://en.wikipedia.org/wiki/Image_segmentation
+        - text: and
+        - link "detection of moving objects":
+          - /url: https://en.wikipedia.org/wiki/Moving_object_detection
+        - text: viewed by an event camera can seem to be a trivial task, as it is done by the sensor on-chip. However, these tasks are difficult, because events carry little information
+        - superscript:
+          - link "[33]":
+            - /url: "#cite_note-:4-33"
+        - text: and do not contain useful visual features like texture and color.
+        - superscript:
+          - link "[34]":
+            - /url: "#cite_note-:5-34"
+        - text: These tasks become even more challenging given a moving camera,
+        - superscript:
+          - link "[33]":
+            - /url: "#cite_note-:4-33"
+        - text: because events are triggered everywhere on the image plane, produced by moving objects and the static scene (whose apparent motion is induced by the camera's ego-motion). Some of the recent
+        - superscript:
+          - text: "["
+          - link "when?":
+            - /url: https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Dates_and_numbers#Chronological_items
+          - text: "]"
+        - text: approaches to solving this problem include the incorporation of motion-compensation models
+        - superscript:
+          - link "[35]":
+            - /url: "#cite_note-35"
+        - superscript:
+          - link "[36]":
+            - /url: "#cite_note-36"
+        - text: and traditional
+        - link "clustering algorithms":
+          - /url: https://en.wikipedia.org/wiki/Cluster_analysis
+        - text: .
+        - superscript:
+          - link "[37]":
+            - /url: "#cite_note-37"
+        - superscript:
+          - link "[38]":
+            - /url: "#cite_note-38"
+        - superscript:
+          - link "[34]":
+            - /url: "#cite_note-:5-34"
+        - superscript:
+          - link "[39]":
+            - /url: "#cite_note-39"
+  - region "Potential applications":
+    - heading "Potential applications" [level=2]
+    - link "edit":
+      - /url: /w/index.php?title=Event_camera&action=edit&section=8
+    - paragraph:
+      - text: Potential applications include most tasks classically fitting conventional cameras, but with emphasis on
+      - link "machine vision":
+        - /url: https://en.wikipedia.org/wiki/Machine_vision
+      - text: tasks (such as object recognition, autonomous vehicles, and robotics.
+      - superscript:
+        - link "[22]":
+          - /url: "#cite_note-:6-22"
+      - text: ). The US military is
+      - superscript:
+        - text: "["
+        - link "as of?":
+          - /url: https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Dates_and_numbers#Chronological_items
+        - text: "]"
+      - text: considering infrared and other event cameras because of their lower power consumption and reduced heat generation.
+      - superscript:
+        - link "[7]":
+          - /url: "#cite_note-:7-7"

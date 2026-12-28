@@ -1,0 +1,131 @@
+- navigation:
+  - list:
+    - listitem:
+      - link "Scrape This Site":
+        - /url: /
+        - img
+        - text: Scrape This Site
+    - listitem:
+      - link " Sandbox":
+        - /url: /pages/
+    - listitem:
+      - link " Lessons":
+        - /url: /lessons/
+    - listitem:
+      - link " FAQ":
+        - /url: /faq/
+    - listitem:
+      - link "Login":
+        - /url: /login/
+- 'heading "Oscar Winning Films: AJAX and Javascript 87 items" [level=1]'
+- separator
+- paragraph: Click through a bunch of great films. Learn how content is added to the page asynchronously with Javascript and how you can scrape it. Look for ways that you can tell visually when a site is loading content with AJAX. Then, browse through your network tab to see those AJAX requests and scrape them.
+- separator
+- paragraph:
+  - text:  There are
+  - link "3 video lessons":
+    - /url: /lessons/
+  - text: that show you how to scrape this page.
+- separator
+- paragraph:
+  - text: Data via
+  - link "https://en.wikipedia.org/wiki/List_of_Academy_Award-winning_films":
+    - /url: https://en.wikipedia.org/wiki/List_of_Academy_Award-winning_films
+- separator
+- heading "Choose a Year to View Films" [level=3]
+- link "2015":
+  - /url: "#"
+- link "2014":
+  - /url: "#"
+- link "2013":
+  - /url: "#"
+- link "2012":
+  - /url: "#"
+- link "2011":
+  - /url: "#"
+- link "2010":
+  - /url: "#"
+- table:
+  - rowgroup:
+    - row "Title Nominations Awards Best Picture":
+      - columnheader "Title"
+      - columnheader "Nominations"
+      - columnheader "Awards"
+      - columnheader "Best Picture"
+  - rowgroup:
+    - row "Argo 7 3 ":
+      - cell "Argo"
+      - cell "7"
+      - cell "3"
+      - cell ""
+    - row "Life of Pi 11 4":
+      - cell "Life of Pi"
+      - cell "11"
+      - cell "4"
+      - cell
+    - row "Les Misérables 8 3":
+      - cell "Les Misérables"
+      - cell "8"
+      - cell "3"
+      - cell
+    - row "Lincoln 12 2":
+      - cell "Lincoln"
+      - cell "12"
+      - cell "2"
+      - cell
+    - row "Django Unchained 5 2":
+      - cell "Django Unchained"
+      - cell "5"
+      - cell "2"
+      - cell
+    - row "Skyfall 5 2":
+      - cell "Skyfall"
+      - cell "5"
+      - cell "2"
+      - cell
+    - row "Silver Linings Playbook 8 1":
+      - cell "Silver Linings Playbook"
+      - cell "8"
+      - cell "1"
+      - cell
+    - row "Zero Dark Thirty 5 1":
+      - cell "Zero Dark Thirty"
+      - cell "5"
+      - cell "1"
+      - cell
+    - row "Amour 5 1":
+      - cell "Amour"
+      - cell "5"
+      - cell "1"
+      - cell
+    - row "Anna Karenina 4 1":
+      - cell "Anna Karenina"
+      - cell "4"
+      - cell "1"
+      - cell
+    - row "Paperman 1 1":
+      - cell "Paperman"
+      - cell "1"
+      - cell "1"
+      - cell
+    - row "Brave 1 1":
+      - cell "Brave"
+      - cell "1"
+      - cell "1"
+      - cell
+    - row "Searching for Sugar Man 1 1":
+      - cell "Searching for Sugar Man"
+      - cell "1"
+      - cell "1"
+      - cell
+    - row "Inocente 1 1":
+      - cell "Inocente"
+      - cell "1"
+      - cell "1"
+      - cell
+    - row "Curfew 1 1":
+      - cell "Curfew"
+      - cell "1"
+      - cell "1"
+      - cell
+- text: Lessons and Videos © Hartley Brody 2023

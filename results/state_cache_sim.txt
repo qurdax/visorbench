@@ -1,0 +1,62 @@
+Shared page states: offline replay of the recorded traces
+token counts: o200k_base; every policy carries the full current compact view except a cached reference
+
+task                   steps  ids same back   semantic_current                pcp          pcp+cache pcp+cache+cheapest
+-----------------------------------------------------------------------------------------------------------------------
+bookstore                  8    7    0    1             47,868             47,997             42,812             35,425
+demoqa_widgets             8    8    0    0              4,186              4,293              4,293              4,267
+github_repo                7    6    0    1             69,939             70,040             49,235             49,235
+hackernews                 6    4    0    2             90,808             90,892             59,722             59,719
+ho_bootstrap_docs          8    8    0    0             78,203             78,324             78,324             78,324
+ho_demoblaze               9    9    0    0              6,558              6,693              6,693              6,689
+ho_eviltester_form         8    8    0    0             20,567             20,689             20,689             20,353
+ho_practice_table          8    8    0    0             12,513             12,635             12,635             12,021
+ho_python_docs             8    8    0    0            169,330            169,431            169,431            169,188
+ho_scrapethis              8    7    0    1             20,352             20,487             19,363             19,362
+ho_todomvc_vue             9    8    0    1              2,795              2,945              2,566              2,566
+ho_webscraper_shop         8    8    0    0             14,591             14,730             14,730             14,500
+internet_dialogs           8    8    0    0              1,962              2,101              2,101              2,036
+internet_dynamic           7    6    0    1              1,090              1,186              1,044              1,044
+internet_widgets           7    6    0    1             10,352             10,471              4,174              4,174
+mdn_menus_search           8    6    1    1             82,079             82,211             59,007             58,751
+playwright_docs            7    7    0    0             49,760             49,858             49,858             49,836
+quotes_login               8    7    0    1             13,895             14,019             11,363             10,004
+react_docs                 7    7    0    0             59,952             60,059             60,059             60,038
+saucedemo_checkout         9    9    0    0              4,746              4,902              4,902              4,902
+saucedemo_menu             9    8    0    1              4,989              5,146              4,462              3,907
+todomvc                    9    9    0    0              2,389              2,529              2,529              2,481
+wikipedia                  6    4    1    1            156,453            156,537            111,336            111,288
+-----------------------------------------------------------------------------------------------------------------------
+TOTAL                    180  166    2   12            925,377            928,175            791,328            780,110
+change vs semantic_current                              +0.0%              +0.3%             -14.5%             -15.7%
+
+columns: ids = distinct state IDs; same = step identical to the previous step;
+         back = step returns to an older state seen earlier in the trace
+
+(a) revisits: 14 of 180 steps (7.8%) repeat a state already seen in the trace (2 unchanged after the action, 12 returns to an older state); 11 of 23 traces have one.
+(b) tokens vs semantic_current: pcp +0.3% (ID headers), +cache -14.5%, +cache+cheapest base -15.7%. The keyframe rule (change list >= view) would fire on 22 delta steps.
+(c) ILLUSTRATIVE MODEL, NOT A MEASUREMENT: if every agent's receiver already held its start state, each trace would save its step-0 keyframe: 75,967 of 791,328 tokens (9.6%) on top of pcp+cache. Per trace the share ranges 1.5%-75.6%. This assumes the start page is identical across agents (no personalisation, ads, clocks) and that the receiver (a harness or a provider prompt cache) can resolve the ID; neither is measured here.
+live check: start-state ID reloaded live equals the recorded one on 15 of 23 start pages (1 failed to load).
+  bookstore              same
+  demoqa_widgets         same
+  github_repo            different
+  hackernews             different
+  ho_bootstrap_docs      different
+  ho_demoblaze           same
+  ho_eviltester_form     same
+  ho_practice_table      same
+  ho_python_docs         same
+  ho_scrapethis          same
+  ho_todomvc_vue         error
+  ho_webscraper_shop     different
+  internet_dialogs       same
+  internet_dynamic       same
+  internet_widgets       same
+  mdn_menus_search       different
+  playwright_docs        same
+  quotes_login           same
+  react_docs             different
+  saucedemo_checkout     same
+  saucedemo_menu         same
+  todomvc                same
+  wikipedia              different

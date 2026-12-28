@@ -1,0 +1,305 @@
+[
+  {
+    "id": "github_repo.s0.about",
+    "step": 0,
+    "question": "What is the repository's one-line description (About)?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "github_repo.s0.homepage",
+    "step": 0,
+    "question": "What website URL does the repository's About section link to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "https://playwright.dev",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "github_repo.s0.branch",
+    "step": 0,
+    "question": "Which branch is currently selected?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "main",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "github_repo.s0.license",
+    "step": 0,
+    "question": "Under which license is the repository published?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "Apache-2.0",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "github_repo.s0.num_topics",
+    "step": 0,
+    "question": "How many topic tags does the repository have?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "15",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "github_repo.s0.star_href",
+    "step": 0,
+    "question": "Where does the Star button lead when not signed in (path before '?')?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "/login",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "github_repo.s0.readme_h1",
+    "step": 0,
+    "question": "What is the title (h1) of the README?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "Playwright",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "github_repo.s0.num_dirs",
+    "step": 0,
+    "question": "How many folders are listed at the repository root?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "9",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "github_repo.s0.tab",
+    "step": 0,
+    "question": "Which repository tab is selected?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "Code",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "github_repo.s1.h1",
+    "step": 1,
+    "question": "Which folder is now open?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "packages",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "github_repo.s1.num_entries",
+    "step": 1,
+    "question": "How many entries (folders and files) does this folder list?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "20",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "github_repo.s1.has_core",
+    "step": 1,
+    "question": "Does this folder contain a 'playwright-core' folder?",
+    "kind": "relation",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "github_repo.s1.tree_expanded",
+    "step": 1,
+    "question": "Is the 'packages' item expanded in the file tree?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "github_repo.s2.h1",
+    "step": 2,
+    "question": "Which folder is now open?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "playwright-core",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "github_repo.s2.breadcrumb_parent",
+    "step": 2,
+    "question": "What is the parent folder in the breadcrumbs?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "packages",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "github_repo.s2.readme_flavor",
+    "step": 2,
+    "question": "According to this folder's README, which flavor of Playwright does the package contain?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "no-browser",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "github_repo.s2.pkg_json_href",
+    "step": 2,
+    "question": "Which path does the package.json file link go to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "/microsoft/playwright/blob/main/packages/playwright-core/package.json",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "github_repo.s3.h1",
+    "step": 3,
+    "question": "Which file is now open?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "package.json",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "github_repo.s3.view_mode",
+    "step": 3,
+    "question": "Is the file shown in Code view or Blame view?",
+    "kind": "state",
+    "answer_type": "choice",
+    "answer": "Code",
+    "choices": [
+      "Code",
+      "Blame"
+    ],
+    "error": null
+  },
+  {
+    "id": "github_repo.s3.raw_href",
+    "step": 3,
+    "question": "What URL does the Raw link point to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "https://github.com/microsoft/playwright/raw/refs/heads/main/packages/playwright-core/package.json",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "github_repo.s3.edit_disabled",
+    "step": 3,
+    "question": "Is the edit-file button disabled?",
+    "kind": "affordance",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "github_repo.s4.back_license",
+    "step": 4,
+    "question": "Under which license is the repository published?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "Apache-2.0",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "github_repo.s4.back_num_dirs",
+    "step": 4,
+    "question": "How many folders are listed at the repository root?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "9",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "github_repo.s4.back_tab",
+    "step": 4,
+    "question": "Which repository tab is selected?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "Code",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "github_repo.s5.h1",
+    "step": 5,
+    "question": "What is the heading of the page now shown?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Issues",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "github_repo.s5.open_issues",
+    "step": 5,
+    "question": "How many open issues are there (per the Open filter)?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "44",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "github_repo.s5.last_issue",
+    "step": 5,
+    "question": "What is the title of the last issue listed on this page?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "[Bug]: WebKit emits pageerror for native RTCDataChannel send diagnostics without a JS exception",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "github_repo.s6.open_prs",
+    "step": 6,
+    "question": "How many open pull requests are there (per the Open filter)?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "28",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "github_repo.s6.last_pr",
+    "step": 6,
+    "question": "What is the title of the last pull request listed on this page?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "fix(mcp): enable focus emulation for extension-controlled tabs",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "github_repo.s6.tab",
+    "step": 6,
+    "question": "Which repository tab is selected?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "Pull requests",
+    "choices": null,
+    "error": null
+  }
+]

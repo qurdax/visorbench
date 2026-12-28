@@ -1,0 +1,2580 @@
+- link "Jump to content":
+  - /url: "#bodyContent"
+- banner:
+  - navigation "Site":
+    - button "Main menu"
+  - link "Wikipedia The Free Encyclopedia":
+    - /url: /wiki/Main_Page
+    - img "Wikipedia"
+    - img "The Free Encyclopedia"
+  - search:
+    - searchbox "Search Wikipedia"
+    - button "Search"
+  - navigation "Personal tools":
+    - list:
+      - listitem:
+        - link "Donate":
+          - /url: https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikipedia.org&uselang=en
+      - listitem:
+        - link "Create account":
+          - /url: /w/index.php?title=Special:CreateAccount&returnto=Predictive+coding
+      - listitem:
+        - link "Log in":
+          - /url: /w/index.php?title=Special:UserLogin&returnto=Predictive+coding
+- region "fundraising banner":
+  - button "Close"
+  - text: "The internet is changing. November 17: An important update for readers in the United States."
+  - paragraph: Thank you for visiting Wikipedia this Tuesday, November 17. This year, Wikipedia has seen fewer visitors and fewer new readers, so your visit today means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to give $2.75 if you can.
+  - paragraph: Like public libraries and food banks, we exist to serve everyone, not profit from your attention. That's why we don't run ads or put knowledge behind a paywall. Wikipedia's here to satisfy your curiosity and give you the facts you need.
+  - paragraph: Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent. Please donate $2.75 today. Thank you.
+  - img "Wikimedia Foundation"
+  - text: Proud host of Wikipedia and other free knowledge projects
+  - strong: Please select an amount (USD)
+  - text: . The average donation in the United States is around $13. Many first-time donors give $2.75. If you've never given, all that matters is that you're choosing to stand up for free, open information. For that, you have our gratitude.
+  - button "$2.75"
+  - button "$15"
+  - button "$25"
+  - button "$50"
+  - button "$100"
+  - button "$250"
+  - button "$500"
+  - button "Other"
+  - button "Maybe later"
+  - link "Problems donating?":
+    - /url: https://wikimediafoundation.org/give/donor-frequently-asked-questions/#problems-donating
+  - text: "|"
+  - link "Frequently asked questions":
+    - /url: https://wikimediafoundation.org/give/donor-frequently-asked-questions/
+  - text: "|"
+  - link "Where your donation goes":
+    - /url: "#"
+  - text: "|"
+  - link "Other ways to give":
+    - /url: https://wikimediafoundation.org/give/#ways-to-give
+  - text: "|"
+  - link "I already donated":
+    - /url: "#"
+  - text: We never sell your information. By submitting, you are agreeing to our
+  - link "donor privacy policy":
+    - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Donor_privacy_policy?uselang=en
+  - text: . The Wikimedia Foundation is a nonprofit,
+  - link "tax-exempt organization":
+    - /url: https://wikimediafoundation.org/give/donor-frequently-asked-questions/#tax-deductibility
+  - text: . If you make a recurring donation, you will be debited by the Wikimedia Foundation until you notify us to stop. We’ll send you an email which will include a link to
+  - link "easy cancellation instructions":
+    - /url: https://wikimediafoundation.org/give/manage-your-donation/
+  - text: .
+- navigation "Contents":
+  - heading "Contents" [level=2]
+  - button "Hide Contents": hide
+  - list:
+    - listitem:
+      - link "(Top)":
+        - /url: "#"
+    - listitem:
+      - link "Origins":
+        - /url: "#Origins"
+      - list
+    - listitem:
+      - link "General framework":
+        - /url: "#General_framework"
+      - button "Toggle General framework subsection" [expanded]
+      - list:
+        - listitem:
+          - link "Precision weighting":
+            - /url: "#Precision_weighting"
+          - list
+        - listitem:
+          - link "Active inference":
+            - /url: "#Active_inference"
+          - list
+        - listitem:
+          - link "Dual process theory":
+            - /url: "#Dual_process_theory"
+          - list
+        - listitem:
+          - link "Mental representation":
+            - /url: "#Mental_representation"
+          - list
+    - listitem:
+      - link "Neural theory in predictive coding":
+        - /url: "#Neural_theory_in_predictive_coding"
+      - list
+    - listitem:
+      - link "Applying predictive coding":
+        - /url: "#Applying_predictive_coding"
+      - button "Toggle Applying predictive coding subsection" [expanded]
+      - list:
+        - listitem:
+          - link "Perception":
+            - /url: "#Perception"
+          - list
+        - listitem:
+          - link "Interoception":
+            - /url: "#Interoception"
+          - list
+        - listitem:
+          - link "Human development":
+            - /url: "#Human_development"
+          - list:
+            - listitem:
+              - link "Neurodevelopmental disorders":
+                - /url: "#Neurodevelopmental_disorders"
+              - list
+        - listitem:
+          - link "Psychopathology":
+            - /url: "#Psychopathology"
+          - list
+        - listitem:
+          - link "Computer science":
+            - /url: "#Computer_science"
+          - list
+        - listitem:
+          - link "Challenges":
+            - /url: "#Challenges"
+          - list
+    - listitem:
+      - link "Studies of predictive coding":
+        - /url: "#Studies_of_predictive_coding"
+      - button "Toggle Studies of predictive coding subsection" [expanded]
+      - list:
+        - listitem:
+          - link "EEG/ERP":
+            - /url: "#EEG/ERP"
+          - list
+    - listitem:
+      - link "See also":
+        - /url: "#See_also"
+      - list
+    - listitem:
+      - link "References":
+        - /url: "#References"
+      - list
+- main:
+  - heading "Predictive coding" [level=1]
+  - button "9 languages"
+  - navigation "Namespaces":
+    - list:
+      - listitem:
+        - link "Article":
+          - /url: /wiki/Predictive_coding
+      - listitem:
+        - link "Talk":
+          - /url: /wiki/Talk:Predictive_coding
+  - navigation "Views":
+    - list:
+      - listitem:
+        - link "Read":
+          - /url: /wiki/Predictive_coding
+      - listitem:
+        - link "Edit":
+          - /url: /w/index.php?title=Predictive_coding&action=edit
+      - listitem:
+        - link "View history":
+          - /url: /w/index.php?title=Predictive_coding&action=history
+      - listitem:
+        - link "Save":
+          - /url: "#"
+  - navigation "Page tools":
+    - button "Tools"
+  - navigation "Appearance":
+    - text: Appearance
+    - button "Hide Appearance": hide
+    - text: Text
+    - list:
+      - listitem:
+        - radio "Small"
+        - text: Small
+        - radio "Standard" [checked]
+        - text: Standard
+        - radio "Large"
+        - text: Large
+    - text: Width
+    - list:
+      - listitem:
+        - radio "Standard" [checked]
+        - text: Standard
+        - radio "Wide"
+        - text: Wide
+    - text: Color
+    - list:
+      - listitem:
+        - radio "Automatic"
+        - text: Automatic
+        - radio "Light" [checked]
+        - text: Light
+        - radio "Dark"
+        - text: Dark
+  - text: From Wikipedia, the free encyclopedia
+  - note:
+    - text: For the speech processing technology, see
+    - link "Linear predictive coding":
+      - /url: https://en.wikipedia.org/wiki/Linear_predictive_coding
+    - text: .
+  - paragraph:
+    - text: In
+    - link "neuroscience":
+      - /url: https://en.wikipedia.org/wiki/Neuroscience
+    - text: ","
+    - link "psychology":
+      - /url: https://en.wikipedia.org/wiki/Psychology
+    - text: and
+    - link "cognitive science":
+      - /url: https://en.wikipedia.org/wiki/Cognitive_science
+    - text: ", predictive coding (also known as predictive processing) is a theory of"
+    - link "brain":
+      - /url: https://en.wikipedia.org/wiki/Brain
+    - text: function which postulates that the brain is constantly generating and updating a "
+    - link "mental model":
+      - /url: https://en.wikipedia.org/wiki/Mental_model
+    - text: "\" of the environment. According to the theory, such a mental model is used to predict input signals from the"
+    - link "senses":
+      - /url: https://en.wikipedia.org/wiki/Sense
+    - text: that are then compared with the actual input signals from those senses. Predictive coding is one member of a wider set of theories that follow the
+    - link "Bayesian brain hypothesis":
+      - /url: https://en.wikipedia.org/wiki/Bayesian_approaches_to_brain_function
+    - text: .
+  - region "Origins":
+    - heading "Origins" [level=2]
+    - link "edit":
+      - /url: /w/index.php?title=Predictive_coding&action=edit&section=1
+    - paragraph:
+      - text: Theoretical ancestors to predictive coding date back as early as 1860 with
+      - link "Helmholtz":
+        - /url: https://en.wikipedia.org/wiki/Helmholtz
+      - text: "'s concept of"
+      - link "unconscious inference":
+        - /url: https://en.wikipedia.org/wiki/Unconscious_inference
+      - text: .
+      - superscript:
+        - link "[1]":
+          - /url: "#cite_note-1"
+      - text: Unconscious inference refers to the idea that the human brain fills in visual information to make sense of a scene. For example, if something is relatively smaller than another object in the visual field, the brain uses that information as a likely cue of depth, such that the perceiver ultimately (and involuntarily) experiences depth. The understanding of perception as the interaction between sensory stimuli (bottom-up) and conceptual knowledge (top-down) continued to be established by
+      - link "Jerome Bruner":
+        - /url: https://en.wikipedia.org/wiki/Jerome_Bruner
+      - text: who, starting in the 1940s, studied the ways in which needs, motivations and expectations influence perception, research that came to be known as 'New Look' psychology. In 1981,
+      - link "McClelland":
+        - /url: https://en.wikipedia.org/wiki/James_McClelland_(psychologist)
+      - text: and
+      - link "Rumelhart":
+        - /url: https://en.wikipedia.org/wiki/David_Rumelhart
+      - text: examined the interaction between processing features (lines and contours) which form letters, which in turn form words.
+      - superscript:
+        - link "[2]":
+          - /url: "#cite_note-2"
+      - text: While the features suggest the presence of a word, they found that when letters were situated in the context of a word, people were able to identify them faster than when they were situated in a non-word without semantic context. McClelland and Rumelhart's parallel processing model describes perception as the meeting of top-down (conceptual) and bottom-up (sensory) elements.
+    - paragraph:
+      - text: In the late 1990s, the idea of top-down and bottom-up processing was translated into a computational model of vision by
+      - link "Rao":
+        - /url: https://en.wikipedia.org/wiki/Rajesh_Rao
+      - text: and
+      - link "Ballard":
+        - /url: https://en.wikipedia.org/wiki/Dana_H._Ballard
+      - text: .
+      - superscript:
+        - link "[3]":
+          - /url: "#cite_note-rb-3"
+      - text: Their paper demonstrated that there could be a
+      - link "generative model":
+        - /url: https://en.wikipedia.org/wiki/Generative_model
+      - text: of a scene (top-down processing), which would receive feedback via error signals (how much the visual input varied from the prediction), which would subsequently lead to updating the prediction. The computational model was able to replicate well-established receptive field effects, as well as less understood extra-classical receptive field effects such as
+      - link "end-stopping":
+        - /url: https://en.wikipedia.org/wiki/Hypercomplex_cell
+      - text: .
+    - paragraph:
+      - text: In 2004,
+      - superscript:
+        - link "[4]":
+          - /url: "#cite_note-4"
+      - text: Rick Grush proposed a model of neural perceptual processing, the
+      - link "emulation theory of representation":
+        - /url: https://en.wikipedia.org/wiki/Emulation_theory_of_representation
+      - text: ", according to which the brain constantly generates predictions based on a generative model (what Grush called an ‘emulator’) and compares that prediction to the actual sensory input. The difference, or ‘sensory residual’, would then be used to update the model so as to produce a more accurate estimate of the perceived domain. On Grush’s account, the top-down and bottom-up signals would be combined in a way sensitive to the expected noise (aka uncertainty) in the bottom-up signal, so that in situations in which the sensory signal was known to be less trustworthy, the top-down prediction would be given greater weight, and vice versa. The emulation framework was also shown to be hierarchical, with modality-specific emulators providing top-down expectations for sensory signals as well as higher-level emulators providing expectations of the distal causes of those signals. Grush applied the theory to"
+      - link "visual perception":
+        - /url: https://en.wikipedia.org/wiki/Visual_perception
+      - text: ", visual and"
+      - link "motor imagery":
+        - /url: https://en.wikipedia.org/wiki/Motor_imagery
+      - text: ", language, and theory of mind phenomena."
+  - region "General framework":
+    - heading "General framework" [level=2]
+    - link "edit":
+      - /url: /w/index.php?title=Predictive_coding&action=edit&section=2
+    - figure "Conceptual Schematic of Predictive Coding with 2 levels":
+      - link:
+        - /url: https://en.wikipedia.org/wiki/File:PredictiveCodingX2.svg
+        - img
+      - text: Conceptual Schematic of Predictive Coding with 2 levels
+    - paragraph:
+      - text: Predictive coding was initially developed as a model of the
+      - link "sensory system":
+        - /url: https://en.wikipedia.org/wiki/Sensory_system
+      - text: ", where the brain solves the problem of modelling distal causes of sensory input through a version of"
+      - link "Bayesian inference":
+        - /url: https://en.wikipedia.org/wiki/Bayesian_inference
+      - text: . It assumes that the brain maintains active internal representations of the distal causes, which enable it to predict the sensory inputs.
+      - superscript:
+        - link "[5]":
+          - /url: "#cite_note-:0-5"
+      - text: A comparison between predictions and sensory input yields a difference measure (e.g. prediction error, free energy, or surprise) which, if it is sufficiently large beyond the levels of expected statistical noise, will cause the internal model to update so that it better predicts sensory input in the future.
+    - paragraph: If, instead, the model accurately predicts driving sensory signals, activity at higher levels cancels out activity at lower levels, and the internal model remains unchanged. Thus, predictive coding inverts the conventional view of perception as a mostly bottom-up process, suggesting that it is largely constrained by prior predictions, where signals from the external world only shape perception to the extent that they are propagated up the cortical hierarchy in the form of prediction error.
+    - paragraph:
+      - text: Prediction errors can not only be used for inferring distal causes, but also for
+      - link "learning":
+        - /url: https://en.wikipedia.org/wiki/Unsupervised_learning
+      - text: them via
+      - link "neural plasticity":
+        - /url: https://en.wikipedia.org/wiki/Neural_plasticity
+      - text: .
+      - superscript:
+        - link "[3]":
+          - /url: "#cite_note-rb-3"
+      - text: Here the idea is that the
+      - link "representations":
+        - /url: https://en.wikipedia.org/wiki/Neural_coding
+      - text: learned by cortical neurons reflect the
+      - link "statistical regularities":
+        - /url: https://en.wikipedia.org/wiki/Efficient_coding_hypothesis#Natural_images_and_statistics
+      - text: in the sensory data. This idea is also present in many other theories of neural learning, such as
+      - link "sparse coding":
+        - /url: https://en.wikipedia.org/wiki/Sparse_coding
+      - text: ", with the central difference being that in predictive coding not only the connections to sensory inputs are learned (i.e., the"
+      - link "receptive field":
+        - /url: https://en.wikipedia.org/wiki/Receptive_field
+      - text: ), but also top-down predictive connections from higher-level representations. This makes predictive coding similar to some other models of hierarchical learning, such as
+      - link "Helmholtz machines":
+        - /url: https://en.wikipedia.org/wiki/Helmholtz_machines
+      - text: and
+      - link "Deep belief networks":
+        - /url: https://en.wikipedia.org/wiki/Deep_belief_network
+      - text: ", which however employ different learning algorithms. Thus, the dual use of prediction errors for both inference and learning is one of the defining features of predictive coding."
+      - superscript:
+        - link "[6]":
+          - /url: "#cite_note-6"
+    - region "Precision weighting":
+      - heading "Precision weighting" [level=3]
+      - link "edit":
+        - /url: /w/index.php?title=Predictive_coding&action=edit&section=3
+      - paragraph:
+        - text: The precision of incoming sensory input is their predictability based on
+        - link "signal noise":
+          - /url: https://en.wikipedia.org/wiki/Noise_(signal_processing)
+        - text: and other factors. Estimates of the precision are crucial for effectively minimizing prediction error, as it allows to weight sensory inputs and predictions according to their reliability.
+        - superscript:
+          - link "[7]":
+            - /url: "#cite_note-7"
+        - text: For instance, the noise in the visual signal varies between dawn and dusk, such that greater conditional confidence is assigned to sensory prediction errors in broad daylight than at nightfall.
+        - superscript:
+          - link "[8]":
+            - /url: "#cite_note-8"
+        - text: Similar approaches are successfully used in other algorithms performing
+        - link "Bayesian inference":
+          - /url: https://en.wikipedia.org/wiki/Bayesian_inference
+        - text: ", e.g., for"
+        - link "Bayesian filtering":
+          - /url: https://en.wikipedia.org/wiki/Bayesian_filtering
+        - text: in the
+        - link "Kalman filter":
+          - /url: https://en.wikipedia.org/wiki/Kalman_filter
+        - text: .
+      - paragraph:
+        - text: It has also been proposed that such weighting of prediction errors in proportion to their estimated precision is, in essence,
+        - link "attention":
+          - /url: https://en.wikipedia.org/wiki/Attention
+        - text: ","
+        - superscript:
+          - link "[9]":
+            - /url: "#cite_note-kf-9"
+        - text: and that the process of devoting attention may be neurobiologically accomplished by
+        - link "ascending reticular activating systems":
+          - /url: https://en.wikipedia.org/wiki/Reticular_activating_system
+        - text: (ARAS) optimizing the “gain” of prediction error units. However, it has also been argued that precision weighting can only explain “endogenous spatial attention”, but not other forms of attention.
+        - superscript:
+          - link "[10]":
+            - /url: "#cite_note-10"
+    - region "Active inference":
+      - heading "Active inference" [level=3]
+      - link "edit":
+        - /url: /w/index.php?title=Predictive_coding&action=edit&section=4
+      - paragraph:
+        - text: The same principle of prediction error minimization has been used to provide an account of behavior in which motor actions are not commands but descending proprioceptive predictions. In this scheme of
+        - link "active inference":
+          - /url: https://en.wikipedia.org/wiki/Active_inference
+        - text: ", classical reflex arcs are coordinated so as to selectively sample sensory input in ways that better fulfill predictions, thereby minimizing proprioceptive prediction errors."
+        - superscript:
+          - link "[9]":
+            - /url: "#cite_note-kf-9"
+        - text: Indeed, Adams et al. (2013) review evidence suggesting that this view of hierarchical predictive coding in the motor system provides a principled and neurally plausible framework for explaining the agranular organization of the motor cortex.
+        - superscript:
+          - link "[11]":
+            - /url: "#cite_note-:1-11"
+        - text: "This view suggests that “perceptual and motor systems should not be regarded as separate but instead as a single active inference machine that tries to predict its sensory input in all domains: visual, auditory, somatosensory, interoceptive and, in the case of the motor system, proprioceptive.”"
+        - superscript:
+          - link "[11]":
+            - /url: "#cite_note-:1-11"
+    - region "Dual process theory":
+      - heading "Dual process theory" [level=3]
+      - link "edit":
+        - /url: /w/index.php?title=Predictive_coding&action=edit&section=5
+      - paragraph:
+        - text: The
+        - link "dual process theory":
+          - /url: https://en.wikipedia.org/wiki/Dual_process_theory
+        - text: of automatic and conscious cognitive processes lays the groundwork of understanding the operation of the human mind in psychology.
+        - superscript:
+          - link "[12]":
+            - /url: "#cite_note-doi.org-12"
+        - superscript:
+          - link "[13]":
+            - /url: "#cite_note-13"
+        - superscript:
+          - link "[14]":
+            - /url: "#cite_note-:2-14"
+        - text: Ideas related to dual process theories can be traced to William James’s work in 1890, which distinguished between habitual processes, based on automatic associations formed through experience, and voluntary processes, involving more effortful, conscious reasoning. It reflects a more hierarchical and conscious reasoning that represents a more willful process. These initial concepts of automatic and voluntary cognitive processes map onto modern dual process theory, conceptualized by many psychologists.
+        - superscript:
+          - link "[14]":
+            - /url: "#cite_note-:2-14"
+        - superscript:
+          - link "[12]":
+            - /url: "#cite_note-doi.org-12"
+      - paragraph:
+        - text: Some researchers have drawn parallels between dual process theories and predictive coding. In this view, automatic processing (often termed “system 1”) is compared to the initial processing of sensory information, whereas deliberate processing (“system 2”) is compared to the active maintenance of internal representations and the comparison between those representations and sensory input. Specifically, as noted by Jonathan Evans,
+        - superscript:
+          - link "[15]":
+            - /url: "#cite_note-15"
+        - text: system 2 of the dual process theory, which is characterized by a reflective process that allows an individual to override the intuitive process (i.e., initial perception of the input), closely aligns with the computation of the prediction error (i.e., discrepancy between expected value and the actual outcome). Although the process of active maintenance of internal representation, the constant monitoring of the conflict between new experiences and the internal representation, and the shifting of the posterior (i.e., updated belief after combining the prior belief and the actual evidence) is not uniquely differentiated in the dual-process model, the shared mechanism that requires a more deliberate and effortful cognitive process is captured by System 2.
+    - region "Mental representation":
+      - heading "Mental representation" [level=3]
+      - link "edit":
+        - /url: /w/index.php?title=Predictive_coding&action=edit&section=6
+      - paragraph:
+        - text: Representation in the field of
+        - link "cognitive psychology":
+          - /url: https://en.wikipedia.org/wiki/Cognitive_psychology
+        - text: and philosophy refers to the mental encoding of external stimuli. Specifically, it is defined as a hypothetical internal cognitive symbol that represents external reality or its abstractions (for more information about representation, see
+        - link "Mental Representation":
+          - /url: https://en.wikipedia.org/wiki/Mental_representation#Decoding_mental_representation_in_cognitive_psychology
+        - text: ). In the field of philosophy, mental representation is treated as a mediator between the real world and the observer (for more information, see
+        - link "Philosophy of Mind":
+          - /url: https://en.wikipedia.org/wiki/Philosophy_of_mind
+        - text: ). The field of cognitive psychology has attempted to test this concept by using neuroimaging methods, with the most common methods being
+        - link "functional magnetic resonance imaging":
+          - /url: https://en.wikipedia.org/wiki/Functional_magnetic_resonance_imaging
+        - text: (fMRI). This method involves looking at people’s brain activity related to external stimuli (such as showing them a picture).
+        - superscript:
+          - link "[16]":
+            - /url: "#cite_note-16"
+      - paragraph:
+        - text: In
+        - link "computational neuroscience":
+          - /url: https://en.wikipedia.org/wiki/Computational_neuroscience
+        - text: ", active predictive coding models typically include representations of visual stimuli as well as representations of goal-directed behavior. These representations interact to adapt to and learn new concepts."
+        - superscript:
+          - link "[17]":
+            - /url: "#cite_note-17"
+        - text: Some work has attempted to link findings in neuroscience and cognitive psychology by examining how prediction errors change over time. Changes in prediction error have been interpreted as evidence that internal representations are constantly adjusted in response to new sensory input, so that they better match events in the external world.
+  - region "Neural theory in predictive coding":
+    - heading "Neural theory in predictive coding" [level=2]
+    - link "edit":
+      - /url: /w/index.php?title=Predictive_coding&action=edit&section=7
+    - paragraph:
+      - text: Much of the early work that applied a predictive coding framework to neural mechanisms came from sensory processing, particularly in the
+      - link "visual cortex":
+        - /url: https://en.wikipedia.org/wiki/Visual_cortex
+      - text: .
+      - superscript:
+        - link "[3]":
+          - /url: "#cite_note-rb-3"
+      - superscript:
+        - link "[18]":
+          - /url: "#cite_note-bastos-18"
+      - text: "These theories assume that the cortical architecture can be divided into hierarchically stacked levels, which correspond to different cortical regions. Every level is thought to house (at least) two types of neurons: “prediction neurons”, which aim to predict the bottom-up inputs to the current level, and \"error neurons\", which signal the difference between input and prediction. These neurons are thought to be mainly non-superficial and superficial"
+      - link "pyramidal neurons":
+        - /url: https://en.wikipedia.org/wiki/Pyramidal_neurons
+      - text: ", while"
+      - link "interneurons":
+        - /url: https://en.wikipedia.org/wiki/Interneuron#Cortex
+      - text: take up different functions.
+      - superscript:
+        - link "[18]":
+          - /url: "#cite_note-bastos-18"
+    - paragraph:
+      - text: Within cortical regions, there is evidence that different
+      - link "cortical layers":
+        - /url: https://en.wikipedia.org/wiki/Cerebral_cortex#Layers
+      - text: may facilitate the integration of feedforward and feed-backward projections across hierarchies.
+      - superscript:
+        - link "[18]":
+          - /url: "#cite_note-bastos-18"
+      - text: These cortical layers have therefore been assumed to be central in the computation of predictions and prediction errors, with the basic unit being a
+      - link "cortical column":
+        - /url: https://en.wikipedia.org/wiki/Cortical_column
+      - text: .
+      - superscript:
+        - link "[18]":
+          - /url: "#cite_note-bastos-18"
+      - superscript:
+        - link "[19]":
+          - /url: "#cite_note-Bennett2020-19"
+      - text: A common view is that
+      - superscript:
+        - link "[18]":
+          - /url: "#cite_note-bastos-18"
+      - superscript:
+        - link "[20]":
+          - /url: "#cite_note-20"
+    - list:
+      - listitem: error neurons reside in supragranular layers 2 and 3, since these neurons show sparse activity and tend to respond to unexpected events,
+      - listitem: prediction neurons reside in deep layer 5, where many neurons exhibit dense responses,
+      - listitem:
+        - text: precision weighting might be implemented through diverse mechanism, such as
+        - link "neuromodulators":
+          - /url: https://en.wikipedia.org/wiki/Neuromodulators
+        - text: or long range projections from other brain areas (e.g.,
+        - link "thalamus":
+          - /url: https://en.wikipedia.org/wiki/Thalamus
+        - text: ).
+    - paragraph:
+      - text: However, thus far there is no consensus on how the brain most likely implements predictive coding. Some theories, for example, propose that supragranular layers contain, not only error, but also prediction neurons.
+      - superscript:
+        - link "[18]":
+          - /url: "#cite_note-bastos-18"
+      - text: It is also still debated through which mechanisms error neurons might compute the prediction error.
+      - superscript:
+        - link "[21]":
+          - /url: "#cite_note-millidgereview-21"
+      - text: Since prediction errors can be both negative and positive, but biological neurons can only show positive activity, more complex error coding schemes are required. To circumvent this problem, more recent theories have proposed that error computation might take place in neural
+      - link "dendrites":
+        - /url: https://en.wikipedia.org/wiki/Dendrites
+      - text: instead.
+      - superscript:
+        - link "[22]":
+          - /url: "#cite_note-22"
+      - superscript:
+        - link "[23]":
+          - /url: "#cite_note-23"
+      - text: The neural architecture and computations proposed in these dendritic theories are similar to what has been proposed in
+      - link "Hierarchical temporal memory":
+        - /url: https://en.wikipedia.org/wiki/Hierarchical_temporal_memory
+      - text: theory of cortex.
+  - region "Applying predictive coding":
+    - heading "Applying predictive coding" [level=2]
+    - link "edit":
+      - /url: /w/index.php?title=Predictive_coding&action=edit&section=8
+    - region "Perception":
+      - heading "Perception" [level=3]
+      - link "edit":
+        - /url: /w/index.php?title=Predictive_coding&action=edit&section=9
+      - paragraph:
+        - text: The empirical evidence for predictive coding is most robust for perceptual processing. As early as 1999, Rao and Ballard proposed a hierarchical
+        - link "visual processing":
+          - /url: https://en.wikipedia.org/wiki/Visual_processing
+        - text: model in which higher-order visual cortical area sends down predictions and the feedforward connections carry the residual errors between the predictions and the actual lower-level activities.
+        - superscript:
+          - link "[3]":
+            - /url: "#cite_note-rb-3"
+        - text: According to this model, each level in the hierarchical model network (except the lowest level, which represents the image) attempts to predict the responses at the next lower level via feedback connections, and the error signal is used to correct the estimate of the input signal at each level concurrently.
+        - superscript:
+          - link "[3]":
+            - /url: "#cite_note-rb-3"
+        - text: Emberson et al. established the top-down modulation in infants using a cross-modal audiovisual omission paradigm, determining that even infant brains have expectation about future sensory input that is carried downstream from visual cortices and are capable of expectation-based feedback.
+        - superscript:
+          - link "[24]":
+            - /url: "#cite_note-24"
+        - text: Functional near-infrared spectroscopy (fNIRS) data showed that infant
+        - link "occipital cortex":
+          - /url: https://en.wikipedia.org/wiki/Occipital_cortex
+        - text: responded to unexpected visual omission (with no visual information input) but not to expected visual omission. These results establish that in a hierarchically organized perception system, higher-order neurons send down predictions to lower-order neurons, which in turn sends back up the prediction error signal.
+    - region "Interoception":
+      - heading "Interoception" [level=3]
+      - link "edit":
+        - /url: /w/index.php?title=Predictive_coding&action=edit&section=10
+      - note:
+        - text: "Main article:"
+        - link "Interoception":
+          - /url: https://en.wikipedia.org/wiki/Interoception
+      - paragraph:
+        - text: There have been several competing models for the role of predictive coding in
+        - link "interoception":
+          - /url: https://en.wikipedia.org/wiki/Interoception
+        - text: .
+      - paragraph:
+        - text: In 2013,
+        - link "Anil Seth":
+          - /url: https://en.wikipedia.org/wiki/Anil_Seth
+        - text: proposed that our subjective feeling states, otherwise known as emotions, are generated by predictive models that are actively built out of causal interoceptive appraisals.
+        - superscript:
+          - link "[25]":
+            - /url: "#cite_note-as-25"
+        - text: In relation to how we attribute internal states of others to causes, Sasha Ondobaka, James Kilner, and
+        - link "Karl Friston":
+          - /url: https://en.wikipedia.org/wiki/Karl_Friston
+        - text: (2015) proposed that the
+        - link "free energy principle":
+          - /url: https://en.wikipedia.org/wiki/Free_energy_principle
+        - text: requires the brain to produce a continuous series of predictions with the goal of reducing the amount of prediction error that manifests as “free energy”.
+        - superscript:
+          - link "[26]":
+            - /url: "#cite_note-26"
+        - text: These errors are then used to model anticipatory information about what the state of the outside world will be and attributions of causes of that world state, including understanding of causes of others’ behavior. This is especially necessary because, to create these attributions, our multimodal sensory systems need interoceptive predictions to organize themselves. Therefore, Ondobaka posits that predictive coding is key to understanding other people's internal states.
+      - paragraph:
+        - text: In 2015,
+        - link "Lisa Feldman Barrett":
+          - /url: https://en.wikipedia.org/wiki/Lisa_Feldman_Barrett
+        - text: and W. Kyle Simmons proposed the Embodied Predictive Interoception Coding model, a framework that unifies Bayesian active inference principles with a physiological framework of corticocortical connections.
+        - superscript:
+          - link "[27]":
+            - /url: "#cite_note-BarretSimmons2015-27"
+        - text: Using this model, they posited that agranular visceromotor cortices are responsible for generating predictions about interoception, thus, defining the experience of interoception.
+      - paragraph:
+        - text: Contrary to the inductive notion that emotion categories are biologically distinct, Barrett proposed later the theory of constructed emotion, which is the account that a biological emotion category is constructed based on a conceptual category—the accumulation of instances sharing a goal.
+        - superscript:
+          - link "[28]":
+            - /url: "#cite_note-28"
+        - superscript:
+          - link "[29]":
+            - /url: "#cite_note-29"
+        - text: In a predictive coding model, Barrett hypothesizes that, in interoception, our brains regulate our bodies by activating "embodied simulations" (full-bodied representations of sensory experience) to anticipate what our brains predict that the external world will throw at us sensorially and how we will respond to it with action. These simulations are either preserved if, based on our brain's predictions, they prepare us well for what actually subsequently occurs in the external world, or they, and our predictions, are adjusted to compensate for their error in comparison to what actually occurs in the external world and how well-prepared we were for it. Then, in a trial-error-adjust process, our bodies find similarities in goals among certain successful anticipatory simulations and group them together under conceptual categories. Every time a new experience arises, our brains use this past trial-error-adjust history to match the new experience to one of the categories of accumulated corrected simulations that it shares the most similarity with. Then, they apply the corrected simulation of that category to the new experience in the hopes of preparing our bodies for the rest of the experience. If it does not, the prediction, the simulation, and perhaps the boundaries of the conceptual category are revised in the hopes of higher accuracy next time, and the process continues. Barrett hypothesizes that, when prediction error for a certain category of simulations for x-like experiences is minimized, what results is a correction-informed simulation that the body will reenact for every x-like experience, resulting in a correction-informed full-bodied representation of sensory experience—an emotion. In this sense, Barrett proposes that we construct our emotions because the conceptual category framework our brains use to compare new experiences, and to pick the appropriate predictive sensory simulation to activate, is built on the go.
+    - region "Human development":
+      - heading "Human development" [level=3]
+      - link "edit":
+        - /url: /w/index.php?title=Predictive_coding&action=edit&section=11
+      - paragraph:
+        - text: "From a developmental perspective, predictive coding has been examined in relation to the biological maturation of the brain systems involved in sensation and cognition, highlighting how the brain’s capacity to generate and update predictions evolves across early life. Evidence from neonatal studies demonstrates that prediction error mechanisms emerge very early in life: event-related potential recordings (patterns of brain activity observed in relation to specific events) show that even newborns differentiate between expected and unexpected sounds, suggesting the presence of a very basic form of sensory prediction."
+        - superscript:
+          - link "[30]":
+            - /url: "#cite_note-30"
+        - superscript:
+          - link "[31]":
+            - /url: "#cite_note-31"
+        - superscript:
+          - link "[32]":
+            - /url: "#cite_note-32"
+        - text: As children grow, these predictive capacities become more sophisticated as their brains mature and they gain experience (see more detailed information in
+        - link "Development of the nervous system":
+          - /url: https://en.wikipedia.org/wiki/Development_of_the_nervous_system
+        - text: ). Research across later human developmental stages indicates that the development of abilities to direct and control attention and the inferential reasoning process occur together, as repeated interactions with the environment strengthen the brain’s internal models of sensory regularities
+        - superscript:
+          - link "[33]":
+            - /url: "#cite_note-33"
+        - superscript:
+          - link "[34]":
+            - /url: "#cite_note-34"
+        - superscript:
+          - link "[35]":
+            - /url: "#cite_note-35"
+        - text: (for more information on the sophistication and specialization of neural connections across developmental stages, see
+        - link "Synaptic pruning":
+          - /url: https://en.wikipedia.org/wiki/Synaptic_pruning
+        - text: ). This developmental trajectory has been described as a shift from mainly reactive sensory processing in infancy toward proactive, model-based perception in childhood. As networks of connected brain regions mature, they support top-down modulation, in which prior knowledge shapes how sensory information is processed, and precision weighting, which refers to how strongly prior expectations versus new sensory input are taken into account (see Precision Weighting section of this Wikipedia page). Altogether, this line of work has been interpreted as suggesting that predictive coding may contribute to the development of efficient perception, attention, and learning across childhood, providing a computational framework for understanding how experience shapes the developing brain.
+      - paragraph:
+        - text: Studies of predictive coding in a developmental context often involve using repetition suppression (a reduction in a specific pattern of brain activity observed when someone is exposed to the same stimuli repeatedly), as it is commonly treated as a measure of reduced prediction error. In other words, diminished prediction error would indicate that the participant has been updating their mental representation (i.e., expectation) to be closer to the presented stimuli. Therefore, examination of the development of repetition suppression has been treated as a proxy for the development of predictive inference and mental representation. The application of predictive coding in human development is not without its limitations. For instance, most research studies testing predictive coding through neural measures (e.g.,
+        - link "event-related brain potentials":
+          - /url: https://en.wikipedia.org/wiki/Event-related_potential
+        - text: ) require responses from the participant, which is not possible for infants. Furthermore, developmental changes in the anatomy and network of the brain make the interpretations of prediction error more complex, which warrants caution in the interpretations of the current literature.
+        - superscript:
+          - link "[36]":
+            - /url: "#cite_note-36"
+      - region "Neurodevelopmental disorders":
+        - heading "Neurodevelopmental disorders" [level=4]
+        - link "edit":
+          - /url: /w/index.php?title=Predictive_coding&action=edit&section=12
+        - paragraph:
+          - text: Differences in predictive coding processes have been proposed to play a role in neurodevelopmental disorders, such as
+          - link "autism spectrum disorders":
+            - /url: https://en.wikipedia.org/wiki/Autism_spectrum_disorders
+          - text: and
+          - link "Attention-Deficit Hyperactivity Disorder (ADHD)":
+            - /url: https://en.wikipedia.org/wiki/Attention-deficit_hyperactivity_disorder_(ADHD)
+          - text: . Given the role of predictive coding in guiding the perception of the environment as well as further interaction with the environment, some authors have suggested that differences in attention and cognitive processes related to predictive coding could serve as potential biomarkers, or biological correlates, for understanding neurodevelopmental disorders.
+          - superscript:
+            - link "[37]":
+              - /url: "#cite_note-37"
+        - paragraph:
+          - text: Under typical development, the predictive coding framework suggests that perception and interpretation of the perceived information rely on higher-order cognitive processes that minimize prediction error by continuously adjusting expectations to match incoming sensory input. According to predictive coding accounts, individuals with neurodevelopmental disorders, such as
+          - link "autism spectrum disorder (ASD)":
+            - /url: https://en.wikipedia.org/wiki/Autism
+          - text: and
+          - link "ADHD":
+            - /url: https://en.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder
+          - text: ", may show imbalances in how much weight is given to prior expectations versus incoming sensory evidence—a phenomenon sometimes referred to as precision weighting dysfunction."
+          - superscript:
+            - link "[38]":
+              - /url: "#cite_note-38"
+          - text: For example, in autism, research studies suggest that prior beliefs may be underweighted, leading to an overreliance on moment-to-moment sensory input and difficulties filtering out irrelevant stimuli, which manifests as sensory hypersensitivity and reduced ability to account for context when processing the stimulus.
+          - superscript:
+            - link "[39]":
+              - /url: "#cite_note-39"
+          - text: Across disorders, such differences have been proposed to lead to less accurate internal representations, which may impair the brain’s ability to form accurate predictions about social cues, rewards, and environments. As a result, predictive coding abnormalities have been proposed as a possible cognitive model that could help link diverse symptom profiles in neurodevelopmental conditions to underlying differences in hierarchical information processing and learning.
+    - region "Psychopathology":
+      - heading "Psychopathology" [level=3]
+      - link "edit":
+        - /url: /w/index.php?title=Predictive_coding&action=edit&section=13
+      - paragraph: Altered predictive coding in psychological disorders has received wide attention, likely in an attempt to explain how symptoms of psychological disorders occur. Below are the descriptions of the current research looking at how problems with predictive coding may contribute to different psychological disorders.
+      - paragraph:
+        - link "Psychotic Disorders":
+          - /url: https://en.wikipedia.org/wiki/Psychotic_disorders
+        - text: . Psychotic disorders are characterized by symptoms of hallucination (seeing, hearing, feeling, smelling, or tasting something that is not actually there) and delusion (a strongly held false belief that persists despite clear conflicting evidence). In applications of predictive coding, a mismatch between priors and prediction errors may explain these psychotic symptoms.
+        - superscript:
+          - link "[40]":
+            - /url: "#cite_note-40"
+        - superscript:
+          - link "[41]":
+            - /url: "#cite_note-41"
+        - text: "There are three ways in which impaired predictive coding might contribute to these symptoms: 1) overweighing of sensory prediction errors, 2) weakened top-down priors, and 3) disrupted hierarchical communication between frontal and sensory regions."
+        - superscript:
+          - link "[42]":
+            - /url: "#cite_note-ReferenceA-42"
+        - text: However, research disentangling different contributors to prediction error is limited.
+      - paragraph:
+        - text: Unlike typical conditions, where perception depends on balancing prior expectations (top-down predictions) with sensory evidence (bottom-up input), weighted by their precision, or estimated reliability, some studies show evidence that precision weighting may be dysregulated in people with psychosis, which leads to either underweighted priors or overweighted sensory prediction errors.
+        - superscript:
+          - link "[43]":
+            - /url: "#cite_note-:3-43"
+        - text: "Under this account, internal noise may be misinterpreted as meaningful sensory data, which could contribute to hallucinations, and spurious associations may contribute to delusional beliefs that are resistant to updating. Neurophysiological evidence supports this imbalance: individuals with schizophrenia show reduced mismatch negativity (MMN) and impaired prediction-error signaling in frontotemporal circuits of the brain, indicating failures to suppress or appropriately update sensory predictions."
+        - superscript:
+          - link "[42]":
+            - /url: "#cite_note-ReferenceA-42"
+        - superscript:
+          - link "[44]":
+            - /url: "#cite_note-44"
+      - paragraph:
+        - text: At higher cognitive levels, some researchers link predictive coding accounts to the concept of aberrant salience, which refers to the attribution of undue importance to stimuli that would typically be considered irrelevant. This mechanism aligns with dopaminergic dysfunction, as
+        - link "dopamine":
+          - /url: https://en.wikipedia.org/wiki/Dopamine
+        - text: is hypothesized to encode the precision of prediction errors; hyperdopaminergic states amplify noisy error signals, fueling delusional inferences and unstable perception. Together, these findings have been interpreted as consistent with the idea that psychosis may involve a breakdown in hierarchical predictive coding, in which disturbances in both low-level sensory prediction and high-level belief formation interact to produce characteristic symptoms.
+        - superscript:
+          - link "[43]":
+            - /url: "#cite_note-:3-43"
+      - paragraph:
+        - link "Eating Disorders":
+          - /url: https://en.wikipedia.org/wiki/Eating_disorder
+        - text: . The predictive coding framework has been applied to the study of eating disorders. In this approach, some theorists propose that disordered eating behaviors may partly arise from differences in interoception, the perception of internal bodily signals. Studies of interoception in the eating disorder field have focused on gastrointestinal
+        - link "interoception":
+          - /url: https://en.wikipedia.org/wiki/Interoception
+        - text: ", which is defined as the process by which the nervous system detects and integrates signals originating from the gastrointestinal system. Specifically, recent studies started focusing on the relationships between different facets of gastrointestinal interoception profiles and various disordered eating behaviors (e.g.,"
+        - link "binge eating":
+          - /url: https://en.wikipedia.org/wiki/Binge_eating
+        - text: ","
+        - link "restrictive eating":
+          - /url: https://en.wikipedia.org/wiki/Avoidant/restrictive_food_intake_disorder
+        - text: ), warranting the utility of a predictive coding framework in furthering the understanding of the mechanisms that drive disordered eating behaviors.
+        - superscript:
+          - link "[45]":
+            - /url: "#cite_note-45"
+        - superscript:
+          - link "[46]":
+            - /url: "#cite_note-46"
+        - superscript:
+          - link "[47]":
+            - /url: "#cite_note-47"
+        - superscript:
+          - link "[48]":
+            - /url: "#cite_note-48"
+    - region "Computer science":
+      - heading "Computer science" [level=3]
+      - link "edit":
+        - /url: /w/index.php?title=Predictive_coding&action=edit&section=14
+      - paragraph:
+        - text: With the rising popularity of
+        - link "representation learning":
+          - /url: https://en.wikipedia.org/wiki/Feature_learning
+        - text: ", the theory has also been actively pursued and applied in"
+        - link "machine learning":
+          - /url: https://en.wikipedia.org/wiki/Machine_learning
+        - text: and related fields.
+        - superscript:
+          - link "[49]":
+            - /url: "#cite_note-49"
+        - superscript:
+          - link "[50]":
+            - /url: "#cite_note-50"
+        - superscript:
+          - link "[51]":
+            - /url: "#cite_note-51"
+      - paragraph:
+        - text: Recent work has further explored connections between predictive coding principles and
+        - link "generative models":
+          - /url: https://en.wikipedia.org/wiki/Generative_model
+        - text: ", including"
+        - link "world-model":
+          - /url: https://en.wikipedia.org/wiki/World_model_(artificial_intelligence)
+        - text: approaches in
+        - link "artificial intelligence":
+          - /url: https://en.wikipedia.org/wiki/Artificial_intelligence
+        - text: .
+        - superscript:
+          - link "[52]":
+            - /url: "#cite_note-52"
+        - superscript:
+          - link "[53]":
+            - /url: "#cite_note-:4-53"
+        - superscript:
+          - link "[54]":
+            - /url: "#cite_note-54"
+        - text: These approaches involve related computational concepts, such as prediction-based processing and internal model formation, which have been studied in both neuroscience and artificial intelligence research.
+        - superscript:
+          - link "[53]":
+            - /url: "#cite_note-:4-53"
+        - superscript:
+          - link "[55]":
+            - /url: "#cite_note-55"
+    - region "Challenges":
+      - heading "Challenges" [level=3]
+      - link "edit":
+        - /url: /w/index.php?title=Predictive_coding&action=edit&section=15
+      - paragraph:
+        - text: One of the biggest challenges to test predictive coding has been the imprecision of exactly how prediction error minimization works.
+        - superscript:
+          - link "[56]":
+            - /url: "#cite_note-kt-56"
+        - text: In some studies, the increase in
+        - link "BOLD":
+          - /url: https://en.wikipedia.org/wiki/Blood-oxygen-level_dependent_imaging
+        - text: signal has been interpreted as error signal while in others it indicates changes in the input representation.
+        - superscript:
+          - link "[56]":
+            - /url: "#cite_note-kt-56"
+        - text: A crucial question that needs to be addressed is what exactly constitutes error signal and how it is computed at each level of information processing.
+        - superscript:
+          - link "[18]":
+            - /url: "#cite_note-bastos-18"
+        - text: Another challenge that has been posed is predictive coding's computational tractability. According to Kwisthout and van Rooij, the subcomputation in each level of the predictive coding framework potentially hides a computationally intractable problem, which amounts to “intractable hurdles” that computational modelers have yet to overcome.
+        - superscript:
+          - link "[57]":
+            - /url: "#cite_note-57"
+      - paragraph:
+        - text: Future research could focus on clarifying the neurophysiological mechanism and computational model of predictive coding.
+        - superscript:
+          - text: "["
+          - link "according to whom?":
+            - /url: https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Words_to_watch#Unsupported_attributions
+          - text: "]"
+  - region "Studies of predictive coding":
+    - heading "Studies of predictive coding" [level=2]
+    - link "edit":
+      - /url: /w/index.php?title=Predictive_coding&action=edit&section=16
+    - region "EEG/ERP":
+      - heading "EEG/ERP" [level=3]:
+        - link "EEG/ERP":
+          - /url: https://en.wikipedia.org/wiki/Electroencephalography
+      - link "edit":
+        - /url: /w/index.php?title=Predictive_coding&action=edit&section=17
+      - paragraph:
+        - link "Electroencephalography (EEG)":
+          - /url: https://en.wikipedia.org/wiki/Electroencephalography
+        - text: and
+        - link "event-related potential (ERP)":
+          - /url: https://en.wikipedia.org/wiki/Event-related_potential
+        - text: research have been widely used to investigate predictive coding in humans. Within this framework, ERP components are often interpreted as neural markers of prediction-error signaling, generated when sensory input differs from what is expected. For example, the
+        - link "mismatch negativity (MMN)":
+          - /url: https://en.wikipedia.org/wiki/Mismatch_negativity
+        - text: ", elicited by unexpected sounds, reflects automatic detection of prediction violations and adapts with learning and attention. Components related to performance monitoring, such as the"
+        - link "error-related negativity":
+          - /url: https://en.wikipedia.org/wiki/Error-related_negativity
+        - text: (ERN/Ne) and error positivity, have been associated with the discrepancy between the internal representation of the correct response versus actual response.
+        - superscript:
+          - link "[58]":
+            - /url: "#cite_note-58"
+        - superscript:
+          - link "[59]":
+            - /url: "#cite_note-59"
+        - superscript:
+          - link "[60]":
+            - /url: "#cite_note-60"
+        - superscript:
+          - link "[61]":
+            - /url: "#cite_note-61"
+        - text: Later components such as the
+        - link "P300":
+          - /url: https://en.wikipedia.org/wiki/P300_(neuroscience)
+        - text: and feedback-related negativity (FRN) have been linked to higher-order updating of cognitive or reward models. These findings have been interpreted as consistent with predictive coding models in which processing is organized hierarchically, from early perceptual mismatches to more abstract belief revisions.
+      - paragraph:
+        - text: Despite these insights, linking ERP components uniquely to prediction errors remains challenging. ERPs represent aggregate neural activity from overlapping sources, and their amplitudes are influenced by multiple cognitive processes such as attention, novelty, and salience of the stimuli, practice effects, and habituation to the stimuli. For instance, P300 amplitude often reflects general updating or arousal. EEG and ERP paradigms have provided important evidence for predictive processing, although alternative explanations remain. Nonetheless, careful experimental design and model-based analyses are required to distinguish between genuine prediction-error signals from broader cognitive or perceptual influences.
+        - superscript:
+          - link "[62]":
+            - /url: "#cite_note-62"
+  - region "See also":
+    - heading "See also" [level=2]
+    - link "edit":
+      - /url: /w/index.php?title=Predictive_coding&action=edit&section=18
+    - list:
+      - listitem:
+        - link "Error-driven learning":
+          - /url: https://en.wikipedia.org/wiki/Error-driven_learning
+      - listitem:
+        - link "Blue Brain Project":
+          - /url: https://en.wikipedia.org/wiki/Blue_Brain_Project
+      - listitem:
+        - link "Cognitive biology":
+          - /url: https://en.wikipedia.org/wiki/Cognitive_biology
+      - listitem:
+        - link "Cognitive linguistics":
+          - /url: https://en.wikipedia.org/wiki/Cognitive_linguistics
+      - listitem:
+        - link "Cognitive neuropsychology":
+          - /url: https://en.wikipedia.org/wiki/Cognitive_neuropsychology
+      - listitem:
+        - link "Cognitive neuroscience":
+          - /url: https://en.wikipedia.org/wiki/Cognitive_neuroscience
+      - listitem:
+        - link "Cognitive science":
+          - /url: https://en.wikipedia.org/wiki/Cognitive_science
+      - listitem:
+        - link "Conceptual blending":
+          - /url: https://en.wikipedia.org/wiki/Conceptual_blending
+      - listitem:
+        - link "Conceptual metaphor":
+          - /url: https://en.wikipedia.org/wiki/Conceptual_metaphor
+      - listitem:
+        - link "Cortical column":
+          - /url: https://en.wikipedia.org/wiki/Cortical_column
+      - listitem:
+        - link "Embodied bilingual language":
+          - /url: https://en.wikipedia.org/wiki/Embodied_bilingual_language
+      - listitem:
+        - link "Embodied cognitive science":
+          - /url: https://en.wikipedia.org/wiki/Embodied_cognitive_science
+      - listitem:
+        - link "Embodied Embedded Cognition":
+          - /url: https://en.wikipedia.org/wiki/Embodied_Embedded_Cognition
+      - listitem:
+        - link "Embodied music cognition":
+          - /url: https://en.wikipedia.org/wiki/Embodied_music_cognition
+      - listitem:
+        - link "Enactivism":
+          - /url: https://en.wikipedia.org/wiki/Enactivism
+      - listitem:
+        - link "Extended cognition":
+          - /url: https://en.wikipedia.org/wiki/Extended_cognition
+      - listitem:
+        - link "Extended mind thesis":
+          - /url: https://en.wikipedia.org/wiki/Extended_mind_thesis
+      - listitem:
+        - link "Externalism":
+          - /url: https://en.wikipedia.org/wiki/Externalism
+      - listitem:
+        - link "Heuristic":
+          - /url: https://en.wikipedia.org/wiki/Heuristic
+      - listitem:
+        - link "Image schema":
+          - /url: https://en.wikipedia.org/wiki/Image_schema
+      - listitem:
+        - link "Moravec's paradox":
+          - /url: https://en.wikipedia.org/wiki/Moravec's_paradox
+      - listitem:
+        - link "Neuroconstructivism":
+          - /url: https://en.wikipedia.org/wiki/Neuroconstructivism
+      - listitem:
+        - link "Neuropsychology":
+          - /url: https://en.wikipedia.org/wiki/Neuropsychology
+      - listitem:
+        - link "Neurophenomenology":
+          - /url: https://en.wikipedia.org/wiki/Neurophenomenology
+      - listitem:
+        - link "Philosophy of mind":
+          - /url: https://en.wikipedia.org/wiki/Philosophy_of_mind
+      - listitem:
+        - link "Plant cognition":
+          - /url: https://en.wikipedia.org/wiki/Plant_cognition
+      - listitem:
+        - link "Practopoiesis":
+          - /url: https://en.wikipedia.org/wiki/Practopoiesis
+      - listitem:
+        - link "Situated cognition":
+          - /url: https://en.wikipedia.org/wiki/Situated_cognition
+      - listitem:
+        - link "Where Mathematics Comes From":
+          - /url: https://en.wikipedia.org/wiki/Where_Mathematics_Comes_From
+  - region "References":
+    - heading "References" [level=2]
+    - link "edit":
+      - /url: /w/index.php?title=Predictive_coding&action=edit&section=19
+    - list:
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-1"
+          - text: ^
+        - link "\"Helmholtz's Treatise on Physiological Optics - Free\"":
+          - /url: https://web.archive.org/web/20180320133752/http://poseidon.sunyopt.edu/BackusLab/Helmholtz/
+        - text: . 2018-03-20. Archived from
+        - link "the original":
+          - /url: http://poseidon.sunyopt.edu/BackusLab/Helmholtz/
+        - text: on 20 March 2018. Retrieved 2022-01-05.
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-2"
+          - text: ^
+        - text: "McClelland, J. L. & Rumelhart, D. E. (1981). \"An interactive activation model of context effects in letter perception: I. An account of basic findings\". Psychological Review. 88 (5): 375–407."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1037/0033-295X.88.5.375":
+          - /url: https://doi.org/10.1037%2F0033-295X.88.5.375
+        - text: .
+      - listitem:
+        - text: ^
+        - link "Jump up to:":
+          - /url: "#cite_ref-rb_3-0"
+        - link:
+          - /url: "#cite_ref-rb_3-1"
+        - link:
+          - /url: "#cite_ref-rb_3-2"
+        - link:
+          - /url: "#cite_ref-rb_3-3"
+        - link:
+          - /url: "#cite_ref-rb_3-4"
+        - text: "Rao, Rajesh P. N.; Ballard, Dana H. (1999). \"Predictive coding in the visual cortex: A functional interpretation of some extra-classical receptive-field effects\". Nature Neuroscience. 2 (1): 79–87."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1038/4580":
+          - /url: https://doi.org/10.1038%2F4580
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "10195184":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/10195184
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-4"
+          - text: ^
+        - text: Grush, Rick (2004).
+        - 'link "\"The emulation theory of representation: Motor control, imagery, and perception\""':
+          - /url: https://www.cambridge.org/core/product/identifier/S0140525X04000093/type/journal_article
+        - text: ". Behavioral and Brain Sciences. 27 (3): 377–396."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1017/S0140525X04000093":
+          - /url: https://doi.org/10.1017%2FS0140525X04000093
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "0140-525X":
+          - /url: https://search.worldcat.org/issn/0140-525X
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "15736871":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/15736871
+        - text: .
+        - link "S2CID":
+          - /url: https://en.wikipedia.org/wiki/S2CID_(identifier)
+        - link "514252":
+          - /url: https://api.semanticscholar.org/CorpusID:514252
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-:0_5-0"
+          - text: ^
+        - text: Clark, Andy (2013).
+        - link "\"Whatever next? Predictive brains, situated agents, and the future of cognitive science\"":
+          - /url: https://doi.org/10.1017%2FS0140525X12000477
+        - text: ". Behavioral and Brain Sciences. 36 (3): 181–204."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1017/S0140525X12000477":
+          - /url: https://doi.org/10.1017%2FS0140525X12000477
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "23663408":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/23663408
+        - text: .
+        - link "S2CID":
+          - /url: https://en.wikipedia.org/wiki/S2CID_(identifier)
+        - link "220661158":
+          - /url: https://api.semanticscholar.org/CorpusID:220661158
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-6"
+          - text: ^
+        - text: Friston, Karl (August 2018).
+        - link "\"Does predictive coding have a future?\"":
+          - /url: https://www.nature.com/articles/s41593-018-0200-7
+        - text: ". Nature Neuroscience. 21 (8): 1019–1021."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1038/s41593-018-0200-7":
+          - /url: https://doi.org/10.1038%2Fs41593-018-0200-7
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "1546-1726":
+          - /url: https://search.worldcat.org/issn/1546-1726
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "30038278":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/30038278
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-7"
+          - text: ^
+        - text: Friston, Karl J.; Feldman, Harriet (2010).
+        - link "\"Attention, Uncertainty, and Free-Energy\"":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3001758
+        - text: ". Frontiers in Human Neuroscience. 4: 215."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.3389/fnhum.2010.00215":
+          - /url: https://doi.org/10.3389%2Ffnhum.2010.00215
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "3001758":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3001758
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "21160551":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/21160551
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-8"
+          - text: ^
+        - text: Hohwy, Jakob (2012).
+        - link "\"Attention and Conscious Perception in the Hypothesis Testing Brain\"":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3317264
+        - text: ". Frontiers in Psychology. 3: 96."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.3389/fpsyg.2012.00096":
+          - /url: https://doi.org/10.3389%2Ffpsyg.2012.00096
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "3317264":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3317264
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "22485102":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/22485102
+        - text: .
+      - listitem:
+        - text: ^
+        - link "Jump up to:":
+          - /url: "#cite_ref-kf_9-0"
+        - link:
+          - /url: "#cite_ref-kf_9-1"
+        - text: "Friston, Karl (2009). \"The free-energy principle: A rough guide to the brain?\". Trends in Cognitive Sciences. 13 (7): 293–301."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1016/j.tics.2009.04.005":
+          - /url: https://doi.org/10.1016%2Fj.tics.2009.04.005
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "19559644":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/19559644
+        - text: .
+        - link "S2CID":
+          - /url: https://en.wikipedia.org/wiki/S2CID_(identifier)
+        - link "9139776":
+          - /url: https://api.semanticscholar.org/CorpusID:9139776
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-10"
+          - text: ^
+        - text: Ransom M. & Fazelpour S (2015). Three Problems for the Predictive Coding Theory of Attention.
+        - link "http://mindsonline.philosophyofbrains.com/2015/session4/three-problems-for-the-predictive-coding-theory-of-attention/":
+          - /url: http://mindsonline.philosophyofbrains.com/2015/session4/three-problems-for-the-predictive-coding-theory-of-attention/
+      - listitem:
+        - text: ^
+        - link "Jump up to:":
+          - /url: "#cite_ref-:1_11-0"
+        - link:
+          - /url: "#cite_ref-:1_11-1"
+        - text: Adams, Rick A.; Shipp, Stewart; Friston, Karl J. (2013).
+        - 'link "\"Predictions not commands: Active inference in the motor system\""':
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3637647
+        - text: ". Brain Structure and Function. 218 (3): 611–643."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1007/s00429-012-0475-5":
+          - /url: https://doi.org/10.1007%2Fs00429-012-0475-5
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "3637647":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3637647
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "23129312":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/23129312
+        - text: .
+      - listitem:
+        - text: ^
+        - link "Jump up to:":
+          - /url: "#cite_ref-doi.org_12-0"
+        - link:
+          - /url: "#cite_ref-doi.org_12-1"
+        - text: Shiffrin, Richard M.; Schneider, Walter (1977).
+        - 'link "\"Controlled and automatic human information processing: II. Perceptual learning, automatic attending and a general theory\""':
+          - /url: https://doi.org/10.1037//0033-295x.84.2.127
+        - text: ". Psychological Review. 84 (2): 127–190."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1037/0033-295x.84.2.127":
+          - /url: https://doi.org/10.1037%2F0033-295x.84.2.127
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "0033-295X":
+          - /url: https://search.worldcat.org/issn/0033-295X
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-13"
+          - text: ^
+        - text: Sloman, Steven A. (1996).
+        - link "\"The empirical case for two systems of reasoning\"":
+          - /url: https://doi.org/10.1037//0033-2909.119.1.3
+        - text: ". Psychological Bulletin. 119 (1): 3–22."
+        - link "Bibcode":
+          - /url: https://en.wikipedia.org/wiki/Bibcode_(identifier)
+        - text: ":"
+        - link "1996PsycB.119....3S":
+          - /url: https://scixplorer.org/abs/1996PsycB.119....3S
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1037/0033-2909.119.1.3":
+          - /url: https://doi.org/10.1037%2F0033-2909.119.1.3
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "0033-2909":
+          - /url: https://search.worldcat.org/issn/0033-2909
+        - text: .
+      - listitem:
+        - text: ^
+        - link "Jump up to:":
+          - /url: "#cite_ref-:2_14-0"
+        - link:
+          - /url: "#cite_ref-:2_14-1"
+        - text: Evans, Jonathon St. B.T.; Over, David E. (2013-09-13).
+        - link "\"Rationality and Reasoning\"":
+          - /url: https://doi.org/10.4324/9780203027677
+        - text: . Essays in Cognitive Psychology.
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.4324/9780203027677":
+          - /url: https://doi.org/10.4324%2F9780203027677
+        - text: .
+        - link "ISBN":
+          - /url: https://en.wikipedia.org/wiki/ISBN_(identifier)
+        - link "978-1-135-47231-3":
+          - /url: https://en.wikipedia.org/wiki/Special:BookSources/978-1-135-47231-3
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-15"
+          - text: ^
+        - text: Evans, Jonathan St B. T. (2017-11-09),
+        - link "\"Dual Process Theory\"":
+          - /url: https://doi.org/10.4324/9781315204550-9
+        - text: ", Dual Process Theory 2.0, Routledge, pp. 137–155,"
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.4324/9781315204550-9":
+          - /url: https://doi.org/10.4324%2F9781315204550-9
+        - text: ","
+        - link "ISBN":
+          - /url: https://en.wikipedia.org/wiki/ISBN_(identifier)
+        - link "978-1-315-20455-0":
+          - /url: https://en.wikipedia.org/wiki/Special:BookSources/978-1-315-20455-0
+        - text: ", retrieved 2025-12-08"
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-16"
+          - text: ^
+        - text: Johnson, Kenneth O (June 2000).
+        - link "\"Neural Coding\"":
+          - /url: https://doi.org/10.1016/s0896-6273(00)81193-9
+        - text: ". Neuron. 26 (3): 563–566."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1016/s0896-6273(00)81193-9":
+          - /url: https://doi.org/10.1016%2Fs0896-6273%2800%2981193-9
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "0896-6273":
+          - /url: https://search.worldcat.org/issn/0896-6273
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "10896153":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/10896153
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-17"
+          - text: ^
+        - text: Rao, Rajesh P. N.; Gklezakos, Dimitrios C.; Sathish, Vishwas (2023-12-12).
+        - 'link "\"Active Predictive Coding: A Unifying Neural Model for Active Perception, Compositional Learning, and Hierarchical Planning\""':
+          - /url: https://doi.org/10.1162/neco_a_01627
+        - text: ". Neural Computation. 36 (1): 1–32."
+        - link "arXiv":
+          - /url: https://en.wikipedia.org/wiki/ArXiv_(identifier)
+        - text: ":"
+        - link "2210.13461":
+          - /url: https://arxiv.org/abs/2210.13461
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1162/neco_a_01627":
+          - /url: https://doi.org/10.1162%2Fneco_a_01627
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "0899-7667":
+          - /url: https://search.worldcat.org/issn/0899-7667
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "38052084":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/38052084
+        - text: .
+      - listitem:
+        - text: ^
+        - link "Jump up to:":
+          - /url: "#cite_ref-bastos_18-0"
+        - link:
+          - /url: "#cite_ref-bastos_18-1"
+        - link:
+          - /url: "#cite_ref-bastos_18-2"
+        - link:
+          - /url: "#cite_ref-bastos_18-3"
+        - link:
+          - /url: "#cite_ref-bastos_18-4"
+        - link:
+          - /url: "#cite_ref-bastos_18-5"
+        - link:
+          - /url: "#cite_ref-bastos_18-6"
+        - text: Bastos, Andre M.; Usrey, W. Martin; Adams, Rick A.; Mangun, George R.; Fries, Pascal; Friston, Karl J. (2012).
+        - link "\"Canonical Microcircuits for Predictive Coding\"":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3777738
+        - text: ". Neuron. 76 (4): 695–711."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1016/j.neuron.2012.10.038":
+          - /url: https://doi.org/10.1016%2Fj.neuron.2012.10.038
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "3777738":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3777738
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "23177956":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/23177956
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-Bennett2020_19-0"
+          - text: ^
+        - text: Bennett, Max (2020).
+        - link "\"An Attempt at a Unified Theory of the Neocortical Microcircuit in Sensory Cortex\"":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7416357
+        - text: . Frontiers in Neural Circuits. 14 40.
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.3389/fncir.2020.00040":
+          - /url: https://doi.org/10.3389%2Ffncir.2020.00040
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "7416357":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7416357
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "32848632":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/32848632
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-20"
+          - text: ^
+        - text: Keller, Georg B.; Mrsic-Flogel, Thomas D. (October 2018).
+        - 'link "\"Predictive Processing: A Canonical Cortical Computation\""':
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6400266
+        - text: ". Neuron. 100 (2): 424–435."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1016/j.neuron.2018.10.003":
+          - /url: https://doi.org/10.1016%2Fj.neuron.2018.10.003
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "6400266":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6400266
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "30359606":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/30359606
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-millidgereview_21-0"
+          - text: ^
+        - text: "Millidge, Beren; Seth, Anil; Buckley, Christopher (2022-01-19). \"Predictive Coding: a Theoretical and Experimental Review\"."
+        - link "arXiv":
+          - /url: https://en.wikipedia.org/wiki/ArXiv_(identifier)
+        - text: ":"
+        - link "2107.12979":
+          - /url: https://arxiv.org/abs/2107.12979
+        - text: "["
+        - link "cs.AI":
+          - /url: https://arxiv.org/archive/cs.AI
+        - text: "]."
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-22"
+          - text: ^
+        - text: "Mikulasch, Fabian A.; Rudelt, Lucas; Wibral, Michael; Priesemann, Viola (January 2023). \"Where is the error? Hierarchical predictive coding through dendritic error computation\". Trends in Neurosciences. 46 (1): 45–59."
+        - link "arXiv":
+          - /url: https://en.wikipedia.org/wiki/ArXiv_(identifier)
+        - text: ":"
+        - link "2205.05303":
+          - /url: https://arxiv.org/abs/2205.05303
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1016/j.tins.2022.09.007":
+          - /url: https://doi.org/10.1016%2Fj.tins.2022.09.007
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "36577388":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/36577388
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-23"
+          - text: ^
+        - text: Whittington, James C.R.; Bogacz, Rafal (March 2019).
+        - link "\"Theories of Error Back-Propagation in the Brain\"":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6382460
+        - text: ". Trends in Cognitive Sciences. 23 (3): 235–250."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1016/j.tics.2018.12.005":
+          - /url: https://doi.org/10.1016%2Fj.tics.2018.12.005
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "6382460":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6382460
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "30704969":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/30704969
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-24"
+          - text: ^
+        - text: Emberson, Lauren L.; Richards, John E.; Aslin, Richard N. (2015).
+        - 'link "\"Top-down modulation in the infant brain: Learning-induced expectations rapidly affect the sensory cortex at 6 months\""':
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4534272
+        - text: ". Proceedings of the National Academy of Sciences. 112 (31): 9585–9590."
+        - link "Bibcode":
+          - /url: https://en.wikipedia.org/wiki/Bibcode_(identifier)
+        - text: ":"
+        - link "2015PNAS..112.9585E":
+          - /url: https://scixplorer.org/abs/2015PNAS..112.9585E
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1073/pnas.1510343112":
+          - /url: https://doi.org/10.1073%2Fpnas.1510343112
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "4534272":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4534272
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "26195772":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/26195772
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-as_25-0"
+          - text: ^
+        - text: Seth, Anil K. (2013).
+        - link "\"Interoceptive inference, emotion, and the embodied self\"":
+          - /url: https://doi.org/10.1016%2Fj.tics.2013.09.007
+        - text: ". Trends in Cognitive Sciences. 17 (11): 565–573."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1016/j.tics.2013.09.007":
+          - /url: https://doi.org/10.1016%2Fj.tics.2013.09.007
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "24126130":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/24126130
+        - text: .
+        - link "S2CID":
+          - /url: https://en.wikipedia.org/wiki/S2CID_(identifier)
+        - link "3048221":
+          - /url: https://api.semanticscholar.org/CorpusID:3048221
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-26"
+          - text: ^
+        - text: Ondobaka, Sasha; Kilner, James; Friston, Karl (2017).
+        - link "\"The role of interoceptive inference in theory of mind\"":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5312780
+        - text: ". Brain and Cognition. 112: 64–68."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1016/j.bandc.2015.08.002":
+          - /url: https://doi.org/10.1016%2Fj.bandc.2015.08.002
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "5312780":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5312780
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "26275633":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/26275633
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-BarretSimmons2015_27-0"
+          - text: ^
+        - text: Barrett, Lisa Feldman; Simmons, W. Kyle (2015).
+        - link "\"Interoceptive predictions in the brain\"":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4731102
+        - text: ". Nature Reviews Neuroscience. 16 (7): 419–429."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1038/nrn3950":
+          - /url: https://doi.org/10.1038%2Fnrn3950
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "4731102":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4731102
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "26016744":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/26016744
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-28"
+          - text: ^
+        - text: Barrett, Lisa Feldman (2016).
+        - 'link "\"The theory of constructed emotion: An active inference account of interoception and categorization\""':
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5390700
+        - text: ". Social Cognitive and Affective Neuroscience. 12 (1): 1–23."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1093/scan/nsw154":
+          - /url: https://doi.org/10.1093%2Fscan%2Fnsw154
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "5390700":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5390700
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "27798257":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/27798257
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-29"
+          - text: ^
+        - text: "Barrett, L.F. (2017). How emotions are made: The secret life of the brain. New York: Houghton Mifflin Harcourt."
+        - link "ISBN":
+          - /url: https://en.wikipedia.org/wiki/ISBN_(identifier)
+        - link "0544133315":
+          - /url: https://en.wikipedia.org/wiki/Special:BookSources/0544133315
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-30"
+          - text: ^
+        - text: Badcock, Nicholas A.; Preece, Kathryn A.; De Wit, Bianca; Glenn, Katharine; Fieder, Nora; Thie, Johnson; McArthur, Genevieve (2015).
+        - link "\"Validation of the Emotiv EPOC EEG system for research quality auditory event-related potentials in children\"":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4411518
+        - text: . PeerJ. 3 e907.
+        - link "Bibcode":
+          - /url: https://en.wikipedia.org/wiki/Bibcode_(identifier)
+        - text: ":"
+        - link "2015PeerJ...3.e907B":
+          - /url: https://scixplorer.org/abs/2015PeerJ...3.e907B
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.7717/peerj.907":
+          - /url: https://doi.org/10.7717%2Fpeerj.907
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "4411518":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4411518
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "25922794":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/25922794
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-31"
+          - text: ^
+        - text: Cheour, Marie; H.T. Leppänen, Paavo; Kraus, Nina (January 2000).
+        - link "\"Mismatch negativity (MMN) as a tool for investigating auditory discrimination and sensory memory in infants and children\"":
+          - /url: https://doi.org/10.1016/s1388-2457(99)00191-1
+        - text: ". Clinical Neurophysiology. 111 (1): 4–16."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1016/s1388-2457(99)00191-1":
+          - /url: https://doi.org/10.1016%2Fs1388-2457%2899%2900191-1
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "1388-2457":
+          - /url: https://search.worldcat.org/issn/1388-2457
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "10656505":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/10656505
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-32"
+          - text: ^
+        - text: Paavilainen, Petri (May 2013).
+        - 'link "\"The mismatch-negativity (MMN) component of the auditory event-related potential to violations of abstract regularities: A review\""':
+          - /url: https://doi.org/10.1016/j.ijpsycho.2013.03.015
+        - text: ". International Journal of Psychophysiology. 88 (2): 109–123."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1016/j.ijpsycho.2013.03.015":
+          - /url: https://doi.org/10.1016%2Fj.ijpsycho.2013.03.015
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "0167-8760":
+          - /url: https://search.worldcat.org/issn/0167-8760
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "23542165":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/23542165
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-33"
+          - text: ^
+        - text: Rapaport, Hannah; Seymour, Robert A; Benikos, Nicholas; He, Wei; Pellicano, Elizabeth; Brock, Jon; Sowman, Paul F (2023-03-16).
+        - link "\"Investigating predictive coding in younger and older children using MEG and a multi-feature auditory oddball paradigm\"":
+          - /url: https://doi.org/10.1093/cercor/bhad054
+        - text: ". Cerebral Cortex. 33 (12): 7489–7499."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1093/cercor/bhad054":
+          - /url: https://doi.org/10.1093%2Fcercor%2Fbhad054
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "1047-3211":
+          - /url: https://search.worldcat.org/issn/1047-3211
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "10267635":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10267635
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "36928162":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/36928162
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-34"
+          - text: ^
+        - text: Ficco, Linda; Mancuso, Lorenzo; Manuello, Jordi; Teneggi, Alessia; Liloia, Donato; Duca, Sergio; Costa, Tommaso; Kovacs, Gyula Zoltán; Cauda, Franco (2021).
+        - 'link "\"Disentangling predictive processing in the brain: A meta-analytic study in favour of a predictive network\""':
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8355157
+        - text: . Scientific Reports. 11 (1) 16258.
+        - link "Bibcode":
+          - /url: https://en.wikipedia.org/wiki/Bibcode_(identifier)
+        - text: ":"
+        - link "2021NatSR..1116258F":
+          - /url: https://scixplorer.org/abs/2021NatSR..1116258F
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1038/s41598-021-95603-5":
+          - /url: https://doi.org/10.1038%2Fs41598-021-95603-5
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "8355157":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8355157
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "34376727":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/34376727
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-35"
+          - text: ^
+        - text: Thillay, Alix; Roux, Sylvie; Gissot, Valérie; Carteau-Martin, Isabelle; Knight, Robert T.; Bonnet-Brilhault, Frédérique; Bidet-Caulet, Aurélie (2015-09-24).
+        - 'link "\"Sustained attention and prediction: distinct brain maturation trajectories during adolescence\""':
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4586321
+        - text: ". Frontiers in Human Neuroscience. 9: 519."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.3389/fnhum.2015.00519":
+          - /url: https://doi.org/10.3389%2Ffnhum.2015.00519
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "1662-5161":
+          - /url: https://search.worldcat.org/issn/1662-5161
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "4586321":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4586321
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "26483653":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/26483653
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-36"
+          - text: ^
+        - text: Philippsen, Anja; Tsuji, Sho; Nagai, Yukie (2022-06-20).
+        - link "\"Simulating Developmental and Individual Differences of Drawing Behavior in Children Using a Predictive Coding Model\"":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9251405
+        - text: . Frontiers in Neurorobotics. 16 856184.
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.3389/fnbot.2022.856184":
+          - /url: https://doi.org/10.3389%2Ffnbot.2022.856184
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "1662-5218":
+          - /url: https://search.worldcat.org/issn/1662-5218
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "9251405":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9251405
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "35795004":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/35795004
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-37"
+          - text: ^
+        - text: Marais, Anne-Lise; Roche-Labarbe, Nadege (April 2025).
+        - link "\"Predictive coding and attention in developmental cognitive neuroscience and perspectives for neurodevelopmental disorders\"":
+          - /url: https://doi.org/10.1016/j.dcn.2025.101519
+        - text: . Developmental Cognitive Neuroscience. 72 101519.
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1016/j.dcn.2025.101519":
+          - /url: https://doi.org/10.1016%2Fj.dcn.2025.101519
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "1878-9293":
+          - /url: https://search.worldcat.org/issn/1878-9293
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "11795830":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11795830
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "39864185":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/39864185
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-38"
+          - text: ^
+        - text: Gonzalez-Gadea, Maria Luz; Chennu, Srivas; Bekinschtein, Tristan A.; Rattazzi, Alexia; Beraudi, Ana; Tripicchio, Paula; Moyano, Beatriz; Soffita, Yamila; Steinberg, Laura; Adolfi, Federico; Sigman, Mariano; Marino, Julian; Manes, Facundo; Ibanez, Agustin (November 2015).
+        - link "\"Predictive coding in autism spectrum disorder and attention deficit hyperactivity disorder\"":
+          - /url: https://doi.org/10.1152/jn.00543.2015
+        - text: ". Journal of Neurophysiology. 114 (5): 2625–2636."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1152/jn.00543.2015":
+          - /url: https://doi.org/10.1152%2Fjn.00543.2015
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "0022-3077":
+          - /url: https://search.worldcat.org/issn/0022-3077
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "4643094":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4643094
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "26311184":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/26311184
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-39"
+          - text: ^
+        - text: Cannon, Jonathan; O'Brien, Amanda M.; Bungert, Lindsay; Sinha, Pawan (2021-02-11).
+        - 'link "\"Prediction in Autism Spectrum Disorder: A Systematic Review of Empirical Evidence\""':
+          - /url: https://doi.org/10.1002/aur.2482
+        - text: ". Autism Research. 14 (4): 604–630."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1002/aur.2482":
+          - /url: https://doi.org/10.1002%2Faur.2482
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "1939-3792":
+          - /url: https://search.worldcat.org/issn/1939-3792
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "8043993":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8043993
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "33570249":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/33570249
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-40"
+          - text: ^
+        - text: Sterzer, Philipp; Adams, Rick A.; Fletcher, Paul; Frith, Chris; Lawrie, Stephen M.; Muckli, Lars; Petrovic, Predrag; Uhlhaas, Peter; Voss, Martin; Corlett, Philip R. (November 2018).
+        - link "\"The Predictive Coding Account of Psychosis\"":
+          - /url: https://doi.org/10.1016/j.biopsych.2018.05.015
+        - text: ". Biological Psychiatry. 84 (9): 634–643."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1016/j.biopsych.2018.05.015":
+          - /url: https://doi.org/10.1016%2Fj.biopsych.2018.05.015
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "0006-3223":
+          - /url: https://search.worldcat.org/issn/0006-3223
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "6169400":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6169400
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "30007575":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/30007575
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-41"
+          - text: ^
+        - text: Corlett, P. R.; Frith, C. D.; Fletcher, P. C. (2009-05-28).
+        - 'link "\"From drugs to deprivation: a Bayesian framework for understanding models of psychosis\""':
+          - /url: https://doi.org/10.1007/s00213-009-1561-0
+        - text: ". Psychopharmacology. 206 (4): 515–530."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1007/s00213-009-1561-0":
+          - /url: https://doi.org/10.1007%2Fs00213-009-1561-0
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "0033-3158":
+          - /url: https://search.worldcat.org/issn/0033-3158
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "2755113":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2755113
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "19475401":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/19475401
+        - text: .
+      - listitem:
+        - text: ^
+        - link "Jump up to:":
+          - /url: "#cite_ref-ReferenceA_42-0"
+        - link:
+          - /url: "#cite_ref-ReferenceA_42-1"
+        - text: Keller, Georg B.; Sterzer, Philipp (2024-08-08).
+        - 'link "\"Predictive Processing: A Circuit Approach to Psychosis\""':
+          - /url: https://doi.org/10.1146%2Fannurev-neuro-100223-121214
+        - text: ". Annual Review of Neuroscience. 47 (1): 85–101."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1146/annurev-neuro-100223-121214":
+          - /url: https://doi.org/10.1146%2Fannurev-neuro-100223-121214
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "0147-006X":
+          - /url: https://search.worldcat.org/issn/0147-006X
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "38424472":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/38424472
+        - text: .
+      - listitem:
+        - text: ^
+        - link "Jump up to:":
+          - /url: "#cite_ref-:3_43-0"
+        - link:
+          - /url: "#cite_ref-:3_43-1"
+        - text: Haarsma, J.; Fletcher, P. C.; Griffin, J. D.; Taverne, H. J.; Ziauddeen, H.; Spencer, T. J.; Miller, C.; Katthagen, T.; Goodyer, I.; Diederen, K. M. J.; Murray, G. K. (2020-06-24).
+        - link "\"Precision weighting of cortical unsigned prediction error signals benefits learning, is mediated by dopamine, and is impaired in psychosis\"":
+          - /url: https://doi.org/10.1038/s41380-020-0803-8
+        - text: ". Molecular Psychiatry. 26 (9): 5320–5333."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1038/s41380-020-0803-8":
+          - /url: https://doi.org/10.1038%2Fs41380-020-0803-8
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "1359-4184":
+          - /url: https://search.worldcat.org/issn/1359-4184
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "8589669":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8589669
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "32576965":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/32576965
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-44"
+          - text: ^
+        - text: Erickson, Molly A.; Ruffle, Abigail; Gold, James M. (June 2016).
+        - 'link "\"A Meta-Analysis of Mismatch Negativity in Schizophrenia: From Clinical Risk to Disease Specificity and Progression\""':
+          - /url: https://doi.org/10.1016/j.biopsych.2015.08.025
+        - text: ". Biological Psychiatry. 79 (12): 980–987."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1016/j.biopsych.2015.08.025":
+          - /url: https://doi.org/10.1016%2Fj.biopsych.2015.08.025
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "0006-3223":
+          - /url: https://search.worldcat.org/issn/0006-3223
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "4775447":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4775447
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "26444073":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/26444073
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-45"
+          - text: ^
+        - text: Poovey, Kendall; Rancourt, Diana (May 2024).
+        - 'link "\"Visceral sensitivity, hunger responsiveness, and satiety responsiveness: Associations between facets of gastrointestinal interoception and disordered eating profiles in an undergraduate sample\""':
+          - /url: https://doi.org/10.1016/j.appet.2024.107252
+        - text: . Appetite. 196 107252.
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1016/j.appet.2024.107252":
+          - /url: https://doi.org/10.1016%2Fj.appet.2024.107252
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "0195-6663":
+          - /url: https://search.worldcat.org/issn/0195-6663
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "38355050":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/38355050
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-46"
+          - text: ^
+        - text: Khalsa, Sahib S.; Berner, Laura A.; Anderson, Lisa M. (January 2022).
+        - 'link "\"Gastrointestinal Interoception in Eating Disorders: Charting a New Path\""':
+          - /url: https://doi.org/10.1007/s11920-022-01318-3
+        - text: ". Current Psychiatry Reports. 24 (1): 47–60."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1007/s11920-022-01318-3":
+          - /url: https://doi.org/10.1007%2Fs11920-022-01318-3
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "1523-3812":
+          - /url: https://search.worldcat.org/issn/1523-3812
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "8898253":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8898253
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "35061138":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/35061138
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-47"
+          - text: ^
+        - text: Jeune, Shanté C.; Graziano, Paulo; Campa, Adriana; Coccia, Catherine C. (2024-03-05).
+        - link "\"Interoception and self-regulation of eating behaviors and weight status in college students\"":
+          - /url: https://doi.org/10.1080/07448481.2024.2319200
+        - text: ". Journal of American College Health. 73 (6): 2605–2616."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1080/07448481.2024.2319200":
+          - /url: https://doi.org/10.1080%2F07448481.2024.2319200
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "0744-8481":
+          - /url: https://search.worldcat.org/issn/0744-8481
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "38442359":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/38442359
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-48"
+          - text: ^
+        - text: Herbert, Beate M. (October 2020).
+        - link "\"Interoception and Its Role for Eating, Obesity, and Eating Disorders\"":
+          - /url: https://doi.org/10.1027/2512-8442/a000062
+        - text: ". European Journal of Health Psychology. 27 (4): 188–205."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1027/2512-8442/a000062":
+          - /url: https://doi.org/10.1027%2F2512-8442%2Fa000062
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "2512-8442":
+          - /url: https://search.worldcat.org/issn/2512-8442
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-49"
+          - text: ^
+        - text: "Millidge, Beren; Salvatori, Tommaso; Song, Yuhang; Bogacz, Rafal; Lukasiewicz, Thomas (2022-02-18). \"Predictive Coding: Towards a Future of Deep Learning beyond Backpropagation?\"."
+        - link "arXiv":
+          - /url: https://en.wikipedia.org/wiki/ArXiv_(identifier)
+        - text: ":"
+        - link "2202.09467":
+          - /url: https://arxiv.org/abs/2202.09467
+        - text: "["
+        - link "cs.NE":
+          - /url: https://arxiv.org/archive/cs.NE
+        - text: "]."
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-50"
+          - text: ^
+        - text: Ororbia, Alexander G.; Kifer, Daniel (2022-04-19).
+        - link "\"The Neural Coding Framework for Learning Generative Models\"":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9018730
+        - text: ". Nature Communications. 13 (1): 2064."
+        - link "Bibcode":
+          - /url: https://en.wikipedia.org/wiki/Bibcode_(identifier)
+        - text: ":"
+        - link "2022NatCo..13.2064O":
+          - /url: https://scixplorer.org/abs/2022NatCo..13.2064O
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1038/s41467-022-29632-7":
+          - /url: https://doi.org/10.1038%2Fs41467-022-29632-7
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "9018730":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9018730
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "35440589":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/35440589
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-51"
+          - text: ^
+        - text: "Hinton, Geoffrey E. (2007). \"Learning multiple layers of representation\". Trends in Cognitive Sciences. 11 (10): 428–434."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1016/j.tics.2007.09.004":
+          - /url: https://doi.org/10.1016%2Fj.tics.2007.09.004
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "17921042":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/17921042
+        - text: .
+        - link "S2CID":
+          - /url: https://en.wikipedia.org/wiki/S2CID_(identifier)
+        - link "15066318":
+          - /url: https://api.semanticscholar.org/CorpusID:15066318
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-52"
+          - text: ^
+        - text: Ororbia, Alexander; Kifer, Daniel (2022-04-19).
+        - link "\"The neural coding framework for learning generative models\"":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9018730
+        - text: . Nature Communications. 13 (1) 2064.
+        - link "Bibcode":
+          - /url: https://en.wikipedia.org/wiki/Bibcode_(identifier)
+        - text: ":"
+        - link "2022NatCo..13.2064O":
+          - /url: https://scixplorer.org/abs/2022NatCo..13.2064O
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1038/s41467-022-29632-7":
+          - /url: https://doi.org/10.1038%2Fs41467-022-29632-7
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "2041-1723":
+          - /url: https://search.worldcat.org/issn/2041-1723
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "9018730":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9018730
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "35440589":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/35440589
+        - text: .
+      - listitem:
+        - text: ^
+        - link "Jump up to:":
+          - /url: "#cite_ref-:4_53-0"
+        - link:
+          - /url: "#cite_ref-:4_53-1"
+        - text: Friston, Karl; Moran, Rosalyn J.; Nagai, Yukie; Taniguchi, Tadahiro; Gomi, Hiroaki; Tenenbaum, Josh (2021).
+        - link "\"World model learning and inference\"":
+          - /url: https://linkinghub.elsevier.com/retrieve/pii/S0893608021003610
+        - text: ". Neural Networks. 144: 573–590."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1016/j.neunet.2021.09.011":
+          - /url: https://doi.org/10.1016%2Fj.neunet.2021.09.011
+        - text: .
+        - link "hdl":
+          - /url: https://en.wikipedia.org/wiki/Hdl_(identifier)
+        - text: ":"
+        - link "1721.1/150396":
+          - /url: https://hdl.handle.net/1721.1%2F150396
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "34634605":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/34634605
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-54"
+          - text: ^
+        - text: Ohmae, Shogo; Ohmae, Keiko (2026).
+        - 'link "\"Brain-AI convergence: Generative world models and hierarchical attention for human intelligence\""':
+          - /url: https://linkinghub.elsevier.com/retrieve/pii/S2666389926001029
+        - text: . Patterns 101593.
+        - link "arXiv":
+          - /url: https://en.wikipedia.org/wiki/ArXiv_(identifier)
+        - text: ":"
+        - link "2512.02419":
+          - /url: https://arxiv.org/abs/2512.02419
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1016/j.patter.2026.101593":
+          - /url: https://doi.org/10.1016%2Fj.patter.2026.101593
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-55"
+          - text: ^
+        - text: Rao, Rajesh P. N.; Ballard, Dana H. (1999).
+        - 'link "\"Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects\""':
+          - /url: https://www.nature.com/articles/nn0199_79
+        - text: ". Nature Neuroscience. 2 (1): 79–87."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1038/4580":
+          - /url: https://doi.org/10.1038%2F4580
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "1097-6256":
+          - /url: https://search.worldcat.org/issn/1097-6256
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "10195184":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/10195184
+        - text: .
+      - listitem:
+        - text: ^
+        - link "Jump up to:":
+          - /url: "#cite_ref-kt_56-0"
+        - link:
+          - /url: "#cite_ref-kt_56-1"
+        - text: Kogo, Naoki; Trengove, Chris (2015).
+        - link "\"Is predictive coding theory articulated enough to be testable?\"":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4561670
+        - text: ". Frontiers in Computational Neuroscience. 9: 111."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.3389/fncom.2015.00111":
+          - /url: https://doi.org/10.3389%2Ffncom.2015.00111
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "4561670":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4561670
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "26441621":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/26441621
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-57"
+          - text: ^
+        - text: "Kwisthout, Johan; Van Rooij, Iris (2020). \"Computational Resource Demands of a Predictive Bayesian Brain\". Computational Brain & Behavior. 3 (2): 174–188."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1007/s42113-019-00032-3":
+          - /url: https://doi.org/10.1007%2Fs42113-019-00032-3
+        - text: .
+        - link "hdl":
+          - /url: https://en.wikipedia.org/wiki/Hdl_(identifier)
+        - text: ":"
+        - link "2066/218854":
+          - /url: https://hdl.handle.net/2066%2F218854
+        - text: .
+        - link "S2CID":
+          - /url: https://en.wikipedia.org/wiki/S2CID_(identifier)
+        - link "196045530":
+          - /url: https://api.semanticscholar.org/CorpusID:196045530
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-58"
+          - text: ^
+        - text: Falkenstein, Michael; Hoormann, Jörg; Christ, Stefan; Hohnsbein, Joachim (January 2000).
+        - 'link "\"ERP components on reaction errors and their functional significance: a tutorial\""':
+          - /url: https://doi.org/10.1016/s0301-0511(99)00031-9
+        - text: ". Biological Psychology. 51 (2–3): 87–107."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1016/s0301-0511(99)00031-9":
+          - /url: https://doi.org/10.1016%2Fs0301-0511%2899%2900031-9
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "0301-0511":
+          - /url: https://search.worldcat.org/issn/0301-0511
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "10686361":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/10686361
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-59"
+          - text: ^
+        - text: Orr, Joseph M.; Carrasco, Melisa (2011-04-20).
+        - link "\"The Role of the Error Positivity in the Conscious Perception of Errors\"":
+          - /url: https://doi.org/10.1523/jneurosci.0279-11.2011
+        - text: ". The Journal of Neuroscience. 31 (16): 5891–5892."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1523/jneurosci.0279-11.2011":
+          - /url: https://doi.org/10.1523%2Fjneurosci.0279-11.2011
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "0270-6474":
+          - /url: https://search.worldcat.org/issn/0270-6474
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "6632949":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6632949
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "21508213":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/21508213
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-60"
+          - text: ^
+        - text: Gehring, William J.; Goss, Brian; Coles, Michael G. H.; Meyer, David E.; Donchin, Emanuel (March 2018).
+        - link "\"The Error-Related Negativity\"":
+          - /url: https://doi.org/10.1177/1745691617715310
+        - text: ". Perspectives on Psychological Science. 13 (2): 200–204."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1177/1745691617715310":
+          - /url: https://doi.org/10.1177%2F1745691617715310
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "1745-6916":
+          - /url: https://search.worldcat.org/issn/1745-6916
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "29592655":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/29592655
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-61"
+          - text: ^
+        - text: Ullsperger, Markus; Harsay, Helga A.; Wessel, Jan R.; Ridderinkhof, K. Richard (2010-05-29).
+        - link "\"Conscious perception of errors and its relation to the anterior insula\"":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2886909
+        - text: ". Brain Structure and Function. 214 (5–6): 629–643."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1007/s00429-010-0261-1":
+          - /url: https://doi.org/10.1007%2Fs00429-010-0261-1
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "1863-2653":
+          - /url: https://search.worldcat.org/issn/1863-2653
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "2886909":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2886909
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "20512371":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/20512371
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-62"
+          - text: ^
+        - text: Hawkins, Guy E.; Cavanagh, James F.; Brown, Scott D.; Steyvers, Mark (2023-11-20),
+        - link "\"Cognitive Models as a Tool to Link Decision Behavior with EEG Signals\"":
+          - /url: https://doi.org/10.1007/978-3-031-45271-0_10
+        - text: ", An Introduction to Model-Based Cognitive Neuroscience, Cham: Springer International Publishing, pp. 241–263,"
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1007/978-3-031-45271-0_10":
+          - /url: https://doi.org/10.1007%2F978-3-031-45271-0_10
+        - text: ","
+        - link "ISBN":
+          - /url: https://en.wikipedia.org/wiki/ISBN_(identifier)
+        - link "978-3-031-45270-3":
+          - /url: https://en.wikipedia.org/wiki/Special:BookSources/978-3-031-45270-3
+        - text: ", retrieved 2025-12-08"
+  - link "Categories":
+    - /url: /wiki/Help:Category
+  - text: ":"
+  - list:
+    - listitem:
+      - link "Cognitive modeling":
+        - /url: /wiki/Category:Cognitive_modeling
+    - listitem:
+      - link "Neuropsychology":
+        - /url: /wiki/Category:Neuropsychology
+    - listitem:
+      - link "Perception":
+        - /url: /wiki/Category:Perception
+- contentinfo:
+  - list:
+    - listitem: This page was last edited on 16 November 2026, at 13:36 (UTC).
+    - listitem:
+      - text: Page was rendered with
+      - link "Parsoid":
+        - /url: https://www.mediawiki.org/wiki/Special:MyLanguage/Parsoid
+      - text: .
+    - listitem:
+      - text: Text is available under the
+      - link "Creative Commons Attribution-ShareAlike 4.0 License":
+        - /url: /wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License
+      - text: ; additional terms may apply. By using this site, you agree to the
+      - link "Terms of Use":
+        - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use
+      - text: and
+      - link "Privacy Policy":
+        - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy
+      - text: . Wikipedia® is a registered trademark of the
+      - link "Wikimedia Foundation, Inc.":
+        - /url: https://wikimediafoundation.org/
+      - text: ", a non-profit organization."
+  - list:
+    - listitem:
+      - link "Privacy policy":
+        - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy
+    - listitem:
+      - link "About Wikipedia":
+        - /url: /wiki/Wikipedia:About
+    - listitem:
+      - link "Disclaimers":
+        - /url: /wiki/Wikipedia:General_disclaimer
+    - listitem:
+      - link "Contact Wikipedia":
+        - /url: //en.wikipedia.org/wiki/Wikipedia:Contact_us
+    - listitem:
+      - link "Legal & safety contacts":
+        - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Legal:Wikimedia_Foundation_Legal_and_Safety_Contact_Information
+    - listitem:
+      - link "Code of Conduct":
+        - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Universal_Code_of_Conduct
+    - listitem:
+      - link "Developers":
+        - /url: https://developer.wikimedia.org
+    - listitem:
+      - link "Statistics":
+        - /url: https://stats.wikimedia.org/#/en.wikipedia.org
+    - listitem:
+      - link "Cookie statement":
+        - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Cookie_statement
+    - listitem:
+      - link "Mobile view":
+        - /url: //en.wikipedia.org/w/index.php?title=Predictive_coding&mobileaction=toggle_view_mobile
+  - list:
+    - listitem:
+      - link "Wikimedia Foundation":
+        - /url: https://www.wikimedia.org/
+        - img "Wikimedia Foundation"
+    - listitem:
+      - link "Powered by MediaWiki":
+        - /url: https://www.mediawiki.org/
+        - img "Powered by MediaWiki"
+- list

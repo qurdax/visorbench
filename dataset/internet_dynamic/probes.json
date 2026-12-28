@@ -1,0 +1,212 @@
+[
+  {
+    "id": "internet_dynamic.s0.heading",
+    "step": 0,
+    "question": "What is the page heading?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "Add/Remove Elements",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dynamic.s0.n_delete",
+    "step": 0,
+    "question": "How many 'Delete' buttons are shown?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "0",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dynamic.s0.add_onclick",
+    "step": 0,
+    "question": "What JavaScript function does the 'Add Element' button call (onclick)?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "addElement()",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dynamic.s0.add_btn",
+    "step": 0,
+    "question": "Is there an 'Add Element' button?",
+    "kind": "affordance",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dynamic.s0.footer",
+    "step": 0,
+    "question": "Who is credited in the page footer ('Powered by ...')?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "Elemental Selenium",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dynamic.s1.n_delete",
+    "step": 1,
+    "question": "How many 'Delete' buttons are shown?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "1",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dynamic.s1.added",
+    "step": 1,
+    "question": "What element appeared after the last action (its button label)?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Delete",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dynamic.s2.n_delete",
+    "step": 2,
+    "question": "How many 'Delete' buttons are shown?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "2",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dynamic.s2.del_onclick",
+    "step": 2,
+    "question": "What JavaScript function does a 'Delete' button call (onclick)?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "deleteElement()",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dynamic.s3.n_delete",
+    "step": 3,
+    "question": "How many 'Delete' buttons are shown?",
+    "kind": "change",
+    "answer_type": "int",
+    "answer": "3",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dynamic.s3.del_class",
+    "step": 3,
+    "question": "What CSS class do the 'Delete' buttons have?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "added-manually",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dynamic.s4.n_delete",
+    "step": 4,
+    "question": "How many 'Delete' buttons are shown?",
+    "kind": "change",
+    "answer_type": "int",
+    "answer": "2",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dynamic.s4.relation",
+    "step": 4,
+    "question": "Which button is placed directly above the 'Delete' buttons?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "Add Element",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dynamic.s5.heading",
+    "step": 5,
+    "question": "What is the page heading?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Dynamically Loaded Page Elements",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dynamic.s5.subheading",
+    "step": 5,
+    "question": "What is the example's subheading?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "Example 2: Element rendered after the fact",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dynamic.s5.start_btn",
+    "step": 5,
+    "question": "Is a 'Start' button available?",
+    "kind": "affordance",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dynamic.s5.finish_present",
+    "step": 5,
+    "question": "Is a 'Hello World!' result shown yet?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "false",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dynamic.s6.finish_text",
+    "step": 6,
+    "question": "What result text appeared after clicking Start?",
+    "kind": "feedback",
+    "answer_type": "string",
+    "answer": "Hello World!",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dynamic.s6.start_visible",
+    "step": 6,
+    "question": "Is the 'Start' button still visible?",
+    "kind": "change",
+    "answer_type": "bool",
+    "answer": "false",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dynamic.s6.loading",
+    "step": 6,
+    "question": "Is a loading indicator still visible?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "false",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_dynamic.s6.subheading",
+    "step": 6,
+    "question": "What is the example's subheading?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "Example 2: Element rendered after the fact",
+    "choices": null,
+    "error": null
+  }
+]

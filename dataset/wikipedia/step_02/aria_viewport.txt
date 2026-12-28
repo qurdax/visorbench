@@ -1,0 +1,185 @@
+- link "Jump to content":
+  - /url: "#bodyContent"
+- banner:
+  - navigation "Site":
+    - button "Main menu"
+  - link "Wikipedia The Free Encyclopedia":
+    - /url: /wiki/Main_Page
+    - img "Wikipedia"
+    - img "The Free Encyclopedia"
+  - search:
+    - combobox "Search Wikipedia" [expanded]: Predictive coding
+    - listbox "Search results":
+      - option "Predictive coding Theory of brain function":
+        - link "Predictive coding Theory of brain function":
+          - /url: https://en.wikipedia.org/w/index.php?title=Special%3ASearch&search=Predictive+coding&wprov=acrw1_0
+      - option:
+        - link:
+          - /url: /w/index.php?title=Special%3ASearch&fulltext=1&search=Predictive+coding
+    - button "Search"
+  - navigation "Personal tools":
+    - list:
+      - listitem:
+        - link "Donate":
+          - /url: https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikipedia.org&uselang=en
+      - listitem:
+        - link "Create account":
+          - /url: /w/index.php?title=Special:CreateAccount&returnto=Event+camera
+      - listitem:
+        - link "Log in":
+          - /url: /w/index.php?title=Special:UserLogin&returnto=Event+camera
+- navigation "Contents":
+  - heading "Contents" [level=2]
+  - button "Hide Contents": hide
+  - list:
+    - listitem:
+      - link "(Top)":
+        - /url: "#"
+    - listitem:
+      - link "Functional description":
+        - /url: "#Functional_description"
+    - listitem:
+      - link "Types":
+        - /url: "#Types"
+    - listitem:
+      - link "Retinomorphic sensors":
+        - /url: "#Retinomorphic_sensors"
+    - listitem:
+      - link "Algorithms":
+        - /url: "#Algorithms"
+      - button "Toggle Algorithms subsection" [expanded]
+      - list:
+        - listitem:
+          - link "Image reconstruction":
+            - /url: "#Image_reconstruction"
+        - listitem:
+          - link "Spatial convolutions":
+            - /url: "#Spatial_convolutions"
+        - listitem:
+          - link "Motion detection and tracking":
+            - /url: "#Motion_detection_and_tracking"
+    - listitem:
+      - link "Potential applications":
+        - /url: "#Potential_applications"
+    - listitem:
+      - link "See also":
+        - /url: "#See_also"
+    - listitem:
+      - link "References":
+        - /url: "#References"
+- main:
+  - heading "Event camera" [level=1]
+  - button "4 languages"
+  - navigation "Namespaces":
+    - list:
+      - listitem:
+        - link "Article":
+          - /url: /wiki/Event_camera
+      - listitem:
+        - link "Talk":
+          - /url: /wiki/Talk:Event_camera
+  - navigation "Views":
+    - list:
+      - listitem:
+        - link "Read":
+          - /url: /wiki/Event_camera
+      - listitem:
+        - link "Edit":
+          - /url: /w/index.php?title=Event_camera&action=edit
+      - listitem:
+        - link "View history":
+          - /url: /w/index.php?title=Event_camera&action=history
+      - listitem:
+        - link "Save":
+          - /url: "#"
+  - navigation "Page tools":
+    - button "Tools"
+  - navigation "Appearance":
+    - text: Appearance
+    - button "Hide Appearance": hide
+    - text: Text
+    - list:
+      - listitem:
+        - radio "Small"
+        - text: Small
+        - radio "Standard" [checked]
+        - text: Standard
+        - radio "Large"
+        - text: Large
+    - text: Width
+    - list:
+      - listitem:
+        - radio "Standard" [checked]
+        - text: Standard
+        - radio "Wide"
+        - text: Wide
+    - text: Color
+    - list:
+      - listitem:
+        - radio "Automatic"
+        - text: Automatic
+        - radio "Light" [checked]
+        - text: Light
+        - radio "Dark"
+        - text: Dark
+  - text: From Wikipedia, the free encyclopedia
+  - note:
+    - text: "\"Silicon retina\" redirects here. For visual prosthesis, see"
+    - link "Artificial silicon retina":
+      - /url: https://en.wikipedia.org/wiki/Artificial_silicon_retina
+    - text: .
+  - note:
+    - text: "\"Dynamic vision sensor\" redirects here. For information processing cameras, see"
+    - link "Smart vision sensor":
+      - /url: https://en.wikipedia.org/wiki/Smart_vision_sensor
+    - text: . For other uses, see
+    - link "Vision sensor":
+      - /url: https://en.wikipedia.org/wiki/Vision_sensor_(disambiguation)
+    - text: .
+  - figure "A Prophesee event camera.":
+    - link "A Prophesee event camera.":
+      - /url: https://en.wikipedia.org/wiki/File:Prophesee_Event_Camera_Evaluation_Kit.jpg
+      - img "A Prophesee event camera."
+    - text: A Prophesee event camera.
+  - paragraph:
+    - text: An event camera, also known as a neuromorphic camera,
+    - superscript:
+      - link "[1]":
+        - /url: "#cite_note-1"
+    - text: silicon retina,
+    - superscript:
+      - link "[2]":
+        - /url: "#cite_note-2"
+    - text: or dynamic vision sensor,
+    - superscript:
+      - link "[3]":
+        - /url: "#cite_note-3"
+    - text: is an
+    - link "imaging sensor":
+      - /url: https://en.wikipedia.org/wiki/Image_sensor
+    - text: that responds to local changes in brightness. Event cameras do not capture images using a
+    - link "shutter":
+      - /url: https://en.wikipedia.org/wiki/Shutter_(photography)
+    - text: as
+    - link "conventional (frame) cameras":
+      - /url: https://en.wikipedia.org/wiki/Camera
+    - text: do. Instead, each pixel inside an event camera operates independently and asynchronously, reporting changes in brightness as they occur, and staying silent otherwise.
+  - region "Functional description":
+    - heading "Functional description" [level=2]
+    - link "edit":
+      - /url: /w/index.php?title=Event_camera&action=edit&section=1
+    - paragraph:
+      - text: Event camera pixels independently respond to changes in brightness as they occur.
+      - superscript:
+        - link "[4]":
+          - /url: "#cite_note-:2-4"
+      - text: "Each pixel stores a reference brightness level, and continuously compares it to the current brightness level. If the difference in brightness exceeds a threshold, that pixel resets its reference level and generates an event: a discrete packet that contains the pixel address and timestamp. Events may also contain the polarity (increase or decrease) of a brightness change, or an instantaneous measurement of the illumination level,"
+      - superscript:
+        - link "[5]":
+          - /url: "#cite_note-:3-5"
+      - text: depending on the specific sensor model. Thus, event cameras output an asynchronous stream of events triggered by changes in scene illumination.
+    - figure "Comparison of the data produced by an event camera and a conventional camera.":
+      - link:
+        - /url: https://en.wikipedia.org/wiki/File:Event_camera_comparison.jpg
+        - img
+    - paragraph: Event cameras typically report timestamps with a microsecond , 120dB , and less and than frame cameras. This allows them to track object and camera movement () more accurately. They yield grey-scale information. Initially (2014), resolution was limited to 100 pixels. A later entry reached 640x480 resolution in 2019. Because individual pixels fire independently, event cameras appear suitable for integration with asynchronous computing architectures such as . Pixel independence allows these cameras to cope with scenes with brightly and dimly lit regions without having to average across them. While the camera reports events with microsecond resolution, the actual temporal resolution (or, alternatively, the bandwidth for sensing) is on the order of tens of microseconds to a few milliseconds, depending on signal contrast, lighting conditions, and sensor design.

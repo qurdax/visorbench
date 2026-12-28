@@ -1,0 +1,153 @@
+- navigation:
+  - link "React":
+    - /url: /
+    - img
+    - text: React
+  - link "v19.3":
+    - /url: /versions
+  - button "Search ⌘ K":
+    - img
+    - text: Search ⌘ K
+  - link "Learn":
+    - /url: /learn
+  - link "Reference":
+    - /url: /reference/react
+  - link "Community":
+    - /url: /community
+  - link "Blog":
+    - /url: /blog
+  - button "Use Dark Mode":
+    - img
+  - link "Translations":
+    - /url: /community/translations
+    - img
+  - link "Open on GitHub":
+    - /url: https://github.com/react/react/releases
+    - img
+- complementary:
+  - navigation:
+    - list:
+      - heading "react@19.3" [level=3]
+      - listitem:
+        - link "Overview":
+          - /url: /reference/react
+      - listitem:
+        - link "Hooks":
+          - /url: /reference/react/hooks
+          - text: Hooks
+          - img
+      - listitem:
+        - link "Components":
+          - /url: /reference/react/components
+          - text: Components
+          - img
+      - listitem:
+        - link "APIs":
+          - /url: /reference/react/apis
+          - text: APIs
+          - img
+      - separator
+      - heading "react-dom@19.3" [level=3]
+      - listitem:
+        - link "Hooks":
+          - /url: /reference/react-dom/hooks
+          - text: Hooks
+          - img
+      - listitem:
+        - link "Components":
+          - /url: /reference/react-dom/components
+          - text: Components
+          - img
+      - listitem:
+        - link "APIs":
+          - /url: /reference/react-dom
+          - text: APIs
+          - img
+      - listitem:
+        - link "Client APIs":
+          - /url: /reference/react-dom/client
+          - text: Client APIs
+          - img
+      - listitem:
+        - link "Server APIs":
+          - /url: /reference/react-dom/server
+          - text: Server APIs
+          - img
+      - listitem:
+        - link "Static APIs":
+          - /url: /reference/react-dom/static
+          - text: Static APIs
+          - img
+      - separator
+      - heading "React Compiler" [level=3]
+      - listitem:
+        - link "Configuration":
+          - /url: /reference/react-compiler/configuration
+          - text: Configuration
+          - img
+      - listitem:
+        - link "Directives":
+          - /url: /reference/react-compiler/directives
+          - text: Directives
+          - img
+      - listitem:
+        - link "Compiling Libraries":
+          - /url: /reference/react-compiler/compiling-libraries
+- main:
+  - article:
+    - link "API Reference":
+      - /url: /reference/react
+    - img
+    - button "Copy page":
+      - img
+      - text: Copy page
+    - heading "React Reference Overview" [level=1]
+    - paragraph:
+      - text: This section provides detailed reference documentation for working with React. For an introduction to React, please visit the
+      - link "Learn":
+        - /url: /learn
+      - text: section.
+    - paragraph: "The React reference documentation is broken down into functional subsections:"
+    - heading "React Link for React" [level=2]:
+      - text: React
+      - link "Link for React":
+        - /url: "#react"
+    - paragraph: "Programmatic React features:"
+    - list:
+      - listitem:
+        - link "Hooks":
+          - /url: /reference/react/hooks
+        - text: "- Use different React features from your components."
+      - listitem:
+        - link "Components":
+          - /url: /reference/react/components
+        - text: "- Built-in components that you can use in your JSX."
+      - listitem:
+        - link "APIs":
+          - /url: /reference/react/apis
+        - text: "- APIs that are useful for defining components."
+      - listitem:
+        - link "Directives":
+          - /url: /reference/rsc/directives
+        - text: "- Provide instructions to bundlers compatible with React Server Components."
+    - heading "React DOM Link for React DOM" [level=2]:
+      - text: React DOM
+      - link "Link for React DOM":
+        - /url: "#react-dom"
+    - paragraph: "React DOM contains features that are only supported for web applications (which run in the browser DOM environment). This section is broken into the following:"
+    - list:
+      - listitem:
+        - link "Hooks":
+          - /url: /reference/react-dom/hooks
+        - text: "- Hooks for web applications which run in the browser DOM environment."
+      - listitem:
+        - link "Components":
+          - /url: /reference/react-dom/components
+        - text: "- React supports all of the browser built-in HTML and SVG components."
+      - listitem:
+        - link "APIs":
+          - /url: /reference/react-dom
+        - text: "- The"
+        - code: react-dom
+        - text: package contains methods supported only in web applications.
+- alert: React Reference Overview – React

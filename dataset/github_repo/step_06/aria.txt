@@ -1,0 +1,440 @@
+- link "Skip to content":
+  - /url: "#start-of-content"
+- banner:
+  - heading "Navigation Menu" [level=2]
+  - link "Homepage":
+    - /url: /
+  - navigation "Global":
+    - list:
+      - listitem:
+        - button "Products"
+      - listitem:
+        - button "Developers"
+      - listitem:
+        - button "Businesses"
+      - listitem:
+        - button "Resources"
+      - listitem:
+        - link "Pricing":
+          - /url: https://github.com/pricing
+  - button "Search or jump to, type / to search": Search
+  - link "Sign in":
+    - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Fmicrosoft%2Fplaywright
+  - link "Sign up":
+    - /url: /signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=microsoft%2Fplaywright
+  - button "Appearance settings"
+- main:
+  - navigation "Breadcrumbs":
+    - list:
+      - listitem:
+        - link "microsoft":
+          - /url: /microsoft
+      - listitem:
+        - link "playwright":
+          - /url: /microsoft/playwright
+  - heading "Repository navigation" [level=2]
+  - navigation "Repository":
+    - list:
+      - listitem:
+        - link "Code":
+          - /url: /microsoft/playwright
+      - listitem:
+        - link "Issues (44)":
+          - /url: /microsoft/playwright/issues
+      - listitem:
+        - link "Pull requests (28)":
+          - /url: /microsoft/playwright/pulls
+      - listitem:
+        - link "Actions":
+          - /url: /microsoft/playwright/actions
+      - listitem:
+        - link "Security and quality":
+          - /url: /microsoft/playwright/security
+      - listitem:
+        - link "Insights":
+          - /url: /microsoft/playwright/insights
+  - heading "All pull requests" [level=1]
+  - link "Labels (29)":
+    - /url: /microsoft/playwright/labels
+  - link "Milestones (0)":
+    - /url: /microsoft/playwright/milestones
+  - link "New pull request":
+    - /url: /microsoft/playwright/compare
+  - search "Pull requests":
+    - form "Search pull requests":
+      - text: Search pull requests
+      - combobox "Search pull requests": is:pr state:open
+      - button "Clear filter"
+      - button "Search"
+  - heading "Pull requests" [level=2]
+  - link "Open (28)":
+    - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen
+  - link "Closed (21,941)":
+    - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aclosed
+  - toolbar "Pull request filters":
+    - button "Filter by author": Author
+    - button "Filter by label": Label
+    - button "Filter by projects": Projects
+    - button "Filter by milestones": Milestones
+    - button "Filter by reviews": Reviews
+    - button "Filter by assignee": Assignee
+    - button "Sort by Newest descending"
+  - list "Pull requests display density":
+    - listitem:
+      - button "Comfortable display density" [pressed]
+    - listitem:
+      - button "Compact display density"
+  - list "Pull requests":
+    - listitem "More information available below.":
+      - 'heading "feat(perf): cache URL globs and streamline in-memory uploads" [level=3]':
+        - 'link "feat(perf): cache URL globs and streamline in-memory uploads"':
+          - /url: https://github.com/microsoft/playwright/pull/44198
+      - img "Draft pull request"
+      - text: "#44198"
+      - link "Filter by author microsoft-playwright-automation[bot]":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Amicrosoft-playwright-automation%5Bbot%5D
+        - text: microsoft-playwright-automation[bot]
+      - text: opened Nov 18, 2026 Bot
+      - 'link "1 linked issue for pull request microsoft/playwright#44198: feat(perf): cache URL globs and streamline in-memory uploads"':
+        - /url: /microsoft/playwright/issues/44198/linked_closing_reference?reference_location=REPO_PULLS_INDEX
+      - text: "4"
+    - listitem "More information available below.":
+      - 'heading "feat(chromium): connect over CDP through the Playwright extension" [level=3]':
+        - 'link "feat(chromium): connect over CDP through the Playwright extension"':
+          - /url: https://github.com/microsoft/playwright/pull/44197
+      - img "Open pull request"
+      - text: "#44197"
+      - link "Filter by author Pavel Feldman (pavelfeldman)":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Apavelfeldman
+        - text: Pavel Feldman (pavelfeldman)
+      - text: opened Nov 18, 2026 Member 4
+    - listitem "More information available below.":
+      - 'heading "fix(ui-mode): show the trace viewer in a frame from its own server" [level=3]':
+        - 'link "fix(ui-mode): show the trace viewer in a frame from its own server"':
+          - /url: https://github.com/microsoft/playwright/pull/44196
+      - img "Open pull request"
+      - text: "#44196"
+      - link "Filter by author Pavel Feldman (pavelfeldman)":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Apavelfeldman
+        - text: Pavel Feldman (pavelfeldman)
+      - text: opened Nov 18, 2026 Member 9
+    - listitem "More information available below.":
+      - 'heading "feat(firefox): roll to r1579" [level=3]':
+        - 'link "feat(firefox): roll to r1579"':
+          - /url: https://github.com/microsoft/playwright/pull/44193
+      - button "Filter by label CQ1": CQ1
+      - img "Open pull request"
+      - text: "#44193"
+      - link "Filter by author microsoft-playwright-automation[bot]":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Amicrosoft-playwright-automation%5Bbot%5D
+        - text: microsoft-playwright-automation[bot]
+      - text: opened Nov 17, 2026 Bot 6
+    - listitem "More information available below.":
+      - 'heading "fix(cli): close headed sessions when their last page is closed" [level=3]':
+        - 'link "fix(cli): close headed sessions when their last page is closed"':
+          - /url: https://github.com/microsoft/playwright/pull/44191
+      - img "Draft pull request"
+      - text: "#44191"
+      - link "Filter by author microsoft-playwright-automation[bot]":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Amicrosoft-playwright-automation%5Bbot%5D
+        - text: microsoft-playwright-automation[bot]
+      - text: opened Nov 17, 2026 Bot
+      - 'link "1 linked issue for pull request microsoft/playwright#44191: fix(cli): close headed sessions when their last page is closed"':
+        - /url: /microsoft/playwright/issues/44191/linked_closing_reference?reference_location=REPO_PULLS_INDEX
+      - text: "8"
+    - listitem "More information available below.":
+      - 'heading "feat(perf): port safe Flashwright speed improvements" [level=3]':
+        - 'link "feat(perf): port safe Flashwright speed improvements"':
+          - /url: https://github.com/microsoft/playwright/pull/44187
+      - img "Open pull request"
+      - text: "#44187"
+      - link "Filter by author BhanuTeja Indla (bhanutejaindla)":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Abhanutejaindla
+        - text: BhanuTeja Indla (bhanutejaindla)
+      - text: opened Nov 17, 2026 Contributor
+      - 'link "1 linked issue for pull request microsoft/playwright#44187: feat(perf): port safe Flashwright speed improvements"':
+        - /url: /microsoft/playwright/issues/44187/linked_closing_reference?reference_location=REPO_PULLS_INDEX
+      - text: "1"
+    - listitem "More information available below.":
+      - 'heading "fix(cli): clean up failed video recording startup" [level=3]':
+        - 'link "fix(cli): clean up failed video recording startup"':
+          - /url: https://github.com/microsoft/playwright/pull/44185
+      - button "Filter by label agent-review": agent-review
+      - img "Open pull request"
+      - text: "#44185"
+      - link "Filter by author microsoft-playwright-automation[bot]":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Amicrosoft-playwright-automation%5Bbot%5D
+        - text: microsoft-playwright-automation[bot]
+      - text: opened Nov 17, 2026 Bot
+      - 'link "1 linked issue for pull request microsoft/playwright#44185: fix(cli): clean up failed video recording startup"':
+        - /url: /microsoft/playwright/issues/44185/linked_closing_reference?reference_location=REPO_PULLS_INDEX
+      - text: "8"
+    - listitem "More information available below.":
+      - 'heading "fix(webkit): refresh intercepted request headers after response" [level=3]':
+        - 'link "fix(webkit): refresh intercepted request headers after response"':
+          - /url: https://github.com/microsoft/playwright/pull/44184
+      - img "Open pull request"
+      - text: "#44184"
+      - link "Filter by author microsoft-playwright-automation[bot]":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Amicrosoft-playwright-automation%5Bbot%5D
+        - text: microsoft-playwright-automation[bot]
+      - text: opened Nov 17, 2026 Bot
+      - 'link "1 linked issue for pull request microsoft/playwright#44184: fix(webkit): refresh intercepted request headers after response"':
+        - /url: /microsoft/playwright/issues/44184/linked_closing_reference?reference_location=REPO_PULLS_INDEX
+      - text: "2"
+    - listitem "More information available below.":
+      - 'heading "fix(trace): extract empty inline attachments" [level=3]':
+        - 'link "fix(trace): extract empty inline attachments"':
+          - /url: https://github.com/microsoft/playwright/pull/44183
+      - img "Open pull request"
+      - text: "#44183"
+      - link "Filter by author microsoft-playwright-automation[bot]":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Amicrosoft-playwright-automation%5Bbot%5D
+        - text: microsoft-playwright-automation[bot]
+      - text: opened Nov 17, 2026 Bot
+      - 'link "1 linked issue for pull request microsoft/playwright#44183: fix(trace): extract empty inline attachments"':
+        - /url: /microsoft/playwright/issues/44183/linked_closing_reference?reference_location=REPO_PULLS_INDEX
+      - text: "2"
+    - listitem "More information available below.":
+      - 'heading "fix(mcp): coerce INI URL redaction parameters to an array" [level=3]':
+        - 'link "fix(mcp): coerce INI URL redaction parameters to an array"':
+          - /url: https://github.com/microsoft/playwright/pull/44182
+      - img "Open pull request"
+      - text: "#44182"
+      - link "Filter by author microsoft-playwright-automation[bot]":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Amicrosoft-playwright-automation%5Bbot%5D
+        - text: microsoft-playwright-automation[bot]
+      - text: opened Nov 17, 2026 Bot
+      - 'link "1 linked issue for pull request microsoft/playwright#44182: fix(mcp): coerce INI URL redaction parameters to an array"':
+        - /url: /microsoft/playwright/issues/44182/linked_closing_reference?reference_location=REPO_PULLS_INDEX
+      - text: "2"
+    - listitem "More information available below.":
+      - 'heading "feat(webkit): roll to rtest-16" [level=3]':
+        - 'link "feat(webkit): roll to rtest-16"':
+          - /url: https://github.com/microsoft/playwright/pull/44176
+      - button "Filter by label CQ1": CQ1
+      - img "Open pull request"
+      - text: "#44176"
+      - link "Filter by author microsoft-playwright-automation[bot]":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Amicrosoft-playwright-automation%5Bbot%5D
+        - text: microsoft-playwright-automation[bot]
+      - text: opened Nov 17, 2026 Bot 4
+    - listitem "More information available below.":
+      - 'heading "test(workers): cover redirected shared worker startup" [level=3]':
+        - 'link "test(workers): cover redirected shared worker startup"':
+          - /url: https://github.com/microsoft/playwright/pull/44158
+      - img "Draft pull request"
+      - text: "#44158"
+      - link "Filter by author microsoft-playwright-automation[bot]":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Amicrosoft-playwright-automation%5Bbot%5D
+        - text: microsoft-playwright-automation[bot]
+      - text: opened Nov 16, 2026 Bot 4
+    - listitem "More information available below.":
+      - 'heading "fix(mcp): fall back for filenames in unsuitable workspaces" [level=3]':
+        - 'link "fix(mcp): fall back for filenames in unsuitable workspaces"':
+          - /url: https://github.com/microsoft/playwright/pull/44155
+      - img "Open pull request"
+      - text: "#44155"
+      - link "Filter by author microsoft-playwright-automation[bot]":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Amicrosoft-playwright-automation%5Bbot%5D
+        - text: microsoft-playwright-automation[bot]
+      - text: opened Nov 16, 2026 Bot
+      - 'link "1 linked issue for pull request microsoft/playwright#44155: fix(mcp): fall back for filenames in unsuitable workspaces"':
+        - /url: /microsoft/playwright/issues/44155/linked_closing_reference?reference_location=REPO_PULLS_INDEX
+      - text: "4"
+    - listitem "More information available below.":
+      - 'heading "fix(trace-viewer): keep action marker aligned while scrolling" [level=3]':
+        - 'link "fix(trace-viewer): keep action marker aligned while scrolling"':
+          - /url: https://github.com/microsoft/playwright/pull/44154
+      - img "Open pull request"
+      - text: "#44154"
+      - link "Filter by author microsoft-playwright-automation[bot]":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Amicrosoft-playwright-automation%5Bbot%5D
+        - text: microsoft-playwright-automation[bot]
+      - text: opened Nov 16, 2026 Bot
+      - 'link "1 linked issue for pull request microsoft/playwright#44154: fix(trace-viewer): keep action marker aligned while scrolling"':
+        - /url: /microsoft/playwright/issues/44154/linked_closing_reference?reference_location=REPO_PULLS_INDEX
+      - text: "4"
+    - listitem "More information available below.":
+      - 'heading "fix(tracing): report when tracing is stopped during startup" [level=3]':
+        - 'link "fix(tracing): report when tracing is stopped during startup"':
+          - /url: https://github.com/microsoft/playwright/pull/44153
+      - img "Draft pull request"
+      - text: "#44153"
+      - link "Filter by author microsoft-playwright-automation[bot]":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Amicrosoft-playwright-automation%5Bbot%5D
+        - text: microsoft-playwright-automation[bot]
+      - text: opened Nov 16, 2026 Bot
+      - 'link "1 linked issue for pull request microsoft/playwright#44153: fix(tracing): report when tracing is stopped during startup"':
+        - /url: /microsoft/playwright/issues/44153/linked_closing_reference?reference_location=REPO_PULLS_INDEX
+      - text: "4"
+    - listitem "More information available below.":
+      - 'heading "fix(har): avoid user activation when reading page metadata" [level=3]':
+        - 'link "fix(har): avoid user activation when reading page metadata"':
+          - /url: https://github.com/microsoft/playwright/pull/44152
+      - button "Filter by label agent-review": agent-review
+      - img "Open pull request"
+      - text: "#44152"
+      - link "Filter by author microsoft-playwright-automation[bot]":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Amicrosoft-playwright-automation%5Bbot%5D
+        - text: microsoft-playwright-automation[bot]
+      - text: opened Nov 16, 2026 Bot
+      - 'link "1 linked issue for pull request microsoft/playwright#44152: fix(har): avoid user activation when reading page metadata"':
+        - /url: /microsoft/playwright/issues/44152/linked_closing_reference?reference_location=REPO_PULLS_INDEX
+      - text: "19"
+    - listitem "More information available below.":
+      - 'heading "fix(screenshots): preserve baselines when capture is unstable" [level=3]':
+        - 'link "fix(screenshots): preserve baselines when capture is unstable"':
+          - /url: https://github.com/microsoft/playwright/pull/44151
+      - img "Open pull request"
+      - text: "#44151"
+      - link "Filter by author microsoft-playwright-automation[bot]":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Amicrosoft-playwright-automation%5Bbot%5D
+        - text: microsoft-playwright-automation[bot]
+      - text: opened Nov 16, 2026 Bot
+      - 'link "1 linked issue for pull request microsoft/playwright#44151: fix(screenshots): preserve baselines when capture is unstable"':
+        - /url: /microsoft/playwright/issues/44151/linked_closing_reference?reference_location=REPO_PULLS_INDEX
+      - text: "4"
+    - listitem "More information available below.":
+      - 'heading "fix(route): preserve JSON fulfillment content types" [level=3]':
+        - 'link "fix(route): preserve JSON fulfillment content types"':
+          - /url: https://github.com/microsoft/playwright/pull/44149
+      - img "Open pull request"
+      - text: "#44149"
+      - link "Filter by author microsoft-playwright-automation[bot]":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Amicrosoft-playwright-automation%5Bbot%5D
+        - text: microsoft-playwright-automation[bot]
+      - text: opened Nov 16, 2026 Bot
+      - 'link "1 linked issue for pull request microsoft/playwright#44149: fix(route): preserve JSON fulfillment content types"':
+        - /url: /microsoft/playwright/issues/44149/linked_closing_reference?reference_location=REPO_PULLS_INDEX
+      - text: "4"
+    - listitem "More information available below.":
+      - 'heading "fix(chromium): account for visual viewport offsets in hit testing" [level=3]':
+        - 'link "fix(chromium): account for visual viewport offsets in hit testing"':
+          - /url: https://github.com/microsoft/playwright/pull/44148
+      - button "Filter by label agent-review": agent-review
+      - img "Open pull request"
+      - text: "#44148"
+      - link "Filter by author microsoft-playwright-automation[bot]":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Amicrosoft-playwright-automation%5Bbot%5D
+        - text: microsoft-playwright-automation[bot]
+      - text: opened Nov 16, 2026 Bot
+      - 'link "1 linked issue for pull request microsoft/playwright#44148: fix(chromium): account for visual viewport offsets in hit testing"':
+        - /url: /microsoft/playwright/issues/44148/linked_closing_reference?reference_location=REPO_PULLS_INDEX
+      - text: "12"
+    - listitem "More information available below.":
+      - 'heading "fix(aria): snapshot standalone SVG documents" [level=3]':
+        - 'link "fix(aria): snapshot standalone SVG documents"':
+          - /url: https://github.com/microsoft/playwright/pull/44147
+      - button "Filter by label agent-review": agent-review
+      - img "Open pull request"
+      - text: "#44147"
+      - link "Filter by author microsoft-playwright-automation[bot]":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Amicrosoft-playwright-automation%5Bbot%5D
+        - text: microsoft-playwright-automation[bot]
+      - text: opened Nov 16, 2026 Bot
+      - 'link "1 linked issue for pull request microsoft/playwright#44147: fix(aria): snapshot standalone SVG documents"':
+        - /url: /microsoft/playwright/issues/44147/linked_closing_reference?reference_location=REPO_PULLS_INDEX
+      - text: "11"
+    - listitem "More information available below.":
+      - 'heading "feat(api): add background option to browserContext.newPage" [level=3]':
+        - 'link "feat(api): add background option to browserContext.newPage"':
+          - /url: https://github.com/microsoft/playwright/pull/44146
+      - img "Open pull request"
+      - text: "#44146"
+      - link "Filter by author Pavel Feldman (pavelfeldman)":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Apavelfeldman
+        - text: Pavel Feldman (pavelfeldman)
+      - text: opened Nov 16, 2026 Member 5
+    - listitem "More information available below.":
+      - 'heading "chore(deps): bump the github-actions group with 2 updates" [level=3]':
+        - 'link "chore(deps): bump the github-actions group with 2 updates"':
+          - /url: https://github.com/microsoft/playwright/pull/44132
+      - button "Filter by label dependencies": dependencies
+      - button "Filter by label github_actions": github_actions
+      - img "Open pull request"
+      - text: "#44132"
+      - link "Filter by author dependabot[bot]":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Adependabot%5Bbot%5D
+        - text: dependabot[bot]
+      - text: opened Nov 15, 2026 Bot 2
+    - listitem "More information available below.":
+      - 'heading "feat(webkit): roll to rtest-14" [level=3]':
+        - 'link "feat(webkit): roll to rtest-14"':
+          - /url: https://github.com/microsoft/playwright/pull/44115
+      - button "Filter by label CQ1": CQ1
+      - img "Open pull request"
+      - text: "#44115"
+      - link "Filter by author microsoft-playwright-automation[bot]":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Amicrosoft-playwright-automation%5Bbot%5D
+        - text: microsoft-playwright-automation[bot]
+      - text: opened Nov 14, 2026 Bot 6
+    - listitem "More information available below.":
+      - 'heading "test: avoid large core dumps in crash tests" [level=3]':
+        - 'link "test: avoid large core dumps in crash tests"':
+          - /url: https://github.com/microsoft/playwright/pull/44102
+      - img "Draft pull request"
+      - text: "#44102"
+      - link "Filter by author microsoft-playwright-automation[bot]":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Amicrosoft-playwright-automation%5Bbot%5D
+        - text: microsoft-playwright-automation[bot]
+      - text: opened Nov 13, 2026 Bot
+      - 'link "1 linked issue for pull request microsoft/playwright#44102: test: avoid large core dumps in crash tests"':
+        - /url: /microsoft/playwright/issues/44102/linked_closing_reference?reference_location=REPO_PULLS_INDEX
+      - text: "3"
+    - listitem "More information available below.":
+      - 'heading "fix(mcp): enable focus emulation for extension-controlled tabs" [level=3]':
+        - 'link "fix(mcp): enable focus emulation for extension-controlled tabs"':
+          - /url: https://github.com/microsoft/playwright/pull/44101
+      - img "Draft pull request"
+      - text: "#44101"
+      - link "Filter by author microsoft-playwright-automation[bot]":
+        - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen+author%3Amicrosoft-playwright-automation%5Bbot%5D
+        - text: microsoft-playwright-automation[bot]
+      - text: opened Nov 13, 2026 Bot
+      - 'link "1 linked issue for pull request microsoft/playwright#44101: fix(mcp): enable focus emulation for extension-controlled tabs"':
+        - /url: /microsoft/playwright/issues/44101/linked_closing_reference?reference_location=REPO_PULLS_INDEX
+      - text: "2"
+  - navigation "Pagination":
+    - link "Page 1":
+      - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen
+      - text: "1"
+    - link "Page 2":
+      - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen&page=2
+      - text: "2"
+    - link "Next Page":
+      - /url: /microsoft/playwright/pulls?q=is%3Apr+state%3Aopen&page=2
+      - text: Next
+- contentinfo:
+  - heading "Footer" [level=2]
+  - link "GitHub Homepage":
+    - /url: https://github.com
+  - text: © 2026 GitHub, Inc.
+  - navigation "Footer":
+    - heading "Footer navigation" [level=3]
+    - list "Footer navigation":
+      - listitem:
+        - link "Terms":
+          - /url: https://docs.github.com/site-policy/github-terms/github-terms-of-service
+      - listitem:
+        - link "Privacy":
+          - /url: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+      - listitem:
+        - link "Security":
+          - /url: https://github.com/security
+      - listitem:
+        - link "Status":
+          - /url: https://www.githubstatus.com/
+      - listitem:
+        - link "Community":
+          - /url: https://github.community/
+      - listitem:
+        - link "Docs":
+          - /url: https://docs.github.com/
+      - listitem:
+        - link "Contact":
+          - /url: https://support.github.com?tags=dotcom-footer
+      - listitem:
+        - button "Manage cookies"
+      - listitem:
+        - button "Do not share my personal information"

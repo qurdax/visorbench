@@ -1,0 +1,68 @@
+# page https://the-internet.herokuapp.com/
+main
+ search Filter examples
+ ul
+  li A/B Testing - Content that changes between visits
+   a A/B Testing
+  li Accessibility Issues - A page with known accessibility problems for scanners like axe / and a fixed version
+   a Accessibility Issues
+  li Add/Remove Elements - Buttons that add and delete elements
+   a Add/Remove Elements
+  li Advanced Iframes - A sandboxed (cross-origin) iframe / srcdoc / an iframe inside shadow DOM
+   a Advanced Iframes
+  li Advanced Shadow DOM - Nested and closed shadow roots / slots / a custom form field
+   a Advanced Shadow DOM
+  li Autocomplete - A search box with suggestions from the server that you pick with the keyboard
+   a Autocomplete
+- 'listitem "Basic Auth (user and pass: admin) - Log in through the browser''s basic auth prompt"':
+   a Basic Auth
+  li Broken Images - Images that fail to load
+   a Broken Images
+  li Drag and Drop - Swap two boxes with HTML5 drag and drop
+   a Drag and Drop
+  li Dropdown - Pick an option from a select list
+   a Dropdown
+  li Dynamic Content - Text and images that change on reload
+   a Dynamic Content
+  li Dynamic Controls - Elements that get added / removed / enabled / disabled
+   a Dynamic Controls
+  li Dynamic Loading - Elements that appear after a delay
+   a Dynamic Loading
+  li Entry Ad - A modal ad that opens on page load
+   a Entry Ad
+  li Exit Intent - A modal that opens when the mouse leaves the page
+   a Exit Intent
+  li File Download - Download files from a list of links
+   a File Download
+  li JQuery UI Menus - Nested menu built with jQuery UI
+   a JQuery UI Menus
+  li JavaScript Alerts - Handle JavaScript alert / confirm / prompt dialogs
+   a JavaScript Alerts
+  li JavaScript onload event error - A page that throws a JavaScript error when it loads
+   a JavaScript onload event error
+  li Key Presses - Shows the last key you pressed
+   a Key Presses
+  li Large & Deep DOM - Deeply nested elements and a big table
+   a Large & Deep DOM
+  li Large Form - A long form with many field types
+   a Large Form
+  li Live Updates - Updates pushed by the server with Server-Sent Events
+   a Live Updates
+  li Locale & Time Zone - Content in the language your browser asks for / dates and numbers in your locale and time zone
+   a Locale & Time Zone
+  li Responsive Layout - A menu that turns into a hamburger button on narrow screens
+   a Responsive Layout
+  li SPA Routing - A single-page app that changes the URL with the History API
+   a SPA Routing
+  li SVG - Click and read shapes and text inside an inline SVG chart
+   a SVG
+  li Secure File Download - Downloads behind basic auth
+   a Secure File Download
+  li Shadow DOM - Content inside shadow roots and slots
+   a Shadow DOM
+  li Shifting Content - Elements that move between page loads
+   a Shifting Content
+  li Slow & Failing API - Calls to an API with a delay and 429 / 500 errors you choose / and a retry
+   a Slow & Failing API
+  li Slow Resources - A request that takes 30 seconds to finish
+   a Slow Resources

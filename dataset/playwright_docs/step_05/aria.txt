@@ -1,0 +1,1289 @@
+- region "Skip to main content":
+  - link "Skip to main content":
+    - /url: "#__docusaurus_skipToContent_fallback"
+- navigation "Main":
+  - link "Playwright logo Playwright":
+    - /url: /
+    - img "Playwright logo"
+    - text: Playwright
+  - link "Docs":
+    - /url: /docs/intro
+  - link "MCP":
+    - /url: /mcp/introduction
+  - link "CLI":
+    - /url: /agent-cli/introduction
+  - link "API":
+    - /url: /docs/api/class-playwright
+  - button "Node.js"
+  - link "GitHub repository":
+    - /url: https://github.com/microsoft/playwright
+  - link "Discord server":
+    - /url: https://aka.ms/playwright/discord
+  - button "Switch between dark and light mode (currently system mode)"
+  - button "Search (Meta+k)": Search ⌘ K
+- complementary:
+  - navigation "Docs sidebar":
+    - list:
+      - listitem:
+        - button "Getting Started" [expanded]
+        - list:
+          - listitem:
+            - link "Installation":
+              - /url: /docs/intro
+          - listitem:
+            - link "Writing tests":
+              - /url: /docs/writing-tests
+          - listitem:
+            - link "Generating tests":
+              - /url: /docs/codegen-intro
+          - listitem:
+            - link "Running and debugging tests":
+              - /url: /docs/running-tests
+          - listitem:
+            - link "Trace viewer":
+              - /url: /docs/trace-viewer-intro
+          - listitem:
+            - link "Setting up CI":
+              - /url: /docs/ci-intro
+          - listitem:
+            - link "VS Code":
+              - /url: /docs/getting-started-vscode
+      - listitem:
+        - link "Release notes":
+          - /url: /docs/release-notes
+      - listitem:
+        - link "Canary releases":
+          - /url: /docs/canary-releases
+      - listitem:
+        - button "Playwright Test" [expanded]
+        - list:
+          - listitem:
+            - link "Agents":
+              - /url: /docs/test-agents
+          - listitem:
+            - link "Annotations":
+              - /url: /docs/test-annotations
+          - listitem:
+            - link "Command line":
+              - /url: /docs/test-cli
+          - listitem:
+            - link "Configuration":
+              - /url: /docs/test-configuration
+          - listitem:
+            - link "Configuration (use)":
+              - /url: /docs/test-use-options
+          - listitem:
+            - link "Emulation":
+              - /url: /docs/emulation
+          - listitem:
+            - link "Fixtures":
+              - /url: /docs/test-fixtures
+          - listitem:
+            - link "Global setup and teardown":
+              - /url: /docs/test-global-setup-teardown
+          - listitem:
+            - link "Parallelism":
+              - /url: /docs/test-parallel
+          - listitem:
+            - link "Parameterize tests":
+              - /url: /docs/test-parameterize
+          - listitem:
+            - link "Projects":
+              - /url: /docs/test-projects
+          - listitem:
+            - link "Reporters":
+              - /url: /docs/test-reporters
+          - listitem:
+            - link "Retries":
+              - /url: /docs/test-retries
+          - listitem:
+            - link "Sharding":
+              - /url: /docs/test-sharding
+          - listitem:
+            - link "Timeouts":
+              - /url: /docs/test-timeouts
+          - listitem:
+            - link "TypeScript":
+              - /url: /docs/test-typescript
+          - listitem:
+            - link "UI Mode":
+              - /url: /docs/test-ui-mode
+          - listitem:
+            - link "Web server":
+              - /url: /docs/test-webserver
+      - listitem:
+        - button "Guides" [expanded]
+        - list:
+          - listitem:
+            - link "Library":
+              - /url: /docs/library
+          - listitem:
+            - link "Accessibility testing":
+              - /url: /docs/accessibility-testing
+          - listitem:
+            - link "Actions":
+              - /url: /docs/input
+          - listitem:
+            - link "Assertions":
+              - /url: /docs/test-assertions
+          - listitem:
+            - link "API testing":
+              - /url: /docs/api-testing
+          - listitem:
+            - link "Authentication":
+              - /url: /docs/auth
+          - listitem:
+            - link "Auto-waiting":
+              - /url: /docs/actionability
+          - listitem:
+            - link "Best Practices":
+              - /url: /docs/best-practices
+          - listitem:
+            - link "Browsers":
+              - /url: /docs/browsers
+          - listitem:
+            - link "Chrome extensions":
+              - /url: /docs/chrome-extensions
+          - listitem:
+            - link "Clock":
+              - /url: /docs/clock
+          - listitem:
+            - link "Component testing":
+              - /url: /docs/test-components
+          - listitem:
+            - link "Debugging Tests":
+              - /url: /docs/debug
+          - listitem:
+            - link "Dialogs":
+              - /url: /docs/dialogs
+          - listitem:
+            - link "Downloads":
+              - /url: /docs/downloads
+          - listitem:
+            - link "Evaluating JavaScript":
+              - /url: /docs/evaluating
+          - listitem:
+            - link "Events":
+              - /url: /docs/events
+          - listitem:
+            - link "Extensibility":
+              - /url: /docs/extensibility
+          - listitem:
+            - link "Frames":
+              - /url: /docs/frames
+          - listitem:
+            - link "Handles":
+              - /url: /docs/handles
+          - listitem:
+            - link "Isolation":
+              - /url: /docs/browser-contexts
+          - listitem:
+            - link "Locators":
+              - /url: /docs/locators
+          - listitem:
+            - link "Mock APIs":
+              - /url: /docs/mock
+          - listitem:
+            - link "Mock browser APIs":
+              - /url: /docs/mock-browser-apis
+          - listitem:
+            - link "Navigations":
+              - /url: /docs/navigations
+          - listitem:
+            - link "Network":
+              - /url: /docs/network
+          - listitem:
+            - link "Other locators":
+              - /url: /docs/other-locators
+          - listitem:
+            - link "Pages":
+              - /url: /docs/pages
+          - listitem:
+            - link "Page object models":
+              - /url: /docs/pom
+          - listitem:
+            - link "Screenshots":
+              - /url: /docs/screenshots
+          - listitem:
+            - link "Service Workers":
+              - /url: /docs/service-workers
+          - listitem:
+            - link "Snapshot testing":
+              - /url: /docs/aria-snapshots
+          - listitem:
+            - link "Test generator":
+              - /url: /docs/codegen
+          - listitem:
+            - link "Touch events (legacy)":
+              - /url: /docs/touch-events
+          - listitem:
+            - link "Trace viewer":
+              - /url: /docs/trace-viewer
+          - listitem:
+            - link "Videos":
+              - /url: /docs/videos
+          - listitem:
+            - link "Visual comparisons":
+              - /url: /docs/test-snapshots
+          - listitem:
+            - link "WebView2":
+              - /url: /docs/webview2
+      - listitem:
+        - button "Migration"
+      - listitem:
+        - button "Integrations"
+      - listitem:
+        - link "Supported languages":
+          - /url: /docs/languages
+- main:
+  - article:
+    - navigation "Breadcrumbs":
+      - list:
+        - listitem:
+          - link "Home page":
+            - /url: /
+            - img
+        - listitem: Guides
+        - listitem: Locators
+    - heading "Locators" [level=1]
+    - heading "IntroductionDirect link to Introduction" [level=2]:
+      - text: Introduction
+      - link "Direct link to Introduction":
+        - /url: "#introduction"
+        - text: "#"
+    - paragraph:
+      - link "Locator":
+        - /url: /docs/api/class-locator
+      - text: s are the central piece of Playwright's auto-waiting and retry-ability. In a nutshell, locators represent a way to find element(s) on the page at any moment.
+    - heading "Quick GuideDirect link to Quick Guide" [level=3]:
+      - text: Quick Guide
+      - link "Direct link to Quick Guide":
+        - /url: "#quick-guide"
+        - text: "#"
+    - paragraph: These are the recommended built-in locators.
+    - list:
+      - listitem:
+        - link "page.getByRole()":
+          - /url: "#locate-by-role"
+        - text: to locate by explicit and implicit accessibility attributes.
+      - listitem:
+        - link "page.getByText()":
+          - /url: "#locate-by-text"
+        - text: to locate by text content.
+      - listitem:
+        - link "page.getByLabel()":
+          - /url: "#locate-by-label"
+        - text: to locate a form control by associated label's text.
+      - listitem:
+        - link "page.getByPlaceholder()":
+          - /url: "#locate-by-placeholder"
+        - text: to locate an input by placeholder.
+      - listitem:
+        - link "page.getByAltText()":
+          - /url: "#locate-by-alt-text"
+        - text: to locate an element, usually image, by its text alternative.
+      - listitem:
+        - link "page.getByTitle()":
+          - /url: "#locate-by-title"
+        - text: to locate an element by its title attribute.
+      - listitem:
+        - link "page.getByTestId()":
+          - /url: "#locate-by-test-id"
+        - text: to locate an element based on its
+        - code: data-testid
+        - text: attribute (other attributes can be configured).
+    - code: "await page.getByLabel('User Name').fill('John'); await page.getByLabel('Password').fill('secret-password'); await page.getByRole('button', { name: 'Sign in' }).click(); await expect(page.getByText('Welcome, John!')).toBeVisible();"
+    - button "Copy code to clipboard"
+    - heading "Locating elementsDirect link to Locating elements" [level=2]:
+      - text: Locating elements
+      - link "Direct link to Locating elements":
+        - /url: "#locating-elements"
+        - text: "#"
+    - paragraph:
+      - text: Playwright comes with multiple built-in locators. To make tests resilient, we recommend prioritizing user-facing attributes and explicit contracts such as
+      - link "page.getByRole()":
+        - /url: /docs/api/class-page#page-get-by-role
+      - text: .
+    - paragraph: For example, consider the following DOM structure.
+    - text: http://localhost:3000
+    - button "Sign in"
+    - code: <button>Sign in</button>
+    - button "Copy code to clipboard"
+    - paragraph:
+      - text: Locate the element by its role of
+      - code: button
+      - text: with name "Sign in".
+    - code: "await page.getByRole('button', { name: 'Sign in' }).click();"
+    - button "Copy code to clipboard"
+    - img
+    - text: note
+    - paragraph:
+      - text: Use the
+      - link "code generator":
+        - /url: /docs/codegen
+      - text: to generate a locator, and then edit it as you'd like.
+    - paragraph: Every time a locator is used for an action, an up-to-date DOM element is located in the page. In the snippet below, the underlying DOM element will be located twice, once prior to every action. This means that if the DOM changes in between the calls due to re-render, the new element corresponding to the locator will be used.
+    - code: "const locator = page.getByRole('button', { name: 'Sign in' }); await locator.hover(); await locator.click();"
+    - button "Copy code to clipboard"
+    - paragraph:
+      - text: Note that all methods that create a locator, such as
+      - link "page.getByLabel()":
+        - /url: /docs/api/class-page#page-get-by-label
+      - text: ", are also available on the"
+      - link "Locator":
+        - /url: /docs/api/class-locator
+      - text: and
+      - link "FrameLocator":
+        - /url: /docs/api/class-framelocator
+      - text: classes, so you can chain them and iteratively narrow down your locator.
+    - code: "const locator = page .frameLocator('#my-frame') .getByRole('button', { name: 'Sign in' }); await locator.click();"
+    - button "Copy code to clipboard"
+    - heading "Locate by roleDirect link to Locate by role" [level=3]:
+      - text: Locate by role
+      - link "Direct link to Locate by role":
+        - /url: "#locate-by-role"
+        - text: "#"
+    - paragraph:
+      - text: The
+      - link "page.getByRole()":
+        - /url: /docs/api/class-page#page-get-by-role
+      - text: locator reflects how users and assistive technology perceive the page, for example whether some element is a button or a checkbox. When locating by role, you should usually pass the accessible name as well, so that the locator pinpoints the exact element.
+    - paragraph: For example, consider the following DOM structure.
+    - text: http://localhost:3000
+    - heading "Sign up" [level=3]
+    - paragraph:
+      - checkbox "Subscribe"
+      - text: Subscribe
+    - button "Submit"
+    - code: <h3>Sign up</h3> <label> <input type="checkbox" /> Subscribe </label> <br/> <button>Submit</button>
+    - button "Copy code to clipboard"
+    - paragraph: "You can locate each element by its implicit role:"
+    - code: "await expect(page.getByRole('heading', { name: 'Sign up' })).toBeVisible(); await page.getByRole('checkbox', { name: 'Subscribe' }).check(); await page.getByRole('button', { name: /submit/i }).click();"
+    - button "Toggle word wrap"
+    - button "Copy code to clipboard"
+    - paragraph:
+      - text: Role locators include
+      - link "buttons, checkboxes, headings, links, lists, tables, and many more":
+        - /url: https://www.w3.org/TR/html-aria/#docconformance
+      - text: and follow W3C specifications for
+      - link "ARIA role":
+        - /url: https://www.w3.org/TR/wai-aria-1.2/#roles
+      - text: ","
+      - link "ARIA attributes":
+        - /url: https://www.w3.org/TR/wai-aria-1.2/#aria-attributes
+      - text: and
+      - link "accessible name":
+        - /url: https://w3c.github.io/accname/#dfn-accessible-name
+      - text: . Note that many html elements like
+      - code: <button>
+      - text: have an
+      - link "implicitly defined role":
+        - /url: https://w3c.github.io/html-aam/#html-element-role-mappings
+      - text: that is recognized by the role locator.
+    - paragraph:
+      - text: Note that role locators
+      - strong: do not replace
+      - text: accessibility audits and conformance tests, but rather give early feedback about the ARIA guidelines.
+    - img
+    - text: When to use role locators
+    - paragraph: We recommend prioritizing role locators to locate elements, as it is the closest way to how users and assistive technology perceive the page.
+    - heading "Locate by labelDirect link to Locate by label" [level=3]:
+      - text: Locate by label
+      - link "Direct link to Locate by label":
+        - /url: "#locate-by-label"
+        - text: "#"
+    - paragraph:
+      - text: Most form controls usually have dedicated labels that could be conveniently used to interact with the form. In this case, you can locate the control by its associated label using
+      - link "page.getByLabel()":
+        - /url: /docs/api/class-page#page-get-by-label
+      - text: .
+    - paragraph: For example, consider the following DOM structure.
+    - text: http://localhost:3000 Password
+    - textbox "Password"
+    - code: <label>Password <input type="password" /></label>
+    - button "Copy code to clipboard"
+    - paragraph: "You can fill the input after locating it by the label text:"
+    - code: await page.getByLabel('Password').fill('secret');
+    - button "Copy code to clipboard"
+    - img
+    - text: When to use label locators
+    - paragraph: Use this locator when locating form fields.
+    - heading "Locate by placeholderDirect link to Locate by placeholder" [level=3]:
+      - text: Locate by placeholder
+      - link "Direct link to Locate by placeholder":
+        - /url: "#locate-by-placeholder"
+        - text: "#"
+    - paragraph:
+      - text: Inputs may have a placeholder attribute to hint to the user what value should be entered. You can locate such an input using
+      - link "page.getByPlaceholder()":
+        - /url: /docs/api/class-page#page-get-by-placeholder
+      - text: .
+    - paragraph: For example, consider the following DOM structure.
+    - text: http://localhost:3000
+    - textbox "name@example.com"
+    - code: <input type="email" placeholder="name@example.com" />
+    - button "Copy code to clipboard"
+    - paragraph: "You can fill the input after locating it by the placeholder text:"
+    - code: await page .getByPlaceholder('name@example.com') .fill('playwright@microsoft.com');
+    - button "Copy code to clipboard"
+    - img
+    - text: When to use placeholder locators
+    - paragraph: Use this locator when locating form elements that do not have labels but do have placeholder texts.
+    - heading "Locate by textDirect link to Locate by text" [level=3]:
+      - text: Locate by text
+      - link "Direct link to Locate by text":
+        - /url: "#locate-by-text"
+        - text: "#"
+    - paragraph:
+      - text: Find an element by the text it contains. You can match by a substring, exact string, or a regular expression when using
+      - link "page.getByText()":
+        - /url: /docs/api/class-page#page-get-by-text
+      - text: .
+    - paragraph: For example, consider the following DOM structure.
+    - text: http://localhost:3000 Welcome, John
+    - code: <span>Welcome, John</span>
+    - button "Copy code to clipboard"
+    - paragraph: "You can locate the element by the text it contains:"
+    - code: await expect(page.getByText('Welcome, John')).toBeVisible();
+    - button "Copy code to clipboard"
+    - paragraph: "Set an exact match:"
+    - code: "await expect(page.getByText('Welcome, John', { exact: true })).toBeVisible();"
+    - button "Toggle word wrap"
+    - button "Copy code to clipboard"
+    - paragraph: "Match with a regular expression:"
+    - code: await expect(page.getByText(/welcome, [A-Za-z]+$/i)).toBeVisible();
+    - button "Copy code to clipboard"
+    - img
+    - text: note
+    - paragraph: Matching by text always normalizes whitespace, even with exact match. For example, it turns multiple spaces into one, turns line breaks into spaces and ignores leading and trailing whitespace.
+    - img
+    - text: When to use text locators
+    - paragraph:
+      - text: We recommend using text locators to find non interactive elements like
+      - code: div
+      - text: ","
+      - code: span
+      - text: ","
+      - code: p
+      - text: ", etc. For interactive elements like"
+      - code: button
+      - text: ","
+      - code: a
+      - text: ","
+      - code: input
+      - text: ", etc. use"
+      - link "role locators":
+        - /url: "#locate-by-role"
+      - text: .
+    - paragraph:
+      - text: You can also
+      - link "filter by text":
+        - /url: "#filter-by-text"
+      - text: which can be useful when trying to find a particular item in a list.
+    - heading "Locate by alt textDirect link to Locate by alt text" [level=3]:
+      - text: Locate by alt text
+      - link "Direct link to Locate by alt text":
+        - /url: "#locate-by-alt-text"
+        - text: "#"
+    - paragraph:
+      - text: All images should have an
+      - code: alt
+      - text: attribute that describes the image. You can locate an image based on the text alternative using
+      - link "page.getByAltText()":
+        - /url: /docs/api/class-page#page-get-by-alt-text
+      - text: .
+    - paragraph: For example, consider the following DOM structure.
+    - text: http://localhost:3000
+    - img "playwright logo"
+    - code: <img alt="playwright logo" src="/img/playwright-logo.svg" width="100" />
+    - button "Copy code to clipboard"
+    - paragraph: "You can click on the image after locating it by the text alternative:"
+    - code: await page.getByAltText('playwright logo').click();
+    - button "Copy code to clipboard"
+    - img
+    - text: When to use alt locators
+    - paragraph:
+      - text: Use this locator when your element supports alt text such as
+      - code: img
+      - text: and
+      - code: area
+      - text: elements.
+    - heading "Locate by titleDirect link to Locate by title" [level=3]:
+      - text: Locate by title
+      - link "Direct link to Locate by title":
+        - /url: "#locate-by-title"
+        - text: "#"
+    - paragraph:
+      - text: Locate an element with a matching title attribute using
+      - link "page.getByTitle()":
+        - /url: /docs/api/class-page#page-get-by-title
+      - text: .
+    - paragraph: For example, consider the following DOM structure.
+    - text: http://localhost:3000 25 issues
+    - code: <span title='Issues count'>25 issues</span>
+    - button "Copy code to clipboard"
+    - paragraph: "You can check the issues count after locating it by the title text:"
+    - code: await expect(page.getByTitle('Issues count')).toHaveText('25 issues');
+    - button "Copy code to clipboard"
+    - img
+    - text: When to use title locators
+    - paragraph:
+      - text: Use this locator when your element has the
+      - code: title
+      - text: attribute.
+    - heading "Locate by test idDirect link to Locate by test id" [level=3]:
+      - text: Locate by test id
+      - link "Direct link to Locate by test id":
+        - /url: "#locate-by-test-id"
+        - text: "#"
+    - paragraph:
+      - text: Testing by test ids is the most resilient way of testing as even if your text or role of the attribute changes, the test will still pass. QA's and developers should define explicit test ids and query them with
+      - link "page.getByTestId()":
+        - /url: /docs/api/class-page#page-get-by-test-id
+      - text: . However testing by test ids is not user facing. If the role or text value is important to you then consider using user facing locators such as
+      - link "role":
+        - /url: "#locate-by-role"
+      - text: and
+      - link "text locators":
+        - /url: "#locate-by-text"
+      - text: .
+    - paragraph: For example, consider the following DOM structure.
+    - text: http://localhost:3000
+    - button "Itinéraire"
+    - code: <button data-testid="directions">Itinéraire</button>
+    - button "Copy code to clipboard"
+    - paragraph: "You can locate the element by its test id:"
+    - code: await page.getByTestId('directions').click();
+    - button "Copy code to clipboard"
+    - img
+    - text: When to use testid locators
+    - paragraph:
+      - text: You can also use test ids when you choose to use the test id methodology or when you can't locate by
+      - link "role":
+        - /url: "#locate-by-role"
+      - text: or
+      - link "text":
+        - /url: "#locate-by-text"
+      - text: .
+    - heading "Set a custom test id attributeDirect link to Set a custom test id attribute" [level=4]:
+      - text: Set a custom test id attribute
+      - link "Direct link to Set a custom test id attribute":
+        - /url: "#set-a-custom-test-id-attribute"
+        - text: "#"
+    - paragraph:
+      - text: By default,
+      - link "page.getByTestId()":
+        - /url: /docs/api/class-page#page-get-by-test-id
+      - text: will locate elements based on the
+      - code: data-testid
+      - text: attribute, but you can configure it in your test config or by calling
+      - link "selectors.setTestIdAttribute()":
+        - /url: /docs/api/class-selectors#selectors-set-test-id-attribute
+      - text: .
+    - paragraph: Set the test id to use a custom data attribute for your tests.
+    - text: playwright.config.ts
+    - code: "import { defineConfig } from '@playwright/test'; export default defineConfig({ use: { testIdAttribute: 'data-pw' } });"
+    - button "Copy code to clipboard"
+    - paragraph:
+      - text: In your html you can now use
+      - code: data-pw
+      - text: as your test id instead of the default
+      - code: data-testid
+      - text: .
+    - text: http://localhost:3000
+    - button "Itinéraire"
+    - code: <button data-pw="directions">Itinéraire</button>
+    - button "Copy code to clipboard"
+    - paragraph: "And then locate the element as you would normally do:"
+    - code: await page.getByTestId('directions').click();
+    - button "Copy code to clipboard"
+    - heading "Locate by CSS or XPathDirect link to Locate by CSS or XPath" [level=3]:
+      - text: Locate by CSS or XPath
+      - link "Direct link to Locate by CSS or XPath":
+        - /url: "#locate-by-css-or-xpath"
+        - text: "#"
+    - paragraph:
+      - text: If you absolutely must use CSS or XPath locators, you can use
+      - link "page.locator()":
+        - /url: /docs/api/class-page#page-locator
+      - text: to create a locator that takes a selector describing how to find an element in the page. Playwright supports CSS and XPath selectors, and auto-detects them if you omit
+      - code: css=
+      - text: or
+      - code: xpath=
+      - text: prefix.
+    - code: await page.locator('css=button').click(); await page.locator('xpath=//button').click(); await page.locator('button').click(); await page.locator('//button').click();
+    - button "Copy code to clipboard"
+    - paragraph:
+      - text: XPath and CSS selectors can be tied to the DOM structure or implementation. These selectors can break when the DOM structure changes. Long CSS or XPath chains below are an example of a
+      - strong: bad practice
+      - text: "that leads to unstable tests:"
+    - code: await page.locator( '#tsf > div:nth-child(2) > div.A8SBwf > div.RNNXgb > div > div.a4bIc > input' ).click(); await page .locator('//*[@id="tsf"]/div[2]/div[1]/div[1]/div/div[2]/input') .click();
+    - button "Toggle word wrap"
+    - button "Copy code to clipboard"
+    - img
+    - text: When to use this
+    - paragraph:
+      - text: CSS and XPath are not recommended as the DOM can often change leading to non resilient tests. Instead, try to come up with a locator that is close to how the user perceives the page such as
+      - link "role locators":
+        - /url: "#locate-by-role"
+      - text: or
+      - link "define an explicit testing contract":
+        - /url: "#locate-by-test-id"
+      - text: using test ids.
+    - heading "Locate in Shadow DOMDirect link to Locate in Shadow DOM" [level=2]:
+      - text: Locate in Shadow DOM
+      - link "Direct link to Locate in Shadow DOM":
+        - /url: "#locate-in-shadow-dom"
+        - text: "#"
+    - paragraph:
+      - text: All locators in Playwright
+      - strong: by default
+      - text: "work with elements in Shadow DOM. The exceptions are:"
+    - list:
+      - listitem: Locating by XPath does not pierce shadow roots.
+      - listitem:
+        - link "Closed-mode shadow roots":
+          - /url: https://developer.mozilla.org/en-US/docs/Web/API/Element/attachShadow#parameters
+        - text: are not supported.
+    - paragraph: "Consider the following example with a custom web component:"
+    - code: "<x-details role=button aria-expanded=true aria-controls=inner-details> <div>Title</div> #shadow-root <div id=inner-details>Details</div> </x-details>"
+    - button "Copy code to clipboard"
+    - paragraph: You can locate in the same way as if the shadow root was not present at all.
+    - paragraph:
+      - text: To click
+      - code: <div>Details</div>
+      - text: ":"
+    - code: await page.getByText('Details').click();
+    - button "Copy code to clipboard"
+    - code: "<x-details role=button aria-expanded=true aria-controls=inner-details> <div>Title</div> #shadow-root <div id=inner-details>Details</div> </x-details>"
+    - button "Copy code to clipboard"
+    - paragraph:
+      - text: To click
+      - code: <x-details>
+      - text: ":"
+    - code: "await page.locator('x-details', { hasText: 'Details' }).click();"
+    - button "Copy code to clipboard"
+    - code: "<x-details role=button aria-expanded=true aria-controls=inner-details> <div>Title</div> #shadow-root <div id=inner-details>Details</div> </x-details>"
+    - button "Copy code to clipboard"
+    - paragraph:
+      - text: To ensure that
+      - code: <x-details>
+      - text: "contains the text \"Details\":"
+    - code: await expect(page.locator('x-details')).toContainText('Details');
+    - button "Copy code to clipboard"
+    - heading "Filtering LocatorsDirect link to Filtering Locators" [level=2]:
+      - text: Filtering Locators
+      - link "Direct link to Filtering Locators":
+        - /url: "#filtering-locators"
+        - text: "#"
+    - paragraph: Consider the following DOM structure where we want to click on the buy button of the second product card. We have a few options in order to filter the locators to get the right one.
+    - text: http://localhost:3000
+    - list:
+      - listitem:
+        - heading "Product 1" [level=3]
+        - button "Add to cart"
+      - listitem:
+        - heading "Product 2" [level=3]
+        - button "Add to cart"
+    - code: <ul> <li> <h3>Product 1</h3> <button>Add to cart</button> </li> <li> <h3>Product 2</h3> <button>Add to cart</button> </li> </ul>
+    - button "Copy code to clipboard"
+    - heading "Filter by textDirect link to Filter by text" [level=3]:
+      - text: Filter by text
+      - link "Direct link to Filter by text":
+        - /url: "#filter-by-text"
+        - text: "#"
+    - paragraph:
+      - text: Locators can be filtered by text with the
+      - link "locator.filter()":
+        - /url: /docs/api/class-locator#locator-filter
+      - text: method. It will search for a particular string somewhere inside the element, possibly in a descendant element, case-insensitively. You can also pass a regular expression.
+    - code: "await page .getByRole('listitem') .filter({ hasText: 'Product 2' }) .getByRole('button', { name: 'Add to cart' }) .click();"
+    - button "Copy code to clipboard"
+    - paragraph: "Use a regular expression:"
+    - code: "await page .getByRole('listitem') .filter({ hasText: /Product 2/ }) .getByRole('button', { name: 'Add to cart' }) .click();"
+    - button "Copy code to clipboard"
+    - heading "Filter by not having textDirect link to Filter by not having text" [level=3]:
+      - text: Filter by not having text
+      - link "Direct link to Filter by not having text":
+        - /url: "#filter-by-not-having-text"
+        - text: "#"
+    - paragraph:
+      - text: Alternatively, filter by
+      - strong: not having
+      - text: "text:"
+    - code: "// 5 in-stock items await expect(page.getByRole('listitem').filter({ hasNotText: 'Out of stock' })).toHaveCount(5);"
+    - button "Toggle word wrap"
+    - button "Copy code to clipboard"
+    - heading "Filter by child/descendantDirect link to Filter by child/descendant" [level=3]:
+      - text: Filter by child/descendant
+      - link "Direct link to Filter by child/descendant":
+        - /url: "#filter-by-childdescendant"
+        - text: "#"
+    - paragraph:
+      - text: Locators support an option to only select elements that have or have not a descendant matching another locator. You can therefore filter by any other locator such as a
+      - link "locator.getByRole()":
+        - /url: /docs/api/class-locator#locator-get-by-role
+      - text: ","
+      - link "locator.getByTestId()":
+        - /url: /docs/api/class-locator#locator-get-by-test-id
+      - text: ","
+      - link "locator.getByText()":
+        - /url: /docs/api/class-locator#locator-get-by-text
+      - text: etc.
+    - text: http://localhost:3000
+    - list:
+      - listitem:
+        - heading "Product 1" [level=3]
+        - button "Add to cart"
+      - listitem:
+        - heading "Product 2" [level=3]
+        - button "Add to cart"
+    - code: <ul> <li> <h3>Product 1</h3> <button>Add to cart</button> </li> <li> <h3>Product 2</h3> <button>Add to cart</button> </li> </ul>
+    - button "Copy code to clipboard"
+    - code: "await page .getByRole('listitem') .filter({ has: page.getByRole('heading', { name: 'Product 2' }) }) .getByRole('button', { name: 'Add to cart' }) .click();"
+    - button "Copy code to clipboard"
+    - paragraph: "We can also assert the product card to make sure there is only one:"
+    - code: "await expect(page .getByRole('listitem') .filter({ has: page.getByRole('heading', { name: 'Product 2' }) })) .toHaveCount(1);"
+    - button "Copy code to clipboard"
+    - paragraph:
+      - text: The filtering locator
+      - strong: must be relative
+      - text: to the original locator and is queried starting with the original locator match, not the document root. Therefore, the following will not work, because the filtering locator starts matching from the
+      - code: <ul>
+      - text: list element that is outside of the
+      - code: <li>
+      - text: "list item matched by the original locator:"
+    - code: "// ✖ WRONG await expect(page .getByRole('listitem') .filter({ has: page.getByRole('list').getByText('Product 2') })) .toHaveCount(1);"
+    - button "Copy code to clipboard"
+    - heading "Filter by not having child/descendantDirect link to Filter by not having child/descendant" [level=3]:
+      - text: Filter by not having child/descendant
+      - link "Direct link to Filter by not having child/descendant":
+        - /url: "#filter-by-not-having-childdescendant"
+        - text: "#"
+    - paragraph:
+      - text: We can also filter by
+      - strong: not having
+      - text: a matching element inside.
+    - code: "await expect(page .getByRole('listitem') .filter({ hasNot: page.getByText('Product 2') })) .toHaveCount(1);"
+    - button "Copy code to clipboard"
+    - paragraph: Note that the inner locator is matched starting from the outer one, not from the document root.
+    - heading "Locator operatorsDirect link to Locator operators" [level=2]:
+      - text: Locator operators
+      - link "Direct link to Locator operators":
+        - /url: "#locator-operators"
+        - text: "#"
+    - heading "Matching inside a locatorDirect link to Matching inside a locator" [level=3]:
+      - text: Matching inside a locator
+      - link "Direct link to Matching inside a locator":
+        - /url: "#matching-inside-a-locator"
+        - text: "#"
+    - paragraph:
+      - text: You can chain methods that create a locator, like
+      - link "page.getByText()":
+        - /url: /docs/api/class-page#page-get-by-text
+      - text: or
+      - link "locator.getByRole()":
+        - /url: /docs/api/class-locator#locator-get-by-role
+      - text: ", to narrow down the search to a particular part of the page."
+    - paragraph:
+      - text: In this example we first create a locator called product by locating its role of
+      - code: listitem
+      - text: . We then filter by text. We can use the product locator again to get by role of button and click it and then use an assertion to make sure there is only one product with the text "Product 2".
+    - code: "const product = page.getByRole('listitem').filter({ hasText: 'Product 2' }); await product.getByRole('button', { name: 'Add to cart' }).click(); await expect(product).toHaveCount(1);"
+    - button "Toggle word wrap"
+    - button "Copy code to clipboard"
+    - paragraph:
+      - text: You can also combine two locators with
+      - link "locator.within()":
+        - /url: /docs/api/class-locator#locator-within
+      - text: ", for example to find a \"Save\" button inside a particular dialog:"
+    - code: "const saveButton = page.getByRole('button', { name: 'Save' }); // ... const dialog = page.getByTestId('settings-dialog'); await saveButton.within(dialog).click();"
+    - button "Copy code to clipboard"
+    - heading "Matching two locators simultaneouslyDirect link to Matching two locators simultaneously" [level=3]:
+      - text: Matching two locators simultaneously
+      - link "Direct link to Matching two locators simultaneously":
+        - /url: "#matching-two-locators-simultaneously"
+        - text: "#"
+    - paragraph:
+      - text: Method
+      - link "locator.and()":
+        - /url: /docs/api/class-locator#locator-and
+      - text: narrows down an existing locator by matching an additional locator. For example, you can combine
+      - link "page.getByRole()":
+        - /url: /docs/api/class-page#page-get-by-role
+      - text: and
+      - link "page.getByTitle()":
+        - /url: /docs/api/class-page#page-get-by-title
+      - text: to match by both role and title.
+    - code: const button = page.getByRole('button').and(page.getByTitle('Subscribe'));
+    - button "Toggle word wrap"
+    - button "Copy code to clipboard"
+    - heading "Matching one of the two alternative locatorsDirect link to Matching one of the two alternative locators" [level=3]:
+      - text: Matching one of the two alternative locators
+      - link "Direct link to Matching one of the two alternative locators":
+        - /url: "#matching-one-of-the-two-alternative-locators"
+        - text: "#"
+    - paragraph:
+      - text: If you'd like to target one of the two or more elements, and you don't know which one it will be, use
+      - link "locator.or()":
+        - /url: /docs/api/class-locator#locator-or
+      - text: to create a locator that matches any one or both of the alternatives.
+    - paragraph: For example, consider a scenario where you'd like to click on a "New email" button, but sometimes a security settings dialog shows up instead. In this case, you can wait for either a "New email" button, or a dialog and act accordingly.
+    - img
+    - text: note
+    - paragraph:
+      - text: If both "New email" button and security dialog appear on screen, the "or" locator will match both of them, possibly throwing the
+      - link "\"strict mode violation\" error":
+        - /url: "#strictness"
+      - text: . In this case, you can use
+      - link "locator.first()":
+        - /url: /docs/api/class-locator#locator-first
+      - text: to only match one of them.
+    - code: "const newEmail = page.getByRole('button', { name: 'New' }); const dialog = page.getByText('Confirm security settings'); await expect(newEmail.or(dialog).first()).toBeVisible(); if (await dialog.isVisible()) await page.getByRole('button', { name: 'Dismiss' }).click(); await newEmail.click();"
+    - button "Copy code to clipboard"
+    - heading "Matching only visible elementsDirect link to Matching only visible elements" [level=3]:
+      - text: Matching only visible elements
+      - link "Direct link to Matching only visible elements":
+        - /url: "#matching-only-visible-elements"
+        - text: "#"
+    - img
+    - text: note
+    - paragraph:
+      - text: It's usually better to find a
+      - link "more reliable way":
+        - /url: /docs/locators#quick-guide
+      - text: to uniquely identify the element instead of checking the visibility.
+    - paragraph:
+      - text: Consider a page with two buttons, the first invisible and the second
+      - link "visible":
+        - /url: /docs/actionability#visible
+      - text: .
+    - code: "<button style='display: none'>Invisible</button> <button>Visible</button>"
+    - button "Copy code to clipboard"
+    - list:
+      - listitem:
+        - paragraph:
+          - text: This will find both buttons and throw a
+          - link "strictness":
+            - /url: /docs/locators#strictness
+          - text: "violation error:"
+        - code: await page.locator('button').click();
+        - button "Copy code to clipboard"
+      - listitem:
+        - paragraph: This will only find a second button, because it is visible, and then click it.
+        - code: await page.locator('button').visible().click();
+        - button "Copy code to clipboard"
+    - paragraph:
+      - text: To match invisible elements instead, use
+      - link "locator.filter()":
+        - /url: /docs/api/class-locator#locator-filter
+      - text: with the
+      - link "visible":
+        - /url: /docs/api/class-locator#locator-filter-option-visible
+      - text: option set to
+      - code: "false"
+      - text: .
+    - heading "ListsDirect link to Lists" [level=2]:
+      - text: Lists
+      - link "Direct link to Lists":
+        - /url: "#lists"
+        - text: "#"
+    - heading "Count items in a listDirect link to Count items in a list" [level=3]:
+      - text: Count items in a list
+      - link "Direct link to Count items in a list":
+        - /url: "#count-items-in-a-list"
+        - text: "#"
+    - paragraph: You can assert locators in order to count the items in a list.
+    - paragraph: "For example, consider the following DOM structure:"
+    - text: http://localhost:3000
+    - list:
+      - listitem: apple
+      - listitem: banana
+      - listitem: orange
+    - code: <ul> <li>apple</li> <li>banana</li> <li>orange</li> </ul>
+    - button "Copy code to clipboard"
+    - paragraph: Use the count assertion to ensure that the list has 3 items.
+    - code: await expect(page.getByRole('listitem')).toHaveCount(3);
+    - button "Copy code to clipboard"
+    - heading "Assert all text in a listDirect link to Assert all text in a list" [level=3]:
+      - text: Assert all text in a list
+      - link "Direct link to Assert all text in a list":
+        - /url: "#assert-all-text-in-a-list"
+        - text: "#"
+    - paragraph: You can assert locators in order to find all the text in a list.
+    - paragraph: "For example, consider the following DOM structure:"
+    - text: http://localhost:3000
+    - list:
+      - listitem: apple
+      - listitem: banana
+      - listitem: orange
+    - code: <ul> <li>apple</li> <li>banana</li> <li>orange</li> </ul>
+    - button "Copy code to clipboard"
+    - paragraph:
+      - text: Use
+      - link "expect(locator).toHaveText()":
+        - /url: /docs/api/class-locatorassertions#locator-assertions-to-have-text
+      - text: to ensure that the list has the text "apple", "banana" and "orange".
+    - code: await expect(page .getByRole('listitem')) .toHaveText(['apple', 'banana', 'orange']);
+    - button "Copy code to clipboard"
+    - heading "Get a specific itemDirect link to Get a specific item" [level=3]:
+      - text: Get a specific item
+      - link "Direct link to Get a specific item":
+        - /url: "#get-a-specific-item"
+        - text: "#"
+    - paragraph: There are many ways to get a specific item in a list.
+    - heading "Get by textDirect link to Get by text" [level=4]:
+      - text: Get by text
+      - link "Direct link to Get by text":
+        - /url: "#get-by-text"
+        - text: "#"
+    - paragraph:
+      - text: Use the
+      - link "page.getByText()":
+        - /url: /docs/api/class-page#page-get-by-text
+      - text: method to locate an element in a list by its text content and then click on it.
+    - paragraph: "For example, consider the following DOM structure:"
+    - text: http://localhost:3000
+    - list:
+      - listitem: apple
+      - listitem: banana
+      - listitem: orange
+    - code: <ul> <li>apple</li> <li>banana</li> <li>orange</li> </ul>
+    - button "Copy code to clipboard"
+    - paragraph: Locate an item by its text content and click it.
+    - code: await page.getByText('orange').click();
+    - button "Copy code to clipboard"
+    - heading "Filter by textDirect link to Filter by text" [level=4]:
+      - text: Filter by text
+      - link "Direct link to Filter by text":
+        - /url: "#filter-by-text-1"
+        - text: "#"
+    - paragraph:
+      - text: Use the
+      - link "locator.filter()":
+        - /url: /docs/api/class-locator#locator-filter
+      - text: to locate a specific item in a list.
+    - paragraph: "For example, consider the following DOM structure:"
+    - text: http://localhost:3000
+    - list:
+      - listitem: apple
+      - listitem: banana
+      - listitem: orange
+    - code: <ul> <li>apple</li> <li>banana</li> <li>orange</li> </ul>
+    - button "Copy code to clipboard"
+    - paragraph: Locate an item by the role of "listitem" and then filter by the text of "orange" and then click it.
+    - code: "await page .getByRole('listitem') .filter({ hasText: 'orange' }) .click();"
+    - button "Copy code to clipboard"
+    - heading "Get by test idDirect link to Get by test id" [level=4]:
+      - text: Get by test id
+      - link "Direct link to Get by test id":
+        - /url: "#get-by-test-id"
+        - text: "#"
+    - paragraph:
+      - text: Use the
+      - link "page.getByTestId()":
+        - /url: /docs/api/class-page#page-get-by-test-id
+      - text: method to locate an element in a list. You may need to modify the html and add a test id if you don't already have a test id.
+    - paragraph: "For example, consider the following DOM structure:"
+    - text: http://localhost:3000
+    - list:
+      - listitem: apple
+      - listitem: banana
+      - listitem: orange
+    - code: <ul> <li data-testid='apple'>apple</li> <li data-testid='banana'>banana</li> <li data-testid='orange'>orange</li> </ul>
+    - button "Copy code to clipboard"
+    - paragraph: Locate an item by its test id of "orange" and then click it.
+    - code: await page.getByTestId('orange').click();
+    - button "Copy code to clipboard"
+    - heading "Get by nth itemDirect link to Get by nth item" [level=4]:
+      - text: Get by nth item
+      - link "Direct link to Get by nth item":
+        - /url: "#get-by-nth-item"
+        - text: "#"
+    - paragraph:
+      - text: If you have a list of identical elements, and the only way to distinguish between them is the order, you can choose a specific element from a list with
+      - link "locator.first()":
+        - /url: /docs/api/class-locator#locator-first
+      - text: ","
+      - link "locator.last()":
+        - /url: /docs/api/class-locator#locator-last
+      - text: or
+      - link "locator.nth()":
+        - /url: /docs/api/class-locator#locator-nth
+      - text: .
+    - code: const banana = await page.getByRole('listitem').nth(1);
+    - button "Copy code to clipboard"
+    - paragraph:
+      - text: However, use this method with caution. Often times, the page might change, and the locator will point to a completely different element from the one you expected. Instead, try to come up with a unique locator that will pass the
+      - link "strictness criteria":
+        - /url: "#strictness"
+      - text: .
+    - heading "Chaining filtersDirect link to Chaining filters" [level=3]:
+      - text: Chaining filters
+      - link "Direct link to Chaining filters":
+        - /url: "#chaining-filters"
+        - text: "#"
+    - paragraph:
+      - text: When you have elements with various similarities, you can use the
+      - link "locator.filter()":
+        - /url: /docs/api/class-locator#locator-filter
+      - text: method to select the right one. You can also chain multiple filters to narrow down the selection.
+    - paragraph: "For example, consider the following DOM structure:"
+    - text: http://localhost:3000
+    - list:
+      - listitem:
+        - text: John
+        - button "Say hello"
+      - listitem:
+        - text: Mary
+        - button "Say hello"
+      - listitem:
+        - text: John
+        - button "Say goodbye"
+      - listitem:
+        - text: Mary
+        - button "Say goodbye"
+    - code: <ul> <li> <div>John</div> <div><button>Say hello</button></div> </li> <li> <div>Mary</div> <div><button>Say hello</button></div> </li> <li> <div>John</div> <div><button>Say goodbye</button></div> </li> <li> <div>Mary</div> <div><button>Say goodbye</button></div> </li> </ul>
+    - button "Copy code to clipboard"
+    - paragraph: "To take a screenshot of the row with \"Mary\" and \"Say goodbye\":"
+    - code: "const rowLocator = page.getByRole('listitem'); await rowLocator .filter({ hasText: 'Mary' }) .filter({ has: page.getByRole('button', { name: 'Say goodbye' }) }) .screenshot({ path: 'screenshot.png' });"
+    - button "Copy code to clipboard"
+    - paragraph: You should now have a "screenshot.png" file in your project's root directory.
+    - heading "Rare use casesDirect link to Rare use cases" [level=3]:
+      - text: Rare use cases
+      - link "Direct link to Rare use cases":
+        - /url: "#rare-use-cases"
+        - text: "#"
+    - heading "Do something with each element in the listDirect link to Do something with each element in the list" [level=4]:
+      - text: Do something with each element in the list
+      - link "Direct link to Do something with each element in the list":
+        - /url: "#do-something-with-each-element-in-the-list"
+        - text: "#"
+    - paragraph: "Iterate elements:"
+    - code: for (const row of await page.getByRole('listitem').all()) console.log(await row.textContent());
+    - button "Copy code to clipboard"
+    - paragraph: "Iterate using regular for loop:"
+    - code: const rows = page.getByRole('listitem'); const count = await rows.count(); for (let i = 0; i < count; ++i) console.log(await rows.nth(i).textContent());
+    - button "Copy code to clipboard"
+    - heading "Evaluate in the pageDirect link to Evaluate in the page" [level=4]:
+      - text: Evaluate in the page
+      - link "Direct link to Evaluate in the page":
+        - /url: "#evaluate-in-the-page"
+        - text: "#"
+    - paragraph:
+      - text: The code inside
+      - link "locator.evaluateAll()":
+        - /url: /docs/api/class-locator#locator-evaluate-all
+      - text: runs in the page, you can call any DOM apis there.
+    - code: const rows = page.getByRole('listitem'); const texts = await rows.evaluateAll( list => list.map(element => element.textContent));
+    - button "Copy code to clipboard"
+    - heading "StrictnessDirect link to Strictness" [level=2]:
+      - text: Strictness
+      - link "Direct link to Strictness":
+        - /url: "#strictness"
+        - text: "#"
+    - paragraph: "Locators are strict. This means that all operations on locators that imply some target DOM element will throw an exception if more than one element matches. For example, the following call throws if there are several buttons in the DOM:"
+    - heading "Throws an error if more than oneDirect link to Throws an error if more than one" [level=4]:
+      - text: Throws an error if more than one
+      - link "Direct link to Throws an error if more than one":
+        - /url: "#throws-an-error-if-more-than-one"
+        - text: "#"
+    - code: await page.getByRole('button').click();
+    - button "Copy code to clipboard"
+    - paragraph: On the other hand, Playwright understands when you perform a multiple-element operation, so the following call works perfectly fine when the locator resolves to multiple elements.
+    - heading "Works fine with multiple elementsDirect link to Works fine with multiple elements" [level=4]:
+      - text: Works fine with multiple elements
+      - link "Direct link to Works fine with multiple elements":
+        - /url: "#works-fine-with-multiple-elements"
+        - text: "#"
+    - code: await page.getByRole('button').count();
+    - button "Copy code to clipboard"
+    - paragraph:
+      - text: You can explicitly opt-out from strictness check by telling Playwright which element to use when multiple elements match, through
+      - link "locator.first()":
+        - /url: /docs/api/class-locator#locator-first
+      - text: ","
+      - link "locator.last()":
+        - /url: /docs/api/class-locator#locator-last
+      - text: ", and"
+      - link "locator.nth()":
+        - /url: /docs/api/class-locator#locator-nth
+      - text: . These methods are
+      - strong: not recommended
+      - text: because when your page changes, Playwright may click on an element you did not intend. Instead, follow best practices above to create a locator that uniquely identifies the target element.
+    - heading "More LocatorsDirect link to More Locators" [level=2]:
+      - text: More Locators
+      - link "Direct link to More Locators":
+        - /url: "#more-locators"
+        - text: "#"
+    - paragraph:
+      - text: For less commonly used locators, look at the
+      - link "other locators":
+        - /url: /docs/other-locators
+      - text: guide.
+  - navigation "Docs pages":
+    - link "Previous « Isolation":
+      - /url: /docs/browser-contexts
+    - link "Next Mock APIs »":
+      - /url: /docs/mock
+  - list:
+    - listitem:
+      - link "Introduction":
+        - /url: "#introduction"
+      - list:
+        - listitem:
+          - link "Quick Guide":
+            - /url: "#quick-guide"
+    - listitem:
+      - link "Locating elements":
+        - /url: "#locating-elements"
+      - list:
+        - listitem:
+          - link "Locate by role":
+            - /url: "#locate-by-role"
+        - listitem:
+          - link "Locate by label":
+            - /url: "#locate-by-label"
+        - listitem:
+          - link "Locate by placeholder":
+            - /url: "#locate-by-placeholder"
+        - listitem:
+          - link "Locate by text":
+            - /url: "#locate-by-text"
+        - listitem:
+          - link "Locate by alt text":
+            - /url: "#locate-by-alt-text"
+        - listitem:
+          - link "Locate by title":
+            - /url: "#locate-by-title"
+        - listitem:
+          - link "Locate by test id":
+            - /url: "#locate-by-test-id"
+        - listitem:
+          - link "Locate by CSS or XPath":
+            - /url: "#locate-by-css-or-xpath"
+    - listitem:
+      - link "Locate in Shadow DOM":
+        - /url: "#locate-in-shadow-dom"
+    - listitem:
+      - link "Filtering Locators":
+        - /url: "#filtering-locators"
+      - list:
+        - listitem:
+          - link "Filter by text":
+            - /url: "#filter-by-text"
+        - listitem:
+          - link "Filter by not having text":
+            - /url: "#filter-by-not-having-text"
+        - listitem:
+          - link "Filter by child/descendant":
+            - /url: "#filter-by-childdescendant"
+        - listitem:
+          - link "Filter by not having child/descendant":
+            - /url: "#filter-by-not-having-childdescendant"
+    - listitem:
+      - link "Locator operators":
+        - /url: "#locator-operators"
+      - list:
+        - listitem:
+          - link "Matching inside a locator":
+            - /url: "#matching-inside-a-locator"
+        - listitem:
+          - link "Matching two locators simultaneously":
+            - /url: "#matching-two-locators-simultaneously"
+        - listitem:
+          - link "Matching one of the two alternative locators":
+            - /url: "#matching-one-of-the-two-alternative-locators"
+        - listitem:
+          - link "Matching only visible elements":
+            - /url: "#matching-only-visible-elements"
+    - listitem:
+      - link "Lists":
+        - /url: "#lists"
+      - list:
+        - listitem:
+          - link "Count items in a list":
+            - /url: "#count-items-in-a-list"
+        - listitem:
+          - link "Assert all text in a list":
+            - /url: "#assert-all-text-in-a-list"
+        - listitem:
+          - link "Get a specific item":
+            - /url: "#get-a-specific-item"
+        - listitem:
+          - link "Chaining filters":
+            - /url: "#chaining-filters"
+        - listitem:
+          - link "Rare use cases":
+            - /url: "#rare-use-cases"
+    - listitem:
+      - link "Strictness":
+        - /url: "#strictness"
+    - listitem:
+      - link "More Locators":
+        - /url: "#more-locators"
+- contentinfo:
+  - text: Learn
+  - list:
+    - listitem:
+      - link "Getting started":
+        - /url: /docs/intro
+    - listitem:
+      - link "Playwright Training(opens in new tab)":
+        - /url: https://learn.microsoft.com/en-us/training/modules/build-with-playwright/
+        - text: Playwright Training
+        - img "(opens in new tab)"
+    - listitem:
+      - link "Learn Videos":
+        - /url: /community/learn-videos
+    - listitem:
+      - link "Feature Videos":
+        - /url: /community/feature-videos
+  - text: Community
+  - list:
+    - listitem:
+      - link "Stack Overflow(opens in new tab)":
+        - /url: https://stackoverflow.com/questions/tagged/playwright
+        - text: Stack Overflow
+        - img "(opens in new tab)"
+    - listitem:
+      - link "Discord(opens in new tab)":
+        - /url: https://aka.ms/playwright/discord
+        - text: Discord
+        - img "(opens in new tab)"
+    - listitem:
+      - link "X(opens in new tab)":
+        - /url: https://x.com/playwrightweb
+        - text: X
+        - img "(opens in new tab)"
+    - listitem:
+      - link "LinkedIn(opens in new tab)":
+        - /url: https://www.linkedin.com/company/playwrightweb
+        - text: LinkedIn
+        - img "(opens in new tab)"
+  - text: More
+  - list:
+    - listitem:
+      - link "GitHub(opens in new tab)":
+        - /url: https://github.com/microsoft/playwright
+        - text: GitHub
+        - img "(opens in new tab)"
+    - listitem:
+      - link "YouTube(opens in new tab)":
+        - /url: https://www.youtube.com/channel/UC46Zj8pDH5tDosqm1gd7WTg
+        - text: YouTube
+        - img "(opens in new tab)"
+    - listitem:
+      - link "Blog(opens in new tab)":
+        - /url: https://dev.to/playwright
+        - text: Blog
+        - img "(opens in new tab)"
+    - listitem:
+      - link "Ambassadors":
+        - /url: /community/ambassadors
+    - listitem:
+      - link "Microsoft Privacy Statement(opens in new tab)":
+        - /url: https://go.microsoft.com/fwlink/?LinkId=521839
+        - text: Microsoft Privacy Statement
+        - img "(opens in new tab)"
+  - text: Copyright © 2026 Microsoft

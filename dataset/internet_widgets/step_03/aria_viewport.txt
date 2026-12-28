@@ -1,0 +1,138 @@
+- 'link "The Internet: home"':
+  - /url: /
+  - text: The Internet powered by Sauce Labs
+- region "Messages"
+- main:
+  - heading "Welcome to the-internet" [level=1]
+  - heading "Available Examples" [level=2]
+  - text: Filter examples
+  - searchbox "Filter examples"
+  - list:
+    - listitem "A/B Testing - Content that changes between visits":
+      - link "A/B Testing":
+        - /url: /abtest
+      - text: Content that changes between visits
+    - listitem "Accessibility Issues - A page with known accessibility problems for scanners like axe / and a fixed version":
+      - link "Accessibility Issues":
+        - /url: /accessibility_issues
+      - text: A page with known accessibility problems for scanners like axe / and a fixed version
+    - listitem "Add/Remove Elements - Buttons that add and delete elements":
+      - link "Add/Remove Elements":
+        - /url: /add_remove_elements/
+      - text: Buttons that add and delete elements
+    - listitem "Advanced Iframes - A sandboxed (cross-origin) iframe / srcdoc / an iframe inside shadow DOM":
+      - link "Advanced Iframes":
+        - /url: /iframes_advanced
+      - text: A sandboxed (cross-origin) iframe / srcdoc / an iframe inside shadow DOM
+    - listitem "Advanced Shadow DOM - Nested and closed shadow roots / slots / a custom form field":
+      - link "Advanced Shadow DOM":
+        - /url: /shadowdom_advanced
+      - text: Nested and closed shadow roots / slots / a custom form field
+    - listitem "Autocomplete - A search box with suggestions from the server that you pick with the keyboard":
+      - link "Autocomplete":
+        - /url: /autocomplete
+      - text: A search box with suggestions from the server that you pick with the keyboard
+    - 'listitem "Basic Auth (user and pass: admin) - Log in through the browser''s basic auth prompt"':
+      - link "Basic Auth":
+        - /url: /basic_auth
+      - text: "(user and pass: admin) Log in through the browser's basic auth prompt"
+    - listitem "Broken Images - Images that fail to load":
+      - link "Broken Images":
+        - /url: /broken_images
+      - text: Images that fail to load
+    - listitem "Drag and Drop - Swap two boxes with HTML5 drag and drop":
+      - link "Drag and Drop":
+        - /url: /drag_and_drop
+      - text: Swap two boxes with HTML5 drag and drop
+    - listitem "Dropdown - Pick an option from a select list":
+      - link "Dropdown":
+        - /url: /dropdown
+      - text: Pick an option from a select list
+    - listitem "Dynamic Content - Text and images that change on reload":
+      - link "Dynamic Content":
+        - /url: /dynamic_content
+      - text: Text and images that change on reload
+    - listitem "Dynamic Controls - Elements that get added / removed / enabled / disabled":
+      - link "Dynamic Controls":
+        - /url: /dynamic_controls
+      - text: Elements that get added / removed / enabled / disabled
+    - listitem "Dynamic Loading - Elements that appear after a delay":
+      - link "Dynamic Loading":
+        - /url: /dynamic_loading
+      - text: Elements that appear after a delay
+    - listitem "Entry Ad - A modal ad that opens on page load":
+      - link "Entry Ad":
+        - /url: /entry_ad
+      - text: A modal ad that opens on page load
+    - listitem "Exit Intent - A modal that opens when the mouse leaves the page":
+      - link "Exit Intent":
+        - /url: /exit_intent
+      - text: A modal that opens when the mouse leaves the page
+    - listitem "File Download - Download files from a list of links":
+      - link "File Download":
+        - /url: /download
+      - text: Download files from a list of links
+    - listitem "JQuery UI Menus - Nested menu built with jQuery UI":
+      - link "JQuery UI Menus":
+        - /url: /jqueryui/menu
+      - text: Nested menu built with jQuery UI
+    - listitem "JavaScript Alerts - Handle JavaScript alert / confirm / prompt dialogs":
+      - link "JavaScript Alerts":
+        - /url: /javascript_alerts
+      - text: Handle JavaScript alert / confirm / prompt dialogs
+    - listitem "JavaScript onload event error - A page that throws a JavaScript error when it loads":
+      - link "JavaScript onload event error":
+        - /url: /javascript_error
+      - text: A page that throws a JavaScript error when it loads
+    - listitem "Key Presses - Shows the last key you pressed":
+      - link "Key Presses":
+        - /url: /key_presses
+      - text: Shows the last key you pressed
+    - listitem "Large & Deep DOM - Deeply nested elements and a big table":
+      - link "Large & Deep DOM":
+        - /url: /large
+      - text: Deeply nested elements and a big table
+    - listitem "Large Form - A long form with many field types":
+      - link "Large Form":
+        - /url: /large_form
+      - text: A long form with many field types
+    - listitem "Live Updates - Updates pushed by the server with Server-Sent Events":
+      - link "Live Updates":
+        - /url: /live_updates
+      - text: Updates pushed by the server with Server-Sent Events
+    - listitem "Locale & Time Zone - Content in the language your browser asks for / dates and numbers in your locale and time zone":
+      - link "Locale & Time Zone":
+        - /url: /locale
+      - text: Content in the language your browser asks for / dates and numbers in your locale and time zone
+    - listitem "Responsive Layout - A menu that turns into a hamburger button on narrow screens":
+      - link "Responsive Layout":
+        - /url: /responsive
+      - text: A menu that turns into a hamburger button on narrow screens
+    - listitem "SPA Routing - A single-page app that changes the URL with the History API":
+      - link "SPA Routing":
+        - /url: /spa
+      - text: A single-page app that changes the URL with the History API
+    - listitem "SVG - Click and read shapes and text inside an inline SVG chart":
+      - link "SVG":
+        - /url: /svg
+      - text: Click and read shapes and text inside an inline SVG chart
+    - listitem "Secure File Download - Downloads behind basic auth":
+      - link "Secure File Download":
+        - /url: /download_secure
+      - text: Downloads behind basic auth
+    - listitem "Shadow DOM - Content inside shadow roots and slots":
+      - link "Shadow DOM":
+        - /url: /shadowdom
+      - text: Content inside shadow roots and slots
+    - listitem "Shifting Content - Elements that move between page loads":
+      - link "Shifting Content":
+        - /url: /shifting_content
+      - text: Elements that move between page loads
+    - listitem "Slow & Failing API - Calls to an API with a delay and 429 / 500 errors you choose / and a retry":
+      - link "Slow & Failing API":
+        - /url: /slow_api
+      - text: Calls to an API with a delay and 429 / 500 errors you choose / and a retry
+    - listitem "Slow Resources - A request that takes 30 seconds to finish":
+      - link "Slow Resources":
+        - /url: /slow
+      - text: A request that takes 30 seconds to finish

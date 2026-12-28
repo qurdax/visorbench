@@ -1,0 +1,536 @@
+- table:
+  - rowgroup:
+    - row "Hacker Newsnew | past | comments | ask | show | jobs | submit | 2026-11-17 login":
+      - cell "Hacker Newsnew | past | comments | ask | show | jobs | submit | 2026-11-17 login":
+        - table:
+          - rowgroup:
+            - row "Hacker Newsnew | past | comments | ask | show | jobs | submit | 2026-11-17 login":
+              - cell:
+                - link:
+                  - /url: https://news.ycombinator.com
+                  - img
+              - cell "Hacker Newsnew | past | comments | ask | show | jobs | submit | 2026-11-17":
+                - link "Hacker News":
+                  - /url: news
+                - link "new":
+                  - /url: newest
+                - text: "|"
+                - link "past":
+                  - /url: front
+                - text: "|"
+                - link "comments":
+                  - /url: newcomments
+                - text: "|"
+                - link "ask":
+                  - /url: ask
+                - text: "|"
+                - link "show":
+                  - /url: show
+                - text: "|"
+                - link "jobs":
+                  - /url: jobs
+                - text: "|"
+                - link "submit":
+                  - /url: submit
+                - text: "| 2026-11-17"
+              - cell "login":
+                - link "login":
+                  - /url: login?goto=front
+    - row
+    - row:
+      - cell:
+        - text: Stories from November 17, 2026 (UTC) Go back a
+        - link "day":
+          - /url: front?day=2026-11-16
+        - text: ","
+        - link "month":
+          - /url: front?day=2026-10-17
+        - text: ", or"
+        - link "year":
+          - /url: front?day=2025-11-17
+        - text: . Go forward a
+        - link "day":
+          - /url: front?day=2026-11-18
+        - text: .
+        - table:
+          - rowgroup:
+            - row "1. upvote New Evidence Shows School Phone Bans Are Gradually Improving Test Scores (nytimes.com)":
+              - cell "1."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50530163&how=up&goto=front
+              - cell "New Evidence Shows School Phone Bans Are Gradually Improving Test Scores (nytimes.com)":
+                - link "New Evidence Shows School Phone Bans Are Gradually Improving Test Scores":
+                  - /url: https://www.nytimes.com/2026/11/17/upshot/school-phone-bans-study-scores.html
+                - text: (
+                - link "nytimes.com":
+                  - /url: from?site=nytimes.com
+                - text: )
+            - row "1197 points by donohoe 16 hours ago | 598 comments":
+              - cell
+              - cell "1197 points by donohoe 16 hours ago | 598 comments":
+                - text: 1197 points by
+                - link "donohoe":
+                  - /url: user?id=donohoe
+                - link "16 hours ago":
+                  - /url: item?id=50530163
+                - text: "|"
+                - link "598 comments":
+                  - /url: item?id=50530163
+            - row
+            - row "2. upvote GPT‑6.2 Astra and Sol (openai.com)":
+              - cell "2."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50535230&how=up&goto=front
+              - cell "GPT‑6.2 Astra and Sol (openai.com)":
+                - link "GPT‑6.2 Astra and Sol":
+                  - /url: https://openai.com/index/introducing-gpt-6-2-astra-sol/
+                - text: (
+                - link "openai.com":
+                  - /url: from?site=openai.com
+                - text: )
+            - row "1156 points by jasondavies 10 hours ago | 732 comments":
+              - cell
+              - cell "1156 points by jasondavies 10 hours ago | 732 comments":
+                - text: 1156 points by
+                - link "jasondavies":
+                  - /url: user?id=jasondavies
+                - link "10 hours ago":
+                  - /url: item?id=50535230
+                - text: "|"
+                - link "732 comments":
+                  - /url: item?id=50535230
+            - row
+            - row "3. upvote Optimizely compromised, served malware on Zoom, GitLab (report-uri.com)":
+              - cell "3."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50524767&how=up&goto=front
+              - cell "Optimizely compromised, served malware on Zoom, GitLab (report-uri.com)":
+                - link "Optimizely compromised, served malware on Zoom, GitLab":
+                  - /url: https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/
+                - text: (
+                - link "report-uri.com":
+                  - /url: from?site=report-uri.com
+                - text: )
+            - row "672 points by kristjansson 1 day ago | 267 comments":
+              - cell
+              - cell "672 points by kristjansson 1 day ago | 267 comments":
+                - text: 672 points by
+                - link "kristjansson":
+                  - /url: user?id=kristjansson
+                - link "1 day ago":
+                  - /url: item?id=50524767
+                - text: "|"
+                - link "267 comments":
+                  - /url: item?id=50524767
+            - row
+            - row "4. upvote Windows 11 is collecting data on which coding agents and developer tools you use (xusheng.dev)":
+              - cell "4."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50524736&how=up&goto=front
+              - cell "Windows 11 is collecting data on which coding agents and developer tools you use (xusheng.dev)":
+                - link "Windows 11 is collecting data on which coding agents and developer tools you use":
+                  - /url: https://xusheng.dev/posts/windows-coding-agent-telemetry/
+                - text: (
+                - link "xusheng.dev":
+                  - /url: from?site=xusheng.dev
+                - text: )
+            - row "716 points by cwaffles 1 day ago | 595 comments":
+              - cell
+              - cell "716 points by cwaffles 1 day ago | 595 comments":
+                - text: 716 points by
+                - link "cwaffles":
+                  - /url: user?id=cwaffles
+                - link "1 day ago":
+                  - /url: item?id=50524736
+                - text: "|"
+                - link "595 comments":
+                  - /url: item?id=50524736
+            - row
+            - row "5. upvote How the redacted Code team thinks about verification (redacted.dev)":
+              - cell "5."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50529612&how=up&goto=front
+              - cell "How the redacted Code team thinks about verification (redacted.dev)":
+                - link "How the redacted Code team thinks about verification":
+                  - /url: https://redacted.dev/blog/how-the-redacted-code-team-thinks-about-verification/
+                - text: (
+                - link "redacted.dev":
+                  - /url: from?site=redacted.dev
+                - text: )
+            - row "275 points by craigmart 18 hours ago | 220 comments":
+              - cell
+              - cell "275 points by craigmart 18 hours ago | 220 comments":
+                - text: 275 points by
+                - link "craigmart":
+                  - /url: user?id=craigmart
+                - link "18 hours ago":
+                  - /url: item?id=50529612
+                - text: "|"
+                - link "220 comments":
+                  - /url: item?id=50529612
+            - row
+            - row "6. upvote Chemistry is Actually Geometry (chillphysicsenjoyer.substack.com)":
+              - cell "6."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50522643&how=up&goto=front
+              - cell "Chemistry is Actually Geometry (chillphysicsenjoyer.substack.com)":
+                - link "Chemistry is Actually Geometry":
+                  - /url: https://chillphysicsenjoyer.substack.com/p/chemistry-is-actually-geometry
+                - text: (
+                - link "chillphysicsenjoyer.substack.com":
+                  - /url: from?site=chillphysicsenjoyer.substack.com
+                - text: )
+            - row "338 points by sebg 1 day ago | 139 comments":
+              - cell
+              - cell "338 points by sebg 1 day ago | 139 comments":
+                - text: 338 points by
+                - link "sebg":
+                  - /url: user?id=sebg
+                - link "1 day ago":
+                  - /url: item?id=50522643
+                - text: "|"
+                - link "139 comments":
+                  - /url: item?id=50522643
+            - row
+            - row "7. upvote Apple Services Down (developer.apple.com)":
+              - cell "7."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50535238&how=up&goto=front
+              - cell "Apple Services Down (developer.apple.com)":
+                - link "Apple Services Down":
+                  - /url: https://developer.apple.com/system-status/
+                - text: (
+                - link "developer.apple.com":
+                  - /url: from?site=developer.apple.com
+                - text: )
+            - row "654 points by willy_k 10 hours ago | 369 comments":
+              - cell
+              - cell "654 points by willy_k 10 hours ago | 369 comments":
+                - text: 654 points by
+                - link "willy_k":
+                  - /url: user?id=willy_k
+                - link "10 hours ago":
+                  - /url: item?id=50535238
+                - text: "|"
+                - link "369 comments":
+                  - /url: item?id=50535238
+            - row
+            - row "8. upvote Highly classified US national security communications network goes down (cnn.com)":
+              - cell "8."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50532849&how=up&goto=front
+              - cell "Highly classified US national security communications network goes down (cnn.com)":
+                - link "Highly classified US national security communications network goes down":
+                  - /url: https://www.cnn.com/2026/11/17/politics/highly-classified-national-security-communications-network-goes-down
+                - text: (
+                - link "cnn.com":
+                  - /url: from?site=cnn.com
+                - text: )
+            - row "517 points by monkeydust 12 hours ago | 589 comments":
+              - cell
+              - cell "517 points by monkeydust 12 hours ago | 589 comments":
+                - text: 517 points by
+                - link "monkeydust":
+                  - /url: user?id=monkeydust
+                - link "12 hours ago":
+                  - /url: item?id=50532849
+                - text: "|"
+                - link "589 comments":
+                  - /url: item?id=50532849
+            - row
+            - row "9. upvote Nvidia stopped disclosing Singapore sales as revenues hit $104B (ft.com)":
+              - cell "9."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50534631&how=up&goto=front
+              - cell "Nvidia stopped disclosing Singapore sales as revenues hit $104B (ft.com)":
+                - link "Nvidia stopped disclosing Singapore sales as revenues hit $104B":
+                  - /url: https://www.ft.com/content/dbde7a30-548c-4f9d-a4be-7898a0c24dcf
+                - text: (
+                - link "ft.com":
+                  - /url: from?site=ft.com
+                - text: )
+            - row "438 points by louiereederson 11 hours ago | 212 comments":
+              - cell
+              - cell "438 points by louiereederson 11 hours ago | 212 comments":
+                - text: 438 points by
+                - link "louiereederson":
+                  - /url: user?id=louiereederson
+                - link "11 hours ago":
+                  - /url: item?id=50534631
+                - text: "|"
+                - link "212 comments":
+                  - /url: item?id=50534631
+            - row
+            - row "10. upvote Why 3dfx 1 cards had such a washed out color output? (twitter.com/id_aa_carmack)":
+              - cell "10."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50525575&how=up&goto=front
+              - cell "Why 3dfx 1 cards had such a washed out color output? (twitter.com/id_aa_carmack)":
+                - link "Why 3dfx 1 cards had such a washed out color output?":
+                  - /url: https://twitter.com/id_aa_carmack/status/2122478083319992513
+                - text: (
+                - link "twitter.com/id_aa_carmack":
+                  - /url: from?site=twitter.com/id_aa_carmack
+                - text: )
+            - row "280 points by mfiguiere 1 day ago | 106 comments":
+              - cell
+              - cell "280 points by mfiguiere 1 day ago | 106 comments":
+                - text: 280 points by
+                - link "mfiguiere":
+                  - /url: user?id=mfiguiere
+                - link "1 day ago":
+                  - /url: item?id=50525575
+                - text: "|"
+                - link "106 comments":
+                  - /url: item?id=50525575
+            - row
+            - row "11. upvote If an App Asks for Full Disk Access or System and App Protection Override (support.apple.com)":
+              - cell "11."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50526560&how=up&goto=front
+              - cell "If an App Asks for Full Disk Access or System and App Protection Override (support.apple.com)":
+                - link "If an App Asks for Full Disk Access or System and App Protection Override":
+                  - /url: https://support.apple.com/en-us/149699
+                - text: (
+                - link "support.apple.com":
+                  - /url: from?site=support.apple.com
+                - text: )
+            - row "243 points by jshier 1 day ago | 123 comments":
+              - cell
+              - cell "243 points by jshier 1 day ago | 123 comments":
+                - text: 243 points by
+                - link "jshier":
+                  - /url: user?id=jshier
+                - link "1 day ago":
+                  - /url: item?id=50526560
+                - text: "|"
+                - link "123 comments":
+                  - /url: item?id=50526560
+            - row
+            - 'row "12. upvote Java4Shell: RCE in OpenJDK when processing Base64 (calif.io)"':
+              - cell "12."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50538240&how=up&goto=front
+              - 'cell "Java4Shell: RCE in OpenJDK when processing Base64 (calif.io)"':
+                - 'link "Java4Shell: RCE in OpenJDK when processing Base64"':
+                  - /url: https://calif.io/java4shell/
+                - text: (
+                - link "calif.io":
+                  - /url: from?site=calif.io
+                - text: )
+            - row "643 points by werrett 7 hours ago | 170 comments":
+              - cell
+              - cell "643 points by werrett 7 hours ago | 170 comments":
+                - text: 643 points by
+                - link "werrett":
+                  - /url: user?id=werrett
+                - link "7 hours ago":
+                  - /url: item?id=50538240
+                - text: "|"
+                - link "170 comments":
+                  - /url: item?id=50538240
+            - row
+            - row "13. upvote Comcast's \"fiber-powered Wi-Fi\" is cable, AT&T says in false advertising case (arstechnica.com)":
+              - cell "13."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50523025&how=up&goto=front
+              - cell "Comcast's \"fiber-powered Wi-Fi\" is cable, AT&T says in false advertising case (arstechnica.com)":
+                - link "Comcast's \"fiber-powered Wi-Fi\" is cable, AT&T says in false advertising case":
+                  - /url: https://arstechnica.com/tech-policy/2026/11/comcast-falsely-advertises-cable-internet-as-fiber-powered-att-lawsuit-says/
+                - text: (
+                - link "arstechnica.com":
+                  - /url: from?site=arstechnica.com
+                - text: )
+            - row "255 points by jaredwiener 1 day ago | 247 comments":
+              - cell
+              - cell "255 points by jaredwiener 1 day ago | 247 comments":
+                - text: 255 points by
+                - link "jaredwiener":
+                  - /url: user?id=jaredwiener
+                - link "1 day ago":
+                  - /url: item?id=50523025
+                - text: "|"
+                - link "247 comments":
+                  - /url: item?id=50523025
+            - row
+            - row "14. upvote What is the best harness for each model? (runta.com)":
+              - cell "14."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50532191&how=up&goto=front
+              - cell "What is the best harness for each model? (runta.com)":
+                - link "What is the best harness for each model?":
+                  - /url: https://runta.com/blog/introducing-frontierharness-eval-v1-1/
+                - text: (
+                - link "runta.com":
+                  - /url: from?site=runta.com
+                - text: )
+            - row "346 points by Edward40 13 hours ago | 120 comments":
+              - cell
+              - cell "346 points by Edward40 13 hours ago | 120 comments":
+                - text: 346 points by
+                - link "Edward40":
+                  - /url: user?id=Edward40
+                - link "13 hours ago":
+                  - /url: item?id=50532191
+                - text: "|"
+                - link "120 comments":
+                  - /url: item?id=50532191
+            - row
+            - row "15. upvote Formal Verification Is Not Verifiable (alperenkeles.com)":
+              - cell "15."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50497621&how=up&goto=front
+              - cell "Formal Verification Is Not Verifiable (alperenkeles.com)":
+                - link "Formal Verification Is Not Verifiable":
+                  - /url: https://alperenkeles.com/posts/formal-verification-is-not-verifiable/
+                - text: (
+                - link "alperenkeles.com":
+                  - /url: from?site=alperenkeles.com
+                - text: )
+            - row "161 points by zdw 3 days ago | 59 comments":
+              - cell
+              - cell "161 points by zdw 3 days ago | 59 comments":
+                - text: 161 points by
+                - link "zdw":
+                  - /url: user?id=zdw
+                - link "3 days ago":
+                  - /url: item?id=50497621
+                - text: "|"
+                - link "59 comments":
+                  - /url: item?id=50497621
+            - row
+            - row "16. upvote Do Repeat Yourself (arcentry.com)":
+              - cell "16."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50516689&how=up&goto=front
+              - cell "Do Repeat Yourself (arcentry.com)":
+                - link "Do Repeat Yourself":
+                  - /url: https://arcentry.com/blog/do-repeat-yourself/
+                - text: (
+                - link "arcentry.com":
+                  - /url: from?site=arcentry.com
+                - text: )
+            - row "149 points by max_sendfeld 1 day ago | 51 comments":
+              - cell
+              - cell "149 points by max_sendfeld 1 day ago | 51 comments":
+                - text: 149 points by
+                - link "max_sendfeld":
+                  - /url: user?id=max_sendfeld
+                - link "1 day ago":
+                  - /url: item?id=50516689
+                - text: "|"
+                - link "51 comments":
+                  - /url: item?id=50516689
+            - row
+            - row "17. upvote MAI Code 2 and Code 2 Flash (microsoft.ai)":
+              - cell "17."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50535885&how=up&goto=front
+              - cell "MAI Code 2 and Code 2 Flash (microsoft.ai)":
+                - link "MAI Code 2 and Code 2 Flash":
+                  - /url: https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/
+                - text: (
+                - link "microsoft.ai":
+                  - /url: from?site=microsoft.ai
+                - text: )
+            - row "308 points by lemonish97 10 hours ago | 142 comments":
+              - cell
+              - cell "308 points by lemonish97 10 hours ago | 142 comments":
+                - text: 308 points by
+                - link "lemonish97":
+                  - /url: user?id=lemonish97
+                - link "10 hours ago":
+                  - /url: item?id=50535885
+                - text: "|"
+                - link "142 comments":
+                  - /url: item?id=50535885
+            - row
+            - 'row "18. upvote VisualBasic.World: A gallery of Planet Source Code programs from 1997 to 2012 (visualbasic.world)"':
+              - cell "18."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50511874&how=up&goto=front
+              - 'cell "VisualBasic.World: A gallery of Planet Source Code programs from 1997 to 2012 (visualbasic.world)"':
+                - 'link "VisualBasic.World: A gallery of Planet Source Code programs from 1997 to 2012"':
+                  - /url: https://visualbasic.world/
+                - text: (
+                - link "visualbasic.world":
+                  - /url: from?site=visualbasic.world
+                - text: )
+            - row "215 points by broast 2 days ago | 88 comments":
+              - cell
+              - cell "215 points by broast 2 days ago | 88 comments":
+                - text: 215 points by
+                - link "broast":
+                  - /url: user?id=broast
+                - link "2 days ago":
+                  - /url: item?id=50511874
+                - text: "|"
+                - link "88 comments":
+                  - /url: item?id=50511874
+            - row
+            - row "19. upvote Phrack 73 Released (phrack.org)":
+              - cell "19."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50535992&how=up&goto=front
+              - cell "Phrack 73 Released (phrack.org)":
+                - link "Phrack 73 Released":
+                  - /url: https://phrack.org/issues/73/introduction_md
+                - text: (
+                - link "phrack.org":
+                  - /url: from?site=phrack.org
+                - text: )
+            - row "311 points by notmine1337 9 hours ago | 46 comments":
+              - cell
+              - cell "311 points by notmine1337 9 hours ago | 46 comments":
+                - text: 311 points by
+                - link "notmine1337":
+                  - /url: user?id=notmine1337
+                - link "9 hours ago":
+                  - /url: item?id=50535992
+                - text: "|"
+                - link "46 comments":
+                  - /url: item?id=50535992
+            - row
+            - 'row "20. upvote Nimony: A New Compiler for Nim (nimony.org)"':
+              - cell "20."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50512779&how=up&goto=front
+              - 'cell "Nimony: A New Compiler for Nim (nimony.org)"':
+                - 'link "Nimony: A New Compiler for Nim"':
+                  - /url: https://nimony.org/
+                - text: (
+                - link "nimony.org":
+                  - /url: from?site=nimony.org
+                - text: )
+            - row "186 points by Fervicus 2 days ago | 99 comments":
+              - cell
+              - cell "186 points by Fervicus 2 days ago | 99 comments":
+                - text: 186 points by
+                - link "Fervicus":
+                  - /url: user?id=Fervicus
+                - link "2 days ago":
+                  - /url: item?id=50512779
+                - text: "|"
+                - link "99 comments":
+                  - /url: item?id=50512779
+            - row

@@ -1,0 +1,25 @@
+# page https://demo.playwright.dev/todomvc/#/
+a real TodoMVC app.
+input What needs to be done?
+cb ❯Mark all as complete
+ul
+ li
+  cb Toggle Todo [checked]
+ li
+  cb Toggle Todo
+  btn Delete ×
+ li
+  cb Toggle Todo
+ul
+ li
+  a All
+ li
+  a Active
+ li
+  a Completed
+btn Clear completed
+footer
+ p
+  a Remo H. Jansen
+ p
+  a TodoMVC

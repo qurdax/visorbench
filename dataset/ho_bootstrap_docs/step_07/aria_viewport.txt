@@ -1,0 +1,191 @@
+- banner:
+  - navigation "Main navigation":
+    - link "Bootstrap":
+      - /url: /docs/5.3/getting-started/introduction/
+      - img "Bootstrap"
+    - button "Search docs…": Search docs… ⌘K
+    - list:
+      - listitem:
+        - link "Docs":
+          - /url: /docs/5.3/getting-started/introduction/
+      - listitem:
+        - link "Examples":
+          - /url: /docs/5.3/examples/
+      - listitem:
+        - link "Icons":
+          - /url: https://icons.getbootstrap.com/
+      - listitem:
+        - link "Blog":
+          - /url: https://blog.getbootstrap.com/
+    - list:
+      - listitem:
+        - link "GitHub":
+          - /url: https://github.com/twbs
+          - img "GitHub"
+      - listitem:
+        - link "X":
+          - /url: https://x.com/getbootstrap
+          - img "X"
+      - listitem:
+        - link "Open Collective":
+          - /url: https://opencollective.com/bootstrap
+          - img "Open Collective"
+      - listitem
+      - listitem:
+        - button "Bootstrap v5.3 (switch to other versions)"
+      - listitem
+      - listitem:
+        - button "Toggle theme (light)"
+- complementary:
+  - navigation "Docs navigation":
+    - list:
+      - listitem:
+        - list:
+          - listitem:
+            - link "Validation":
+              - /url: /docs/5.3/forms/validation
+      - listitem:
+        - strong: Components
+        - list:
+          - listitem:
+            - link "Accordion":
+              - /url: /docs/5.3/components/accordion
+          - listitem:
+            - link "Alerts":
+              - /url: /docs/5.3/components/alerts
+          - listitem:
+            - link "Badge":
+              - /url: /docs/5.3/components/badge
+          - listitem:
+            - link "Breadcrumb":
+              - /url: /docs/5.3/components/breadcrumb
+          - listitem:
+            - link "Buttons":
+              - /url: /docs/5.3/components/buttons
+          - listitem:
+            - link "Button group":
+              - /url: /docs/5.3/components/button-group
+          - listitem:
+            - link "Card":
+              - /url: /docs/5.3/components/card
+          - listitem:
+            - link "Carousel":
+              - /url: /docs/5.3/components/carousel
+          - listitem:
+            - link "Close button":
+              - /url: /docs/5.3/components/close-button
+          - listitem:
+            - link "Collapse":
+              - /url: /docs/5.3/components/collapse
+          - listitem:
+            - link "Dropdowns":
+              - /url: /docs/5.3/components/dropdowns
+          - listitem:
+            - link "List group":
+              - /url: /docs/5.3/components/list-group
+          - listitem:
+            - link "Modal":
+              - /url: /docs/5.3/components/modal
+          - listitem:
+            - link "Navbar":
+              - /url: /docs/5.3/components/navbar
+          - listitem:
+            - link "Navs & tabs":
+              - /url: /docs/5.3/components/navs-tabs
+          - listitem:
+            - link "Offcanvas":
+              - /url: /docs/5.3/components/offcanvas
+          - listitem:
+            - link "Pagination":
+              - /url: /docs/5.3/components/pagination
+          - listitem:
+            - link "Placeholders":
+              - /url: /docs/5.3/components/placeholders
+          - listitem:
+            - link "Popovers":
+              - /url: /docs/5.3/components/popovers
+          - listitem:
+            - link "Progress":
+              - /url: /docs/5.3/components/progress
+          - listitem:
+            - link "Scrollspy":
+              - /url: /docs/5.3/components/scrollspy
+          - listitem:
+            - link "Spinners":
+              - /url: /docs/5.3/components/spinners
+- main:
+  - strong: On this page
+  - separator
+  - navigation "On this page":
+    - list:
+      - listitem:
+        - link "How it works":
+          - /url: "#how-it-works"
+      - listitem:
+        - link "Example":
+          - /url: "#example"
+      - listitem:
+        - link "Horizontal":
+          - /url: "#horizontal"
+      - listitem:
+        - link "Multiple toggles and targets":
+          - /url: "#multiple-toggles-and-targets"
+      - listitem:
+        - link "Nested collapse":
+          - /url: "#nested-collapse"
+      - listitem:
+        - link "Accessibility":
+          - /url: "#accessibility"
+      - listitem:
+        - link "CSS":
+          - /url: "#css"
+        - list:
+          - listitem:
+            - link "Sass variables":
+              - /url: "#sass-variables"
+          - listitem:
+            - link "Classes":
+              - /url: "#classes"
+      - listitem:
+        - link "Usage":
+          - /url: "#usage"
+        - list:
+          - listitem:
+            - link "Via data attributes":
+              - /url: "#via-data-attributes"
+          - listitem:
+            - link "Via JavaScript":
+              - /url: "#via-javascript"
+          - listitem:
+            - link "Options":
+              - /url: "#options"
+          - listitem:
+            - link "Methods":
+              - /url: "#methods"
+          - listitem:
+            - link "Events":
+              - /url: "#events"
+  - link "ads via Carbon":
+    - /url: https://srv.carbonads.net/ads/click/x/GTND4277FTBDC2QICT74YKQUF6ADE2QEC6YDVZ3JCAAILKQ7CYSI6K7KC6BD62QYFTSILKQIFTAIC5QUCYADVKQUHEYI55QYCEYDE53ECTNCYBZ52K
+    - img "ads via Carbon"
+  - link "Deploy a java app, dynamic website, or ecommerce app in minutes with prebuilt samples.":
+    - /url: https://srv.carbonads.net/ads/click/x/GTND4277FTBDC2QICT74YKQUF6ADE2QEC6YDVZ3JCAAILKQ7CYSI6K7KC6BD62QYFTSILKQIFTAIC5QUCYADVKQUHEYI55QYCEYDE53ECTNCYBZ52K
+  - code: Toggle first element Toggle second element Toggle both elements Some placeholder content for the first collapse component of this multi-collapse example. This panel is hidden by default but revealed when the user activates the relevant trigger. <div class="col"> <div class="collapse multi-collapse" id="multiCollapseExample2"> <div class="card card-body"> Some placeholder content for the second collapse component of this multi-collapse example. This panel is hidden by default but revealed when the user activates the relevant trigger. </div> </div> </div> </div>
+  - 'heading "Nested collapseLink to this section: Nested collapse" [level=2]':
+    - text: Nested collapse
+    - 'link "Link to this section: Nested collapse"':
+      - /url: "#nested-collapse"
+      - text: "#"
+  - paragraph:
+    - text: Collapse triggers can be placed inside another
+    - code: .collapse
+    - text: element. This is useful when you want to progressively reveal additional content.
+  - paragraph:
+    - button "Toggle parent" [expanded]
+  - paragraph: This is the parent collapse. It can contain links, buttons, and even other collapse triggers.
+  - paragraph:
+    - button "Toggle nested collapse" [expanded]
+  - text: This is the nested collapse content. html
+  - button "Try it on StackBlitz"
+  - button "Copy to clipboard"
+  - code: <p class="d-inline-flex gap-1"> <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target Toggle parent </button> </p> This is the parent collapse. It can contain links, buttons, and even other collapse triggers. Toggle nested collapse This is the nested collapse content.

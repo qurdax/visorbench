@@ -1,0 +1,260 @@
+[
+  {
+    "id": "internet_widgets.s0.heading",
+    "step": 0,
+    "question": "What is the main heading of the page?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "Welcome to the-internet",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_widgets.s0.n_examples",
+    "step": 0,
+    "question": "How many example links are listed?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "76",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_widgets.s0.last_example",
+    "step": 0,
+    "question": "What is the last example in the list?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "WebSocket",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_widgets.s0.dropdown_href",
+    "step": 0,
+    "question": "What URL path does the 'Dropdown' link point to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "/dropdown",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_widgets.s0.ribbon_alt",
+    "step": 0,
+    "question": "What is the alt text of the ribbon image in the top-right corner?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "Fork me on GitHub",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_widgets.s0.footer",
+    "step": 0,
+    "question": "Who is credited in the page footer ('Powered by ...')?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "Elemental Selenium",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_widgets.s0.third_example",
+    "step": 0,
+    "question": "What is the 3rd example in the list?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "Add/Remove Elements",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_widgets.s1.heading",
+    "step": 1,
+    "question": "What is the page heading?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Dropdown List",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_widgets.s1.selected",
+    "step": 1,
+    "question": "Which option is currently selected in the dropdown?",
+    "kind": "state",
+    "answer_type": "choice",
+    "answer": "Please select an option",
+    "choices": [
+      "Please select an option",
+      "Option 1",
+      "Option 2"
+    ],
+    "error": null
+  },
+  {
+    "id": "internet_widgets.s1.n_options",
+    "step": 1,
+    "question": "How many options does the dropdown contain (including the placeholder)?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "3",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_widgets.s1.placeholder_disabled",
+    "step": 1,
+    "question": "Is the placeholder option ('Please select an option') disabled?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_widgets.s1.opt2_value",
+    "step": 1,
+    "question": "What is the value attribute of 'Option 2'?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "2",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_widgets.s2.selected",
+    "step": 2,
+    "question": "Which option is currently selected in the dropdown?",
+    "kind": "change",
+    "answer_type": "choice",
+    "answer": "Option 2",
+    "choices": [
+      "Please select an option",
+      "Option 1",
+      "Option 2"
+    ],
+    "error": null
+  },
+  {
+    "id": "internet_widgets.s2.opt1_selected",
+    "step": 2,
+    "question": "Is 'Option 1' selected?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "false",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_widgets.s3.heading",
+    "step": 3,
+    "question": "What is the main heading of the page?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Welcome to the-internet",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_widgets.s3.checkboxes_href",
+    "step": 3,
+    "question": "What URL path does the 'Checkboxes' link point to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "/checkboxes",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_widgets.s4.heading",
+    "step": 4,
+    "question": "What is the page heading?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Checkboxes",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_widgets.s4.count",
+    "step": 4,
+    "question": "How many checkboxes are on the page?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "2",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_widgets.s4.cb1",
+    "step": 4,
+    "question": "Is checkbox 1 checked?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "false",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_widgets.s4.cb2",
+    "step": 4,
+    "question": "Is checkbox 2 checked?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_widgets.s5.cb1",
+    "step": 5,
+    "question": "Is checkbox 1 checked?",
+    "kind": "change",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_widgets.s5.n_checked",
+    "step": 5,
+    "question": "How many checkboxes are checked?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "2",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_widgets.s6.cb2",
+    "step": 6,
+    "question": "Is checkbox 2 checked?",
+    "kind": "change",
+    "answer_type": "bool",
+    "answer": "false",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_widgets.s6.cb1",
+    "step": 6,
+    "question": "Is checkbox 1 checked?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "internet_widgets.s6.n_checked",
+    "step": 6,
+    "question": "How many checkboxes are checked?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "1",
+    "choices": null,
+    "error": null
+  }
+]

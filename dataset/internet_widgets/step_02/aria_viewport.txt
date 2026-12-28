@@ -1,0 +1,14 @@
+- 'link "The Internet: home"':
+  - /url: /
+  - text: The Internet powered by Sauce Labs
+- region "Messages"
+- main:
+  - heading "Dropdown List" [level=3]
+  - combobox
+- contentinfo:
+  - text: Powered by
+  - link "Elemental Selenium":
+    - /url: https://elementalselenium.com/
+  - text: and
+  - link "Sauce Labs":
+    - /url: https://saucelabs.com/

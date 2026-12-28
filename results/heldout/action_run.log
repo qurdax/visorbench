@@ -1,0 +1,13 @@
+51 steps x 5 views = 255 calls
+[25/255] 360s, 25 sent, 0 cached, ctx 32768
+[50/255] 418s, 50 sent, 0 cached, ctx 32768
+[75/255] 604s, 75 sent, 0 cached, ctx 32768
+[100/255] 787s, 100 sent, 0 cached, ctx 32768
+[125/255] 874s, 125 sent, 0 cached, ctx 32768
+[150/255] 1280s, 150 sent, 0 cached, ctx 32768
+[175/255] 1520s, 175 sent, 0 cached, ctx 32768
+[200/255] 1560s, 199 sent, 1 cached, ctx 32768
+[225/255] 1607s, 224 sent, 1 cached, ctx 32768
+[250/255] 1707s, 249 sent, 1 cached, ctx 32768
+[255/255] 1724s, 254 sent, 1 cached, ctx 32768
+wrote results/heldout/action.jsonl and results/heldout/action_report.md

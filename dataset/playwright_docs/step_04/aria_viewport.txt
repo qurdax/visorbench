@@ -1,0 +1,178 @@
+- button "Search" [expanded]:
+  - banner:
+    - text: Search
+    - searchbox "Search": locator
+    - button "Clear the query"
+    - button "Cancel":
+      - img
+  - text: Guides
+  - listbox "Search":
+    - option "Locators" [selected]:
+      - link "Locators":
+        - /url: /docs/locators
+        - img
+        - mark: Locators
+        - img
+    - option "Filtering Locators Locators":
+      - link "Filtering Locators Locators":
+        - /url: /docs/locators#filtering-locators
+        - img
+        - img
+        - text: Filtering
+        - mark: Locators
+        - mark: Locators
+    - option "Locator operators Locators":
+      - link "Locator operators Locators":
+        - /url: /docs/locators#locator-operators
+        - img
+        - img
+        - mark: Locator
+        - text: operators
+        - mark: Locator
+        - text: s
+    - option "More Locators Locators":
+      - link "More Locators Locators":
+        - /url: /docs/locators#more-locators
+        - img
+        - img
+        - text: More
+        - mark: Locators
+        - mark: Locators
+    - option "Other locators":
+      - link "Other locators":
+        - /url: /docs/other-locators
+        - img
+        - text: Other
+        - mark: locator
+        - text: s
+  - text: Classes
+  - listbox "Search":
+    - option "Locator":
+      - link "Locator":
+        - /url: /docs/api/class-locator
+        - img
+        - mark: Locator
+    - option "locator.all":
+      - link "locator.all":
+        - /url: /docs/api/class-locator#locator-all
+        - img
+        - img
+        - mark: locator
+        - text: .all
+  - contentinfo:
+    - link "Powered by Algolia":
+      - /url: https://www.algolia.com/ref/docsearch/?utm_source=playwright.dev&utm_medium=referral&utm_content=powered_by&utm_campaign=docsearch
+      - text: Powered by
+      - img "Algolia"
+    - list:
+      - listitem:
+        - img "Arrow down"
+        - img "Arrow up"
+        - text: Navigate
+      - listitem:
+        - img "Enter key"
+        - text: Select
+      - listitem: ESC Close
+- navigation "Main":
+  - link "Playwright logo Playwright":
+    - /url: /
+    - img "Playwright logo"
+    - text: Playwright
+  - link "Docs":
+    - /url: /docs/intro
+  - link "MCP":
+    - /url: /mcp/introduction
+  - link "CLI":
+    - /url: /agent-cli/introduction
+  - link "API":
+    - /url: /docs/api/class-playwright
+  - button "Node.js"
+  - link "GitHub repository":
+    - /url: https://github.com/microsoft/playwright
+  - link "Discord server":
+    - /url: https://aka.ms/playwright/discord
+  - button "Switch between dark and light mode (currently system mode)"
+  - button "Search (Meta+k)": Search ⌘ K
+- complementary:
+  - navigation "Docs sidebar":
+    - list:
+      - listitem:
+        - button "Getting Started" [expanded]
+        - list:
+          - listitem:
+            - link "Installation":
+              - /url: /docs/intro
+          - listitem:
+            - link "Writing tests":
+              - /url: /docs/writing-tests
+          - listitem:
+            - link "Generating tests":
+              - /url: /docs/codegen-intro
+          - listitem:
+            - link "Running and debugging tests":
+              - /url: /docs/running-tests
+          - listitem:
+            - link "Trace viewer":
+              - /url: /docs/trace-viewer-intro
+          - listitem:
+            - link "Setting up CI":
+              - /url: /docs/ci-intro
+          - listitem:
+            - link "VS Code":
+              - /url: /docs/getting-started-vscode
+      - listitem:
+        - link:
+          - /url: /docs/release-notes
+- main:
+  - article:
+    - list:
+      - listitem:
+        - link "How to install Playwright":
+          - /url: /docs/intro#installing-playwright
+      - listitem:
+        - link "What's installed":
+          - /url: /docs/intro#whats-installed
+      - listitem:
+        - link "How to run the example test":
+          - /url: /docs/intro#running-the-example-test
+      - listitem:
+        - link "How to open the HTML test report":
+          - /url: /docs/intro#html-test-reports
+    - heading "Installing PlaywrightDirect link to Installing Playwright" [level=2]:
+      - text: Installing Playwright
+      - link "Direct link to Installing Playwright":
+        - /url: "#installing-playwright"
+        - text: "#"
+    - paragraph: Get started by installing Playwright using one of the following methods.
+    - heading "Using npm, yarn or pnpmDirect link to Using npm, yarn or pnpm" [level=3]:
+      - text: Using npm, yarn or pnpm
+      - link "Direct link to Using npm, yarn or pnpm":
+        - /url: "#using-npm-yarn-or-pnpm"
+        - text: "#"
+    - paragraph: The command below either initializes a new project or adds Playwright to an existing one.
+  - list:
+    - listitem:
+      - link "Introduction":
+        - /url: "#introduction"
+    - listitem:
+      - link "Installing Playwright":
+        - /url: "#installing-playwright"
+      - list:
+        - listitem:
+          - link "Using npm, yarn or pnpm":
+            - /url: "#using-npm-yarn-or-pnpm"
+        - listitem:
+          - link "Using the VS Code Extension":
+            - /url: "#using-the-vs-code-extension"
+    - listitem:
+      - link "What's Installed":
+        - /url: "#whats-installed"
+    - listitem:
+      - link "Running the Example Test":
+        - /url: "#running-the-example-test"
+    - listitem:
+      - link "HTML Test Reports":
+        - /url: "#html-test-reports"
+    - listitem:
+      - link "Running the Example Test in UI Mode":
+        - /url: "#running-the-example-test-in-ui-mode"

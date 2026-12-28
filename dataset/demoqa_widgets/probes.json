@@ -1,0 +1,342 @@
+[
+  {
+    "id": "demoqa_widgets.s0.heading",
+    "step": 0,
+    "question": "What is the main heading of the page?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "Text Box",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "demoqa_widgets.s0.num_fields",
+    "step": 0,
+    "question": "How many text-entry fields does the form have?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "4",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "demoqa_widgets.s0.email_placeholder",
+    "step": 0,
+    "question": "What placeholder text does the Email field show?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "name@example.com",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "demoqa_widgets.s0.checkbox_href",
+    "step": 0,
+    "question": "Which path does the 'Check Box' sidebar link go to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "/checkbox",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "demoqa_widgets.s0.num_elements",
+    "step": 0,
+    "question": "How many pages are listed under the expanded 'Elements' menu group?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "9",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "demoqa_widgets.s0.name_empty",
+    "step": 0,
+    "question": "Is the Full Name field empty?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "demoqa_widgets.s0.submit",
+    "step": 0,
+    "question": "Which button submits the form?",
+    "kind": "affordance",
+    "answer_type": "string",
+    "answer": "Submit",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "demoqa_widgets.s1.name_value",
+    "step": 1,
+    "question": "What value is in the Full Name field?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "Ada Agent",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "demoqa_widgets.s1.field_filled",
+    "step": 1,
+    "question": "Which field was filled in by the last action?",
+    "kind": "change",
+    "answer_type": "choice",
+    "answer": "Full Name",
+    "choices": [
+      "Full Name",
+      "Email",
+      "Current Address",
+      "Permanent Address"
+    ],
+    "error": null
+  },
+  {
+    "id": "demoqa_widgets.s2.email_value",
+    "step": 2,
+    "question": "What value is in the Email field?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "ada@example.com",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "demoqa_widgets.s2.field_filled",
+    "step": 2,
+    "question": "Which field was filled in by the last action?",
+    "kind": "change",
+    "answer_type": "choice",
+    "answer": "Email",
+    "choices": [
+      "Full Name",
+      "Email",
+      "Current Address",
+      "Permanent Address"
+    ],
+    "error": null
+  },
+  {
+    "id": "demoqa_widgets.s3.address_value",
+    "step": 3,
+    "question": "What value is in the Current Address field?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "1 Main St",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "demoqa_widgets.s3.permanent_empty",
+    "step": 3,
+    "question": "Is the Permanent Address field empty?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "demoqa_widgets.s3.output_shown",
+    "step": 3,
+    "question": "Is a submitted-data output section shown yet?",
+    "kind": "feedback",
+    "answer_type": "bool",
+    "answer": "false",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "demoqa_widgets.s4.output_name",
+    "step": 4,
+    "question": "What name does the output section show after submitting?",
+    "kind": "feedback",
+    "answer_type": "string",
+    "answer": "Ada Agent",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "demoqa_widgets.s4.output_email",
+    "step": 4,
+    "question": "What email does the output section show?",
+    "kind": "feedback",
+    "answer_type": "string",
+    "answer": "ada@example.com",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "demoqa_widgets.s4.output_lines",
+    "step": 4,
+    "question": "How many lines does the output section contain?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "3",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "demoqa_widgets.s4.output_address",
+    "step": 4,
+    "question": "In the output, which address is shown on the 'Current Address' line?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "1 Main St",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "demoqa_widgets.s4.output_appeared",
+    "step": 4,
+    "question": "Did an output section appear after the last action?",
+    "kind": "change",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "demoqa_widgets.s5.heading",
+    "step": 5,
+    "question": "What is the main heading of the new page?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Tabs",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "demoqa_widgets.s5.selected_tab",
+    "step": 5,
+    "question": "Which tab is selected?",
+    "kind": "state",
+    "answer_type": "choice",
+    "answer": "What",
+    "choices": [
+      "What",
+      "Origin",
+      "Use",
+      "More"
+    ],
+    "error": null
+  },
+  {
+    "id": "demoqa_widgets.s5.num_tabs",
+    "step": 5,
+    "question": "How many tabs are there?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "4",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "demoqa_widgets.s5.disabled_tab",
+    "step": 5,
+    "question": "Which tab is disabled?",
+    "kind": "affordance",
+    "answer_type": "choice",
+    "answer": "More",
+    "choices": [
+      "What",
+      "Origin",
+      "Use",
+      "More"
+    ],
+    "error": null
+  },
+  {
+    "id": "demoqa_widgets.s5.tabs_href",
+    "step": 5,
+    "question": "Which path does the 'Tabs' sidebar link go to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "/tabs",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "demoqa_widgets.s6.selected_tab",
+    "step": 6,
+    "question": "Which tab is selected?",
+    "kind": "state",
+    "answer_type": "choice",
+    "answer": "Origin",
+    "choices": [
+      "What",
+      "Origin",
+      "Use",
+      "More"
+    ],
+    "error": null
+  },
+  {
+    "id": "demoqa_widgets.s6.author",
+    "step": 6,
+    "question": "According to the visible tab panel, which Roman author wrote the source text?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "Cicero",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "demoqa_widgets.s6.became_selected",
+    "step": 6,
+    "question": "Which tab became selected after the last action?",
+    "kind": "change",
+    "answer_type": "choice",
+    "answer": "Origin",
+    "choices": [
+      "What",
+      "Origin",
+      "Use",
+      "More"
+    ],
+    "error": null
+  },
+  {
+    "id": "demoqa_widgets.s7.selected_tab",
+    "step": 7,
+    "question": "Which tab is selected?",
+    "kind": "state",
+    "answer_type": "choice",
+    "answer": "Use",
+    "choices": [
+      "What",
+      "Origin",
+      "Use",
+      "More"
+    ],
+    "error": null
+  },
+  {
+    "id": "demoqa_widgets.s7.more_disabled",
+    "step": 7,
+    "question": "Is the 'More' tab disabled?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "demoqa_widgets.s7.became_selected",
+    "step": 7,
+    "question": "Which tab became selected after the last action?",
+    "kind": "change",
+    "answer_type": "choice",
+    "answer": "Use",
+    "choices": [
+      "What",
+      "Origin",
+      "Use",
+      "More"
+    ],
+    "error": null
+  }
+]

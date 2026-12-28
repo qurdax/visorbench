@@ -1,0 +1,23 @@
+- link "Skip to content":
+  - /url: "#content"
+- 'link "The Internet: home"':
+  - /url: /
+  - text: The Internet powered by Sauce Labs
+- region "Messages":
+  - text:  You logged into a secure area!
+  - link "Close":
+    - /url: "#"
+    - text: ×
+- main:
+  - heading "Secure Area" [level=2]
+  - heading "Welcome to the Secure Area. When you are done click logout below." [level=4]
+  - paragraph: Logged in as tomsmith
+  - link "Logout":
+    - /url: /logout
+- contentinfo:
+  - text: Powered by
+  - link "Elemental Selenium":
+    - /url: https://elementalselenium.com/
+  - text: and
+  - link "Sauce Labs":
+    - /url: https://saucelabs.com/

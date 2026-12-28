@@ -1,0 +1,16 @@
+# page https://the-internet.herokuapp.com/dropdown
+a Skip to content
+ @"#content"
+main
+ h Dropdown List [level=3]
+ select
+  opt Please select an option [disabled] [selected]
+  opt Option 1
+  opt Option 2
+footer
+ Powered by
+ a Elemental Selenium
+  @https://elementalselenium.com/
+ and
+ a Sauce Labs
+  @https://saucelabs.com/

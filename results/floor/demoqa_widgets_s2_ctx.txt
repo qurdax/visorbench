@@ -1,0 +1,60 @@
+# page https://demoqa.com/text-box
+header
+ a
+  @
+  img
+ul
+ li
+  a Text Box
+   @/text-box
+   img
+   Text Box
+ li
+  a Check Box
+   @/checkbox
+   img
+   Check Box
+ li
+  a Radio Button
+   @/radio-button
+   img
+   Radio Button
+ li
+  a Web Tables
+   @/webtables
+   img
+   Web Tables
+ li
+  a Buttons
+   @/buttons
+   img
+   Buttons
+ li
+  a Links
+   @/links
+   img
+   Links
+ li
+  a Broken Links - Images
+   @/broken
+   img
+   Broken Links - Images
+ li
+  a Upload and Download
+   @/upload-download
+   img
+   Upload and Download
+ li
+  a Dynamic Properties
+   @/dynamic-properties
+   img
+   Dynamic Properties
+h Text Box [level=1]
+input Full Name Ada Agent
+input name@example.com ada@example.com
+Current Address
+input Current Address
+Permanent Address
+input
+btn Submit
+footer © 2013-2026 TOOLSQA.COM | ALL RIGHTS RESERVED.

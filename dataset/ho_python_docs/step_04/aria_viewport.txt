@@ -1,0 +1,66 @@
+- navigation "Related":
+  - list:
+    - listitem:
+      - link "index":
+        - /url: genindex.html
+    - listitem:
+      - link "modules":
+        - /url: py-modindex.html
+      - text: "|"
+    - listitem:
+      - img "Python logo"
+    - listitem:
+      - link "Python":
+        - /url: https://www.python.org/
+      - text: »
+    - listitem:
+      - combobox "Language"
+      - combobox "Python version"
+    - listitem:
+      - link "3.15.3 documentation":
+        - /url: index.html
+      - text: »
+    - listitem:
+      - link "Search":
+        - /url: ""
+    - listitem:
+      - text: Theme
+      - combobox "Theme"
+      - text: "|"
+- main:
+  - heading "Search" [level=1]
+  - paragraph: Searching for multiple words only shows matches that contain all words.
+  - textbox "Search": enumerate
+  - button "search"
+  - heading "Search Results" [level=2]
+  - paragraph: Search finished, found 58 pages matching the search query.
+  - list:
+    - listitem:
+      - link "enumerate":
+        - /url: builtins/functions.html#enumerate
+      - text: (Python function, in Built-in functions)
+    - listitem:
+      - link "threading.enumerate":
+        - /url: library/threading.html#threading.enumerate
+      - text: (Python function, in threading — Thread-based parallelism)
+    - listitem:
+      - link "Enum guide":
+        - /url: howto/enum.html
+      - paragraph: "...r() of a member shows only the enum name and member name: >>> print(Weekday.THURSDAY) Weekday.THURSDAY The type of an enumeration member is the enum it belongs to: >>> type(Weekday.MONDAY) <enum 'Weekday'> >>> isinstance(Weekday.FRIDAY, W..."
+    - listitem:
+      - link "enum — Support for enumerations":
+        - /url: library/enum.html
+      - paragraph: "enum — Support for enumerations Added in version 3.4. Source code: Lib/enum.py Important This page contains the API reference information. For tutorial information and discussion of more advanced topics, see Basic Tutor..."
+    - listitem:
+      - link "What’s New in Python 2.3":
+        - /url: whatsnew/2.3.html
+      - paragraph: ...hat have improved the performance of new-style classes. A few new built-in functions have been added such as sum() and enumerate(). The in operator can now be used for substring searches (e.g. "ab" in "abc" returns True). Some of the many...
+    - listitem:
+      - link "winreg.KEY_ENUMERATE_SUB_KEYS":
+        - /url: library/winreg.html#winreg.KEY_ENUMERATE_SUB_KEYS
+      - text: (Python data, in winreg — Windows registry access)
+    - listitem:
+      - link "Brief tour of the standard library — part II":
+        - /url: tutorial/stdlib2.html
+      - paragraph: "...%n-seqnum %f-format): Ashley_%n%f >>> t = BatchRename(fmt) >>> date = time.strftime('%d%b%y') >>> for i, filename in (photofiles): ... base, ext = os.path.splitext(filename) ... newname = t.substitute(d=date, n=i, f=ext)..."
+- navigation "Main": «

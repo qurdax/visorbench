@@ -1,0 +1,119 @@
+# page https://github.com/microsoft/playwright/tree/main/packages
+a Skip to content
+header
+ a Homepage
+ nav Global
+  ul
+   li
+    btn Products
+   li
+    btn Developers
+   li
+    btn Businesses
+   li
+    btn Resources
+   li
+    a Pricing
+ btn Search or jump to, type / to search Search
+ a Sign in
+ a Sign up
+ btn Appearance settings
+main
+ nav Breadcrumbs
+  ul
+   li
+    a microsoft
+   li
+    a playwright
+ nav Repository
+  ul
+   li
+    a Code
+   li
+    a Issues (44)
+   li
+    a Pull requests (28)
+   li
+    a Actions
+   li
+    a Security and quality
+   li
+    a Insights
+ h Collapse file tree [level=2]
+  btn Collapse file tree [expanded]
+ btn main branch main
+ btn Search this repository (forward slash)
+ select Go to file
+ nav Breadcrumbs
+  ul
+   li
+    a playwright
+ btn Copy path
+ btn More options
+ a pavelfeldman
+ a commits by pavelfeldman
+- 'link "feat(connect): add launchOptions option to browserType.connect ("':
+ a #44106
+ a )
+ btn failure
+ a Commit c2651d4
+ a History
+ table Folders and files
+  tbody
+   tr parent directory Parent directory
+    td parent directory Parent directory
+     a Parent directory
+- 'row "dashboard, (Directory) fix: serve every server with a WebSocket under a random path ( 3 weeks ago"':
+    td dashboard, (Directory)
+     a dashboard, (Directory)
+- 'row "extension, (Directory) feat(cli): detach --close-tabs for extension sessions (#44084) 5 days ago"':
+    td extension, (Directory)
+     a extension, (Directory)
+- 'link "feat(cli): detach --close-tabs for extension sessions ("':
+     a #44084
+     a )
+- 'row "html-reporter, (Directory) fix(html): show full step title as a tooltip (#43848) 2 weeks ago"':
+    td html-reporter, (Directory)
+     a html-reporter, (Directory)
+- 'link "fix(html): show full step title as a tooltip ("':
+     a #43848
+     a )
+- 'row "injected/src, (Directory) fix(selectors): support labels for form-associated custom elements ( 2 weeks ago"':
+    td injected/src, (Directory)
+     a injected/src, (Directory)
+- 'row "isomorphic, (Directory) fix(trace-viewer): harden snapshot rendering (#44177) 7 hours ago"':
+    td isomorphic, (Directory)
+     a isomorphic, (Directory)
+- 'link "fix(trace-viewer): harden snapshot rendering ("':
+     a #44177
+     a )
+- 'row "playwright-browser-chromium, (Directory) chore: mark 1.66.0-next (#43890) 2 weeks ago"':
+    td playwright-browser-chromium, (Directory)
+     a playwright-browser-chromium, (Directory)
+- 'link "chore: mark 1.66.0-next ("':
+     a #43890
+     a )
+- 'row "playwright-browser-firefox, (Directory) chore: mark 1.66.0-next (#43890) 2 weeks ago"':
+    td playwright-browser-firefox, (Directory)
+     a playwright-browser-firefox, (Directory)
+- 'link "chore: mark 1.66.0-next ("':
+     a #43890
+     a )
+- 'row "playwright-browser-webkit, (Directory) chore: mark 1.66.0-next (#43890) 2 weeks ago"':
+    td playwright-browser-webkit, (Directory)
+     a playwright-browser-webkit, (Directory)
+- 'link "chore: mark 1.66.0-next ("':
+     a #43890
+     a )
+- 'row "playwright-chromium, (Directory) chore: mark 1.66.0-next (#43890) 2 weeks ago"':
+    td playwright-chromium, (Directory)
+     a playwright-chromium, (Directory)
+- 'link "chore: mark 1.66.0-next ("':
+     a #43890
+     a )
+- 'row "playwright-client, (Directory) feat(connect): add launchOptions option to browserType.connect ( 4 hours ago"':
+    td playwright-client, (Directory)
+     a playwright-client, (Directory)
+- 'row "playwright-core, (Directory) feat(connect): add launchOptions option to browserType.connect ( 4 hours ago"':
+    td playwright-core, (Directory)
+     a playwright-core, (Directory)

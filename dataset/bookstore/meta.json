@@ -1,0 +1,62 @@
+{
+  "task": "bookstore",
+  "url": "https://books.toscrape.com/",
+  "steps": [
+    {
+      "step": 0,
+      "action": "initial load",
+      "url": "https://books.toscrape.com/",
+      "error": null,
+      "viewport_hidden_roots": 47
+    },
+    {
+      "step": 1,
+      "action": "open category Travel",
+      "url": "https://books.toscrape.com/catalogue/category/books/travel_2/index.html",
+      "error": null,
+      "viewport_hidden_roots": 37
+    },
+    {
+      "step": 2,
+      "action": "open first book",
+      "url": "https://books.toscrape.com/catalogue/its-only-the-himalayas_981/index.html",
+      "error": null,
+      "viewport_hidden_roots": 10
+    },
+    {
+      "step": 3,
+      "action": "go back to category",
+      "url": "https://books.toscrape.com/catalogue/category/books/travel_2/index.html",
+      "error": null,
+      "viewport_hidden_roots": 37
+    },
+    {
+      "step": 4,
+      "action": "open second book",
+      "url": "https://books.toscrape.com/catalogue/full-moon-over-noahs-ark-an-odyssey-to-mount-ararat-and-beyond_811/index.html",
+      "error": null,
+      "viewport_hidden_roots": 10
+    },
+    {
+      "step": 5,
+      "action": "go home",
+      "url": "https://books.toscrape.com/index.html",
+      "error": null,
+      "viewport_hidden_roots": 47
+    },
+    {
+      "step": 6,
+      "action": "next page",
+      "url": "https://books.toscrape.com/catalogue/page-2.html",
+      "error": null,
+      "viewport_hidden_roots": 47
+    },
+    {
+      "step": 7,
+      "action": "next page again",
+      "url": "https://books.toscrape.com/catalogue/page-3.html",
+      "error": null,
+      "viewport_hidden_roots": 47
+    }
+  ]
+}

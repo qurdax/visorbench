@@ -1,0 +1,123 @@
+# Perception floor report
+
+Steps: 58; model: qwen3-vl:8b-instruct; goals: task-goal-v1 (one task-level goal per task plus a plain-language history of the actions already taken; see floor_goals.py). Status counts: ok=31, target_not_in_viewport=1, target_not_numbered=6, unsolvable_at_full=20.
+
+Solvable at full view (the search request at the start view picks the target): 31/51 (61%). Unsolvable steps are reported, not searched.
+
+F_all keeps only the page line and the target with its ancestors as must-keep; F_ctx additionally keeps every interactive line. Tokens are o200k_base on the unnumbered compact text. Ratios are floor tokens / method tokens at step k-1 (full_aria = raw Playwright ARIA snapshot, compact_aria = visorbench.compact).
+
+## Floor size
+
+| floor | n | median tok | p90 tok | median lines | p90 lines | median / full_aria | p90 / full_aria | median / compact_aria | p90 / compact_aria | upper-bound |
+|---|---|---|---|---|---|---|---|---|---|---|
+
+## Validity controls
+
+- re-check: the final view is asked again with a fresh call of the exact search request (temperature 0) and 3 prompt/sampling variants; stable = fresh passes and >=2/3.
+- null control: only the must-keep closure (F_all: the target line; F_ctx: every interactive line, no content). Pass = the model still picks the target.
+- random ablation: the same number of lines as the floor, chosen at random around the must-keep closure, 3 seeds. Pass rate is the mean over seeds and steps.
+- no-target: the floor minus the target; any id answered is a hallucination.
+
+| floor | n | fresh re-check pass | stable | null-control pass | random-ablation pass | random pass where null fails | no-target halluc. |
+|---|---|---|---|---|---|---|---|
+
+Median target-only tokens (page line + target + ancestors): 25.
+
+## By task
+
+| task | steps | solvable |  |
+|---|---|---|
+| ho_bootstrap_docs | 7 | 0 |  |
+| ho_demoblaze | 8 | 6 |  |
+| ho_eviltester_form | 7 | 3 |  |
+| ho_practice_table | 7 | 5 |  |
+| ho_python_docs | 7 | 3 |  |
+| ho_scrapethis | 7 | 4 |  |
+| ho_todomvc_vue | 8 | 6 |  |
+| ho_webscraper_shop | 7 | 4 |  |
+
+## By step type
+
+| group | n |  |
+|---|---|
+| in-page | 19 |  |
+| navigation | 12 |  |
+
+## By action class
+
+| group | n |  |
+|---|---|
+| check | 4 |  |
+| click | 19 |  |
+| select | 1 |  |
+| type | 7 |  |
+
+## By target uniqueness (positional = one of several same-name lines; pass needs the exact line)
+
+| group | n |  |
+|---|---|
+| positional | 8 |  |
+| unique-name | 23 |  |
+
+## Steps
+
+| task | k | status | start | baseline |  |
+|---|---|---|---|---|
+| ho_bootstrap_docs | 1 | target_not_numbered | full |  |  |
+| ho_bootstrap_docs | 2 | target_not_numbered | full |  |  |
+| ho_bootstrap_docs | 3 | target_not_numbered | full |  |  |
+| ho_bootstrap_docs | 4 | unsolvable_at_full | full | 0 |  |
+| ho_bootstrap_docs | 5 | unsolvable_at_full | full | 0 |  |
+| ho_bootstrap_docs | 6 | unsolvable_at_full | full | 0 |  |
+| ho_bootstrap_docs | 7 | unsolvable_at_full | full | 0 |  |
+| ho_demoblaze | 1 | ok | full | 1 |  |
+| ho_demoblaze | 2 | ok | full | 1 |  |
+| ho_demoblaze | 3 | ok | full | 1 |  |
+| ho_demoblaze | 4 | unsolvable_at_full | full | 0 |  |
+| ho_demoblaze | 5 | ok | full | 1 |  |
+| ho_demoblaze | 6 | target_not_numbered | full |  |  |
+| ho_demoblaze | 7 | ok | full | 1 |  |
+| ho_demoblaze | 8 | ok | full | 1 |  |
+| ho_eviltester_form | 1 | ok | full | 1 |  |
+| ho_eviltester_form | 2 | ok | full | 1 |  |
+| ho_eviltester_form | 3 | unsolvable_at_full | full | 0 |  |
+| ho_eviltester_form | 4 | ok | full | 1 |  |
+| ho_eviltester_form | 5 | unsolvable_at_full | full | 0 |  |
+| ho_eviltester_form | 6 | unsolvable_at_full | full | 0 |  |
+| ho_eviltester_form | 7 | unsolvable_at_full | full | 0 |  |
+| ho_practice_table | 1 | ok | full | 1 |  |
+| ho_practice_table | 2 | ok | full | 1 |  |
+| ho_practice_table | 3 | unsolvable_at_full | full | 0 |  |
+| ho_practice_table | 4 | ok | full | 1 |  |
+| ho_practice_table | 5 | ok | full | 1 |  |
+| ho_practice_table | 6 | unsolvable_at_full | full | 0 |  |
+| ho_practice_table | 7 | ok | full | 1 |  |
+| ho_python_docs | 1 | unsolvable_at_full | full | 0 |  |
+| ho_python_docs | 2 | unsolvable_at_full | full | 0 |  |
+| ho_python_docs | 3 | unsolvable_at_full | full | 0 |  |
+| ho_python_docs | 4 | ok | full | 1 |  |
+| ho_python_docs | 5 | ok | full | 1 |  |
+| ho_python_docs | 6 | target_not_in_viewport | viewport |  |  |
+| ho_python_docs | 7 | ok | viewport | 1 |  |
+| ho_scrapethis | 1 | target_not_numbered | full |  |  |
+| ho_scrapethis | 2 | ok | full | 1 |  |
+| ho_scrapethis | 3 | ok | full | 1 |  |
+| ho_scrapethis | 4 | ok | full | 1 |  |
+| ho_scrapethis | 5 | unsolvable_at_full | full | 0 |  |
+| ho_scrapethis | 6 | target_not_numbered | full |  |  |
+| ho_scrapethis | 7 | ok | full | 1 |  |
+| ho_todomvc_vue | 1 | ok | full | 1 |  |
+| ho_todomvc_vue | 2 | ok | full | 1 |  |
+| ho_todomvc_vue | 3 | ok | full | 1 |  |
+| ho_todomvc_vue | 4 | ok | full | 1 |  |
+| ho_todomvc_vue | 5 | ok | full | 1 |  |
+| ho_todomvc_vue | 6 | unsolvable_at_full | full | 0 |  |
+| ho_todomvc_vue | 7 | ok | full | 1 |  |
+| ho_todomvc_vue | 8 | unsolvable_at_full | full | 0 |  |
+| ho_webscraper_shop | 1 | ok | full | 1 |  |
+| ho_webscraper_shop | 2 | ok | full | 1 |  |
+| ho_webscraper_shop | 3 | ok | full | 1 |  |
+| ho_webscraper_shop | 4 | unsolvable_at_full | full | 0 |  |
+| ho_webscraper_shop | 5 | ok | full | 1 |  |
+| ho_webscraper_shop | 6 | unsolvable_at_full | full | 0 |  |
+| ho_webscraper_shop | 7 | unsolvable_at_full | full | 0 |  |

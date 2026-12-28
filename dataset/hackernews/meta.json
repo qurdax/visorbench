@@ -1,0 +1,48 @@
+{
+  "task": "hackernews",
+  "url": "https://news.ycombinator.com/",
+  "steps": [
+    {
+      "step": 0,
+      "action": "initial load",
+      "url": "https://news.ycombinator.com/",
+      "error": null,
+      "viewport_hidden_roots": 28
+    },
+    {
+      "step": 1,
+      "action": "open 'new'",
+      "url": "https://news.ycombinator.com/newest",
+      "error": null,
+      "viewport_hidden_roots": 28
+    },
+    {
+      "step": 2,
+      "action": "open 'past'",
+      "url": "https://news.ycombinator.com/front",
+      "error": null,
+      "viewport_hidden_roots": 33
+    },
+    {
+      "step": 3,
+      "action": "open front page",
+      "url": "https://news.ycombinator.com/",
+      "error": null,
+      "viewport_hidden_roots": 28
+    },
+    {
+      "step": 4,
+      "action": "load more",
+      "url": "https://news.ycombinator.com/?p=2",
+      "error": null,
+      "viewport_hidden_roots": 28
+    },
+    {
+      "step": 5,
+      "action": "back",
+      "url": "https://news.ycombinator.com/",
+      "error": null,
+      "viewport_hidden_roots": 33
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+[
+  {
+    "id": "ho_bootstrap_docs.s0.heading",
+    "step": 0,
+    "question": "What is the main heading of the page?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "Accordion",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_bootstrap_docs.s0.basic_open",
+    "step": 0,
+    "question": "Which item of the first example accordion is open?",
+    "kind": "state",
+    "answer_type": "choice",
+    "answer": "Accordion Item #1",
+    "choices": [
+      "Accordion Item #1",
+      "Accordion Item #2",
+      "Accordion Item #3"
+    ],
+    "error": null
+  },
+  {
+    "id": "ho_bootstrap_docs.s0.flush_open",
+    "step": 0,
+    "question": "How many items of the flush accordion example are open?",
+    "kind": "state",
+    "answer_type": "int",
+    "answer": "0",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_bootstrap_docs.s0.n_accordion_buttons",
+    "step": 0,
+    "question": "How many accordion item headers are there in the live examples?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "9",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_bootstrap_docs.s0.version",
+    "step": 0,
+    "question": "Which Bootstrap version do these docs show (per the version switcher)?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "v5.3",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_bootstrap_docs.s0.first_body_strong",
+    "step": 0,
+    "question": "What bold sentence starts the body of the open item in the first example?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "This is the first item\u2019s accordion body.",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_bootstrap_docs.s0.toc_first",
+    "step": 0,
+    "question": "What is the first entry of the 'On this page' table of contents?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "How it works",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_bootstrap_docs.s0.github_href",
+    "step": 0,
+    "question": "Which URL does the 'View on GitHub' link for this page point to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "https://github.com/twbs/bootstrap/blob/v5.3.9/site/src/content/docs/components/accordion.mdx",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_bootstrap_docs.s0.sidebar_next",
+    "step": 0,
+    "question": "Which component page comes right after 'Accordion' in the sidebar?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "Alerts",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_bootstrap_docs.s0.footer_license",
+    "step": 0,
+    "question": "Under which license is the code released, per the footer?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "MIT",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_bootstrap_docs.s1.basic_open",
+    "step": 1,
+    "question": "Which item of the first example accordion is open now?",
+    "kind": "change",
+    "answer_type": "choice",
+    "answer": "Accordion Item #2",
+    "choices": [
+      "Accordion Item #1",
+      "Accordion Item #2",
+      "Accordion Item #3"
+    ],
+    "error": null
+  },
+  {
+    "id": "ho_bootstrap_docs.s2.flush_open",
+    "step": 2,
+    "question": "Which item of the flush accordion example is open now?",
+    "kind": "change",
+    "answer_type": "choice",
+    "answer": "Accordion Item #3",
+    "choices": [
+      "Accordion Item #1",
+      "Accordion Item #2",
+      "Accordion Item #3"
+    ],
+    "error": null
+  },
+  {
+    "id": "ho_bootstrap_docs.s3.stay_open_count",
+    "step": 3,
+    "question": "How many items of the always-open example are open now?",
+    "kind": "state",
+    "answer_type": "int",
+    "answer": "0",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_bootstrap_docs.s4.heading",
+    "step": 4,
+    "question": "What is the main heading of the page now?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Collapse",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_bootstrap_docs.s5.second_shown",
+    "step": 5,
+    "question": "Is the second multi-collapse panel shown?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_bootstrap_docs.s5.first_shown",
+    "step": 5,
+    "question": "Is the first multi-collapse panel shown?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "false",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_bootstrap_docs.s6.parent_text",
+    "step": 6,
+    "question": "What sentence starts the parent panel that was just opened?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "This is the parent collapse. It can contain links, buttons, and even other collapse triggers.",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_bootstrap_docs.s7.nested_text",
+    "step": 7,
+    "question": "What text does the nested panel show?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "This is the nested collapse content.",
+    "choices": null,
+    "error": null
+  }
+]

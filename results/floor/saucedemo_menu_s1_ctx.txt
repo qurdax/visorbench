@@ -1,0 +1,6 @@
+# page https://www.saucedemo.com/
+main
+ form Login
+  input Username standard_user
+  input Password
+  btn Login

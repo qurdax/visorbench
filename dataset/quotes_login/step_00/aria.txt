@@ -1,0 +1,141 @@
+- heading "Quotes to Scrape" [level=1]:
+  - link "Quotes to Scrape":
+    - /url: /
+- paragraph:
+  - link "Login":
+    - /url: /login
+- text: “The world as we have created it is a process of our thinking. It cannot be changed without changing our thinking.” by Albert Einstein
+- link "(about)":
+  - /url: /author/Albert-Einstein
+- text: "Tags:"
+- link "change":
+  - /url: /tag/change/page/1/
+- link "deep-thoughts":
+  - /url: /tag/deep-thoughts/page/1/
+- link "thinking":
+  - /url: /tag/thinking/page/1/
+- link "world":
+  - /url: /tag/world/page/1/
+- text: “It is our choices, Harry, that show what we truly are, far more than our abilities.” by J.K. Rowling
+- link "(about)":
+  - /url: /author/J-K-Rowling
+- text: "Tags:"
+- link "abilities":
+  - /url: /tag/abilities/page/1/
+- link "choices":
+  - /url: /tag/choices/page/1/
+- text: “There are only two ways to live your life. One is as though nothing is a miracle. The other is as though everything is a miracle.” by Albert Einstein
+- link "(about)":
+  - /url: /author/Albert-Einstein
+- text: "Tags:"
+- link "inspirational":
+  - /url: /tag/inspirational/page/1/
+- link "life":
+  - /url: /tag/life/page/1/
+- link "live":
+  - /url: /tag/live/page/1/
+- link "miracle":
+  - /url: /tag/miracle/page/1/
+- link "miracles":
+  - /url: /tag/miracles/page/1/
+- text: “The person, be it gentleman or lady, who has not pleasure in a good novel, must be intolerably stupid.” by Jane Austen
+- link "(about)":
+  - /url: /author/Jane-Austen
+- text: "Tags:"
+- link "aliteracy":
+  - /url: /tag/aliteracy/page/1/
+- link "books":
+  - /url: /tag/books/page/1/
+- link "classic":
+  - /url: /tag/classic/page/1/
+- link "humor":
+  - /url: /tag/humor/page/1/
+- text: “Imperfection is beauty, madness is genius and it's better to be absolutely ridiculous than absolutely boring.” by Marilyn Monroe
+- link "(about)":
+  - /url: /author/Marilyn-Monroe
+- text: "Tags:"
+- link "be-yourself":
+  - /url: /tag/be-yourself/page/1/
+- link "inspirational":
+  - /url: /tag/inspirational/page/1/
+- text: “Try not to become a man of success. Rather become a man of value.” by Albert Einstein
+- link "(about)":
+  - /url: /author/Albert-Einstein
+- text: "Tags:"
+- link "adulthood":
+  - /url: /tag/adulthood/page/1/
+- link "success":
+  - /url: /tag/success/page/1/
+- link "value":
+  - /url: /tag/value/page/1/
+- text: “It is better to be hated for what you are than to be loved for what you are not.” by André Gide
+- link "(about)":
+  - /url: /author/Andre-Gide
+- text: "Tags:"
+- link "life":
+  - /url: /tag/life/page/1/
+- link "love":
+  - /url: /tag/love/page/1/
+- text: “I have not failed. I've just found 10,000 ways that won't work.” by Thomas A. Edison
+- link "(about)":
+  - /url: /author/Thomas-A-Edison
+- text: "Tags:"
+- link "edison":
+  - /url: /tag/edison/page/1/
+- link "failure":
+  - /url: /tag/failure/page/1/
+- link "inspirational":
+  - /url: /tag/inspirational/page/1/
+- link "paraphrased":
+  - /url: /tag/paraphrased/page/1/
+- text: “A woman is like a tea bag; you never know how strong it is until it's in hot water.” by Eleanor Roosevelt
+- link "(about)":
+  - /url: /author/Eleanor-Roosevelt
+- text: "Tags:"
+- link "misattributed-eleanor-roosevelt":
+  - /url: /tag/misattributed-eleanor-roosevelt/page/1/
+- text: “A day without sunshine is like, you know, night.” by Steve Martin
+- link "(about)":
+  - /url: /author/Steve-Martin
+- text: "Tags:"
+- link "humor":
+  - /url: /tag/humor/page/1/
+- link "obvious":
+  - /url: /tag/obvious/page/1/
+- link "simile":
+  - /url: /tag/simile/page/1/
+- navigation:
+  - list:
+    - listitem:
+      - link "Next":
+        - /url: /page/2/
+- heading "Top Ten tags" [level=2]
+- link "love":
+  - /url: /tag/love/
+- link "inspirational":
+  - /url: /tag/inspirational/
+- link "life":
+  - /url: /tag/life/
+- link "humor":
+  - /url: /tag/humor/
+- link "books":
+  - /url: /tag/books/
+- link "reading":
+  - /url: /tag/reading/
+- link "friendship":
+  - /url: /tag/friendship/
+- link "friends":
+  - /url: /tag/friends/
+- link "truth":
+  - /url: /tag/truth/
+- link "simile":
+  - /url: /tag/simile/
+- contentinfo:
+  - paragraph:
+    - text: "Quotes by:"
+    - link "GoodReads.com":
+      - /url: https://www.goodreads.com/quotes
+  - paragraph:
+    - text: Made with ❤ by
+    - link "Zyte":
+      - /url: https://www.zyte.com

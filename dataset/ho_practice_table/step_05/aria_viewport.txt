@@ -1,0 +1,63 @@
+- banner:
+  - link "Practice Test Automation":
+    - /url: https://practicetestautomation.com/
+    - img "Practice Test Automation"
+  - navigation:
+    - navigation:
+      - list:
+        - listitem:
+          - link "Home":
+            - /url: https://practicetestautomation.com/
+        - listitem:
+          - link "Practice":
+            - /url: https://practicetestautomation.com/practice/
+        - listitem:
+          - link "Courses":
+            - /url: https://practicetestautomation.com/courses/
+        - listitem:
+          - link "AI Workshop":
+            - /url: https://practicetestautomation.com/workshop
+        - listitem:
+          - link "Blog":
+            - /url: https://practicetestautomation.com/blog/
+        - listitem:
+          - link "Contact":
+            - /url: https://practicetestautomation.com/contact/
+- main:
+  - article:
+    - heading "Test Table" [level=1]
+    - paragraph:
+      - text: This page is created to practice building XPath locators for real-world tables. Use the table below to locate specific cells, rows, and links based on attributes like
+      - code: data-col
+      - text: ","
+      - code: headers
+      - text: ", or text content. Try writing locators for courses by language, level, or enrollment numbers, and verify that clicking a course link opens the correct page. If you want to learn how to master XPath and apply it in Selenium tests, check out my"
+      - link "XPath Locators for Selenium":
+        - /url: https://practicetestautomation.com/xpath-course-coupon
+      - text: program.
+    - heading "Automation Courses" [level=2]
+    - heading "Filters" [level=3]
+    - button "Reset filters": Reset
+    - group "Language":
+      - text: Language
+      - radio "Any"
+      - text: Any
+      - radio "Java" [checked]
+      - text: Java
+      - radio "Python"
+      - text: Python
+    - group "Level":
+      - text: Level
+      - checkbox "Beginner"
+      - text: Beginner
+      - checkbox "Intermediate" [checked]
+      - text: Intermediate
+      - checkbox "Advanced" [checked]
+      - text: Advanced
+    - group "Min enrollments":
+      - text: Min enrollments
+      - listbox "Minimum enrollments":
+        - button "10,000+"
+    - text: "Sort by:"
+    - combobox "Sort by:"
+    - paragraph

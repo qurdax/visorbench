@@ -1,0 +1,9 @@
+# page https://the-internet.herokuapp.com/login
+a Skip to content
+main
+ input Username tomsmith
+ input Password
+ btn  Login
+footer
+ a Elemental Selenium
+ a Sauce Labs

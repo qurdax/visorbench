@@ -1,0 +1,152 @@
+- navigation "Main":
+  - link "Playwright logo Playwright":
+    - /url: /
+    - img "Playwright logo"
+    - text: Playwright
+  - link "Docs":
+    - /url: /docs/intro
+  - link "MCP":
+    - /url: /mcp/introduction
+  - link "CLI":
+    - /url: /agent-cli/introduction
+  - link "API":
+    - /url: /docs/api/class-playwright
+  - button "Node.js"
+  - link "GitHub repository":
+    - /url: https://github.com/microsoft/playwright
+  - link "Discord server":
+    - /url: https://aka.ms/playwright/discord
+  - button "Switch between dark and light mode (currently system mode)"
+  - button "Search (Meta+k)": Search ⌘ K
+- complementary:
+  - navigation "Docs sidebar":
+    - list:
+      - listitem:
+        - button "Getting Started" [expanded]
+        - list:
+          - listitem:
+            - link "Installation":
+              - /url: /docs/intro
+          - listitem:
+            - link "Writing tests":
+              - /url: /docs/writing-tests
+          - listitem:
+            - link "Generating tests":
+              - /url: /docs/codegen-intro
+          - listitem:
+            - link "Running and debugging tests":
+              - /url: /docs/running-tests
+          - listitem:
+            - link "Trace viewer":
+              - /url: /docs/trace-viewer-intro
+          - listitem:
+            - link "Setting up CI":
+              - /url: /docs/ci-intro
+          - listitem:
+            - link "VS Code":
+              - /url: /docs/getting-started-vscode
+      - listitem:
+        - link "Release notes":
+          - /url: /docs/release-notes
+      - listitem:
+        - link "Canary releases":
+          - /url: /docs/canary-releases
+      - listitem:
+        - button "Playwright Test" [expanded]
+        - list:
+          - listitem:
+            - link "Agents":
+              - /url: /docs/test-agents
+          - listitem:
+            - link "Annotations":
+              - /url: /docs/test-annotations
+          - listitem:
+            - link "Command line":
+              - /url: /docs/test-cli
+          - listitem:
+            - link "Configuration":
+              - /url: /docs/test-configuration
+          - listitem:
+            - link "Configuration (use)":
+              - /url: /docs/test-use-options
+          - listitem:
+            - link "Emulation":
+              - /url: /docs/emulation
+          - listitem:
+            - link "Fixtures":
+              - /url: /docs/test-fixtures
+          - listitem:
+            - link "Global setup and teardown":
+              - /url: /docs/test-global-setup-teardown
+          - listitem:
+            - link "Parallelism":
+              - /url: /docs/test-parallel
+          - listitem:
+            - link "Parameterize tests":
+              - /url: /docs/test-parameterize
+- main:
+  - article:
+    - navigation "Breadcrumbs":
+      - list:
+        - listitem:
+          - link "Home page":
+            - /url: /
+            - img
+        - listitem: Guides
+        - listitem: Mock APIs
+    - heading "Mock APIs" [level=1]
+    - heading "IntroductionDirect link to Introduction" [level=2]:
+      - text: Introduction
+      - link "Direct link to Introduction":
+        - /url: "#introduction"
+        - text: "#"
+    - paragraph:
+      - text: Web APIs are usually implemented as HTTP endpoints. Playwright provides APIs to
+      - strong: mock
+      - text: and
+      - strong: modify
+      - text: network traffic, both HTTP and HTTPS. Any requests that a page does, including
+      - link "XHRs":
+        - /url: https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest
+      - text: and
+      - link "fetch":
+        - /url: https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API
+      - text: requests, can be tracked, modified and mocked. With Playwright you can also mock using HAR files that contain multiple network requests made by the page.
+    - heading "Mock API requestsDirect link to Mock API requests" [level=2]:
+      - text: Mock API requests
+      - link "Direct link to Mock API requests":
+        - /url: "#mock-api-requests"
+        - text: "#"
+    - paragraph:
+      - text: The following code will intercept all the calls to
+      - code: "*/**/api/v1/fruits"
+      - text: and will return a custom response instead. No requests to the API will be made. The test goes to the URL that uses the mocked route and asserts that mock data is present on the page.
+    - code: "test(\"mocks a fruit and doesn't call api\", async ({ page }) => { // Mock the api call before navigating await page.route('*/**/api/v1/fruits', async route => { const json = [{ name: 'Strawberry', id: 21 }]; await route.fulfill({ json }); }); // Go to the page await page.goto('https://demo.playwright.dev/api-mocking'); // Assert that the Strawberry fruit is visible"
+    - button "Copy code to clipboard"
+    - heading [level=4]
+  - list:
+    - listitem:
+      - link "Introduction":
+        - /url: "#introduction"
+    - listitem:
+      - link "Mock API requests":
+        - /url: "#mock-api-requests"
+    - listitem:
+      - link "Modify API responses":
+        - /url: "#modify-api-responses"
+    - listitem:
+      - link "Mocking with HAR files":
+        - /url: "#mocking-with-har-files"
+      - list:
+        - listitem:
+          - link "Recording a HAR file":
+            - /url: "#recording-a-har-file"
+        - listitem:
+          - link "Modifying a HAR file":
+            - /url: "#modifying-a-har-file"
+        - listitem:
+          - link "Replaying from HAR":
+            - /url: "#replaying-from-har"
+    - listitem:
+      - link "Mock WebSockets":
+        - /url: "#mock-websockets"

@@ -1,0 +1,56 @@
+# page https://developer.mozilla.org/en-US/
+a MongoDB Up to 35% faster reads and 30% faster update-one queries vs. 8.0. Register free on Atlas and start building. Start Building
+a Ad
+a Don't want to see ads?
+header
+ nav
+  a MDN
+  nav
+   btn HTML
+   btn CSS
+   btn JavaScript [expanded]
+- 'link "JavaScript: Scripting language"':
+   dd
+    ul
+     li
+      a Standard built-in objects
+     li
+      a Expressions & operators
+     li
+      a Statements & declarations
+     li
+      a Functions
+     li
+      a See all JavaScript references
+   dd
+    ul
+     li
+      a Control flow & error handling
+     li
+      a Loops and iteration
+     li
+      a Working with objects
+     li
+      a Using classes
+     li
+      a See all JavaScript guides
+   btn Web APIs
+   btn All
+   btn Learn
+   btn Tools
+   btn About
+   a Blog
+  btn Search the site
+  a Log in
+ ul
+  li
+   a MDN
+ btn Switch color theme Theme
+ btn English (US)
+p
+ a CSS
+ a HTML
+ a JavaScript
+btn Search
+a MongoDB
+a Ad

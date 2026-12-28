@@ -1,0 +1,39 @@
+- complementary:
+  - heading "Vue.js" [level=3]
+  - heading "Example" [level=5]
+  - link "Source":
+    - /url: https://github.com/tastejs/todomvc/tree/gh-pages/examples/vue
+  - separator
+  - blockquote:
+    - paragraph: "“ Vue is an approachable, progressive framework for building user interfaces. Components are authored as Single-File Components, with reactive state via the Composition API and ` ”"
+- link "todos":
+  - /url: "#/"
+  - heading "todos" [level=1]
+- textbox "What needs to be done?"
+- main:
+  - checkbox "❯ Toggle All Input"
+  - text: ❯ Toggle All Input
+  - list:
+    - listitem:
+      - checkbox [checked]
+      - text: call mom
+- strong: "2"
+- text: items left
+- list:
+  - listitem:
+    - link "All":
+      - /url: "#/"
+  - listitem:
+    - link "Active":
+      - /url: "#/active"
+  - listitem:
+    - link "Completed":
+      - /url: "#/completed"
+- button "Clear completed"
+- contentinfo:
+  - paragraph: Double-click to edit a todo
+  - paragraph: Created by the TodoMVC Team
+  - paragraph:
+    - text: Part of
+    - link "TodoMVC":
+      - /url: http://todomvc.com

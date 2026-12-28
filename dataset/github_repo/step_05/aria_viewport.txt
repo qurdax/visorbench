@@ -1,0 +1,188 @@
+- link "Skip to content":
+  - /url: "#start-of-content"
+- banner:
+  - heading "Navigation Menu" [level=2]
+  - link "Homepage":
+    - /url: /
+  - navigation "Global":
+    - list:
+      - listitem:
+        - button "Products"
+      - listitem:
+        - button "Developers"
+      - listitem:
+        - button "Businesses"
+      - listitem:
+        - button "Resources"
+      - listitem:
+        - link "Pricing":
+          - /url: https://github.com/pricing
+  - button "Search or jump to, type / to search": Search
+  - link "Sign in":
+    - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Fmicrosoft%2Fplaywright
+  - link "Sign up":
+    - /url: /signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=microsoft%2Fplaywright
+  - button "Appearance settings"
+- main:
+  - navigation "Breadcrumbs":
+    - list:
+      - listitem:
+        - link "microsoft":
+          - /url: /microsoft
+      - listitem:
+        - link "playwright":
+          - /url: /microsoft/playwright
+  - heading "Repository navigation" [level=2]
+  - navigation "Repository":
+    - list:
+      - listitem:
+        - link "Code":
+          - /url: /microsoft/playwright
+      - listitem:
+        - link "Issues (44)":
+          - /url: /microsoft/playwright/issues
+      - listitem:
+        - link "Pull requests (28)":
+          - /url: /microsoft/playwright/pulls
+      - listitem:
+        - link "Actions":
+          - /url: /microsoft/playwright/actions
+      - listitem:
+        - link "Security and quality":
+          - /url: /microsoft/playwright/security
+      - listitem:
+        - link "Insights":
+          - /url: /microsoft/playwright/insights
+  - complementary "Issues sidebar navigation":
+    - navigation "Issue filters":
+      - list:
+        - listitem:
+          - link "Issues":
+            - /url: /microsoft/playwright/issues?q=is%3Aissue+state%3Aopen
+        - listitem:
+          - link "Assigned to me":
+            - /url: /microsoft/playwright/issues?q=is%3Aissue+state%3Aopen+assignee%3A%40me
+        - listitem:
+          - link "Created by me":
+            - /url: /microsoft/playwright/issues?q=is%3Aissue+state%3Aopen+author%3A%40me
+        - listitem:
+          - link "Mentioned":
+            - /url: /microsoft/playwright/issues?q=is%3Aissue+state%3Aopen+mentions%3A%40me
+        - listitem:
+          - link "Recent activity":
+            - /url: /microsoft/playwright/issues?q=is%3Aissue+updated%3A%3E%40today-1w+sort%3Aupdated-desc
+    - separator
+    - navigation "Pages":
+      - list:
+        - listitem:
+          - link "Views":
+            - /url: /microsoft/playwright/issues/views
+        - listitem:
+          - link "Milestones":
+            - /url: /microsoft/playwright/milestones
+        - listitem:
+          - link "Labels":
+            - /url: /microsoft/playwright/labels
+    - navigation "Feedback":
+      - list:
+        - listitem:
+          - link "Feedback Preview":
+            - /url: https://gh.io/issues-sidebar-feedback
+    - list:
+      - listitem:
+        - button "Collapse sidebar" [expanded]
+  - heading "Issues" [level=1]
+  - link "New issue":
+    - /url: /login?return_to=https://github.com/microsoft/playwright/issues
+  - search "Issues":
+    - form "Search issues":
+      - text: Search issues
+      - combobox "Search issues": is:issue state:open
+      - button "Clear filter"
+      - button "Search"
+  - heading "Issues" [level=2]
+  - list "Filter issues by state":
+    - listitem:
+      - link "Open (44)":
+        - /url: "#"
+    - listitem:
+      - link "Closed":
+        - /url: "#"
+  - list "Issues display density":
+    - listitem:
+      - button "Comfortable display density" [pressed]
+    - listitem:
+      - button "Compact display density"
+  - list "Issues":
+    - listitem "More information available below.":
+      - 'heading "[MCP]: Tabs opened with isolatedContext are missing from the HAR set by contextOptions.recordHar" [level=3]':
+        - 'link "[MCP]: Tabs opened with isolatedContext are missing from the HAR set by contextOptions.recordHar"':
+          - /url: https://github.com/microsoft/playwright/issues/44199
+          - text: "[MCP]: Tabs opened with"
+          - code: isolatedContext
+          - text: are missing from the HAR set by
+          - code: contextOptions.recordHar
+      - img "Open"
+      - text: microsoft/playwright#44199 ·
+      - button "Filter by author SixFive7"
+      - text: opened on Nov 18, 2026
+    - listitem "More information available below.":
+      - 'heading "[Feature]: port speed improvements from Flashwright" [level=3]':
+        - 'link "[Feature]: port speed improvements from Flashwright"':
+          - /url: https://github.com/microsoft/playwright/issues/44186
+      - img "Open"
+      - text: microsoft/playwright#44186 ·
+      - button "Filter by author fabb"
+      - text: opened on Nov 17, 2026
+      - img "3 comments"
+      - text: "3"
+    - listitem "More information available below.":
+      - 'heading "[CLI]: Failed video-start leaves recording state set and prevents a retry" [level=3]':
+        - 'link "[CLI]: Failed video-start leaves recording state set and prevents a retry"':
+          - /url: https://github.com/microsoft/playwright/issues/44175
+      - button "Filter by label agent-triage": agent-triage
+      - img "Open"
+      - text: microsoft/playwright#44175 ·
+      - button "Filter by author nemo-crypto"
+      - text: opened on Nov 17, 2026
+      - img "2 comments"
+      - text: "2"
+    - listitem "More information available below.":
+      - 'heading "[CLI]: trace attachment cannot extract an empty inline attachment" [level=3]':
+        - 'link "[CLI]: trace attachment cannot extract an empty inline attachment"':
+          - /url: https://github.com/microsoft/playwright/issues/44174
+      - button "Filter by label agent-triage": agent-triage
+      - img "Open"
+      - text: microsoft/playwright#44174 ·
+      - button "Filter by author nemo-crypto"
+      - text: opened on Nov 17, 2026
+      - img "2 comments"
+      - text: "2"
+    - listitem "More information available below.":
+      - 'heading "[MCP]: Single redactUrlParams entry in INI causes tool initialization to fail" [level=3]':
+        - 'link "[MCP]: Single redactUrlParams entry in INI causes tool initialization to fail"':
+          - /url: https://github.com/microsoft/playwright/issues/44173
+      - button "Filter by label agent-triage": agent-triage
+      - img "Open"
+      - text: microsoft/playwright#44173 ·
+      - button "Filter by author nemo-crypto"
+      - text: opened on Nov 17, 2026
+      - img "2 comments"
+      - text: "2"
+    - listitem "More information available below.":
+      - 'heading "[Bug]: WebKit: request.allHeaders() loses Cookie once any page.route is registered" [level=3]':
+        - 'link "[Bug]: WebKit: request.allHeaders() loses Cookie once any page.route is registered"':
+          - /url: https://github.com/microsoft/playwright/issues/44170
+      - button "Filter by label agent-triage": agent-triage
+      - img "Open"
+      - text: microsoft/playwright#44170 ·
+      - button "Filter by author timofei-iatsenko"
+      - text: opened on Nov 17, 2026
+      - img "3 comments"
+      - text: "3"
+    - listitem "More information available below.":
+      - 'heading "[Bug]: Firefox: cross-origin iframe controlled by a service worker never loads in a COOP/COEP page (works in stock Firefox)" [level=3]':
+        - 'link "[Bug]: Firefox: cross-origin iframe controlled by a service worker never loads in a COOP/COEP page (works in stock Firefox)"':
+          - /url: https://github.com/microsoft/playwright/issues/44160
+      - img "Open"
+      - text: "2"

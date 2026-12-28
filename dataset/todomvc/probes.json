@@ -1,0 +1,310 @@
+[
+  {
+    "id": "todomvc.s0.heading",
+    "step": 0,
+    "question": "What is the main heading of the page?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "todos",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "todomvc.s0.placeholder",
+    "step": 0,
+    "question": "What placeholder text does the new-todo input show?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "What needs to be done?",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "todomvc.s0.count",
+    "step": 0,
+    "question": "How many todos are listed?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "0",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "todomvc.s0.input_value",
+    "step": 0,
+    "question": "What text is currently in the new-todo input?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "(empty)",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "todomvc.s1.added",
+    "step": 1,
+    "question": "Which todo was added by the last action?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "buy milk",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "todomvc.s1.items_left",
+    "step": 1,
+    "question": "How many items are left according to the counter?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "1",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "todomvc.s1.input_cleared",
+    "step": 1,
+    "question": "Is the new-todo input empty now?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "todomvc.s2.added",
+    "step": 2,
+    "question": "Which todo was added by the last action?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "write spec",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "todomvc.s2.second",
+    "step": 2,
+    "question": "What is the text of the 2nd todo in the list?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "write spec",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "todomvc.s3.count",
+    "step": 3,
+    "question": "How many todos are listed?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "3",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "todomvc.s3.ship_checked",
+    "step": 3,
+    "question": "Is the todo 'ship v0.1' marked completed?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "false",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "todomvc.s3.first",
+    "step": 3,
+    "question": "What is the text of the first todo in the list?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "buy milk",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "todomvc.s4.milk_checked",
+    "step": 4,
+    "question": "Is the todo 'buy milk' marked completed?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "todomvc.s4.items_left",
+    "step": 4,
+    "question": "How many items are left according to the counter?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "2",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "todomvc.s4.completed_which",
+    "step": 4,
+    "question": "Which todo was just marked completed?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "buy milk",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "todomvc.s4.clear_btn",
+    "step": 4,
+    "question": "Is a 'Clear completed' button available?",
+    "kind": "affordance",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "todomvc.s5.filter",
+    "step": 5,
+    "question": "Which filter is currently selected?",
+    "kind": "state",
+    "answer_type": "choice",
+    "answer": "Active",
+    "choices": [
+      "All",
+      "Active",
+      "Completed"
+    ],
+    "error": null
+  },
+  {
+    "id": "todomvc.s5.count",
+    "step": 5,
+    "question": "How many todos are shown in the list?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "2",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "todomvc.s5.milk_listed",
+    "step": 5,
+    "question": "Is 'buy milk' shown in the list?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "false",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "todomvc.s5.removed",
+    "step": 5,
+    "question": "Which todo disappeared from the list after the last action?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "buy milk",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "todomvc.s5.completed_href",
+    "step": 5,
+    "question": "What URL fragment does the 'Completed' filter link point to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "#/completed",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "todomvc.s6.filter",
+    "step": 6,
+    "question": "Which filter is currently selected?",
+    "kind": "state",
+    "answer_type": "choice",
+    "answer": "Completed",
+    "choices": [
+      "All",
+      "Active",
+      "Completed"
+    ],
+    "error": null
+  },
+  {
+    "id": "todomvc.s6.only",
+    "step": 6,
+    "question": "Which todo is shown in the list?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "buy milk",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "todomvc.s6.appeared",
+    "step": 6,
+    "question": "Which todo is shown now that was not shown at the previous step?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "buy milk",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "todomvc.s7.count",
+    "step": 7,
+    "question": "How many todos are shown in the list?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "3",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "todomvc.s7.toggle_all",
+    "step": 7,
+    "question": "Is the 'Mark all as complete' toggle checked?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "false",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "todomvc.s8.removed",
+    "step": 8,
+    "question": "Which todo was removed by the last action?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "buy milk",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "todomvc.s8.clear_btn",
+    "step": 8,
+    "question": "Is a 'Clear completed' button still available?",
+    "kind": "affordance",
+    "answer_type": "bool",
+    "answer": "false",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "todomvc.s8.count",
+    "step": 8,
+    "question": "How many todos are listed?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "2",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "todomvc.s8.first",
+    "step": 8,
+    "question": "What is the text of the first todo in the list?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "write spec",
+    "choices": null,
+    "error": null
+  }
+]

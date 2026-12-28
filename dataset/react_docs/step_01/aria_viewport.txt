@@ -1,0 +1,109 @@
+- navigation:
+  - link "React":
+    - /url: /
+    - img
+    - text: React
+  - link "v19.3":
+    - /url: /versions
+  - button "Search ⌘ K":
+    - img
+    - text: Search ⌘ K
+  - link "Learn":
+    - /url: /learn
+  - link "Reference":
+    - /url: /reference/react
+  - link "Community":
+    - /url: /community
+  - link "Blog":
+    - /url: /blog
+  - button "Use Dark Mode":
+    - img
+  - link "Translations":
+    - /url: /community/translations
+    - img
+  - link "Open on GitHub":
+    - /url: https://github.com/react/react/releases
+    - img
+- complementary:
+  - navigation:
+    - list:
+      - heading "GET STARTED" [level=3]
+      - listitem:
+        - link "Quick Start":
+          - /url: /learn
+          - text: Quick Start
+          - img
+        - region:
+          - list:
+            - listitem:
+              - 'link "Tutorial: Tic-Tac-Toe"':
+                - /url: /learn/tutorial-tic-tac-toe
+            - listitem:
+              - link "Thinking in React":
+                - /url: /learn/thinking-in-react
+      - listitem:
+        - link "Installation":
+          - /url: /learn/installation
+          - text: Installation
+          - img
+      - listitem:
+        - link "Setup":
+          - /url: /learn/setup
+          - text: Setup
+          - img
+      - listitem:
+        - link "React Compiler":
+          - /url: /learn/react-compiler
+          - text: React Compiler
+          - img
+      - separator
+      - heading "LEARN REACT" [level=3]
+      - listitem:
+        - link "Describing the UI":
+          - /url: /learn/describing-the-ui
+          - text: Describing the UI
+          - img
+      - listitem:
+        - link "Adding Interactivity":
+          - /url: /learn/adding-interactivity
+          - text: Adding Interactivity
+          - img
+      - listitem:
+        - link "Managing State":
+          - /url: /learn/managing-state
+          - text: Managing State
+          - img
+      - listitem:
+        - link "Escape Hatches":
+          - /url: /learn/escape-hatches
+          - text: Escape Hatches
+          - img
+- main:
+  - article:
+    - link "Learn React":
+      - /url: /learn
+    - img
+    - button "Copy page":
+      - img
+      - text: Copy page
+    - heading "Quick Start" [level=1]
+    - paragraph: Welcome to the React documentation! This page will give you an introduction to 80% of the React concepts that you will use on a daily basis.
+    - heading "You will learn" [level=3]
+    - list:
+      - listitem: How to create and nest components
+      - listitem: How to add markup and styles
+      - listitem: How to display data
+      - listitem: How to render conditions and lists
+      - listitem: How to respond to events and update the screen
+      - listitem: How to share data between components
+    - heading "Creating and nesting components Link for Creating and nesting components" [level=2]:
+      - text: Creating and nesting components
+      - link "Link for Creating and nesting components":
+        - /url: "#components"
+    - paragraph:
+      - text: React apps are made out of
+      - emphasis: components
+      - text: . A component is a piece of the UI (user interface) that has its own logic and appearance. A component can be as small as a button, or as large as an entire page.
+    - paragraph: "React components are JavaScript functions that return markup:"
+    - code
+- alert: Quick Start – React

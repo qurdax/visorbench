@@ -1,0 +1,168 @@
+[1/58] ho_bootstrap_docs:1 'expand item 2 of basic accordion' floors=[]
+  -> target_not_numbered  (0.0s, 0 sent, 0 cached)
+[2/58] ho_bootstrap_docs:2 'expand item 3 of flush accordion' floors=[]
+  -> target_not_numbered  (0.0s, 0 sent, 0 cached)
+[3/58] ho_bootstrap_docs:3 'collapse item 1 of always-open accordion' floors=[]
+  -> target_not_numbered  (0.0s, 0 sent, 0 cached)
+[4/58] ho_bootstrap_docs:4 'open Collapse docs page' floors=[]
+    call 1: 54.43s '{"id": null, "action": "click"}'
+  -> unsolvable_at_full  (54.5s, 1 sent, 0 cached)
+[5/58] ho_bootstrap_docs:5 'toggle second element' floors=[]
+    call 2: 44.39s '{"id": null, "action": "click"}'
+  -> unsolvable_at_full  (44.4s, 2 sent, 0 cached)
+[6/58] ho_bootstrap_docs:6 'toggle parent' floors=[]
+    call 3: 45.0s '{"id": null, "action": "click"}'
+  -> unsolvable_at_full  (45.0s, 3 sent, 0 cached)
+[7/58] ho_bootstrap_docs:7 'toggle nested collapse' floors=[]
+    call 4: 45.05s '{"id": null, "action": "click"}'
+  -> unsolvable_at_full  (45.1s, 4 sent, 0 cached)
+[8/58] ho_demoblaze:1 'filter Laptops' floors=[]
+    call 5: 6.18s '{"id": "12", "action": "click"}'
+  -> ok  (6.2s, 5 sent, 0 cached)
+[9/58] ho_demoblaze:2 'open MacBook air' floors=[]
+    call 6: 5.54s '{"id": "19", "action": "click"}'
+  -> ok  (5.5s, 6 sent, 0 cached)
+[10/58] ho_demoblaze:3 'add to cart' floors=[]
+    call 7: 2.33s '{"id": "10", "action": "click"}'
+  -> ok  (2.3s, 7 sent, 0 cached)
+[11/58] ho_demoblaze:4 'open cart' floors=[]
+    call 8: 2.29s '{"id": "10", "action": "click"}'
+  -> unsolvable_at_full  (2.3s, 8 sent, 0 cached)
+[12/58] ho_demoblaze:5 'place order' floors=[]
+    call 9: 1.86s '{"id": "9", "action": "click"}'
+  -> ok  (1.9s, 9 sent, 0 cached)
+[13/58] ho_demoblaze:6 'type name' floors=[]
+  -> target_not_numbered  (0.0s, 9 sent, 0 cached)
+[14/58] ho_demoblaze:7 'type credit card' floors=[]
+    call 10: 3.86s '{"id": "4", "action": "type", "text": "4111 1111 1111 1111"}'
+  -> ok  (3.9s, 10 sent, 0 cached)
+[15/58] ho_demoblaze:8 'purchase' floors=[]
+    call 11: 2.27s '{"id": "8", "action": "click"}'
+  -> ok  (2.3s, 11 sent, 0 cached)
+[16/58] ho_eviltester_form:1 'type username' floors=[]
+    call 12: 13.94s '{"id": "96", "action": "type", "text": "ho_tester"}'
+  -> ok  (14.0s, 12 sent, 0 cached)
+[17/58] ho_eviltester_form:2 'type password' floors=[]
+    call 13: 14.14s '{"id": "97", "action": "type", "text": "pa55word"}'
+  -> ok  (14.2s, 13 sent, 0 cached)
+[18/58] ho_eviltester_form:3 'type comment' floors=[]
+    call 14: 13.53s '{"id": "100", "action": "check"}'
+  -> unsolvable_at_full  (13.5s, 14 sent, 0 cached)
+[19/58] ho_eviltester_form:4 'tick checkbox 1' floors=[]
+    call 15: 13.57s '{"id": "100", "action": "check"}'
+  -> ok  (13.6s, 15 sent, 0 cached)
+[20/58] ho_eviltester_form:5 'pick radio 3' floors=[]
+    call 16: 13.5s '{"id": "103", "action": "click"}'
+  -> unsolvable_at_full  (13.5s, 16 sent, 0 cached)
+[21/58] ho_eviltester_form:6 'choose drop down item 5' floors=[]
+    call 17: 13.58s '{"id": "117", "action": "click"}'
+  -> unsolvable_at_full  (13.6s, 17 sent, 0 cached)
+[22/58] ho_eviltester_form:7 'submit form' floors=[]
+    call 18: 13.63s '{"id": "117", "action": "click"}'
+  -> unsolvable_at_full  (13.6s, 18 sent, 0 cached)
+[23/58] ho_practice_table:1 'pick language Java' floors=[]
+    call 19: 9.19s '{"id": "11", "action": "click"}'
+  -> ok  (9.2s, 19 sent, 0 cached)
+[24/58] ho_practice_table:2 'untick Beginner' floors=[]
+    call 20: 7.57s '{"id": "14", "action": "check"}'
+  -> ok  (7.6s, 20 sent, 0 cached)
+[25/58] ho_practice_table:3 'sort by Enrollments' floors=[]
+    call 21: 6.55s '{"id": "17", "action": "click"}'
+  -> unsolvable_at_full  (6.6s, 21 sent, 0 cached)
+[26/58] ho_practice_table:4 'open min enrollments list' floors=[]
+    call 22: 6.98s '{"id": "17", "action": "click"}'
+  -> ok  (7.0s, 22 sent, 0 cached)
+[27/58] ho_practice_table:5 'choose 10,000+' floors=[]
+    call 23: 7.14s '{"id": "20", "action": "click"}'
+  -> ok  (7.1s, 23 sent, 0 cached)
+[28/58] ho_practice_table:6 'pick language Python' floors=[]
+    call 24: 5.97s '{"id": null, "action": "click"}'
+  -> unsolvable_at_full  (6.0s, 24 sent, 0 cached)
+[29/58] ho_practice_table:7 'reset filters' floors=[]
+    call 25: 5.7s '{"id": "10", "action": "click"}'
+  -> ok  (5.7s, 25 sent, 0 cached)
+[30/58] ho_python_docs:1 'open Data Structures chapter' floors=[]
+    call 26: 32.14s '{"id": "99", "action": "click"}'
+  -> unsolvable_at_full  (32.2s, 26 sent, 0 cached)
+[31/58] ho_python_docs:2 'open stacks section' floors=[]
+    call 27: 57.26s '{"id": "165", "action": "type", "text": "enumerate"}'
+  -> unsolvable_at_full  (57.3s, 27 sent, 0 cached)
+[32/58] ho_python_docs:3 "type search 'enumerate'" floors=[]
+    call 28: 58.04s '{"id": 165, "action": "type", "text": "enumerate"}'
+  -> unsolvable_at_full  (58.1s, 28 sent, 0 cached)
+[33/58] ho_python_docs:4 'run search' floors=[]
+    call 29: 57.46s '{"id": "49", "action": "click"}'
+  -> ok  (57.5s, 29 sent, 0 cached)
+[34/58] ho_python_docs:5 'open first result' floors=[]
+    call 30: 29.4s '{"id": "50", "action": "click"}'
+  -> ok  (29.4s, 30 sent, 0 cached)
+[35/58] ho_python_docs:6 'open next page' floors=[]
+  -> target_not_in_viewport  (0.0s, 30 sent, 0 cached)
+[36/58] ho_python_docs:7 'switch theme to Dark' floors=[]
+    call 31: 5.84s '{"id": "14", "action": "select"}'
+  -> ok  (5.9s, 31 sent, 0 cached)
+[37/58] ho_scrapethis:1 'open hockey teams page' floors=[]
+  -> target_not_numbered  (0.0s, 31 sent, 0 cached)
+[38/58] ho_scrapethis:2 "type search 'new'" floors=[]
+    call 32: 15.28s '{"id": "8", "action": "type", "text": "new"}'
+  -> ok  (15.3s, 32 sent, 0 cached)
+[39/58] ho_scrapethis:3 'submit search' floors=[]
+    call 33: 14.58s '{"id": "9", "action": "click"}'
+  -> ok  (14.6s, 33 sent, 0 cached)
+[40/58] ho_scrapethis:4 'go to results page 2' floors=[]
+    call 34: 12.92s '{"id": "11", "action": "click"}'
+  -> ok  (12.9s, 34 sent, 0 cached)
+[41/58] ho_scrapethis:5 'open sandbox' floors=[]
+    call 35: 13.58s '{"id": null, "action": "click"}'
+  -> unsolvable_at_full  (13.6s, 35 sent, 0 cached)
+[42/58] ho_scrapethis:6 'open oscar films page' floors=[]
+  -> target_not_numbered  (0.0s, 35 sent, 0 cached)
+[43/58] ho_scrapethis:7 'show 2012 films' floors=[]
+    call 36: 2.41s '{"id": "11", "action": "click"}'
+  -> ok  (2.4s, 36 sent, 0 cached)
+[44/58] ho_todomvc_vue:1 "add todo 'pay rent'" floors=[]
+    call 37: 1.5s '{"id": "3", "action": "type"}'
+  -> ok  (1.5s, 37 sent, 0 cached)
+[45/58] ho_todomvc_vue:2 "add todo 'call mom'" floors=[]
+    call 38: 2.25s '{"id": "3", "action": "type", "text": "call mom"}'
+  -> ok  (2.3s, 38 sent, 0 cached)
+[46/58] ho_todomvc_vue:3 "add todo 'water plants'" floors=[]
+    call 39: 2.31s '{"id": "3", "action": "type", "text": "water plants"}'
+  -> ok  (2.3s, 39 sent, 0 cached)
+[47/58] ho_todomvc_vue:4 'complete second todo' floors=[]
+    call 40: 1.79s '{"id": "6", "action": "check"}'
+  -> ok  (1.8s, 40 sent, 0 cached)
+[48/58] ho_todomvc_vue:5 'filter Completed' floors=[]
+    call 41: 1.88s '{"id": "11", "action": "click"}'
+  -> ok  (1.9s, 41 sent, 0 cached)
+[49/58] ho_todomvc_vue:6 'filter All' floors=[]
+    call 42: 1.8s '{"id": "9", "action": "click"}'
+  -> unsolvable_at_full  (1.8s, 42 sent, 0 cached)
+[50/58] ho_todomvc_vue:7 'clear completed' floors=[]
+    call 43: 1.89s '{"id": "12", "action": "click"}'
+  -> ok  (1.9s, 43 sent, 0 cached)
+[51/58] ho_todomvc_vue:8 'toggle all' floors=[]
+    call 44: 1.77s '{"id": null, "action": "click"}'
+  -> unsolvable_at_full  (1.8s, 44 sent, 0 cached)
+[52/58] ho_webscraper_shop:1 'open Computers category' floors=[]
+    call 45: 6.5s '{"id": 13, "action": "click"}'
+  -> ok  (6.5s, 45 sent, 0 cached)
+[53/58] ho_webscraper_shop:2 'open Laptops subcategory' floors=[]
+    call 46: 6.12s '{"id": "14", "action": "click"}'
+  -> ok  (6.1s, 46 sent, 0 cached)
+[54/58] ho_webscraper_shop:3 'go to page 2' floors=[]
+    call 47: 9.63s '{"id": "23", "action": "click"}'
+  -> ok  (9.6s, 47 sent, 0 cached)
+[55/58] ho_webscraper_shop:4 'open third laptop' floors=[]
+    call 48: 9.62s '{"id": "17", "action": "click"}'
+  -> unsolvable_at_full  (9.6s, 48 sent, 0 cached)
+[56/58] ho_webscraper_shop:5 'pick HDD 256' floors=[]
+    call 49: 5.39s '{"id": "16", "action": "click"}'
+  -> ok  (5.4s, 49 sent, 0 cached)
+[57/58] ho_webscraper_shop:6 'open Phones category' floors=[]
+    call 50: 5.2s '{"id": null, "action": "click"}'
+  -> unsolvable_at_full  (5.2s, 50 sent, 0 cached)
+[58/58] ho_webscraper_shop:7 'open Touch subcategory' floors=[]
+    call 51: 5.56s '{"id": null, "action": "click"}'
+  -> unsolvable_at_full  (5.6s, 51 sent, 0 cached)
+wrote results/heldout/floor/steps.jsonl and results/heldout/floor_report.md

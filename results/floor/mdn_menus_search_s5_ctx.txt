@@ -1,0 +1,91 @@
+# page https://developer.mozilla.org/en-US/
+a MongoDB Up to 35% faster reads and 30% faster update-one queries vs. 8.0. Register free on Atlas and start building. Start Building
+ @/pong/click?code=aHR0cHM6Ly9zcnYuYnV5c2VsbGFkcy5jb20vYWRzL2NsaWNrL3gvR1RORDQyNzdDV1lENjJRN0NLQkxZS1FVRjZCRFZLSkpDRUJJQ1ozSkNBQUlWS1E3Q1RZSVQyUUtDNkJEQzI3SUNLN0RFS1FZQ0U3REVLN05DS0JJNDVRN0hFWUk1NVFXRjZTSVYyM0VDVE5DWUJaNTJL.jup8mKExJr3r4BCS%2FB3mmEqyO9Gc82nmOJCOKWdAJdk%3D&version=2
+ img MongoDB
+ Up to 35% faster reads and 30% faster update-one queries vs. 8.0. Register free on Atlas and start building. Start Building
+a Ad
+ @/en-US/advertising
+a Don't want to see ads?
+ @/en-US/plus?ref=nope
+header
+ nav
+  a MDN
+   @/en-US/
+   img MDN
+  nav
+   btn HTML
+   btn CSS
+   btn JavaScript
+   btn Web APIs
+   btn All
+   btn Learn
+   btn Tools
+   btn About
+   a Blog
+    @/en-US/blog/
+  btn Search the site
+   img
+  a Log in
+   @/users/fxa/login/authenticate/?next=%2Fen-US%2F
+   img
+   Log in
+ dlg
+  select Search [expanded]: flexbox
+  status 7 results available.
+  listbox Search results
+   opt Learn web development / Core / CSS layout Flexbox [selected]
+    a Learn web development / Core / CSS layout Flexbox
+     @/en-US/docs/Learn_web_development/Core/CSS_layout/Flexbox
+     Learn web development / Core / CSS layout
+     mark Flexbox
+- 'option "Learn web development / Core / CSS layout / Test your skills Test your skills: Flexbox"':
+- 'link "Learn web development / Core / CSS layout / Test your skills Test your skills: Flexbox"':
+     @/en-US/docs/Learn_web_development/Core/CSS_layout/Test_your_skills/Flexbox
+   opt Glossary Flexbox
+    a Glossary Flexbox
+     @/en-US/docs/Glossary/Flexbox
+     Glossary
+     mark Flexbox
+   opt CSS / Guides / Flexible box layout Basic concepts of flexbox
+    a CSS / Guides / Flexible box layout Basic concepts of flexbox
+     @/en-US/docs/Web/CSS/Guides/Flexible_box_layout/Basic_concepts
+     CSS / Guides / Flexible box layout Basic concepts of
+     mark flexbox
+   opt CSS / Guides / Flexible box layout Relationship of flexbox to other layout methods
+    a CSS / Guides / Flexible box layout Relationship of flexbox to other layout methods
+     @/en-US/docs/Web/CSS/Guides/Flexible_box_layout/Relationship_with_other_layout_methods
+     CSS / Guides / Flexible box layout Relationship of
+     mark flexbox
+     to other layout methods
+   opt CSS / Guides / Box alignment Box alignment in flexbox
+    a CSS / Guides / Box alignment Box alignment in flexbox
+     @/en-US/docs/Web/CSS/Guides/Box_alignment/In_flexbox
+     CSS / Guides / Box alignment Box alignment in
+     mark flexbox
+   opt CSS / Guides / Flexible box layout Typical use cases of flexbox
+    a CSS / Guides / Flexible box layout Typical use cases of flexbox
+     @/en-US/docs/Web/CSS/Guides/Flexible_box_layout/Use_cases
+     CSS / Guides / Flexible box layout Typical use cases of
+     mark flexbox
+   opt Site search for flexbox
+    a Site search for flexbox
+     @/en-US/search?q=flexbox
+     Site search for
+     i flexbox
+ ul
+  li
+   a MDN
+    @/en-US/
+ btn Switch color theme Theme
+ btn English (US)
+h Resources for Developers, by Developers _ [level=1]
+p
+ a CSS
+  @/en-US/docs/Web/CSS
+ a HTML
+  @/en-US/docs/Web/HTML
+ a JavaScript
+  @/en-US/docs/Web/JavaScript
+btn Search
+a MongoDB
+a Ad

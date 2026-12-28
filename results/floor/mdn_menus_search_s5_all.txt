@@ -1,0 +1,7 @@
+# page https://developer.mozilla.org/en-US/
+header
+ dlg
+  select Search [expanded]: flexbox
+  listbox Search results
+   opt Learn web development / Core / CSS layout Flexbox [selected]
+    a Learn web development / Core / CSS layout Flexbox

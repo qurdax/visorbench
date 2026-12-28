@@ -1,0 +1,142 @@
+- navigation:
+  - list:
+    - listitem:
+      - link "Scrape This Site":
+        - /url: /
+        - img
+        - text: Scrape This Site
+    - listitem:
+      - link " Sandbox":
+        - /url: /pages/
+    - listitem:
+      - link " Lessons":
+        - /url: /lessons/
+    - listitem:
+      - link " FAQ":
+        - /url: /faq/
+    - listitem:
+      - link "Login":
+        - /url: /login/
+- 'heading "Hockey Teams: Forms, Searching and Pagination 25 items" [level=1]'
+- separator
+- paragraph: Browse through a database of NHL team stats since 1990. Practice building a scraper that handles common website interface components. Take a look at how pagination and search elements change the URL as your browse. Build a web scraper that can conduct searches and paginate through the results.
+- separator
+- paragraph:
+  - text:  There are
+  - link "8 video lessons":
+    - /url: /lessons/
+  - text: that show you how to scrape this page.
+- separator
+- paragraph:
+  - text: Data via
+  - link "http://www.opensourcesports.com/hockey/":
+    - /url: http://www.opensourcesports.com/hockey/
+- separator
+- text: "Search for Teams:"
+- textbox "Search for Teams:":
+  - /placeholder: Search for Teams
+  - text: new
+- button "Search"
+- separator
+- table:
+  - rowgroup:
+    - row "Team Name Year Wins Losses OT Losses Win % Goals For (GF) Goals Against (GA) + / -":
+      - columnheader "Team Name"
+      - columnheader "Year"
+      - columnheader "Wins"
+      - columnheader "Losses"
+      - columnheader "OT Losses"
+      - columnheader "Win %"
+      - columnheader "Goals For (GF)"
+      - columnheader "Goals Against (GA)"
+      - columnheader "+ / -"
+    - row "New York Islanders 1998 24 48 0.293 194 244 -50":
+      - cell "New York Islanders"
+      - cell "1998"
+      - cell "24"
+      - cell "48"
+      - cell
+      - cell "0.293"
+      - cell "194"
+      - cell "244"
+      - cell "-50"
+    - row "New York Rangers 1998 33 38 0.402 217 227 -10":
+      - cell "New York Rangers"
+      - cell "1998"
+      - cell "33"
+      - cell "38"
+      - cell
+      - cell "0.402"
+      - cell "217"
+      - cell "227"
+      - cell "-10"
+    - row "New Jersey Devils 1999 45 24 5 0.549 251 203 48":
+      - cell "New Jersey Devils"
+      - cell "1999"
+      - cell "45"
+      - cell "24"
+      - cell "5"
+      - cell "0.549"
+      - cell "251"
+      - cell "203"
+      - cell "48"
+    - row "New York Islanders 1999 24 48 1 0.293 194 275 -81":
+      - cell "New York Islanders"
+      - cell "1999"
+      - cell "24"
+      - cell "48"
+      - cell "1"
+      - cell "0.293"
+      - cell "194"
+      - cell "275"
+      - cell "-81"
+    - row "New York Rangers 1999 29 38 3 0.354 218 246 -28":
+      - cell "New York Rangers"
+      - cell "1999"
+      - cell "29"
+      - cell "38"
+      - cell "3"
+      - cell "0.354"
+      - cell "218"
+      - cell "246"
+      - cell "-28"
+    - row "New Jersey Devils 2000 48 19 3 0.585 295 195 100":
+      - cell "New Jersey Devils"
+      - cell "2000"
+      - cell "48"
+      - cell "19"
+      - cell "3"
+      - cell "0.585"
+      - cell "295"
+      - cell "195"
+      - cell "100"
+    - row "New York Islanders 2000 21 51 3 0.256 185 268 -83":
+      - cell "New York Islanders"
+      - cell "2000"
+      - cell "21"
+      - cell "51"
+      - cell "3"
+      - cell "0.256"
+      - cell "185"
+      - cell "268"
+      - cell "-83"
+    - row "New York Rangers 2000 33 43 1 0.402 250 290 -40":
+      - cell "New York Rangers"
+      - cell "2000"
+      - cell "33"
+      - cell "43"
+      - cell "1"
+      - cell "0.402"
+      - cell "250"
+      - cell "290"
+      - cell "-40"
+    - row "New Jersey Devils 2001 41 28 4 0.5 205 187 18":
+      - cell "New Jersey Devils"
+      - cell "2001"
+      - cell "41"
+      - cell "28"
+      - cell "4"
+      - cell "0.5"
+      - cell "205"
+      - cell "187"
+      - cell "18"

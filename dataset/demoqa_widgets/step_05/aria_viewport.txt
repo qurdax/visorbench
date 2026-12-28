@@ -1,0 +1,52 @@
+- banner:
+  - link:
+    - /url: https://demoqa.com
+    - img
+- img
+- text: Elements
+- img
+- img
+- text: Forms
+- img
+- img
+- text: Alerts, Frame & Windows
+- img
+- img
+- text: Widgets
+- img
+- list:
+  - listitem:
+    - link "Accordian":
+      - /url: /accordian
+      - img
+      - text: Accordian
+  - listitem:
+    - link "Auto Complete":
+      - /url: /auto-complete
+      - img
+      - text: Auto Complete
+  - listitem:
+    - link "Date Picker":
+      - /url: /date-picker
+      - img
+      - text: Date Picker
+  - listitem:
+    - link "Slider":
+      - /url: /slider
+      - img
+      - text: Slider
+  - listitem:
+    - link "Progress Bar":
+      - /url: /progress-bar
+      - img
+      - text: Progress Bar
+- heading "Tabs" [level=1]
+- text: Details about Lorem Ipsum
+- tablist:
+  - tab "What" [selected]
+  - tab "Origin"
+  - tab "Use"
+  - tab "More" [disabled]
+- tabpanel "What":
+  - paragraph: Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+- contentinfo: © 2013-2026 TOOLSQA.COM | ALL RIGHTS RESERVED.

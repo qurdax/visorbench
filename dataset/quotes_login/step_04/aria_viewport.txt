@@ -1,0 +1,86 @@
+- heading "Quotes to Scrape" [level=1]:
+  - link "Quotes to Scrape":
+    - /url: /
+- paragraph:
+  - link "Logout":
+    - /url: /logout
+- text: “The world as we have created it is a process of our thinking. It cannot be changed without changing our thinking.” by Albert Einstein
+- link "(about)":
+  - /url: /author/Albert-Einstein
+- text: "-"
+- link "(Goodreads page)":
+  - /url: http://goodreads.com/author/show/9810.Albert_Einstein
+- text: "Tags:"
+- link "change":
+  - /url: /tag/change/page/1/
+- link "deep-thoughts":
+  - /url: /tag/deep-thoughts/page/1/
+- link "thinking":
+  - /url: /tag/thinking/page/1/
+- link "world":
+  - /url: /tag/world/page/1/
+- text: “It is our choices, Harry, that show what we truly are, far more than our abilities.” by J.K. Rowling
+- link "(about)":
+  - /url: /author/J-K-Rowling
+- text: "-"
+- link "(Goodreads page)":
+  - /url: http://goodreads.com/author/show/1077326.J_K_Rowling
+- text: "Tags:"
+- link "abilities":
+  - /url: /tag/abilities/page/1/
+- link "choices":
+  - /url: /tag/choices/page/1/
+- text: “There are only two ways to live your life. One is as though nothing is a miracle. The other is as though everything is a miracle.” by Albert Einstein
+- link "(about)":
+  - /url: /author/Albert-Einstein
+- text: "-"
+- link "(Goodreads page)":
+  - /url: http://goodreads.com/author/show/9810.Albert_Einstein
+- text: "Tags:"
+- link "inspirational":
+  - /url: /tag/inspirational/page/1/
+- link "life":
+  - /url: /tag/life/page/1/
+- link "live":
+  - /url: /tag/live/page/1/
+- link "miracle":
+  - /url: /tag/miracle/page/1/
+- link "miracles":
+  - /url: /tag/miracles/page/1/
+- text: “The person, be it gentleman or lady, who has not pleasure in a good novel, must be intolerably stupid.” by Jane Austen
+- link "(about)":
+  - /url: /author/Jane-Austen
+- text: "-"
+- link "(Goodreads page)":
+  - /url: http://goodreads.com/author/show/1265.Jane_Austen
+- text: "Tags:"
+- link "aliteracy":
+  - /url: /tag/aliteracy/page/1/
+- link "books":
+  - /url: /tag/books/page/1/
+- link "classic":
+  - /url: /tag/classic/page/1/
+- link "humor":
+  - /url: /tag/humor/page/1/
+- text: “Imperfection is beauty, madness is genius and it's better to be absolutely ridiculous than absolutely boring.”
+- heading "Top Ten tags" [level=2]
+- link "love":
+  - /url: /tag/love/
+- link "inspirational":
+  - /url: /tag/inspirational/
+- link "life":
+  - /url: /tag/life/
+- link "humor":
+  - /url: /tag/humor/
+- link "books":
+  - /url: /tag/books/
+- link "reading":
+  - /url: /tag/reading/
+- link "friendship":
+  - /url: /tag/friendship/
+- link "friends":
+  - /url: /tag/friends/
+- link "truth":
+  - /url: /tag/truth/
+- link "simile":
+  - /url: /tag/simile/

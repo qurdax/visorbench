@@ -1,0 +1,55 @@
+{
+  "task": "playwright_docs",
+  "url": "https://playwright.dev/docs/intro",
+  "steps": [
+    {
+      "step": 0,
+      "action": "initial load",
+      "url": "https://playwright.dev/docs/intro",
+      "error": null,
+      "viewport_hidden_roots": 57
+    },
+    {
+      "step": 1,
+      "action": "switch to pnpm tab",
+      "url": "https://playwright.dev/docs/intro",
+      "error": null,
+      "viewport_hidden_roots": 59
+    },
+    {
+      "step": 2,
+      "action": "switch to yarn tab",
+      "url": "https://playwright.dev/docs/intro",
+      "error": null,
+      "viewport_hidden_roots": 59
+    },
+    {
+      "step": 3,
+      "action": "open search dialog",
+      "url": "https://playwright.dev/docs/intro",
+      "error": null,
+      "viewport_hidden_roots": 62
+    },
+    {
+      "step": 4,
+      "action": "type 'locator'",
+      "url": "https://playwright.dev/docs/intro",
+      "error": null,
+      "viewport_hidden_roots": 75
+    },
+    {
+      "step": 5,
+      "action": "open first suggestion",
+      "url": "https://playwright.dev/docs/locators",
+      "error": null,
+      "viewport_hidden_roots": 230
+    },
+    {
+      "step": 6,
+      "action": "open next doc",
+      "url": "https://playwright.dev/docs/mock",
+      "error": null,
+      "viewport_hidden_roots": 65
+    }
+  ]
+}

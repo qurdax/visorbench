@@ -1,0 +1,160 @@
+- navigation:
+  - link "React":
+    - /url: /
+    - img
+    - text: React
+  - link "v19.3":
+    - /url: /versions
+  - button "Search ⌘ K":
+    - img
+    - text: Search ⌘ K
+  - link "Learn":
+    - /url: /learn
+  - link "Reference":
+    - /url: /reference/react
+  - link "Community":
+    - /url: /community
+  - link "Blog":
+    - /url: /blog
+  - button "Use Dark Mode":
+    - img
+  - link "Translations":
+    - /url: /community/translations
+    - img
+  - link "Open on GitHub":
+    - /url: https://github.com/react/react/releases
+    - img
+- complementary:
+  - navigation:
+    - list:
+      - listitem:
+        - region:
+          - list:
+            - listitem:
+              - link "useId":
+                - /url: /reference/react/useId
+            - listitem:
+              - link "useImperativeHandle":
+                - /url: /reference/react/useImperativeHandle
+            - listitem:
+              - link "useInsertionEffect":
+                - /url: /reference/react/useInsertionEffect
+            - listitem:
+              - link "useLayoutEffect":
+                - /url: /reference/react/useLayoutEffect
+            - listitem:
+              - link "useMemo":
+                - /url: /reference/react/useMemo
+            - listitem:
+              - link "useOptimistic":
+                - /url: /reference/react/useOptimistic
+            - listitem:
+              - link "useReducer":
+                - /url: /reference/react/useReducer
+            - listitem:
+              - link "useRef":
+                - /url: /reference/react/useRef
+            - listitem:
+              - link "useState":
+                - /url: /reference/react/useState
+            - listitem:
+              - link "useSyncExternalStore":
+                - /url: /reference/react/useSyncExternalStore
+            - listitem:
+              - link "useTransition":
+                - /url: /reference/react/useTransition
+      - listitem:
+        - link "Components":
+          - /url: /reference/react/components
+          - text: Components
+          - img
+      - listitem:
+        - link "APIs":
+          - /url: /reference/react/apis
+          - text: APIs
+          - img
+      - separator
+      - heading "react-dom@19.3" [level=3]
+      - listitem:
+        - link "Hooks":
+          - /url: /reference/react-dom/hooks
+          - text: Hooks
+          - img
+      - listitem:
+        - link "Components":
+          - /url: /reference/react-dom/components
+          - text: Components
+          - img
+      - listitem:
+        - link "APIs":
+          - /url: /reference/react-dom
+- main:
+  - article:
+    - link "API Reference":
+      - /url: /reference/react
+    - img
+    - link "Hooks":
+      - /url: /reference/react/hooks
+    - img
+    - button "Copy page":
+      - img
+      - text: Copy page
+    - heading "useState" [level=1]
+    - paragraph:
+      - code: useState
+      - text: is a React Hook that lets you add a
+      - link "state variable":
+        - /url: /learn/state-a-components-memory
+      - text: to your component.
+    - code: const [state, setState] = useState(initialState)
+    - list:
+      - listitem:
+        - link "Reference":
+          - /url: "#reference"
+        - list:
+          - listitem:
+            - link "useState(initialState)":
+              - /url: "#usestate"
+              - code: useState(initialState)
+          - listitem:
+            - link "set functions, like setSomething(nextState)":
+              - /url: "#setstate"
+              - code: set
+              - text: functions, like
+              - code: setSomething(nextState)
+      - listitem:
+        - link "Usage":
+          - /url: "#usage"
+        - list:
+          - listitem:
+            - link "Adding state to a component":
+              - /url: "#adding-state-to-a-component"
+          - listitem:
+            - link "Updating state based on the previous state":
+              - /url: "#updating-state-based-on-the-previous-state"
+          - listitem:
+            - link "Updating objects and arrays in state":
+              - /url: "#updating-objects-and-arrays-in-state"
+          - listitem:
+            - link "Avoiding recreating the initial state":
+              - /url: "#avoiding-recreating-the-initial-state"
+          - listitem:
+            - link "Resetting state with a key":
+              - /url: "#resetting-state-with-a-key"
+          - listitem:
+            - link "Storing information from previous renders":
+              - /url: "#storing-information-from-previous-renders"
+      - listitem:
+        - link "Troubleshooting":
+          - /url: "#troubleshooting"
+        - list:
+          - listitem:
+            - link "I’ve updated the state, but logging gives me the old value":
+              - /url: "#ive-updated-the-state-but-logging-gives-me-the-old-value"
+          - listitem:
+            - link "I’ve updated the state, but the screen doesn’t update":
+              - /url: "#ive-updated-the-state-but-the-screen-doesnt-update"
+          - listitem:
+            - 'link "I’m getting an error: “Too many re-renders”"':
+              - /url: "#im-getting-an-error-too-many-re-renders"
+- alert: useState – React

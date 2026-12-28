@@ -1,0 +1,100 @@
+- link "MongoDB Up to 35% faster reads and 30% faster update-one queries vs. 8.0. Register free on Atlas and start building. Start Building":
+  - /url: /pong/click?code=aHR0cHM6Ly9zcnYuYnV5c2VsbGFkcy5jb20vYWRzL2NsaWNrL3gvR1RORDQyNzdDV1lENjJRN0NLQkxZS1FVRjZCRFZLSkpDRUJJQ1ozSkNBQUlWS1E3Q1RZSVQyUUtDNkJEQzI3SUNLN0RFS1FZQ0U3REVLN05DS0JJNDVRN0hFWUk1NVFXRjZTSVYyM0VDVE5DWUJaNTJL.jup8mKExJr3r4BCS%2FB3mmEqyO9Gc82nmOJCOKWdAJdk%3D&version=2
+  - img "MongoDB"
+  - text: Up to 35% faster reads and 30% faster update-one queries vs. 8.0. Register free on Atlas and start building. Start Building
+- link "Ad":
+  - /url: /en-US/advertising
+- link "Don't want to see ads?":
+  - /url: /en-US/plus?ref=nope
+- banner:
+  - navigation:
+    - link "MDN":
+      - /url: /en-US/
+      - img "MDN"
+    - navigation:
+      - button "HTML"
+      - button "CSS"
+      - button "JavaScript"
+      - button "Web APIs"
+      - button "All"
+      - button "Learn"
+      - button "Tools"
+      - button "About"
+      - link "Blog":
+        - /url: /en-US/blog/
+    - button "Search the site":
+      - img
+    - link "Log in":
+      - /url: https://developer.mozilla.org/users/fxa/login/authenticate/?next=%2Fen-US%2F
+      - img
+      - text: Log in
+  - dialog:
+    - combobox "Search" [expanded]: flexbox
+    - status: 7 results available.
+    - listbox "Search results":
+      - option "Learn web development / Core / CSS layout Flexbox" [selected]:
+        - link "Learn web development / Core / CSS layout Flexbox":
+          - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Flexbox
+          - text: Learn web development / Core / CSS layout
+          - mark: Flexbox
+      - 'option "Learn web development / Core / CSS layout / Test your skills Test your skills: Flexbox"':
+        - 'link "Learn web development / Core / CSS layout / Test your skills Test your skills: Flexbox"':
+          - /url: /en-US/docs/Learn_web_development/Core/CSS_layout/Test_your_skills/Flexbox
+          - text: "Learn web development / Core / CSS layout / Test your skills Test your skills:"
+          - mark: Flexbox
+      - option "Glossary Flexbox":
+        - link "Glossary Flexbox":
+          - /url: /en-US/docs/Glossary/Flexbox
+          - text: Glossary
+          - mark: Flexbox
+      - option "CSS / Guides / Flexible box layout Basic concepts of flexbox":
+        - link "CSS / Guides / Flexible box layout Basic concepts of flexbox":
+          - /url: /en-US/docs/Web/CSS/Guides/Flexible_box_layout/Basic_concepts
+          - text: CSS / Guides / Flexible box layout Basic concepts of
+          - mark: flexbox
+      - option "CSS / Guides / Flexible box layout Relationship of flexbox to other layout methods":
+        - link "CSS / Guides / Flexible box layout Relationship of flexbox to other layout methods":
+          - /url: /en-US/docs/Web/CSS/Guides/Flexible_box_layout/Relationship_with_other_layout_methods
+          - text: CSS / Guides / Flexible box layout Relationship of
+          - mark: flexbox
+          - text: to other layout methods
+      - option "CSS / Guides / Box alignment Box alignment in flexbox":
+        - link "CSS / Guides / Box alignment Box alignment in flexbox":
+          - /url: /en-US/docs/Web/CSS/Guides/Box_alignment/In_flexbox
+          - text: CSS / Guides / Box alignment Box alignment in
+          - mark: flexbox
+      - option "CSS / Guides / Flexible box layout Typical use cases of flexbox":
+        - link "CSS / Guides / Flexible box layout Typical use cases of flexbox":
+          - /url: /en-US/docs/Web/CSS/Guides/Flexible_box_layout/Use_cases
+          - text: CSS / Guides / Flexible box layout Typical use cases of
+          - mark: flexbox
+      - option "Site search for flexbox":
+        - link "Site search for flexbox":
+          - /url: /en-US/search?q=flexbox
+          - text: Site search for
+          - emphasis: flexbox
+  - list:
+    - listitem:
+      - link "MDN":
+        - /url: /en-US/
+  - button "Switch color theme": Theme
+  - button "English (US)"
+- heading "Resources for Developers, by Developers _" [level=1]
+- paragraph:
+  - text: Documenting
+  - link "CSS":
+    - /url: /en-US/docs/Web/CSS
+  - text: ","
+  - link "HTML":
+    - /url: /en-US/docs/Web/HTML
+  - text: ", and"
+  - link "JavaScript":
+    - /url: /en-US/docs/Web/JavaScript
+  - text: ", since 2005."
+- button "Search"
+- link "MongoDB":
+  - /url: /pong/click?code=aHR0cHM6Ly9zcnYuYnV5c2VsbGFkcy5jb20vYWRzL2NsaWNrL3gvR1RORDQyNzdDV1lENjIzSkNLQUxZS1FVRjZCRFZLSkpDRUJJUFozSkNBQUlWS1E3Q1RZSVRLN0tDNkJERTI3TENBWUlUSzNMQ0FCSTVLUUpGVDdJTDI3S0M2U0lMMjM3Q0FCRFZLM0VISk5DTFNJWg%3D%3D.8ZZ1Jtk7isEq7X5y4J3XR67mjQycU1ggl191jm5rdw8%3D&version=2
+  - img "MongoDB"
+- link "Ad":
+  - /url: /en-US/advertising
+- heading "Featured articles" [level=2]

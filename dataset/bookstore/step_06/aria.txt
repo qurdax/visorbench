@@ -1,0 +1,425 @@
+- banner:
+  - link "Books to Scrape":
+    - /url: ../index.html
+  - text: We love being scraped!
+- list:
+  - listitem:
+    - link "Home":
+      - /url: ../index.html
+  - listitem: / All products
+- complementary:
+  - list:
+    - listitem:
+      - link "Books":
+        - /url: category/books_1/index.html
+      - list:
+        - listitem:
+          - link "Travel":
+            - /url: category/books/travel_2/index.html
+        - listitem:
+          - link "Mystery":
+            - /url: category/books/mystery_3/index.html
+        - listitem:
+          - link "Historical Fiction":
+            - /url: category/books/historical-fiction_4/index.html
+        - listitem:
+          - link "Sequential Art":
+            - /url: category/books/sequential-art_5/index.html
+        - listitem:
+          - link "Classics":
+            - /url: category/books/classics_6/index.html
+        - listitem:
+          - link "Philosophy":
+            - /url: category/books/philosophy_7/index.html
+        - listitem:
+          - link "Romance":
+            - /url: category/books/romance_8/index.html
+        - listitem:
+          - link "Womens Fiction":
+            - /url: category/books/womens-fiction_9/index.html
+        - listitem:
+          - link "Fiction":
+            - /url: category/books/fiction_10/index.html
+        - listitem:
+          - link "Childrens":
+            - /url: category/books/childrens_11/index.html
+        - listitem:
+          - link "Religion":
+            - /url: category/books/religion_12/index.html
+        - listitem:
+          - link "Nonfiction":
+            - /url: category/books/nonfiction_13/index.html
+        - listitem:
+          - link "Music":
+            - /url: category/books/music_14/index.html
+        - listitem:
+          - link "Default":
+            - /url: category/books/default_15/index.html
+        - listitem:
+          - link "Science Fiction":
+            - /url: category/books/science-fiction_16/index.html
+        - listitem:
+          - link "Sports and Games":
+            - /url: category/books/sports-and-games_17/index.html
+        - listitem:
+          - link "Add a comment":
+            - /url: category/books/add-a-comment_18/index.html
+        - listitem:
+          - link "Fantasy":
+            - /url: category/books/fantasy_19/index.html
+        - listitem:
+          - link "New Adult":
+            - /url: category/books/new-adult_20/index.html
+        - listitem:
+          - link "Young Adult":
+            - /url: category/books/young-adult_21/index.html
+        - listitem:
+          - link "Science":
+            - /url: category/books/science_22/index.html
+        - listitem:
+          - link "Poetry":
+            - /url: category/books/poetry_23/index.html
+        - listitem:
+          - link "Paranormal":
+            - /url: category/books/paranormal_24/index.html
+        - listitem:
+          - link "Art":
+            - /url: category/books/art_25/index.html
+        - listitem:
+          - link "Psychology":
+            - /url: category/books/psychology_26/index.html
+        - listitem:
+          - link "Autobiography":
+            - /url: category/books/autobiography_27/index.html
+        - listitem:
+          - link "Parenting":
+            - /url: category/books/parenting_28/index.html
+        - listitem:
+          - link "Adult Fiction":
+            - /url: category/books/adult-fiction_29/index.html
+        - listitem:
+          - link "Humor":
+            - /url: category/books/humor_30/index.html
+        - listitem:
+          - link "Horror":
+            - /url: category/books/horror_31/index.html
+        - listitem:
+          - link "History":
+            - /url: category/books/history_32/index.html
+        - listitem:
+          - link "Food and Drink":
+            - /url: category/books/food-and-drink_33/index.html
+        - listitem:
+          - link "Christian Fiction":
+            - /url: category/books/christian-fiction_34/index.html
+        - listitem:
+          - link "Business":
+            - /url: category/books/business_35/index.html
+        - listitem:
+          - link "Biography":
+            - /url: category/books/biography_36/index.html
+        - listitem:
+          - link "Thriller":
+            - /url: category/books/thriller_37/index.html
+        - listitem:
+          - link "Contemporary":
+            - /url: category/books/contemporary_38/index.html
+        - listitem:
+          - link "Spirituality":
+            - /url: category/books/spirituality_39/index.html
+        - listitem:
+          - link "Academic":
+            - /url: category/books/academic_40/index.html
+        - listitem:
+          - link "Self Help":
+            - /url: category/books/self-help_41/index.html
+        - listitem:
+          - link "Historical":
+            - /url: category/books/historical_42/index.html
+        - listitem:
+          - link "Christian":
+            - /url: category/books/christian_43/index.html
+        - listitem:
+          - link "Suspense":
+            - /url: category/books/suspense_44/index.html
+        - listitem:
+          - link "Short Stories":
+            - /url: category/books/short-stories_45/index.html
+        - listitem:
+          - link "Novels":
+            - /url: category/books/novels_46/index.html
+        - listitem:
+          - link "Health":
+            - /url: category/books/health_47/index.html
+        - listitem:
+          - link "Politics":
+            - /url: category/books/politics_48/index.html
+        - listitem:
+          - link "Cultural":
+            - /url: category/books/cultural_49/index.html
+        - listitem:
+          - link "Erotica":
+            - /url: category/books/erotica_50/index.html
+        - listitem:
+          - link "Crime":
+            - /url: category/books/crime_51/index.html
+- heading "All products" [level=1]
+- strong: "1000"
+- text: results - showing
+- strong: "21"
+- text: to
+- strong: "40"
+- text: .
+- alert:
+  - strong: Warning!
+  - text: This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning.
+- list:
+  - listitem:
+    - article:
+      - link "In Her Wake":
+        - /url: in-her-wake_980/index.html
+        - img "In Her Wake"
+      - paragraph:     
+      - heading "In Her Wake" [level=3]:
+        - link "In Her Wake":
+          - /url: in-her-wake_980/index.html
+      - paragraph: £12.84
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - link "How Music Works":
+        - /url: how-music-works_979/index.html
+        - img "How Music Works"
+      - paragraph:     
+      - heading "How Music Works" [level=3]:
+        - link "How Music Works":
+          - /url: how-music-works_979/index.html
+      - paragraph: £37.32
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - 'link "Foolproof Preserving: A Guide to Small Batch Jams, Jellies, Pickles, Condiments, and More: A Foolproof Guide to Making Small Batch Jams, Jellies, Pickles, Condiments, and More"':
+        - /url: foolproof-preserving-a-guide-to-small-batch-jams-jellies-pickles-condiments-and-more-a-foolproof-guide-to-making-small-batch-jams-jellies-pickles-condiments-and-more_978/index.html
+        - 'img "Foolproof Preserving: A Guide to Small Batch Jams, Jellies, Pickles, Condiments, and More: A Foolproof Guide to Making Small Batch Jams, Jellies, Pickles, Condiments, and More"'
+      - paragraph:     
+      - 'heading "Foolproof Preserving: A Guide ..." [level=3]':
+        - 'link "Foolproof Preserving: A Guide ..."':
+          - /url: foolproof-preserving-a-guide-to-small-batch-jams-jellies-pickles-condiments-and-more-a-foolproof-guide-to-making-small-batch-jams-jellies-pickles-condiments-and-more_978/index.html
+      - paragraph: £30.52
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - 'link "Chase Me (Paris Nights #2)"':
+        - /url: chase-me-paris-nights-2_977/index.html
+        - 'img "Chase Me (Paris Nights #2)"'
+      - paragraph:     
+      - heading "Chase Me (Paris Nights ..." [level=3]:
+        - link "Chase Me (Paris Nights ...":
+          - /url: chase-me-paris-nights-2_977/index.html
+      - paragraph: £25.27
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - link "Black Dust":
+        - /url: black-dust_976/index.html
+        - img "Black Dust"
+      - paragraph:     
+      - heading "Black Dust" [level=3]:
+        - link "Black Dust":
+          - /url: black-dust_976/index.html
+      - paragraph: £34.53
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - 'link "Birdsong: A Story in Pictures"':
+        - /url: birdsong-a-story-in-pictures_975/index.html
+        - 'img "Birdsong: A Story in Pictures"'
+      - paragraph:     
+      - 'heading "Birdsong: A Story in ..." [level=3]':
+        - 'link "Birdsong: A Story in ..."':
+          - /url: birdsong-a-story-in-pictures_975/index.html
+      - paragraph: £54.64
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - 'link "America''s Cradle of Quarterbacks: Western Pennsylvania''s Football Factory from Johnny Unitas to Joe Montana"':
+        - /url: americas-cradle-of-quarterbacks-western-pennsylvanias-football-factory-from-johnny-unitas-to-joe-montana_974/index.html
+        - 'img "America''s Cradle of Quarterbacks: Western Pennsylvania''s Football Factory from Johnny Unitas to Joe Montana"'
+      - paragraph:     
+      - 'heading "America''s Cradle of Quarterbacks: ..." [level=3]':
+        - 'link "America''s Cradle of Quarterbacks: ..."':
+          - /url: americas-cradle-of-quarterbacks-western-pennsylvanias-football-factory-from-johnny-unitas-to-joe-montana_974/index.html
+      - paragraph: £22.50
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - link "Aladdin and His Wonderful Lamp":
+        - /url: aladdin-and-his-wonderful-lamp_973/index.html
+        - img "Aladdin and His Wonderful Lamp"
+      - paragraph:     
+      - heading "Aladdin and His Wonderful ..." [level=3]:
+        - link "Aladdin and His Wonderful ...":
+          - /url: aladdin-and-his-wonderful-lamp_973/index.html
+      - paragraph: £53.13
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - 'link "Worlds Elsewhere: Journeys Around Shakespeare’s Globe"':
+        - /url: worlds-elsewhere-journeys-around-shakespeares-globe_972/index.html
+        - 'img "Worlds Elsewhere: Journeys Around Shakespeare’s Globe"'
+      - paragraph:     
+      - 'heading "Worlds Elsewhere: Journeys Around ..." [level=3]':
+        - 'link "Worlds Elsewhere: Journeys Around ..."':
+          - /url: worlds-elsewhere-journeys-around-shakespeares-globe_972/index.html
+      - paragraph: £40.30
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - link "Wall and Piece":
+        - /url: wall-and-piece_971/index.html
+        - img "Wall and Piece"
+      - paragraph:     
+      - heading "Wall and Piece" [level=3]:
+        - link "Wall and Piece":
+          - /url: wall-and-piece_971/index.html
+      - paragraph: £44.18
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - 'link "The Four Agreements: A Practical Guide to Personal Freedom"':
+        - /url: the-four-agreements-a-practical-guide-to-personal-freedom_970/index.html
+        - 'img "The Four Agreements: A Practical Guide to Personal Freedom"'
+      - paragraph:     
+      - 'heading "The Four Agreements: A ..." [level=3]':
+        - 'link "The Four Agreements: A ..."':
+          - /url: the-four-agreements-a-practical-guide-to-personal-freedom_970/index.html
+      - paragraph: £17.66
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - 'link "The Five Love Languages: How to Express Heartfelt Commitment to Your Mate"':
+        - /url: the-five-love-languages-how-to-express-heartfelt-commitment-to-your-mate_969/index.html
+        - 'img "The Five Love Languages: How to Express Heartfelt Commitment to Your Mate"'
+      - paragraph:     
+      - 'heading "The Five Love Languages: ..." [level=3]':
+        - 'link "The Five Love Languages: ..."':
+          - /url: the-five-love-languages-how-to-express-heartfelt-commitment-to-your-mate_969/index.html
+      - paragraph: £31.05
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - link "The Elephant Tree":
+        - /url: the-elephant-tree_968/index.html
+        - img "The Elephant Tree"
+      - paragraph:     
+      - heading "The Elephant Tree" [level=3]:
+        - link "The Elephant Tree":
+          - /url: the-elephant-tree_968/index.html
+      - paragraph: £23.82
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - link "The Bear and the Piano":
+        - /url: the-bear-and-the-piano_967/index.html
+        - img "The Bear and the Piano"
+      - paragraph:     
+      - heading "The Bear and the ..." [level=3]:
+        - link "The Bear and the ...":
+          - /url: the-bear-and-the-piano_967/index.html
+      - paragraph: £36.89
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - link "Sophie's World":
+        - /url: sophies-world_966/index.html
+        - img "Sophie's World"
+      - paragraph:     
+      - heading "Sophie's World" [level=3]:
+        - link "Sophie's World":
+          - /url: sophies-world_966/index.html
+      - paragraph: £15.94
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - link "Penny Maybe":
+        - /url: penny-maybe_965/index.html
+        - img "Penny Maybe"
+      - paragraph:     
+      - heading "Penny Maybe" [level=3]:
+        - link "Penny Maybe":
+          - /url: penny-maybe_965/index.html
+      - paragraph: £33.29
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - link "Maude (1883-1993):She Grew Up with the country":
+        - /url: maude-1883-1993she-grew-up-with-the-country_964/index.html
+        - img "Maude (1883-1993):She Grew Up with the country"
+      - paragraph:     
+      - heading "Maude (1883-1993):She Grew Up ..." [level=3]:
+        - link "Maude (1883-1993):She Grew Up ...":
+          - /url: maude-1883-1993she-grew-up-with-the-country_964/index.html
+      - paragraph: £18.02
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - link "In a Dark, Dark Wood":
+        - /url: in-a-dark-dark-wood_963/index.html
+        - img "In a Dark, Dark Wood"
+      - paragraph:     
+      - heading "In a Dark, Dark ..." [level=3]:
+        - link "In a Dark, Dark ...":
+          - /url: in-a-dark-dark-wood_963/index.html
+      - paragraph: £19.63
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - link "Behind Closed Doors":
+        - /url: behind-closed-doors_962/index.html
+        - img "Behind Closed Doors"
+      - paragraph:     
+      - heading "Behind Closed Doors" [level=3]:
+        - link "Behind Closed Doors":
+          - /url: behind-closed-doors_962/index.html
+      - paragraph: £52.22
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - 'link "You can''t bury them all: Poems"':
+        - /url: you-cant-bury-them-all-poems_961/index.html
+        - 'img "You can''t bury them all: Poems"'
+      - paragraph:     
+      - heading "You can't bury them ..." [level=3]:
+        - link "You can't bury them ...":
+          - /url: you-cant-bury-them-all-poems_961/index.html
+      - paragraph: £33.63
+      - paragraph:  In stock
+      - button "Add to basket"
+- list:
+  - listitem:
+    - link "previous":
+      - /url: page-1.html
+  - listitem: Page 2 of 50
+  - listitem:
+    - link "next":
+      - /url: page-3.html
+- contentinfo

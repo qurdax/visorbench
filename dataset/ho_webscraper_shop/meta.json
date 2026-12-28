@@ -1,0 +1,62 @@
+{
+  "task": "ho_webscraper_shop",
+  "url": "https://webscraper.io/test-sites/e-commerce/static",
+  "steps": [
+    {
+      "step": 0,
+      "action": "initial load",
+      "url": "https://webscraper.io/test-sites/e-commerce/static",
+      "error": null,
+      "viewport_hidden_roots": 14
+    },
+    {
+      "step": 1,
+      "action": "open Computers category",
+      "url": "https://webscraper.io/test-sites/e-commerce/static/computers",
+      "error": null,
+      "viewport_hidden_roots": 21
+    },
+    {
+      "step": 2,
+      "action": "open Laptops subcategory",
+      "url": "https://webscraper.io/test-sites/e-commerce/static/computers/laptops",
+      "error": null,
+      "viewport_hidden_roots": 17
+    },
+    {
+      "step": 3,
+      "action": "go to page 2",
+      "url": "https://webscraper.io/test-sites/e-commerce/static/computers/laptops?page=2",
+      "error": null,
+      "viewport_hidden_roots": 17
+    },
+    {
+      "step": 4,
+      "action": "open third laptop",
+      "url": "https://webscraper.io/test-sites/e-commerce/static/product/39",
+      "error": null,
+      "viewport_hidden_roots": 17
+    },
+    {
+      "step": 5,
+      "action": "pick HDD 256",
+      "url": "https://webscraper.io/test-sites/e-commerce/static/product/39",
+      "error": null,
+      "viewport_hidden_roots": 17
+    },
+    {
+      "step": 6,
+      "action": "open Phones category",
+      "url": "https://webscraper.io/test-sites/e-commerce/static/phones",
+      "error": null,
+      "viewport_hidden_roots": 21
+    },
+    {
+      "step": 7,
+      "action": "open Touch subcategory",
+      "url": "https://webscraper.io/test-sites/e-commerce/static/phones/touch",
+      "error": null,
+      "viewport_hidden_roots": 17
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+- banner:
+  - link "Web Scraper Cloud replaces your complex scraping stack. Try it free for 7 days":
+    - /url: https://cloud.webscraper.io/register?utm_source=cloud-landing&utm_medium=announcement-bar
+    - text: Web Scraper Cloud replaces your complex scraping stack. Try it free for 7 days
+    - img
+  - button "Close":
+    - img
+  - navigation "Primary":
+    - link "Web Scraper":
+      - /url: /
+      - img "Web Scraper"
+    - list:
+      - listitem:
+        - link "Web Scraper Cloud":
+          - /url: /
+      - listitem:
+        - link "Extension":
+          - /url: /web-scraper-extension
+      - listitem:
+        - link "Pricing":
+          - /url: /pricing
+      - listitem:
+        - link "Marketplace":
+          - /url: /marketplace
+      - listitem:
+        - button "Solutions":
+          - text: Solutions
+          - img
+      - listitem:
+        - button "Learn":
+          - text: Learn
+          - img
+    - link "Install extension":
+      - /url: https://chromewebstore.google.com/detail/web-scraper/jnhgnonknehpejjnehehllkliplmbmhn?hl=en
+    - link "Cloud login":
+      - /url: https://cloud.webscraper.io/
+- main:
+  - heading "Test Sites" [level=1]
+  - navigation:
+    - list:
+      - listitem:
+        - link "Home":
+          - /url: /test-sites/e-commerce/static
+      - listitem:
+        - link "Navigation category":
+          - /url: /test-sites/e-commerce/static/computers
+          - text: Computers
+        - list:
+          - listitem:
+            - link "Navigation subcategory":
+              - /url: /test-sites/e-commerce/static/computers/laptops
+              - text: Laptops
+          - listitem:
+            - link "Navigation subcategory":
+              - /url: /test-sites/e-commerce/static/computers/tablets
+              - text: Tablets
+      - listitem:
+        - link "Navigation category":
+          - /url: /test-sites/e-commerce/static/phones
+          - text: Phones
+  - heading "Computers / Laptops" [level=1]
+  - paragraph: 117 items
+  - img "item"
+  - heading "$416.99" [level=4]
+  - heading "Packard 255 G2" [level=4]:
+    - link "Packard 255 G2":
+      - /url: /test-sites/e-commerce/static/product/31
+  - paragraph: 15.6", AMD E2-3800 1.3GHz, 4GB, 500GB, Windows 8.1
+  - paragraph: 2 reviews
+  - paragraph:  
+  - img "item"
+  - heading "$306.99" [level=4]
+  - heading "Aspire E1-510" [level=4]:
+    - link "Aspire E1-510":
+      - /url: /test-sites/e-commerce/static/product/32
+  - paragraph: 15.6", Pentium N3520 2.16GHz, 4GB, 500GB, Linux
+  - paragraph: 2 reviews
+  - paragraph:   
+  - img "item"
+  - heading "$1178.99" [level=4]
+  - heading "ThinkPad T540p" [level=4]:
+    - link "ThinkPad T540p":
+      - /url: /test-sites/e-commerce/static/product/33
+  - paragraph: 15.6", Core i5-4200M, 4GB, 500GB, Win7 Pro 64bit
+  - paragraph: 2 reviews
+  - paragraph: 
+  - img "item"
+  - img "item"
+  - img "item"
+- button "Customer support"

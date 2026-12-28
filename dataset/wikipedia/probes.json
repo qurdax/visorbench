@@ -1,0 +1,232 @@
+[
+  {
+    "id": "wikipedia.s0.title",
+    "step": 0,
+    "question": "What is the article title?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "Event camera",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "wikipedia.s0.first_section",
+    "step": 0,
+    "question": "What is the first section heading of the article?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "Functional description",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "wikipedia.s0.last_section",
+    "step": 0,
+    "question": "What is the last top-level section heading of the article?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "References",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "wikipedia.s0.n_sections",
+    "step": 0,
+    "question": "How many top-level sections (h2 headings) does the article have?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "7",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "wikipedia.s0.refs",
+    "step": 0,
+    "question": "How many numbered references does the article list?",
+    "kind": "offscreen",
+    "answer_type": "int",
+    "answer": "40",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "wikipedia.s0.img_alt",
+    "step": 0,
+    "question": "What is the alt text of the first image in the article that has one?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "A Prophesee event camera.",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "wikipedia.s0.langs",
+    "step": 0,
+    "question": "In how many other languages is this article available?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "4",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "wikipedia.s0.search_empty",
+    "step": 0,
+    "question": "Is the search box empty?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "wikipedia.s1.section_in_view",
+    "step": 1,
+    "question": "Which section of the article is currently scrolled into view?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Spatial convolutions",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "wikipedia.s1.last_edited",
+    "step": 1,
+    "question": "On what date was this page last edited (per the footer)?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "4 July 2026",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "wikipedia.s1.title",
+    "step": 1,
+    "question": "What is the article title?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "Event camera",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "wikipedia.s2.search_value",
+    "step": 2,
+    "question": "What text is in the search box?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "Predictive coding",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "wikipedia.s2.first_suggestion",
+    "step": 2,
+    "question": "What is the title of the first search suggestion shown?",
+    "kind": "feedback",
+    "answer_type": "string",
+    "answer": "Predictive coding",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "wikipedia.s2.title",
+    "step": 2,
+    "question": "What is the title of the article currently open?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "Event camera",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "wikipedia.s3.title",
+    "step": 3,
+    "question": "What is the article title now?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Predictive coding",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "wikipedia.s3.first_section",
+    "step": 3,
+    "question": "What is the first section heading of the article?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "Origins",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "wikipedia.s3.refs",
+    "step": 3,
+    "question": "How many numbered references does the article list?",
+    "kind": "offscreen",
+    "answer_type": "int",
+    "answer": "62",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "wikipedia.s3.url_path",
+    "step": 3,
+    "question": "What is the URL path of the current page?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "/wiki/Predictive_coding",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "wikipedia.s4.section_in_view",
+    "step": 4,
+    "question": "Which section of the article is currently scrolled into view?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Precision weighting",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "wikipedia.s4.n_sections",
+    "step": 4,
+    "question": "How many top-level sections (h2 headings) does the article have?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "7",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "wikipedia.s5.title",
+    "step": 5,
+    "question": "What is the article title now?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Event camera",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "wikipedia.s5.section_in_view",
+    "step": 5,
+    "question": "Which section of the article is currently scrolled into view?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "(lead section)",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "wikipedia.s5.langs",
+    "step": 5,
+    "question": "In how many other languages is this article available?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "4",
+    "choices": null,
+    "error": null
+  }
+]

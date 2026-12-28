@@ -1,0 +1,315 @@
+[
+  {
+    "id": "saucedemo_checkout.s0.brand",
+    "step": 0,
+    "question": "What is the name of the store shown on the login page?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "Swag Labs",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_checkout.s0.num_usernames",
+    "step": 0,
+    "question": "How many accepted usernames are listed?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "6",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_checkout.s0.password_type",
+    "step": 0,
+    "question": "What is the input type of the password field?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "password",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_checkout.s1.username_value",
+    "step": 1,
+    "question": "What value is in the Username field?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "standard_user",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_checkout.s1.field_filled",
+    "step": 1,
+    "question": "Which field was filled in by the last action?",
+    "kind": "change",
+    "answer_type": "choice",
+    "answer": "Username",
+    "choices": [
+      "Username",
+      "Password"
+    ],
+    "error": null
+  },
+  {
+    "id": "saucedemo_checkout.s2.password_value",
+    "step": 2,
+    "question": "What value is in the Password field?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "secret_sauce",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_checkout.s2.login_enabled",
+    "step": 2,
+    "question": "Is the Login button enabled?",
+    "kind": "affordance",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_checkout.s3.title",
+    "step": 3,
+    "question": "What is the title of the page shown after login?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Products",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_checkout.s3.num_products",
+    "step": 3,
+    "question": "How many products are listed?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "6",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_checkout.s3.sort",
+    "step": 3,
+    "question": "Which sort order is currently selected?",
+    "kind": "state",
+    "answer_type": "choice",
+    "answer": "Name (A to Z)",
+    "choices": [
+      "Name (A to Z)",
+      "Name (Z to A)",
+      "Price (low to high)",
+      "Price (high to low)"
+    ],
+    "error": null
+  },
+  {
+    "id": "saucedemo_checkout.s3.price_bolt",
+    "step": 3,
+    "question": "What is the price of the Sauce Labs Bolt T-Shirt?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "$15.99",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_checkout.s3.cart_empty",
+    "step": 3,
+    "question": "Is the shopping cart empty?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_checkout.s3.price_last",
+    "step": 3,
+    "question": "What is the price of the last product in the list?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "$15.99",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_checkout.s3.footer_year",
+    "step": 3,
+    "question": "Which year is shown in the footer copyright notice?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "2026",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_checkout.s3.linkedin_url",
+    "step": 3,
+    "question": "What URL does the LinkedIn footer link point to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "https://www.linkedin.com/company/sauce-labs/",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_checkout.s4.sort",
+    "step": 4,
+    "question": "Which sort order is currently selected?",
+    "kind": "state",
+    "answer_type": "choice",
+    "answer": "Price (low to high)",
+    "choices": [
+      "Name (A to Z)",
+      "Name (Z to A)",
+      "Price (low to high)",
+      "Price (high to low)"
+    ],
+    "error": null
+  },
+  {
+    "id": "saucedemo_checkout.s4.new_first",
+    "step": 4,
+    "question": "After re-sorting, which product is now listed first?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Sauce Labs Onesie",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_checkout.s4.most_expensive",
+    "step": 4,
+    "question": "Which product is the most expensive?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "Sauce Labs Fleece Jacket",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_checkout.s4.last_price",
+    "step": 4,
+    "question": "What is the price of the last product in the list?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "$49.99",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_checkout.s5.badge",
+    "step": 5,
+    "question": "What number does the cart badge show?",
+    "kind": "state",
+    "answer_type": "int",
+    "answer": "1",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_checkout.s5.added",
+    "step": 5,
+    "question": "Which product's button changed to 'Remove' after the last action?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Sauce Labs Onesie",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_checkout.s6.badge",
+    "step": 6,
+    "question": "What number does the cart badge show?",
+    "kind": "state",
+    "answer_type": "int",
+    "answer": "2",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_checkout.s6.added2",
+    "step": 6,
+    "question": "Which product was just added to the cart by the last action?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Sauce Labs Bike Light",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_checkout.s7.cart_title",
+    "step": 7,
+    "question": "What is the title of the page now shown?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Your Cart",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_checkout.s7.cart_count",
+    "step": 7,
+    "question": "How many line items are in the cart?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "2",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_checkout.s7.cart_price_light",
+    "step": 7,
+    "question": "What is the price of the Sauce Labs Bike Light in the cart?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "$9.99",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_checkout.s7.qty_onesie",
+    "step": 7,
+    "question": "What quantity of Sauce Labs Onesie is in the cart?",
+    "kind": "relation",
+    "answer_type": "int",
+    "answer": "1",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_checkout.s8.num_fields",
+    "step": 8,
+    "question": "How many information fields must be filled in?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "3",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_checkout.s8.first_empty",
+    "step": 8,
+    "question": "Is the First Name field empty?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_checkout.s8.continue_label",
+    "step": 8,
+    "question": "What is the label of the control that continues the checkout?",
+    "kind": "affordance",
+    "answer_type": "string",
+    "answer": "Continue",
+    "choices": null,
+    "error": null
+  }
+]

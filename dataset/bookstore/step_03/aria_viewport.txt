@@ -1,0 +1,156 @@
+- banner:
+  - link "Books to Scrape":
+    - /url: ../../../../index.html
+  - text: We love being scraped!
+- list:
+  - listitem:
+    - link "Home":
+      - /url: ../../../../index.html
+  - listitem:
+    - text: /
+    - link "Books":
+      - /url: ../../books_1/index.html
+  - listitem: / Travel
+- complementary:
+  - list:
+    - listitem:
+      - link "Books":
+        - /url: ../../books_1/index.html
+      - list:
+        - listitem:
+          - link "Travel":
+            - /url: index.html
+            - strong: Travel
+        - listitem:
+          - link "Mystery":
+            - /url: ../mystery_3/index.html
+        - listitem:
+          - link "Historical Fiction":
+            - /url: ../historical-fiction_4/index.html
+        - listitem:
+          - link "Sequential Art":
+            - /url: ../sequential-art_5/index.html
+        - listitem:
+          - link "Classics":
+            - /url: ../classics_6/index.html
+        - listitem:
+          - link "Philosophy":
+            - /url: ../philosophy_7/index.html
+        - listitem:
+          - link "Romance":
+            - /url: ../romance_8/index.html
+        - listitem:
+          - link "Womens Fiction":
+            - /url: ../womens-fiction_9/index.html
+        - listitem:
+          - link "Fiction":
+            - /url: ../fiction_10/index.html
+        - listitem:
+          - link "Childrens":
+            - /url: ../childrens_11/index.html
+        - listitem:
+          - link "Religion":
+            - /url: ../religion_12/index.html
+        - listitem:
+          - link "Nonfiction":
+            - /url: ../nonfiction_13/index.html
+        - listitem:
+          - link "Music":
+            - /url: ../music_14/index.html
+        - listitem:
+          - link "Default":
+            - /url: ../default_15/index.html
+        - listitem:
+          - link "Science Fiction":
+            - /url: ../science-fiction_16/index.html
+        - listitem:
+          - link "Sports and Games":
+            - /url: ../sports-and-games_17/index.html
+        - listitem:
+          - link "Add a comment":
+            - /url: ../add-a-comment_18/index.html
+        - listitem:
+          - link "Fantasy":
+            - /url: ../fantasy_19/index.html
+        - listitem:
+          - link "New Adult":
+            - /url: ../new-adult_20/index.html
+        - listitem:
+          - link "Young Adult":
+            - /url: ../young-adult_21/index.html
+        - listitem:
+          - link "Science":
+            - /url: ../science_22/index.html
+        - listitem:
+          - link "Poetry":
+            - /url: ../poetry_23/index.html
+        - listitem:
+          - link "Paranormal":
+            - /url: ../paranormal_24/index.html
+        - listitem:
+          - link "Art":
+            - /url: ../art_25/index.html
+        - listitem:
+          - link "Psychology":
+            - /url: ../psychology_26/index.html
+        - listitem:
+          - link "Autobiography":
+            - /url: ../autobiography_27/index.html
+        - listitem:
+          - link "Parenting":
+            - /url: ../parenting_28/index.html
+- heading "Travel" [level=1]
+- strong: "11"
+- text: results.
+- alert:
+  - strong: Warning!
+  - text: This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning.
+- list:
+  - listitem:
+    - article:
+      - link "It's Only the Himalayas":
+        - /url: ../../../its-only-the-himalayas_981/index.html
+        - img "It's Only the Himalayas"
+      - paragraph:     
+      - heading "It's Only the Himalayas" [level=3]:
+        - link "It's Only the Himalayas":
+          - /url: ../../../its-only-the-himalayas_981/index.html
+      - paragraph: £45.17
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - 'link "Full Moon over Noah’s Ark: An Odyssey to Mount Ararat and Beyond"':
+        - /url: ../../../full-moon-over-noahs-ark-an-odyssey-to-mount-ararat-and-beyond_811/index.html
+        - 'img "Full Moon over Noah’s Ark: An Odyssey to Mount Ararat and Beyond"'
+      - paragraph:     
+      - heading "Full Moon over Noah’s ..." [level=3]:
+        - link "Full Moon over Noah’s ...":
+          - /url: ../../../full-moon-over-noahs-ark-an-odyssey-to-mount-ararat-and-beyond_811/index.html
+      - paragraph: £49.43
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - 'link "See America: A Celebration of Our National Parks & Treasured Sites"':
+        - /url: ../../../see-america-a-celebration-of-our-national-parks-treasured-sites_732/index.html
+        - 'img "See America: A Celebration of Our National Parks & Treasured Sites"'
+      - paragraph:     
+      - 'heading "See America: A Celebration ..." [level=3]':
+        - 'link "See America: A Celebration ..."':
+          - /url: ../../../see-america-a-celebration-of-our-national-parks-treasured-sites_732/index.html
+      - paragraph: £48.87
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - 'link "Vagabonding: An Uncommon Guide to the Art of Long-Term World Travel"':
+        - /url: ../../../vagabonding-an-uncommon-guide-to-the-art-of-long-term-world-travel_552/index.html
+        - 'img "Vagabonding: An Uncommon Guide to the Art of Long-Term World Travel"'
+      - paragraph:     
+      - 'heading "Vagabonding: An Uncommon Guide ..." [level=3]':
+        - 'link "Vagabonding: An Uncommon Guide ..."':
+          - /url: ../../../vagabonding-an-uncommon-guide-to-the-art-of-long-term-world-travel_552/index.html
+      - paragraph: £36.94
+      - paragraph:  In stock
+      - button "Add to basket"

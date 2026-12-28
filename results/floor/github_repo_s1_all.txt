@@ -1,0 +1,4 @@
+# page https://github.com/microsoft/playwright/tree/main/packages
+- 'row "playwright-core, (Directory) feat(connect): add launchOptions option to browserType.connect ( 4 hours ago"':
+    td playwright-core, (Directory)
+     a playwright-core, (Directory)

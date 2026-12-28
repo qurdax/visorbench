@@ -1,0 +1,178 @@
+- link "Skip to content":
+  - /url: "#start-of-content"
+- banner:
+  - heading "Navigation Menu" [level=2]
+  - link "Homepage":
+    - /url: /
+  - navigation "Global":
+    - list:
+      - listitem:
+        - button "Products"
+      - listitem:
+        - button "Developers"
+      - listitem:
+        - button "Businesses"
+      - listitem:
+        - button "Resources"
+      - listitem:
+        - link "Pricing":
+          - /url: https://github.com/pricing
+  - button "Search or jump to, type / to search": Search
+  - link "Sign in":
+    - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Fmicrosoft%2Fplaywright
+  - link "Sign up":
+    - /url: /signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=microsoft%2Fplaywright
+  - button "Appearance settings"
+- main:
+  - navigation "Breadcrumbs":
+    - list:
+      - listitem:
+        - link "microsoft":
+          - /url: /microsoft
+      - listitem:
+        - link "playwright":
+          - /url: /microsoft/playwright
+  - heading "Repository navigation" [level=2]
+  - navigation "Repository":
+    - list:
+      - listitem:
+        - link "Code":
+          - /url: /microsoft/playwright
+      - listitem:
+        - link "Issues (44)":
+          - /url: /microsoft/playwright/issues
+      - listitem:
+        - link "Pull requests (28)":
+          - /url: /microsoft/playwright/pulls
+      - listitem:
+        - link "Actions":
+          - /url: /microsoft/playwright/actions
+      - listitem:
+        - link "Security and quality":
+          - /url: /microsoft/playwright/security
+      - listitem:
+        - link "Insights":
+          - /url: /microsoft/playwright/insights
+  - heading "Collapse file tree" [level=2]:
+    - button "Collapse file tree" [expanded]
+  - heading "Files" [level=2]
+  - button "main branch": main
+  - button "Search this repository (forward slash)"
+  - combobox "Go to file"
+  - navigation "File Tree Navigation":
+    - tree "Files":
+      - treeitem ".azure-pipelines" [level=1]
+      - treeitem ".redacted" [level=1]
+      - treeitem ".github" [level=1]
+      - treeitem "browser_patches" [level=1]
+      - treeitem "docs" [level=1]
+      - treeitem "examples" [level=1]
+      - treeitem "packages" [expanded] [level=1]:
+        - text: packages
+        - group "packages":
+          - treeitem "dashboard" [level=2]
+          - treeitem "extension" [level=2]
+          - treeitem "html-reporter" [level=2]
+          - treeitem "injected/src" [level=2]
+          - treeitem "isomorphic" [level=2]
+          - treeitem "playwright-browser-chromium" [level=2]
+          - treeitem "playwright-browser-firefox" [level=2]
+          - treeitem "playwright-browser-webkit" [level=2]
+          - treeitem "playwright-chromium" [level=2]
+          - treeitem "playwright-client" [level=2]
+          - treeitem "playwright-core" [expanded] [level=2]:
+            - text: playwright-core
+            - group "playwright-core":
+              - treeitem "bin" [level=3]
+              - treeitem "src" [level=3]
+              - treeitem "types" [level=3]
+              - treeitem ".npmignore" [level=3]
+              - treeitem "README.md" [level=3]
+              - treeitem "ThirdPartyNotices.txt" [level=3]
+              - treeitem "browsers.json" [level=3]
+              - treeitem "cli.js" [level=3]
+              - treeitem "index.d.ts" [level=3]
+              - treeitem "index.js" [level=3]
+              - treeitem "index.mjs" [level=3]
+              - treeitem "package.json" [level=3]
+          - treeitem "playwright-firefox" [level=2]
+          - treeitem "playwright-test" [level=2]
+          - treeitem "playwright-webkit" [level=2]
+          - treeitem "playwright" [level=2]
+          - treeitem "protocol" [level=2]
+          - treeitem "recorder" [level=2]
+          - treeitem "trace-viewer" [level=2]
+          - treeitem "utils" [level=2]
+          - treeitem "web" [level=2]
+      - treeitem "tests" [level=1]
+      - treeitem "utils" [level=1]
+      - treeitem ".editorconfig" [level=1]
+      - treeitem ".gitattributes" [level=1]
+      - treeitem ".gitignore" [level=1]
+      - treeitem "AGENTS.md" [level=1]
+      - treeitem "CODE_OF_CONDUCT.md" [level=1]
+      - treeitem "CONTRIBUTING.md" [level=1]
+      - treeitem "FILING_ISSUES.md" [level=1]
+      - treeitem "LICENSE" [level=1]
+      - treeitem "NOTICE" [level=1]
+      - treeitem "README.md" [level=1]
+      - treeitem "SECURITY.md" [level=1]
+      - treeitem "SUPPORT.md" [level=1]
+      - treeitem "eslint.config.mjs" [level=1]
+      - treeitem "package-lock.json" [level=1]
+      - treeitem "package.json" [level=1]
+      - treeitem "tsconfig.json" [level=1]
+  - slider "Draggable pane splitter"
+  - navigation "Breadcrumbs":
+    - heading "Breadcrumbs" [level=2]
+    - list:
+      - listitem:
+        - link "playwright":
+          - /url: /microsoft/playwright/tree/main
+      - listitem:
+        - link "packages":
+          - /url: /microsoft/playwright/tree/main/packages
+      - listitem:
+        - link "playwright-core":
+          - /url: /microsoft/playwright/tree/main/packages/playwright-core
+  - heading "package.json" [level=1]
+  - button "Copy path"
+  - button "More file actions"
+  - heading "Latest commit" [level=2]
+  - link "pavelfeldman":
+    - /url: /pavelfeldman
+    - img "pavelfeldman"
+  - link "commits by pavelfeldman":
+    - /url: /microsoft/playwright/commits?author=pavelfeldman
+    - text: pavelfeldman
+  - 'link "chore: mark 1.66.0-next ("':
+    - /url: /microsoft/playwright/commit/cbae73294152177d21bf3a1069785c505c05ac9f
+  - link "#43890":
+    - /url: https://github.com/microsoft/playwright/pull/43890
+  - link ")":
+    - /url: /microsoft/playwright/commit/cbae73294152177d21bf3a1069785c505c05ac9f
+  - button "failure"
+  - link "Commit cbae732":
+    - /url: /microsoft/playwright/commit/cbae73294152177d21bf3a1069785c505c05ac9f
+    - text: cbae732
+  - text: · 2 weeks ago
+  - heading "History" [level=2]
+  - link "History":
+    - /url: /microsoft/playwright/commits/main/packages/playwright-core/package.json
+  - heading "File metadata and controls" [level=2]
+  - list "File view":
+    - listitem:
+      - button "Code" [pressed]
+    - listitem:
+      - button "Blame"
+  - text: 34 lines (34 loc) · 881 Bytes
+  - link "Raw":
+    - /url: https://github.com/microsoft/playwright/raw/refs/heads/main/packages/playwright-core/package.json
+  - button "Copy raw file"
+  - button "Download raw file"
+  - button "You must be signed in to make or propose changes" [disabled]
+  - button "More edit options"
+  - button "Open symbols panel"
+  - region "package.json":
+    - textbox "file content": "{ \"name\": \"playwright-core\", \"version\": \"1.66.0-next\", \"description\": \"A high-level API to automate web browsers\", \"repository\": { \"type\": \"git\", \"url\": \"git+https://github.com/microsoft/playwright.git\" }, \"homepage\": \"https://playwright.dev\", \"engines\": { \"node\": \">=20\" }, \"author\": { \"name\": \"Microsoft Corporation\" }, \"license\": \"Apache-2.0\", \"exports\": { \".\": { \"types\": \"./index.d.ts\", \"import\": \"./index.mjs\", \"require\": \"./index.js\", \"default\": \"./index.js\" }, \"./package.json\": \"./package.json\", \"./lib/bootstrap\": \"./lib/bootstrap.js\", \"./lib/coreBundle\": \"./lib/coreBundle.js\", \"./lib/utilsBundle\": \"./lib/utilsBundle.js\", \"./lib/tools/cli-client/program\": \"./lib/tools/cli-client/program.js\" }, \"bin\": { \"playwright-core\": \"cli.js\" }, \"types\": \"types/types.d.ts\" }"
+- alert

@@ -1,0 +1,33 @@
+[project]
+name = "visorbench"
+version = "0.1.0"
+description = "VisorBench: how many tokens does an AI agent really need to see a web page? A benchmark of what survives each page representation, plus a plain-words change format."
+authors = [
+    { name = "qurdax" }
+]
+readme = "README.rst"
+license = "Apache-2.0"
+requires-python = ">=3.12"
+dependencies = [
+    "playwright>=1.65.2",
+    "tiktoken>=0.14.0",
+]
+
+[project.scripts]
+visorbench-measure = "visorbench:main"
+visorbench-score = "visorbench.score:main"
+visorbench-capture = "visorbench.capture:main"
+visorbench-predict = "visorbench.predict:main"
+visorbench-surprise = "visorbench.surprise:main"
+visorbench-floor = "visorbench.floor:main"
+visorbench-action = "visorbench.action_eval:main"
+visorbench-mcp = "visorbench.mcp_server:main"
+
+[project.optional-dependencies]
+mcp = [
+    "mcp>=2.4.1",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"

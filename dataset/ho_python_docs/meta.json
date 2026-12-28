@@ -1,0 +1,62 @@
+{
+  "task": "ho_python_docs",
+  "url": "https://docs.python.org/3/tutorial/index.html",
+  "steps": [
+    {
+      "step": 0,
+      "action": "initial load",
+      "url": "https://docs.python.org/3/tutorial/index.html",
+      "error": null,
+      "viewport_hidden_roots": 48
+    },
+    {
+      "step": 1,
+      "action": "open Data Structures chapter",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html",
+      "error": null,
+      "viewport_hidden_roots": 67
+    },
+    {
+      "step": 2,
+      "action": "open stacks section",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#using-lists-as-stacks",
+      "error": null,
+      "viewport_hidden_roots": 47
+    },
+    {
+      "step": 3,
+      "action": "type search 'enumerate'",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html#using-lists-as-stacks",
+      "error": null,
+      "viewport_hidden_roots": 40
+    },
+    {
+      "step": 4,
+      "action": "run search",
+      "url": "https://docs.python.org/3/search.html?q=enumerate",
+      "error": null,
+      "viewport_hidden_roots": 98
+    },
+    {
+      "step": 5,
+      "action": "open first result",
+      "url": "https://docs.python.org/3/builtins/functions.html#enumerate",
+      "error": null,
+      "viewport_hidden_roots": 99
+    },
+    {
+      "step": 6,
+      "action": "open next page",
+      "url": "https://docs.python.org/3/builtins/exceptions.html",
+      "error": null,
+      "viewport_hidden_roots": 59
+    },
+    {
+      "step": 7,
+      "action": "switch theme to Dark",
+      "url": "https://docs.python.org/3/builtins/exceptions.html",
+      "error": null,
+      "viewport_hidden_roots": 59
+    }
+  ]
+}

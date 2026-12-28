@@ -1,0 +1,266 @@
+{
+  "prereg_sha256": "fc4cfac4ea0c3efc28e330d53b437009f0afb6976e98277b84d03a1877729e0e",
+  "actions": {
+    "n_steps": 51,
+    "n_solvable": 31,
+    "views": {
+      "compact_aria": {
+        "all": {
+          "correct": 30,
+          "n": 51,
+          "acc": 0.5882352941176471,
+          "wilson95": [
+            0.452,
+            0.712
+          ],
+          "wins": 0,
+          "losses": 0,
+          "mcnemar_p": 1.0
+        },
+        "solvable": {
+          "correct": 30,
+          "n": 31,
+          "acc": 0.967741935483871,
+          "wilson95": [
+            0.838,
+            0.994
+          ],
+          "wins": 0,
+          "losses": 0,
+          "mcnemar_p": 1.0
+        },
+        "mean_tokens": 2986.5,
+        "median_tokens": 1474
+      },
+      "viewport_aria": {
+        "all": {
+          "correct": 27,
+          "n": 51,
+          "acc": 0.5294117647058824,
+          "wilson95": [
+            0.395,
+            0.659
+          ],
+          "wins": 5,
+          "losses": 8,
+          "mcnemar_p": 0.5811
+        },
+        "solvable": {
+          "correct": 23,
+          "n": 31,
+          "acc": 0.7419354838709677,
+          "wilson95": [
+            0.568,
+            0.863
+          ],
+          "wins": 1,
+          "losses": 8,
+          "mcnemar_p": 0.0391
+        },
+        "mean_tokens": 1080.3,
+        "median_tokens": 875
+      },
+      "controls_changes": {
+        "all": {
+          "correct": 23,
+          "n": 51,
+          "acc": 0.45098039215686275,
+          "wilson95": [
+            0.323,
+            0.586
+          ],
+          "wins": 2,
+          "losses": 9,
+          "mcnemar_p": 0.0654
+        },
+        "solvable": {
+          "correct": 21,
+          "n": 31,
+          "acc": 0.6774193548387096,
+          "wilson95": [
+            0.501,
+            0.814
+          ],
+          "wins": 0,
+          "losses": 9,
+          "mcnemar_p": 0.0039
+        },
+        "mean_tokens": 787.3,
+        "median_tokens": 463
+      },
+      "controls_labeled_changes": {
+        "all": {
+          "correct": 25,
+          "n": 51,
+          "acc": 0.49019607843137253,
+          "wilson95": [
+            0.359,
+            0.623
+          ],
+          "wins": 2,
+          "losses": 7,
+          "mcnemar_p": 0.1797
+        },
+        "solvable": {
+          "correct": 23,
+          "n": 31,
+          "acc": 0.7419354838709677,
+          "wilson95": [
+            0.568,
+            0.863
+          ],
+          "wins": 0,
+          "losses": 7,
+          "mcnemar_p": 0.0156
+        },
+        "mean_tokens": 1187.1,
+        "median_tokens": 663
+      },
+      "viewport_controls_labeled": {
+        "all": {
+          "correct": 27,
+          "n": 51,
+          "acc": 0.5294117647058824,
+          "wilson95": [
+            0.395,
+            0.659
+          ],
+          "wins": 7,
+          "losses": 10,
+          "mcnemar_p": 0.6291
+        },
+        "solvable": {
+          "correct": 21,
+          "n": 31,
+          "acc": 0.6774193548387096,
+          "wilson95": [
+            0.501,
+            0.814
+          ],
+          "wins": 1,
+          "losses": 10,
+          "mcnemar_p": 0.0117
+        },
+        "mean_tokens": 412.3,
+        "median_tokens": 301
+      }
+    },
+    "rule": {
+      "diff_pts": -22.58,
+      "wins": 0,
+      "losses": 7,
+      "mcnemar_p": 0.0156,
+      "margin_pts": 5,
+      "verdict": "worse"
+    },
+    "secondary": {
+      "viewport_aria": {
+        "diff_pts": -22.58,
+        "wins": 1,
+        "losses": 8,
+        "mcnemar_p": 0.0391,
+        "margin_pts": 5,
+        "verdict": "worse"
+      },
+      "controls_changes": {
+        "diff_pts": -29.03,
+        "wins": 0,
+        "losses": 9,
+        "mcnemar_p": 0.0039,
+        "margin_pts": 5,
+        "verdict": "worse"
+      },
+      "controls_labeled_changes": {
+        "diff_pts": -22.58,
+        "wins": 0,
+        "losses": 7,
+        "mcnemar_p": 0.0156,
+        "margin_pts": 5,
+        "verdict": "worse"
+      },
+      "viewport_controls_labeled": {
+        "diff_pts": -29.03,
+        "wins": 1,
+        "losses": 10,
+        "mcnemar_p": 0.0117,
+        "margin_pts": 5,
+        "verdict": "worse"
+      }
+    }
+  },
+  "questions": {
+    "skipped_steps": [
+      "ho_bootstrap_docs#2",
+      "ho_bootstrap_docs#3",
+      "ho_bootstrap_docs#4",
+      "ho_bootstrap_docs#5",
+      "ho_bootstrap_docs#6",
+      "ho_bootstrap_docs#7",
+      "ho_eviltester_form#6",
+      "ho_eviltester_form#7",
+      "ho_python_docs#2",
+      "ho_python_docs#3",
+      "ho_python_docs#4",
+      "ho_python_docs#5",
+      "ho_python_docs#6",
+      "ho_python_docs#7"
+    ],
+    "methods": {
+      "semantic_current": {
+        "llm_correct": 118,
+        "llm_n": 135,
+        "llm_acc": 0.8740740740740741,
+        "oracle_hit": 99,
+        "oracle_n": 111,
+        "oracle_recall": 0.8918918918918919,
+        "mean_tokens_llm_steps": 2318.4,
+        "mean_tokens_all_probed_steps": 5110.1
+      },
+      "compact_aria": {
+        "llm_correct": 119,
+        "llm_n": 135,
+        "llm_acc": 0.8814814814814815,
+        "oracle_hit": 97,
+        "oracle_n": 111,
+        "oracle_recall": 0.8738738738738738,
+        "mean_tokens_llm_steps": 1773.3,
+        "mean_tokens_all_probed_steps": 3726.2
+      },
+      "controls_labeled_changes": {
+        "llm_correct": 108,
+        "llm_n": 135,
+        "llm_acc": 0.8,
+        "oracle_hit": 88,
+        "oracle_n": 111,
+        "oracle_recall": 0.7927927927927928,
+        "mean_tokens_llm_steps": 1173.8,
+        "mean_tokens_all_probed_steps": 2462.4
+      },
+      "full_aria_history": {
+        "llm_correct": 120,
+        "llm_n": 135,
+        "llm_acc": 0.8888888888888888,
+        "oracle_hit": 104,
+        "oracle_n": 111,
+        "oracle_recall": 0.9369369369369369,
+        "mean_tokens_llm_steps": 7400.6,
+        "mean_tokens_all_probed_steps": 20183.7
+      }
+    },
+    "rules": [
+      {
+        "view": "semantic_current",
+        "reference": "full_aria_history",
+        "n_probes": 135,
+        "acc_view": 0.8741,
+        "acc_reference": 0.8889,
+        "diff_pts": -1.48,
+        "wins": 10,
+        "losses": 12,
+        "mcnemar_p": 0.8318,
+        "margin_pts": 3,
+        "verdict": "matches"
+      }
+    ]
+  }
+}

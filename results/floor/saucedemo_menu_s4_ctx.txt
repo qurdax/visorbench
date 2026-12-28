@@ -1,0 +1,15 @@
+# page https://www.saucedemo.com/inventory-item.html?id=4
+header
+ btn Open Menu
+ btn Cart, empty
+ btn Back to products
+main
+ btn Add to cart
+footer
+ ul
+  li
+   a X
+  li
+   a Facebook
+  li
+   a LinkedIn

@@ -1,0 +1,771 @@
+{
+ "note": "(a),(b) replay the recorded dataset; (c) is an illustrative model, not a measurement",
+ "totals": {
+  "semantic_current": 925377,
+  "pcp": 928175,
+  "pcp+cache": 791328,
+  "pcp+cache+cheapest": 780110
+ },
+ "steps": 180,
+ "revisit_unchanged": 2,
+ "revisit_return": 12,
+ "keyframe_rule_fires": 22,
+ "live_check": {
+  "bookstore": {
+   "recorded": "9e595b6326f0",
+   "live": "9e595b6326f0",
+   "same": true
+  },
+  "demoqa_widgets": {
+   "recorded": "804381ca6334",
+   "live": "804381ca6334",
+   "same": true
+  },
+  "github_repo": {
+   "recorded": "b8e55d1d7ebe",
+   "live": "efe952ea9fff",
+   "same": false
+  },
+  "hackernews": {
+   "recorded": "86d36cf63434",
+   "live": "87e8e589561e",
+   "same": false
+  },
+  "ho_bootstrap_docs": {
+   "recorded": "f80d7ed01905",
+   "live": "640b24b120d4",
+   "same": false
+  },
+  "ho_demoblaze": {
+   "recorded": "5d8f2282f7fe",
+   "live": "5d8f2282f7fe",
+   "same": true
+  },
+  "ho_eviltester_form": {
+   "recorded": "011123e36a32",
+   "live": "011123e36a32",
+   "same": true
+  },
+  "ho_practice_table": {
+   "recorded": "51ee025eea02",
+   "live": "51ee025eea02",
+   "same": true
+  },
+  "ho_python_docs": {
+   "recorded": "ec119a47e9dd",
+   "live": "ec119a47e9dd",
+   "same": true
+  },
+  "ho_scrapethis": {
+   "recorded": "3be57767cc2d",
+   "live": "3be57767cc2d",
+   "same": true
+  },
+  "ho_todomvc_vue": {
+   "recorded": "da3a7c4a1dde",
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://todomvc.com/examples/vue/dist/#/"
+  },
+  "ho_webscraper_shop": {
+   "recorded": "af86b53a2157",
+   "live": "e335ab974cb5",
+   "same": false
+  },
+  "internet_dialogs": {
+   "recorded": "0a655b47f60d",
+   "live": "0a655b47f60d",
+   "same": true
+  },
+  "internet_dynamic": {
+   "recorded": "3186740aceb7",
+   "live": "3186740aceb7",
+   "same": true
+  },
+  "internet_widgets": {
+   "recorded": "5b77c2c1609f",
+   "live": "5b77c2c1609f",
+   "same": true
+  },
+  "mdn_menus_search": {
+   "recorded": "8a77fe6fc0d9",
+   "live": "66ee27d3b0ac",
+   "same": false
+  },
+  "playwright_docs": {
+   "recorded": "9664409ace4d",
+   "live": "9664409ace4d",
+   "same": true
+  },
+  "quotes_login": {
+   "recorded": "345369410b1e",
+   "live": "345369410b1e",
+   "same": true
+  },
+  "react_docs": {
+   "recorded": "88276daf0143",
+   "live": "74c09e110cb3",
+   "same": false
+  },
+  "saucedemo_checkout": {
+   "recorded": "5f577561910f",
+   "live": "5f577561910f",
+   "same": true
+  },
+  "saucedemo_menu": {
+   "recorded": "5f577561910f",
+   "live": "5f577561910f",
+   "same": true
+  },
+  "todomvc": {
+   "recorded": "d950fda54cad",
+   "live": "d950fda54cad",
+   "same": true
+  },
+  "wikipedia": {
+   "recorded": "9f6964423020",
+   "live": "08afdb880251",
+   "same": false
+  }
+ },
+ "traces": [
+  {
+   "task": "bookstore",
+   "heldout": false,
+   "steps": 8,
+   "distinct_states": 7,
+   "revisit_unchanged": 0,
+   "revisit_return": 1,
+   "keyframe_rule_fires": 7,
+   "tokens": {
+    "semantic_current": 47868,
+    "pcp": 47997,
+    "pcp+cache": 42812,
+    "pcp+cache+cheapest": 35425
+   },
+   "step0_tokens": 3808,
+   "start_state": "9e595b6326f0",
+   "cached_ref_tokens": 14,
+   "state_ids": [
+    "9e595b6326f0",
+    "3bece388aef8",
+    "2b7417ed23b0",
+    "3bece388aef8",
+    "485b88d0dd17",
+    "a4dc040f38d5",
+    "dfbafccfdb47",
+    "7c5352f478c9"
+   ]
+  },
+  {
+   "task": "demoqa_widgets",
+   "heldout": false,
+   "steps": 8,
+   "distinct_states": 8,
+   "revisit_unchanged": 0,
+   "revisit_return": 0,
+   "keyframe_rule_fires": 1,
+   "tokens": {
+    "semantic_current": 4186,
+    "pcp": 4293,
+    "pcp+cache": 4293,
+    "pcp+cache+cheapest": 4267
+   },
+   "step0_tokens": 308,
+   "start_state": "804381ca6334",
+   "cached_ref_tokens": 11,
+   "state_ids": [
+    "804381ca6334",
+    "93dfa5dcdeac",
+    "00e5e4be41e2",
+    "69e202d52636",
+    "97cc4cc1973a",
+    "bb247f54f737",
+    "05dfc622edef",
+    "5486ed66e814"
+   ]
+  },
+  {
+   "task": "github_repo",
+   "heldout": false,
+   "steps": 7,
+   "distinct_states": 6,
+   "revisit_unchanged": 0,
+   "revisit_return": 1,
+   "keyframe_rule_fires": 0,
+   "tokens": {
+    "semantic_current": 69939,
+    "pcp": 70040,
+    "pcp+cache": 49235,
+    "pcp+cache+cheapest": 49235
+   },
+   "step0_tokens": 10579,
+   "start_state": "b8e55d1d7ebe",
+   "cached_ref_tokens": 14,
+   "state_ids": [
+    "b8e55d1d7ebe",
+    "319aa0fc2153",
+    "6590630660e3",
+    "15dd1284905f",
+    "b8e55d1d7ebe",
+    "751411b0f061",
+    "c2bb92b4cac3"
+   ]
+  },
+  {
+   "task": "hackernews",
+   "heldout": false,
+   "steps": 6,
+   "distinct_states": 4,
+   "revisit_unchanged": 0,
+   "revisit_return": 2,
+   "keyframe_rule_fires": 0,
+   "tokens": {
+    "semantic_current": 90808,
+    "pcp": 90892,
+    "pcp+cache": 59722,
+    "pcp+cache+cheapest": 59719
+   },
+   "step0_tokens": 7801,
+   "start_state": "86d36cf63434",
+   "cached_ref_tokens": 12,
+   "state_ids": [
+    "86d36cf63434",
+    "adb1cc7f9b8f",
+    "f399e2f2db45",
+    "86d36cf63434",
+    "23c8286af006",
+    "86d36cf63434"
+   ]
+  },
+  {
+   "task": "ho_bootstrap_docs",
+   "heldout": true,
+   "steps": 8,
+   "distinct_states": 8,
+   "revisit_unchanged": 0,
+   "revisit_return": 0,
+   "keyframe_rule_fires": 0,
+   "tokens": {
+    "semantic_current": 78203,
+    "pcp": 78324,
+    "pcp+cache": 78324,
+    "pcp+cache+cheapest": 78324
+   },
+   "step0_tokens": 9655,
+   "start_state": "f80d7ed01905",
+   "cached_ref_tokens": 12,
+   "state_ids": [
+    "f80d7ed01905",
+    "92a04ab6eea5",
+    "0870eaecb6de",
+    "99d6676ada7e",
+    "e8c9ab2ebe87",
+    "9211e5e1731c",
+    "ae3ea310a221",
+    "5bb6018604bb"
+   ]
+  },
+  {
+   "task": "ho_demoblaze",
+   "heldout": true,
+   "steps": 9,
+   "distinct_states": 9,
+   "revisit_unchanged": 0,
+   "revisit_return": 0,
+   "keyframe_rule_fires": 0,
+   "tokens": {
+    "semantic_current": 6558,
+    "pcp": 6693,
+    "pcp+cache": 6693,
+    "pcp+cache+cheapest": 6689
+   },
+   "step0_tokens": 1131,
+   "start_state": "5d8f2282f7fe",
+   "cached_ref_tokens": 15,
+   "state_ids": [
+    "5d8f2282f7fe",
+    "1d59c445ecc8",
+    "814066b6edec",
+    "47b8bafb4e6b",
+    "75bdb1df6340",
+    "df6765a26a35",
+    "5eadadd0492f",
+    "04ccaeadaba4",
+    "457cf6d620af"
+   ]
+  },
+  {
+   "task": "ho_eviltester_form",
+   "heldout": true,
+   "steps": 8,
+   "distinct_states": 8,
+   "revisit_unchanged": 0,
+   "revisit_return": 0,
+   "keyframe_rule_fires": 0,
+   "tokens": {
+    "semantic_current": 20567,
+    "pcp": 20689,
+    "pcp+cache": 20689,
+    "pcp+cache+cheapest": 20353
+   },
+   "step0_tokens": 2397,
+   "start_state": "011123e36a32",
+   "cached_ref_tokens": 12,
+   "state_ids": [
+    "011123e36a32",
+    "dac574787457",
+    "42a0bd7215bf",
+    "3fa6ebaec8d9",
+    "f25a5422a5fe",
+    "d1d6e0df3cc8",
+    "571382b98a2c",
+    "b84c1340e2d4"
+   ]
+  },
+  {
+   "task": "ho_practice_table",
+   "heldout": true,
+   "steps": 8,
+   "distinct_states": 8,
+   "revisit_unchanged": 0,
+   "revisit_return": 0,
+   "keyframe_rule_fires": 0,
+   "tokens": {
+    "semantic_current": 12513,
+    "pcp": 12635,
+    "pcp+cache": 12635,
+    "pcp+cache+cheapest": 12021
+   },
+   "step0_tokens": 1656,
+   "start_state": "51ee025eea02",
+   "cached_ref_tokens": 12,
+   "state_ids": [
+    "51ee025eea02",
+    "6c7a8784d3be",
+    "e45b22e2dd6a",
+    "eaf1721e19af",
+    "77ea01ee6903",
+    "86468c57055a",
+    "20238e21b965",
+    "f5c7e0d96dea"
+   ]
+  },
+  {
+   "task": "ho_python_docs",
+   "heldout": true,
+   "steps": 8,
+   "distinct_states": 8,
+   "revisit_unchanged": 0,
+   "revisit_return": 0,
+   "keyframe_rule_fires": 0,
+   "tokens": {
+    "semantic_current": 169330,
+    "pcp": 169431,
+    "pcp+cache": 169431,
+    "pcp+cache+cheapest": 169188
+   },
+   "step0_tokens": 5536,
+   "start_state": "ec119a47e9dd",
+   "cached_ref_tokens": 12,
+   "state_ids": [
+    "ec119a47e9dd",
+    "f7b0eff47b4c",
+    "ecede4e693ef",
+    "f3261a36037f",
+    "93fe00561592",
+    "433c64245150",
+    "fa05154a0036",
+    "6211f06f60a1"
+   ]
+  },
+  {
+   "task": "ho_scrapethis",
+   "heldout": true,
+   "steps": 8,
+   "distinct_states": 7,
+   "revisit_unchanged": 0,
+   "revisit_return": 1,
+   "keyframe_rule_fires": 3,
+   "tokens": {
+    "semantic_current": 20352,
+    "pcp": 20487,
+    "pcp+cache": 19363,
+    "pcp+cache+cheapest": 19362
+   },
+   "step0_tokens": 508,
+   "start_state": "3be57767cc2d",
+   "cached_ref_tokens": 13,
+   "state_ids": [
+    "3be57767cc2d",
+    "b78d9f7993c5",
+    "cf9ca21e1729",
+    "64a5ce0e31f5",
+    "5a31dce8ef6d",
+    "3be57767cc2d",
+    "43f7ef31a740",
+    "122195eca4e4"
+   ]
+  },
+  {
+   "task": "ho_todomvc_vue",
+   "heldout": true,
+   "steps": 9,
+   "distinct_states": 8,
+   "revisit_unchanged": 0,
+   "revisit_return": 1,
+   "keyframe_rule_fires": 0,
+   "tokens": {
+    "semantic_current": 2795,
+    "pcp": 2945,
+    "pcp+cache": 2566,
+    "pcp+cache+cheapest": 2566
+   },
+   "step0_tokens": 160,
+   "start_state": "da3a7c4a1dde",
+   "cached_ref_tokens": 14,
+   "state_ids": [
+    "da3a7c4a1dde",
+    "c2d9fa27ad70",
+    "e59228c8caa5",
+    "a9c272e67d6b",
+    "5969e507e52d",
+    "e9c1cfb5c640",
+    "5969e507e52d",
+    "1b3d79932048",
+    "9fa70746e7ec"
+   ]
+  },
+  {
+   "task": "ho_webscraper_shop",
+   "heldout": true,
+   "steps": 8,
+   "distinct_states": 8,
+   "revisit_unchanged": 0,
+   "revisit_return": 0,
+   "keyframe_rule_fires": 0,
+   "tokens": {
+    "semantic_current": 14591,
+    "pcp": 14730,
+    "pcp+cache": 14730,
+    "pcp+cache+cheapest": 14500
+   },
+   "step0_tokens": 1155,
+   "start_state": "af86b53a2157",
+   "cached_ref_tokens": 12,
+   "state_ids": [
+    "af86b53a2157",
+    "68e542b332c8",
+    "1f9b81d8e9bf",
+    "f1e460a63187",
+    "5066d82d5b55",
+    "0f2fe7238e62",
+    "d51c2bf83d67",
+    "4fdd6c5fed7e"
+   ]
+  },
+  {
+   "task": "internet_dialogs",
+   "heldout": false,
+   "steps": 8,
+   "distinct_states": 8,
+   "revisit_unchanged": 0,
+   "revisit_return": 0,
+   "keyframe_rule_fires": 2,
+   "tokens": {
+    "semantic_current": 1962,
+    "pcp": 2101,
+    "pcp+cache": 2101,
+    "pcp+cache+cheapest": 2036
+   },
+   "step0_tokens": 164,
+   "start_state": "0a655b47f60d",
+   "cached_ref_tokens": 14,
+   "state_ids": [
+    "0a655b47f60d",
+    "cdc45f7fae05",
+    "7b5d378b0bbe",
+    "69c6b15f1a56",
+    "1bf592a95b61",
+    "19b2ec616c82",
+    "0467ae9b85a4",
+    "f3099118a0a2"
+   ]
+  },
+  {
+   "task": "internet_dynamic",
+   "heldout": false,
+   "steps": 7,
+   "distinct_states": 6,
+   "revisit_unchanged": 0,
+   "revisit_return": 1,
+   "keyframe_rule_fires": 0,
+   "tokens": {
+    "semantic_current": 1090,
+    "pcp": 1186,
+    "pcp+cache": 1044,
+    "pcp+cache+cheapest": 1044
+   },
+   "step0_tokens": 110,
+   "start_state": "3186740aceb7",
+   "cached_ref_tokens": 12,
+   "state_ids": [
+    "3186740aceb7",
+    "4192bc4a6ad8",
+    "141c8475e950",
+    "b88a357c7384",
+    "141c8475e950",
+    "abfed20bc04c",
+    "3640a14c1b04"
+   ]
+  },
+  {
+   "task": "internet_widgets",
+   "heldout": false,
+   "steps": 7,
+   "distinct_states": 6,
+   "revisit_unchanged": 0,
+   "revisit_return": 1,
+   "keyframe_rule_fires": 0,
+   "tokens": {
+    "semantic_current": 10352,
+    "pcp": 10471,
+    "pcp+cache": 4174,
+    "pcp+cache+cheapest": 4174
+   },
+   "step0_tokens": 3172,
+   "start_state": "5b77c2c1609f",
+   "cached_ref_tokens": 15,
+   "state_ids": [
+    "5b77c2c1609f",
+    "84270660f81e",
+    "b367e3a1da82",
+    "5b77c2c1609f",
+    "fea0c75ad3d8",
+    "b7c83c67b3de",
+    "fb86e700ed0c"
+   ]
+  },
+  {
+   "task": "mdn_menus_search",
+   "heldout": false,
+   "steps": 8,
+   "distinct_states": 6,
+   "revisit_unchanged": 1,
+   "revisit_return": 1,
+   "keyframe_rule_fires": 0,
+   "tokens": {
+    "semantic_current": 82079,
+    "pcp": 82211,
+    "pcp+cache": 59007,
+    "pcp+cache+cheapest": 58751
+   },
+   "step0_tokens": 3308,
+   "start_state": "8a77fe6fc0d9",
+   "cached_ref_tokens": 15,
+   "state_ids": [
+    "8a77fe6fc0d9",
+    "05d7710c1bf1",
+    "78756490b089",
+    "8a77fe6fc0d9",
+    "efc76a3126c6",
+    "59005955a2a8",
+    "05da579e5c73",
+    "05da579e5c73"
+   ]
+  },
+  {
+   "task": "playwright_docs",
+   "heldout": false,
+   "steps": 7,
+   "distinct_states": 7,
+   "revisit_unchanged": 0,
+   "revisit_return": 0,
+   "keyframe_rule_fires": 0,
+   "tokens": {
+    "semantic_current": 49760,
+    "pcp": 49858,
+    "pcp+cache": 49858,
+    "pcp+cache+cheapest": 49836
+   },
+   "step0_tokens": 3710,
+   "start_state": "9664409ace4d",
+   "cached_ref_tokens": 12,
+   "state_ids": [
+    "9664409ace4d",
+    "daf419fe8a73",
+    "eb6713b3238a",
+    "d4d5d35f6c51",
+    "a01e3878b371",
+    "f16248b0cfd9",
+    "ade8ca4f7059"
+   ]
+  },
+  {
+   "task": "quotes_login",
+   "heldout": false,
+   "steps": 8,
+   "distinct_states": 7,
+   "revisit_unchanged": 0,
+   "revisit_return": 1,
+   "keyframe_rule_fires": 4,
+   "tokens": {
+    "semantic_current": 13895,
+    "pcp": 14019,
+    "pcp+cache": 11363,
+    "pcp+cache+cheapest": 10004
+   },
+   "step0_tokens": 1020,
+   "start_state": "345369410b1e",
+   "cached_ref_tokens": 12,
+   "state_ids": [
+    "345369410b1e",
+    "b2e9667904b7",
+    "96fe3aa82e25",
+    "12e79e291429",
+    "4b54b9580ba1",
+    "d3f646bc5d09",
+    "3c5fd90a2325",
+    "345369410b1e"
+   ]
+  },
+  {
+   "task": "react_docs",
+   "heldout": false,
+   "steps": 7,
+   "distinct_states": 7,
+   "revisit_unchanged": 0,
+   "revisit_return": 0,
+   "keyframe_rule_fires": 0,
+   "tokens": {
+    "semantic_current": 59952,
+    "pcp": 60059,
+    "pcp+cache": 60059,
+    "pcp+cache+cheapest": 60038
+   },
+   "step0_tokens": 4673,
+   "start_state": "88276daf0143",
+   "cached_ref_tokens": 11,
+   "state_ids": [
+    "88276daf0143",
+    "e819a2916c89",
+    "f45f1bfa6a5c",
+    "3cc88e34310e",
+    "b8b04b855a2c",
+    "95135d7464ed",
+    "86d348e2bd17"
+   ]
+  },
+  {
+   "task": "saucedemo_checkout",
+   "heldout": false,
+   "steps": 9,
+   "distinct_states": 9,
+   "revisit_unchanged": 0,
+   "revisit_return": 0,
+   "keyframe_rule_fires": 3,
+   "tokens": {
+    "semantic_current": 4746,
+    "pcp": 4902,
+    "pcp+cache": 4902,
+    "pcp+cache+cheapest": 4902
+   },
+   "step0_tokens": 85,
+   "start_state": "5f577561910f",
+   "cached_ref_tokens": 12,
+   "state_ids": [
+    "5f577561910f",
+    "1c528a00b8e4",
+    "39880c67e724",
+    "3a83b1f3a25e",
+    "94a7b73bc18c",
+    "856d436906c7",
+    "60a174d76559",
+    "6b2738eaaa5f",
+    "8e3de54a0cce"
+   ]
+  },
+  {
+   "task": "saucedemo_menu",
+   "heldout": false,
+   "steps": 9,
+   "distinct_states": 8,
+   "revisit_unchanged": 0,
+   "revisit_return": 1,
+   "keyframe_rule_fires": 2,
+   "tokens": {
+    "semantic_current": 4989,
+    "pcp": 5146,
+    "pcp+cache": 4462,
+    "pcp+cache+cheapest": 3907
+   },
+   "step0_tokens": 85,
+   "start_state": "5f577561910f",
+   "cached_ref_tokens": 12,
+   "state_ids": [
+    "5f577561910f",
+    "1c528a00b8e4",
+    "39880c67e724",
+    "3a83b1f3a25e",
+    "3716401c5d08",
+    "47d01f0a6c8a",
+    "8efeff304140",
+    "82cd3b70b0b9",
+    "8efeff304140"
+   ]
+  },
+  {
+   "task": "todomvc",
+   "heldout": false,
+   "steps": 9,
+   "distinct_states": 9,
+   "revisit_unchanged": 0,
+   "revisit_return": 0,
+   "keyframe_rule_fires": 0,
+   "tokens": {
+    "semantic_current": 2389,
+    "pcp": 2529,
+    "pcp+cache": 2529,
+    "pcp+cache+cheapest": 2481
+   },
+   "step0_tokens": 121,
+   "start_state": "d950fda54cad",
+   "cached_ref_tokens": 11,
+   "state_ids": [
+    "d950fda54cad",
+    "7fd64ab8962f",
+    "bfa7261c3b65",
+    "ea899f66c3d4",
+    "4bc73d187b20",
+    "ebf49bc2cc35",
+    "0f7162c37fc2",
+    "e1984a7f91ec",
+    "6cd1e84590f8"
+   ]
+  },
+  {
+   "task": "wikipedia",
+   "heldout": false,
+   "steps": 6,
+   "distinct_states": 4,
+   "revisit_unchanged": 1,
+   "revisit_return": 1,
+   "keyframe_rule_fires": 0,
+   "tokens": {
+    "semantic_current": 156453,
+    "pcp": 156537,
+    "pcp+cache": 111336,
+    "pcp+cache+cheapest": 111288
+   },
+   "step0_tokens": 15116,
+   "start_state": "9f6964423020",
+   "cached_ref_tokens": 12,
+   "state_ids": [
+    "9f6964423020",
+    "9f6964423020",
+    "7cf2710a8eeb",
+    "d7a204dc3052",
+    "200ea054c0d1",
+    "9f6964423020"
+   ]
+  }
+ ]
+}

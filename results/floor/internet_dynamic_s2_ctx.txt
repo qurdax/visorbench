@@ -1,0 +1,9 @@
+# page https://the-internet.herokuapp.com/add_remove_elements/
+a Skip to content
+main
+ btn Add Element
+ btn Delete
+ btn Delete
+footer
+ a Elemental Selenium
+ a Sauce Labs

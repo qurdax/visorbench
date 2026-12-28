@@ -1,0 +1,302 @@
+[
+  {
+    "id": "react_docs.s0.h1",
+    "step": 0,
+    "question": "What is the main heading of the page?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "React",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "react_docs.s0.version",
+    "step": 0,
+    "question": "Which React version does the header show?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "v19.3",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "react_docs.s0.translations_href",
+    "step": 0,
+    "question": "Which path does the Translations (globe) link go to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "/community/translations",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "react_docs.s0.conf_selected",
+    "step": 0,
+    "question": "Which event is selected in the conference example's Event dropdown?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "React Conf 2021",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "react_docs.s0.conf_videos",
+    "step": 0,
+    "question": "How many videos does the conference example list (per its heading)?",
+    "kind": "offscreen",
+    "answer_type": "int",
+    "answer": "19",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "react_docs.s0.reference_link",
+    "step": 0,
+    "question": "Which top-navigation link leads to the API reference?",
+    "kind": "affordance",
+    "answer_type": "string",
+    "answer": "Reference",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "react_docs.s1.h1",
+    "step": 1,
+    "question": "What is the main heading of the page now shown?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Quick Start",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "react_docs.s1.learn_items",
+    "step": 1,
+    "question": "How many items are in the 'You will learn' list?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "6",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "react_docs.s1.current_sidebar",
+    "step": 1,
+    "question": "Which sidebar entry is marked as the current page?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "Quick Start",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "react_docs.s1.last_section",
+    "step": 1,
+    "question": "What is the title of the last section on the page?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "Next Steps",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "react_docs.s1.next_href",
+    "step": 1,
+    "question": "Which path does the 'Next' link at the bottom of the page go to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "/learn/tutorial-tic-tac-toe",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "react_docs.s2.search_open",
+    "step": 2,
+    "question": "Is the search dialog open?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "react_docs.s2.search_empty",
+    "step": 2,
+    "question": "Is the search box empty?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "react_docs.s2.search_placeholder",
+    "step": 2,
+    "question": "What placeholder text does the search box have?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "Search docs",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "react_docs.s3.query",
+    "step": 3,
+    "question": "What text is in the search box?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "useState",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "react_docs.s3.num_hits",
+    "step": 3,
+    "question": "How many search suggestions are shown?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "9",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "react_docs.s3.selected_hit",
+    "step": 3,
+    "question": "Which suggestion is currently highlighted?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "useState",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "react_docs.s3.first_hit_href",
+    "step": 3,
+    "question": "Which URL path does the first suggestion link to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "/reference/react/useState",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "react_docs.s3.first_group",
+    "step": 3,
+    "question": "Under which category are the first suggestions grouped?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "React APIs",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "react_docs.s4.h1",
+    "step": 4,
+    "question": "What is the main heading of the page now shown?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "useState",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "react_docs.s4.num_troubleshooting",
+    "step": 4,
+    "question": "How many troubleshooting topics does the page's contents list?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "5",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "react_docs.s4.state_var_href",
+    "step": 4,
+    "question": "Which path does the 'state variable' link in the intro go to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "/learn/state-a-components-memory",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "react_docs.s4.num_examples",
+    "step": 4,
+    "question": "How many examples are in the 'Basic useState examples' set?",
+    "kind": "offscreen",
+    "answer_type": "int",
+    "answer": "4",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "react_docs.s5.h1",
+    "step": 5,
+    "question": "What is the main heading (title) of the current page?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "useState",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "react_docs.s5.h1_changed",
+    "step": 5,
+    "question": "Did the page's main heading change after the last action?",
+    "kind": "change",
+    "answer_type": "bool",
+    "answer": "false",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "react_docs.s5.last_h2",
+    "step": 5,
+    "question": "What is the last top-level (h2) section of the page?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "Troubleshooting",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "react_docs.s6.h1",
+    "step": 6,
+    "question": "What is the main heading of the page now shown?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "React Reference Overview",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "react_docs.s6.react_dom_hooks_href",
+    "step": 6,
+    "question": "Which path does the 'Hooks' link under 'React DOM' go to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "/reference/react-dom/hooks",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "react_docs.s6.react_subsections",
+    "step": 6,
+    "question": "How many subsections are listed under the 'React' heading?",
+    "kind": "relation",
+    "answer_type": "int",
+    "answer": "4",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "react_docs.s6.last_h2",
+    "step": 6,
+    "question": "What is the last top-level (h2) section of the page?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "Legacy APIs",
+    "choices": null,
+    "error": null
+  }
+]

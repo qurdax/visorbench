@@ -1,0 +1,15 @@
+- 'link "The Internet: home"':
+  - /url: /
+  - text: The Internet powered by Sauce Labs
+- region "Messages"
+- main:
+  - heading "Dynamically Loaded Page Elements" [level=3]
+  - 'heading "Example 2: Element rendered after the fact" [level=4]'
+  - button "Start"
+- contentinfo:
+  - text: Powered by
+  - link "Elemental Selenium":
+    - /url: https://elementalselenium.com/
+  - text: and
+  - link "Sauce Labs":
+    - /url: https://saucelabs.com/

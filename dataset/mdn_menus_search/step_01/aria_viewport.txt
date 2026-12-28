@@ -1,0 +1,96 @@
+- link "MongoDB Up to 35% faster reads and 30% faster update-one queries vs. 8.0. Register free on Atlas and start building. Start Building":
+  - /url: /pong/click?code=aHR0cHM6Ly9zcnYuYnV5c2VsbGFkcy5jb20vYWRzL2NsaWNrL3gvR1RORDQyNzdDV1lENjJRN0NLQkxZS1FVRjZCRFZLSkpDRUJJQ1ozSkNBQUlWS1E3Q1RZSVQyUUtDNkJEQzI3SUNLN0RFS1FZQ0U3REVLN05DS0JJNDVRN0hFWUk1NVFXRjZTSVYyM0VDVE5DWUJaNTJL.jup8mKExJr3r4BCS%2FB3mmEqyO9Gc82nmOJCOKWdAJdk%3D&version=2
+  - img "MongoDB"
+  - text: Up to 35% faster reads and 30% faster update-one queries vs. 8.0. Register free on Atlas and start building. Start Building
+- link "Ad":
+  - /url: /en-US/advertising
+- link "Don't want to see ads?":
+  - /url: /en-US/plus?ref=nope
+- banner:
+  - navigation:
+    - link "MDN":
+      - /url: /en-US/
+      - img "MDN"
+    - navigation:
+      - button "HTML"
+      - button "CSS"
+      - button "JavaScript" [expanded]
+      - paragraph:
+        - 'link "JavaScript: Scripting language"':
+          - /url: /en-US/docs/Web/JavaScript
+      - term: JS reference
+      - definition:
+        - list:
+          - listitem:
+            - link "Standard built-in objects":
+              - /url: /en-US/docs/Web/JavaScript/Reference/Global_Objects
+          - listitem:
+            - link "Expressions & operators":
+              - /url: /en-US/docs/Web/JavaScript/Reference/Operators
+          - listitem:
+            - link "Statements & declarations":
+              - /url: /en-US/docs/Web/JavaScript/Reference/Statements
+          - listitem:
+            - link "Functions":
+              - /url: /en-US/docs/Web/JavaScript/Reference/Functions
+          - listitem:
+            - link "See all JavaScript references":
+              - /url: /en-US/docs/Web/JavaScript/Reference
+              - text: See all…
+      - term: JS guides
+      - definition:
+        - list:
+          - listitem:
+            - link "Control flow & error handling":
+              - /url: /en-US/docs/Web/JavaScript/Guide/Control_flow_and_error_handling
+          - listitem:
+            - link "Loops and iteration":
+              - /url: /en-US/docs/Web/JavaScript/Guide/Loops_and_iteration
+          - listitem:
+            - link "Working with objects":
+              - /url: /en-US/docs/Web/JavaScript/Guide/Working_with_objects
+          - listitem:
+            - link "Using classes":
+              - /url: /en-US/docs/Web/JavaScript/Guide/Using_classes
+          - listitem:
+            - link "See all JavaScript guides":
+              - /url: /en-US/docs/Web/JavaScript/Guide
+              - text: See all…
+      - button "Web APIs"
+      - button "All"
+      - button "Learn"
+      - button "Tools"
+      - button "About"
+      - link "Blog":
+        - /url: /en-US/blog/
+    - button "Search the site":
+      - img
+    - link "Log in":
+      - /url: https://developer.mozilla.org/users/fxa/login/authenticate/?next=%2Fen-US%2F
+      - img
+      - text: Log in
+  - list:
+    - listitem:
+      - link "MDN":
+        - /url: /en-US/
+  - button "Switch color theme": Theme
+  - button "English (US)"
+- heading "Resources for Developers, by Developers _" [level=1]
+- paragraph:
+  - text: Documenting
+  - link "CSS":
+    - /url: /en-US/docs/Web/CSS
+  - text: ","
+  - link "HTML":
+    - /url: /en-US/docs/Web/HTML
+  - text: ", and"
+  - link "JavaScript":
+    - /url: /en-US/docs/Web/JavaScript
+  - text: ", since 2005."
+- button "Search"
+- link "MongoDB":
+  - /url: /pong/click?code=aHR0cHM6Ly9zcnYuYnV5c2VsbGFkcy5jb20vYWRzL2NsaWNrL3gvR1RORDQyNzdDV1lENjIzSkNLQUxZS1FVRjZCRFZLSkpDRUJJUFozSkNBQUlWS1E3Q1RZSVRLN0tDNkJERTI3TENBWUlUSzNMQ0FCSTVLUUpGVDdJTDI3S0M2U0lMMjM3Q0FCRFZLM0VISk5DTFNJWg%3D%3D.8ZZ1Jtk7isEq7X5y4J3XR67mjQycU1ggl191jm5rdw8%3D&version=2
+  - img "MongoDB"
+- link "Ad":
+  - /url: /en-US/advertising
+- heading "Featured articles" [level=2]

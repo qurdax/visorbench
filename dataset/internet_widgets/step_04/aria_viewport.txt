@@ -1,0 +1,17 @@
+- 'link "The Internet: home"':
+  - /url: /
+  - text: The Internet powered by Sauce Labs
+- region "Messages"
+- main:
+  - heading "Checkboxes" [level=3]
+  - checkbox
+  - text: checkbox 1
+  - checkbox [checked]
+  - text: checkbox 2
+- contentinfo:
+  - text: Powered by
+  - link "Elemental Selenium":
+    - /url: https://elementalselenium.com/
+  - text: and
+  - link "Sauce Labs":
+    - /url: https://saucelabs.com/

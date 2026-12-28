@@ -1,0 +1,19 @@
+# page https://www.saucedemo.com/cart.html
+header
+ btn Open Menu
+ btn Cart, 2 items "2"
+main
+ btn View details for Sauce Labs Onesie Sauce Labs Onesie
+ btn Remove
+ btn View details for Sauce Labs Bike Light Sauce Labs Bike Light
+ btn Remove
+ btn Continue Shopping
+ btn Checkout
+footer
+ ul
+  li
+   a X
+  li
+   a Facebook
+  li
+   a LinkedIn

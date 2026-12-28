@@ -1,0 +1,100 @@
+- navigation "Related":
+  - list:
+    - listitem:
+      - link "index":
+        - /url: ../genindex.html
+    - listitem:
+      - link "modules":
+        - /url: ../py-modindex.html
+      - text: "|"
+    - listitem:
+      - link "next":
+        - /url: appetite.html
+      - text: "|"
+    - listitem:
+      - link "previous":
+        - /url: ../whatsnew/changelog.html
+      - text: "|"
+    - listitem:
+      - img "Python logo"
+    - listitem:
+      - link "Python":
+        - /url: https://www.python.org/
+      - text: »
+    - listitem:
+      - combobox "Language"
+      - combobox "Python version"
+    - listitem:
+      - link "3.15.3 documentation":
+        - /url: ../index.html
+      - text: »
+    - listitem:
+      - link "The Python Tutorial":
+        - /url: ""
+    - listitem:
+      - search:
+        - searchbox "Quick search"
+        - button "Go"
+      - text: "|"
+    - listitem:
+      - text: Theme
+      - combobox "Theme"
+      - text: "|"
+- main:
+  - heading "The Python Tutorial" [level=1]
+  - paragraph: "Tip:"
+  - paragraph:
+    - text: This tutorial is designed for
+    - emphasis: programmers
+    - text: that are new to the Python language,
+    - strong: not
+    - emphasis: beginners
+    - text: who are new to programming.
+  - paragraph: Python is an easy to learn, powerful programming language. It has efficient high-level data structures and a simple but effective approach to object-oriented programming. Python’s elegant syntax and dynamic typing, together with its interpreted nature, make it an ideal language for scripting and rapid application development in many areas on most platforms.
+  - paragraph:
+    - text: The Python interpreter and the extensive standard library are freely available in source or binary form for all major platforms from the Python website,
+    - link "https://www.python.org/":
+      - /url: https://www.python.org/
+    - text: ", and may be freely distributed. The same site also contains distributions of and pointers to many free third party Python modules, programs and tools, and additional documentation."
+  - paragraph: The Python interpreter is easily extended with new functions and data types implemented in C or C++ (or other languages callable from C). Python is also suitable as an extension language for customizable applications.
+  - paragraph: This tutorial introduces the reader informally to the basic concepts and features of the Python language and system. Be aware that it expects you to have a basic understanding of programming in general. It helps to have a Python interpreter handy for hands-on experience, but all examples are self-contained, so the tutorial can be read off-line as well.
+  - paragraph:
+    - text: For a description of standard objects and modules, see
+    - link "Python built-ins reference":
+      - /url: ../builtins/index.html#builtins-index
+    - text: and
+    - link "The Python standard library":
+      - /url: ../library/index.html#library-index
+    - text: .
+    - link "The Python Language Reference":
+      - /url: ../reference/index.html#reference-index
+    - text: gives a more formal definition of the language. To write extensions in C or C++, read
+    - link "Extending and Embedding the Python Interpreter":
+      - /url: ../extending/index.html#extending-index
+    - text: and
+    - link "Python/C API reference manual":
+      - /url: ../c-api/index.html#c-api-index
+    - text: . There are also several books covering Python in depth.
+  - paragraph: This tutorial does not attempt to be comprehensive and cover every single feature, or even every commonly used feature. Instead, it introduces many of Python’s most noteworthy features, and will give you a good idea of the language’s flavor and style. After reading it, you will be able to read and write Python modules and programs, and you will be ready to learn more about the various Python library modules described in .
+- navigation "Main":
+  - heading "Previous topic" [level=4]
+  - paragraph:
+    - link "Changelog":
+      - /url: ../whatsnew/changelog.html
+  - heading "Next topic" [level=4]
+  - paragraph:
+    - link "1. Whetting Your Appetite":
+      - /url: appetite.html
+  - note "source link":
+    - heading "This page" [level=3]
+    - list:
+      - listitem:
+        - link "Report a bug":
+          - /url: ../bugs.html
+      - listitem:
+        - link "Improve this page":
+          - /url: https://docs.python.org/3/improve-page.html?pagetitle=The+Python+Tutorial&pageurl=https%3A%2F%2Fdocs.python.org%2F3%2Ftutorial%2Findex.html&pagesource=tutorial%2Findex.rst
+      - listitem:
+        - link "Show source":
+          - /url: https://github.com/python/cpython/blob/3.15/Doc/tutorial/index.rst?plain=1
+  - text: «

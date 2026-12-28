@@ -1,0 +1,66 @@
+- navigation:
+  - link "PRODUCT STORE":
+    - /url: index.html
+    - img
+    - text: PRODUCT STORE
+  - list:
+    - listitem:
+      - link "Home (current)":
+        - /url: index.html
+    - listitem:
+      - link "Contact":
+        - /url: "#"
+    - listitem:
+      - link "About us":
+        - /url: "#"
+    - listitem:
+      - link "Cart":
+        - /url: cart.html
+    - listitem:
+      - link "Log in":
+        - /url: "#"
+    - listitem:
+      - link "Sign up":
+        - /url: "#"
+  - list:
+    - listitem
+    - listitem
+    - listitem
+  - img "First slide"
+  - button "Previous"
+  - button "Next"
+- link "CATEGORIES":
+  - /url: ""
+- link "Phones":
+  - /url: "#"
+- link "Laptops":
+  - /url: "#"
+- link "Monitors":
+  - /url: "#"
+- link:
+  - /url: prod.html?idp_=8
+- heading "Sony vaio i5" [level=4]:
+  - link "Sony vaio i5":
+    - /url: prod.html?idp_=8
+- heading "$790" [level=5]
+- paragraph: Sony is so confident that the VAIO S is a superior ultraportable laptop that the company proudly compares the notebook to Apple's 13-inch MacBook Pro. And in a lot of ways this notebook is better, thanks to a lighter weight.
+- link:
+  - /url: prod.html?idp_=9
+- heading "Sony vaio i7" [level=4]:
+  - link "Sony vaio i7":
+    - /url: prod.html?idp_=9
+- heading "$790" [level=5]
+- paragraph: REVIEW Sony is so confident that the VAIO S is a superior ultraportable laptop that the company proudly compares the notebook to Apple's 13-inch MacBook Pro. And in a lot of ways this notebook is better, thanks to a lighter weight, higher-resolution display, more storage space, and a Blu-ray drive.
+- link:
+  - /url: prod.html?idp_=11
+- heading "MacBook air" [level=4]:
+  - link "MacBook air":
+    - /url: prod.html?idp_=11
+- heading "$700" [level=5]
+- paragraph: 1.6GHz dual-core Intel Core i5 (Turbo Boost up to 2.7GHz) with 3MB shared L3 cache Configurable to 2.2GHz dual-core Intel Core i7 (Turbo Boost up to 3.2GHz) with 4MB shared L3 cache.
+- link:
+  - /url: prod.html?idp_=12
+- link:
+  - /url: prod.html?idp_=13
+- link:
+  - /url: prod.html?idp_=15

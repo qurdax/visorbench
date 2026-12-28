@@ -1,0 +1,325 @@
+- navigation:
+  - list:
+    - listitem:
+      - link "Scrape This Site":
+        - /url: /
+        - img
+        - text: Scrape This Site
+    - listitem:
+      - link " Sandbox":
+        - /url: /pages/
+    - listitem:
+      - link " Lessons":
+        - /url: /lessons/
+    - listitem:
+      - link " FAQ":
+        - /url: /faq/
+    - listitem:
+      - link "Login":
+        - /url: /login/
+- 'heading "Hockey Teams: Forms, Searching and Pagination 25 items" [level=1]'
+- separator
+- paragraph: Browse through a database of NHL team stats since 1990. Practice building a scraper that handles common website interface components. Take a look at how pagination and search elements change the URL as your browse. Build a web scraper that can conduct searches and paginate through the results.
+- separator
+- paragraph:
+  - text:  There are
+  - link "8 video lessons":
+    - /url: /lessons/
+  - text: that show you how to scrape this page.
+- separator
+- paragraph:
+  - text: Data via
+  - link "http://www.opensourcesports.com/hockey/":
+    - /url: http://www.opensourcesports.com/hockey/
+- separator
+- text: "Search for Teams:"
+- textbox "Search for Teams:":
+  - /placeholder: Search for Teams
+  - text: new
+- button "Search"
+- separator
+- table:
+  - rowgroup:
+    - row "Team Name Year Wins Losses OT Losses Win % Goals For (GF) Goals Against (GA) + / -":
+      - columnheader "Team Name"
+      - columnheader "Year"
+      - columnheader "Wins"
+      - columnheader "Losses"
+      - columnheader "OT Losses"
+      - columnheader "Win %"
+      - columnheader "Goals For (GF)"
+      - columnheader "Goals Against (GA)"
+      - columnheader "+ / -"
+    - row "New York Islanders 1998 24 48 0.293 194 244 -50":
+      - cell "New York Islanders"
+      - cell "1998"
+      - cell "24"
+      - cell "48"
+      - cell
+      - cell "0.293"
+      - cell "194"
+      - cell "244"
+      - cell "-50"
+    - row "New York Rangers 1998 33 38 0.402 217 227 -10":
+      - cell "New York Rangers"
+      - cell "1998"
+      - cell "33"
+      - cell "38"
+      - cell
+      - cell "0.402"
+      - cell "217"
+      - cell "227"
+      - cell "-10"
+    - row "New Jersey Devils 1999 45 24 5 0.549 251 203 48":
+      - cell "New Jersey Devils"
+      - cell "1999"
+      - cell "45"
+      - cell "24"
+      - cell "5"
+      - cell "0.549"
+      - cell "251"
+      - cell "203"
+      - cell "48"
+    - row "New York Islanders 1999 24 48 1 0.293 194 275 -81":
+      - cell "New York Islanders"
+      - cell "1999"
+      - cell "24"
+      - cell "48"
+      - cell "1"
+      - cell "0.293"
+      - cell "194"
+      - cell "275"
+      - cell "-81"
+    - row "New York Rangers 1999 29 38 3 0.354 218 246 -28":
+      - cell "New York Rangers"
+      - cell "1999"
+      - cell "29"
+      - cell "38"
+      - cell "3"
+      - cell "0.354"
+      - cell "218"
+      - cell "246"
+      - cell "-28"
+    - row "New Jersey Devils 2000 48 19 3 0.585 295 195 100":
+      - cell "New Jersey Devils"
+      - cell "2000"
+      - cell "48"
+      - cell "19"
+      - cell "3"
+      - cell "0.585"
+      - cell "295"
+      - cell "195"
+      - cell "100"
+    - row "New York Islanders 2000 21 51 3 0.256 185 268 -83":
+      - cell "New York Islanders"
+      - cell "2000"
+      - cell "21"
+      - cell "51"
+      - cell "3"
+      - cell "0.256"
+      - cell "185"
+      - cell "268"
+      - cell "-83"
+    - row "New York Rangers 2000 33 43 1 0.402 250 290 -40":
+      - cell "New York Rangers"
+      - cell "2000"
+      - cell "33"
+      - cell "43"
+      - cell "1"
+      - cell "0.402"
+      - cell "250"
+      - cell "290"
+      - cell "-40"
+    - row "New Jersey Devils 2001 41 28 4 0.5 205 187 18":
+      - cell "New Jersey Devils"
+      - cell "2001"
+      - cell "41"
+      - cell "28"
+      - cell "4"
+      - cell "0.5"
+      - cell "205"
+      - cell "187"
+      - cell "18"
+    - row "New York Islanders 2001 42 28 4 0.512 239 220 19":
+      - cell "New York Islanders"
+      - cell "2001"
+      - cell "42"
+      - cell "28"
+      - cell "4"
+      - cell "0.512"
+      - cell "239"
+      - cell "220"
+      - cell "19"
+    - row "New York Rangers 2001 36 38 4 0.439 227 258 -31":
+      - cell "New York Rangers"
+      - cell "2001"
+      - cell "36"
+      - cell "38"
+      - cell "4"
+      - cell "0.439"
+      - cell "227"
+      - cell "258"
+      - cell "-31"
+    - row "New Jersey Devils 2002 46 20 6 0.561 216 166 50":
+      - cell "New Jersey Devils"
+      - cell "2002"
+      - cell "46"
+      - cell "20"
+      - cell "6"
+      - cell "0.561"
+      - cell "216"
+      - cell "166"
+      - cell "50"
+    - row "New York Islanders 2002 35 34 2 0.427 224 231 -7":
+      - cell "New York Islanders"
+      - cell "2002"
+      - cell "35"
+      - cell "34"
+      - cell "2"
+      - cell "0.427"
+      - cell "224"
+      - cell "231"
+      - cell "-7"
+    - row "New York Rangers 2002 32 36 4 0.39 210 231 -21":
+      - cell "New York Rangers"
+      - cell "2002"
+      - cell "32"
+      - cell "36"
+      - cell "4"
+      - cell "0.39"
+      - cell "210"
+      - cell "231"
+      - cell "-21"
+    - row "New Jersey Devils 2003 43 25 2 0.524 213 164 49":
+      - cell "New Jersey Devils"
+      - cell "2003"
+      - cell "43"
+      - cell "25"
+      - cell "2"
+      - cell "0.524"
+      - cell "213"
+      - cell "164"
+      - cell "49"
+    - row "New York Islanders 2003 38 29 4 0.463 237 210 27":
+      - cell "New York Islanders"
+      - cell "2003"
+      - cell "38"
+      - cell "29"
+      - cell "4"
+      - cell "0.463"
+      - cell "237"
+      - cell "210"
+      - cell "27"
+    - row "New York Rangers 2003 27 40 8 0.329 206 250 -44":
+      - cell "New York Rangers"
+      - cell "2003"
+      - cell "27"
+      - cell "40"
+      - cell "8"
+      - cell "0.329"
+      - cell "206"
+      - cell "250"
+      - cell "-44"
+    - row "New Jersey Devils 2005 46 27 9 0.561 242 229 13":
+      - cell "New Jersey Devils"
+      - cell "2005"
+      - cell "46"
+      - cell "27"
+      - cell "9"
+      - cell "0.561"
+      - cell "242"
+      - cell "229"
+      - cell "13"
+    - row "New York Islanders 2005 36 40 6 0.439 230 278 -48":
+      - cell "New York Islanders"
+      - cell "2005"
+      - cell "36"
+      - cell "40"
+      - cell "6"
+      - cell "0.439"
+      - cell "230"
+      - cell "278"
+      - cell "-48"
+    - row "New York Rangers 2005 44 26 12 0.537 257 215 42":
+      - cell "New York Rangers"
+      - cell "2005"
+      - cell "44"
+      - cell "26"
+      - cell "12"
+      - cell "0.537"
+      - cell "257"
+      - cell "215"
+      - cell "42"
+    - row "New Jersey Devils 2006 49 24 9 0.598 216 201 15":
+      - cell "New Jersey Devils"
+      - cell "2006"
+      - cell "49"
+      - cell "24"
+      - cell "9"
+      - cell "0.598"
+      - cell "216"
+      - cell "201"
+      - cell "15"
+    - row "New York Islanders 2006 40 30 12 0.488 248 240 8":
+      - cell "New York Islanders"
+      - cell "2006"
+      - cell "40"
+      - cell "30"
+      - cell "12"
+      - cell "0.488"
+      - cell "248"
+      - cell "240"
+      - cell "8"
+    - row "New York Rangers 2006 42 30 10 0.512 242 216 26":
+      - cell "New York Rangers"
+      - cell "2006"
+      - cell "42"
+      - cell "30"
+      - cell "10"
+      - cell "0.512"
+      - cell "242"
+      - cell "216"
+      - cell "26"
+    - row "New Jersey Devils 2007 46 29 7 0.561 206 197 9":
+      - cell "New Jersey Devils"
+      - cell "2007"
+      - cell "46"
+      - cell "29"
+      - cell "7"
+      - cell "0.561"
+      - cell "206"
+      - cell "197"
+      - cell "9"
+    - row "New York Islanders 2007 35 38 9 0.427 194 243 -49":
+      - cell "New York Islanders"
+      - cell "2007"
+      - cell "35"
+      - cell "38"
+      - cell "9"
+      - cell "0.427"
+      - cell "194"
+      - cell "243"
+      - cell "-49"
+- list:
+  - listitem:
+    - link "Previous":
+      - /url: /pages/forms/?page_num=1&q=new
+  - listitem:
+    - link "1":
+      - /url: /pages/forms/?page_num=1&q=new
+  - listitem:
+    - link "2":
+      - /url: /pages/forms/?page_num=2&q=new
+      - strong: "2"
+  - listitem:
+    - link "3":
+      - /url: /pages/forms/?page_num=3&q=new
+  - listitem:
+    - link "Next":
+      - /url: /pages/forms/?page_num=3&q=new
+- strong: Per Page
+- combobox:
+  - option "25" [selected]
+  - option "50"
+  - option "100"
+- text: Lessons and Videos © Hartley Brody 2023

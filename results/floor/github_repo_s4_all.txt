@@ -1,0 +1,26 @@
+# page https://github.com/microsoft/playwright
+main
+ nav Repository
+  ul
+   li
+    a Code
+     @/microsoft/playwright
+   li
+    a Issues (44)
+     @/microsoft/playwright/issues
+   li
+    a Pull requests (28)
+     @/microsoft/playwright/pulls
+   li
+    a Actions
+     @/microsoft/playwright/actions
+   li
+    a Security and quality
+     @/microsoft/playwright/security
+   li
+    a Insights
+     @/microsoft/playwright/insights
+ h Latest commit [level=2]
+ a commits by yury-s
+  @/microsoft/playwright/commits?author=yury-s
+  Yury Semikhatsky (yury-s)

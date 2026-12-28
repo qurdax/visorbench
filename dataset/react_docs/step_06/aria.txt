@@ -1,0 +1,336 @@
+- navigation:
+  - link "React":
+    - /url: /
+    - img
+    - text: React
+  - link "v19.3":
+    - /url: /versions
+  - button "Search ⌘ K":
+    - img
+    - text: Search ⌘ K
+  - link "Learn":
+    - /url: /learn
+  - link "Reference":
+    - /url: /reference/react
+  - link "Community":
+    - /url: /community
+  - link "Blog":
+    - /url: /blog
+  - button "Use Dark Mode":
+    - img
+  - link "Translations":
+    - /url: /community/translations
+    - img
+  - link "Open on GitHub":
+    - /url: https://github.com/react/react/releases
+    - img
+- complementary:
+  - navigation:
+    - list:
+      - heading "react@19.3" [level=3]
+      - listitem:
+        - link "Overview":
+          - /url: /reference/react
+      - listitem:
+        - link "Hooks":
+          - /url: /reference/react/hooks
+          - text: Hooks
+          - img
+      - listitem:
+        - link "Components":
+          - /url: /reference/react/components
+          - text: Components
+          - img
+      - listitem:
+        - link "APIs":
+          - /url: /reference/react/apis
+          - text: APIs
+          - img
+      - separator
+      - heading "react-dom@19.3" [level=3]
+      - listitem:
+        - link "Hooks":
+          - /url: /reference/react-dom/hooks
+          - text: Hooks
+          - img
+      - listitem:
+        - link "Components":
+          - /url: /reference/react-dom/components
+          - text: Components
+          - img
+      - listitem:
+        - link "APIs":
+          - /url: /reference/react-dom
+          - text: APIs
+          - img
+      - listitem:
+        - link "Client APIs":
+          - /url: /reference/react-dom/client
+          - text: Client APIs
+          - img
+      - listitem:
+        - link "Server APIs":
+          - /url: /reference/react-dom/server
+          - text: Server APIs
+          - img
+      - listitem:
+        - link "Static APIs":
+          - /url: /reference/react-dom/static
+          - text: Static APIs
+          - img
+      - separator
+      - heading "React Compiler" [level=3]
+      - listitem:
+        - link "Configuration":
+          - /url: /reference/react-compiler/configuration
+          - text: Configuration
+          - img
+      - listitem:
+        - link "Directives":
+          - /url: /reference/react-compiler/directives
+          - text: Directives
+          - img
+      - listitem:
+        - link "Compiling Libraries":
+          - /url: /reference/react-compiler/compiling-libraries
+      - separator
+      - heading "React DevTools" [level=3]
+      - listitem:
+        - link "React Performance tracks":
+          - /url: /reference/dev-tools/react-performance-tracks
+      - listitem:
+        - link "React DevTools for agents - This feature is available in the latest Experimental version of React":
+          - /url: /reference/dev-tools/react-devtools-cdt-mcp
+          - text: React DevTools for agents
+          - img "- This feature is available in the latest Experimental version of React"
+      - separator
+      - heading "eslint-plugin-react-hooks" [level=3]
+      - listitem:
+        - link "Lints":
+          - /url: /reference/eslint-plugin-react-hooks
+          - text: Lints
+          - img
+      - separator
+      - heading "Rules of React" [level=3]
+      - listitem:
+        - link "Overview":
+          - /url: /reference/rules
+          - text: Overview
+          - img
+      - separator
+      - heading "React Server Components" [level=3]
+      - listitem:
+        - link "Server Components":
+          - /url: /reference/rsc/server-components
+      - listitem:
+        - link "Server Functions":
+          - /url: /reference/rsc/server-functions
+      - listitem:
+        - link "Directives":
+          - /url: /reference/rsc/directives
+          - text: Directives
+          - img
+      - separator
+      - heading "Legacy APIs" [level=3]
+      - listitem:
+        - link "Legacy React APIs":
+          - /url: /reference/react/legacy
+          - text: Legacy React APIs
+          - img
+- main:
+  - article:
+    - link "API Reference":
+      - /url: /reference/react
+    - img
+    - button "Copy page":
+      - img
+      - text: Copy page
+    - heading "React Reference Overview" [level=1]
+    - paragraph:
+      - text: This section provides detailed reference documentation for working with React. For an introduction to React, please visit the
+      - link "Learn":
+        - /url: /learn
+      - text: section.
+    - paragraph: "The React reference documentation is broken down into functional subsections:"
+    - heading "React Link for React" [level=2]:
+      - text: React
+      - link "Link for React":
+        - /url: "#react"
+    - paragraph: "Programmatic React features:"
+    - list:
+      - listitem:
+        - link "Hooks":
+          - /url: /reference/react/hooks
+        - text: "- Use different React features from your components."
+      - listitem:
+        - link "Components":
+          - /url: /reference/react/components
+        - text: "- Built-in components that you can use in your JSX."
+      - listitem:
+        - link "APIs":
+          - /url: /reference/react/apis
+        - text: "- APIs that are useful for defining components."
+      - listitem:
+        - link "Directives":
+          - /url: /reference/rsc/directives
+        - text: "- Provide instructions to bundlers compatible with React Server Components."
+    - heading "React DOM Link for React DOM" [level=2]:
+      - text: React DOM
+      - link "Link for React DOM":
+        - /url: "#react-dom"
+    - paragraph: "React DOM contains features that are only supported for web applications (which run in the browser DOM environment). This section is broken into the following:"
+    - list:
+      - listitem:
+        - link "Hooks":
+          - /url: /reference/react-dom/hooks
+        - text: "- Hooks for web applications which run in the browser DOM environment."
+      - listitem:
+        - link "Components":
+          - /url: /reference/react-dom/components
+        - text: "- React supports all of the browser built-in HTML and SVG components."
+      - listitem:
+        - link "APIs":
+          - /url: /reference/react-dom
+        - text: "- The"
+        - code: react-dom
+        - text: package contains methods supported only in web applications.
+      - listitem:
+        - link "Client APIs":
+          - /url: /reference/react-dom/client
+        - text: "- The"
+        - code: react-dom/client
+        - text: APIs let you render React components on the client (in the browser).
+      - listitem:
+        - link "Server APIs":
+          - /url: /reference/react-dom/server
+        - text: "- The"
+        - code: react-dom/server
+        - text: APIs let you render React components to HTML on the server.
+      - listitem:
+        - link "Static APIs":
+          - /url: /reference/react-dom/static
+        - text: "- The"
+        - code: react-dom/static
+        - text: APIs let you generate static HTML for React components.
+    - heading "React Compiler Link for React Compiler" [level=2]:
+      - text: React Compiler
+      - link "Link for React Compiler":
+        - /url: "#react-compiler"
+    - paragraph: "The React Compiler is a build-time optimization tool that automatically memoizes your React components and values:"
+    - list:
+      - listitem:
+        - link "Configuration":
+          - /url: /reference/react-compiler/configuration
+        - text: "- Configuration options for React Compiler."
+      - listitem:
+        - link "Directives":
+          - /url: /reference/react-compiler/directives
+        - text: "- Function-level directives to control compilation."
+      - listitem:
+        - link "Compiling Libraries":
+          - /url: /reference/react-compiler/compiling-libraries
+        - text: "- Guide for shipping pre-compiled library code."
+    - heading "ESLint Plugin React Hooks Link for ESLint Plugin React Hooks" [level=2]:
+      - text: ESLint Plugin React Hooks
+      - link "Link for ESLint Plugin React Hooks":
+        - /url: "#eslint-plugin-react-hooks"
+    - paragraph:
+      - text: The
+      - link "ESLint plugin for React Hooks":
+        - /url: /reference/eslint-plugin-react-hooks
+      - text: "helps enforce the Rules of React:"
+    - list:
+      - listitem:
+        - link "Lints":
+          - /url: /reference/eslint-plugin-react-hooks
+        - text: "- Detailed documentation for each lint with examples."
+    - heading "Rules of React Link for Rules of React" [level=2]:
+      - text: Rules of React
+      - link "Link for Rules of React":
+        - /url: "#rules-of-react"
+    - paragraph: "React has idioms — or rules — for how to express patterns in a way that is easy to understand and yields high-quality applications:"
+    - list:
+      - listitem:
+        - link "Components and Hooks must be pure":
+          - /url: /reference/rules/components-and-hooks-must-be-pure
+        - text: – Purity makes your code easier to understand, debug, and allows React to automatically optimize your components and hooks correctly.
+      - listitem:
+        - link "React calls Components and Hooks":
+          - /url: /reference/rules/react-calls-components-and-hooks
+        - text: – React is responsible for rendering components and hooks when necessary to optimize the user experience.
+      - listitem:
+        - link "Rules of Hooks":
+          - /url: /reference/rules/rules-of-hooks
+        - text: – Hooks are defined using JavaScript functions, but they represent a special type of reusable UI logic with restrictions on where they can be called.
+    - heading "Legacy APIs Link for Legacy APIs" [level=2]:
+      - text: Legacy APIs
+      - link "Link for Legacy APIs":
+        - /url: "#legacy-apis"
+    - list:
+      - listitem:
+        - link "Legacy APIs":
+          - /url: /reference/react/legacy
+        - text: "- Exported from the"
+        - code: react
+        - text: package, but not recommended for use in newly written code.
+    - link "Next Hooks":
+      - /url: /reference/react/hooks
+      - img
+      - text: Next Hooks
+  - separator
+  - link "Meta Open Source":
+    - /url: https://opensource.fb.com/
+    - img
+  - text: Copyright © Meta Platforms, Inc uwu?
+  - link "Learn React":
+    - /url: /learn
+  - link "Quick Start":
+    - /url: /learn
+  - link "Installation":
+    - /url: /learn/installation
+  - link "Describing the UI":
+    - /url: /learn/describing-the-ui
+  - link "Adding Interactivity":
+    - /url: /learn/adding-interactivity
+  - link "Managing State":
+    - /url: /learn/managing-state
+  - link "Escape Hatches":
+    - /url: /learn/escape-hatches
+  - link "API Reference":
+    - /url: /reference/react
+  - link "React APIs":
+    - /url: /reference/react
+  - link "React DOM APIs":
+    - /url: /reference/react-dom
+  - link "Community":
+    - /url: /community
+  - link "Code of Conduct":
+    - /url: https://github.com/react/react/blob/main/CODE_OF_CONDUCT.md
+  - link "Meet the Team":
+    - /url: /community/team
+  - link "Docs Contributors":
+    - /url: /community/docs-contributors
+  - link "Acknowledgements":
+    - /url: /community/acknowledgements
+  - text: More
+  - link "Blog":
+    - /url: /blog
+  - link "React Native":
+    - /url: https://reactnative.dev/
+  - link "Privacy":
+    - /url: https://opensource.facebook.com/legal/privacy
+  - link "Terms":
+    - /url: https://opensource.fb.com/legal/terms/
+  - link "React on Facebook":
+    - /url: https://www.facebook.com/react
+    - img
+  - link "React on Twitter":
+    - /url: https://twitter.com/reactjs
+    - img
+  - link "React on Bluesky":
+    - /url: https://bsky.app/profile/react.dev
+    - img "Bluesky"
+  - link "React on Github":
+    - /url: https://github.com/react/react
+    - img
+- alert: React Reference Overview – React

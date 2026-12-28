@@ -1,0 +1,976 @@
+- table:
+  - rowgroup:
+    - row "Hacker Newsnew | past | comments | ask | show | jobs | submit login":
+      - cell "Hacker Newsnew | past | comments | ask | show | jobs | submit login":
+        - table:
+          - rowgroup:
+            - row "Hacker Newsnew | past | comments | ask | show | jobs | submit login":
+              - cell:
+                - link:
+                  - /url: https://news.ycombinator.com
+                  - img
+              - cell "Hacker Newsnew | past | comments | ask | show | jobs | submit":
+                - link "Hacker News":
+                  - /url: news
+                - link "new":
+                  - /url: newest
+                - text: "|"
+                - link "past":
+                  - /url: front
+                - text: "|"
+                - link "comments":
+                  - /url: newcomments
+                - text: "|"
+                - link "ask":
+                  - /url: ask
+                - text: "|"
+                - link "show":
+                  - /url: show
+                - text: "|"
+                - link "jobs":
+                  - /url: jobs
+                - text: "|"
+                - link "submit":
+                  - /url: submit
+              - cell "login":
+                - link "login":
+                  - /url: login?goto=newest
+    - row
+    - row:
+      - cell:
+        - table:
+          - rowgroup:
+            - 'row "1. upvote AV1 vs. AV2: Which Video Codec Should You Use in 2026? (red5.net)"':
+              - cell "1."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541873&how=up&goto=newest
+              - 'cell "AV1 vs. AV2: Which Video Codec Should You Use in 2026? (red5.net)"':
+                - 'link "AV1 vs. AV2: Which Video Codec Should You Use in 2026?"':
+                  - /url: https://www.red5.net/blog/av1-vs-av2/
+                - text: (
+                - link "red5.net":
+                  - /url: from?site=red5.net
+                - text: )
+            - row "1 point by mondainx 0 minutes ago | hide | past | discuss":
+              - cell
+              - cell "1 point by mondainx 0 minutes ago | hide | past | discuss":
+                - text: 1 point by
+                - link "mondainx":
+                  - /url: user?id=mondainx
+                - link "0 minutes ago":
+                  - /url: item?id=50541873
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541873&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=AV1%20vs.%20AV2%3A%20Which%20Video%20Codec%20Should%20You%20Use%20in%202026%3F&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "discuss":
+                  - /url: item?id=50541873
+            - row
+            - row "2. upvote How are large companies not ripshit about the frontier labs?":
+              - cell "2."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541857&how=up&goto=newest
+              - cell "How are large companies not ripshit about the frontier labs?":
+                - link "How are large companies not ripshit about the frontier labs?":
+                  - /url: item?id=50541857
+            - row "2 points by siraris 2 minutes ago | hide | past | discuss":
+              - cell
+              - cell "2 points by siraris 2 minutes ago | hide | past | discuss":
+                - text: 2 points by
+                - link "siraris":
+                  - /url: user?id=siraris
+                - link "2 minutes ago":
+                  - /url: item?id=50541857
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541857&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=How%20are%20large%20companies%20not%20ripshit%20about%20the%20frontier%20labs%3F&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "discuss":
+                  - /url: item?id=50541857
+            - row
+            - row "3. upvote Skill Studio (verified-skill.com)":
+              - cell "3."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541846&how=up&goto=newest
+              - cell "Skill Studio (verified-skill.com)":
+                - link "Skill Studio":
+                  - /url: https://verified-skill.com/desktop
+                - text: (
+                - link "verified-skill.com":
+                  - /url: from?site=verified-skill.com
+                - text: )
+            - row "1 point by handfuloflight 3 minutes ago | hide | past | discuss":
+              - cell
+              - cell "1 point by handfuloflight 3 minutes ago | hide | past | discuss":
+                - text: 1 point by
+                - link "handfuloflight":
+                  - /url: user?id=handfuloflight
+                - link "3 minutes ago":
+                  - /url: item?id=50541846
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541846&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=Skill%20Studio&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "discuss":
+                  - /url: item?id=50541846
+            - row
+            - row "4. upvote Skills Desktop (skills-desktop.vercel.app)":
+              - cell "4."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541837&how=up&goto=newest
+              - cell "Skills Desktop (skills-desktop.vercel.app)":
+                - link "Skills Desktop":
+                  - /url: https://skills-desktop.vercel.app/
+                - text: (
+                - link "skills-desktop.vercel.app":
+                  - /url: from?site=skills-desktop.vercel.app
+                - text: )
+            - row "1 point by handfuloflight 5 minutes ago | hide | past | discuss":
+              - cell
+              - cell "1 point by handfuloflight 5 minutes ago | hide | past | discuss":
+                - text: 1 point by
+                - link "handfuloflight":
+                  - /url: user?id=handfuloflight
+                - link "5 minutes ago":
+                  - /url: item?id=50541837
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541837&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=Skills%20Desktop&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "discuss":
+                  - /url: item?id=50541837
+            - row
+            - 'row "5. upvote Show HN: Motif, a tracker thin enough to be a sticker (motif.blog)"':
+              - cell "5."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541835&how=up&goto=newest
+              - 'cell "Show HN: Motif, a tracker thin enough to be a sticker (motif.blog)"':
+                - 'link "Show HN: Motif, a tracker thin enough to be a sticker"':
+                  - /url: https://motif.blog
+                - text: (
+                - link "motif.blog":
+                  - /url: from?site=motif.blog
+                - text: )
+            - row "1 point by prashaant 5 minutes ago | hide | past | discuss":
+              - cell
+              - cell "1 point by prashaant 5 minutes ago | hide | past | discuss":
+                - text: 1 point by
+                - link "prashaant":
+                  - /url: user?id=prashaant
+                - link "5 minutes ago":
+                  - /url: item?id=50541835
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541835&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=Show%20HN%3A%20Motif%2C%20a%20tracker%20thin%20enough%20to%20be%20a%20sticker&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "discuss":
+                  - /url: item?id=50541835
+            - row
+            - row "6. upvote The Part About the Machines (thepointmag.com)":
+              - cell "6."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541825&how=up&goto=newest
+              - cell "The Part About the Machines (thepointmag.com)":
+                - link "The Part About the Machines":
+                  - /url: https://thepointmag.com/examined-life/the-part-about-the-machines/
+                - text: (
+                - link "thepointmag.com":
+                  - /url: from?site=thepointmag.com
+                - text: )
+            - row "1 point by _delirium 6 minutes ago | hide | past | discuss":
+              - cell
+              - cell "1 point by _delirium 6 minutes ago | hide | past | discuss":
+                - text: 1 point by
+                - link "_delirium":
+                  - /url: user?id=_delirium
+                - link "6 minutes ago":
+                  - /url: item?id=50541825
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541825&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=The%20Part%20About%20the%20Machines&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "discuss":
+                  - /url: item?id=50541825
+            - row
+            - 'row "7. upvote Java4Shell (CVE-2026-114938): RCE in the OpenJDK Base64 decoder (mikiri.ai)"':
+              - cell "7."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541820&how=up&goto=newest
+              - 'cell "Java4Shell (CVE-2026-114938): RCE in the OpenJDK Base64 decoder (mikiri.ai)"':
+                - 'link "Java4Shell (CVE-2026-114938): RCE in the OpenJDK Base64 decoder"':
+                  - /url: https://mikiri.ai/attack-scenarios/java4shell/
+                - text: (
+                - link "mikiri.ai":
+                  - /url: from?site=mikiri.ai
+                - text: )
+            - row "1 point by srodionov 6 minutes ago | hide | past | 1 comment":
+              - cell
+              - cell "1 point by srodionov 6 minutes ago | hide | past | 1 comment":
+                - text: 1 point by
+                - link "srodionov":
+                  - /url: user?id=srodionov
+                - link "6 minutes ago":
+                  - /url: item?id=50541820
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541820&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=Java4Shell%20%28CVE-2026-114938%29%3A%20RCE%20in%20the%20OpenJDK%20Base64%20decoder&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "1 comment":
+                  - /url: item?id=50541820
+            - row
+            - row "8. upvote Attackers Used Optimizely to A/B Test Malware on Top Websites (krebsonsecurity.com)":
+              - cell "8."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541796&how=up&goto=newest
+              - cell "Attackers Used Optimizely to A/B Test Malware on Top Websites (krebsonsecurity.com)":
+                - link "Attackers Used Optimizely to A/B Test Malware on Top Websites":
+                  - /url: https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/
+                - text: (
+                - link "krebsonsecurity.com":
+                  - /url: from?site=krebsonsecurity.com
+                - text: )
+            - row "1 point by chmaynard 11 minutes ago | hide | past | discuss":
+              - cell
+              - cell "1 point by chmaynard 11 minutes ago | hide | past | discuss":
+                - text: 1 point by
+                - link "chmaynard":
+                  - /url: user?id=chmaynard
+                - link "11 minutes ago":
+                  - /url: item?id=50541796
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541796&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=Attackers%20Used%20Optimizely%20to%20A%2FB%20Test%20Malware%20on%20Top%20Websites&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "discuss":
+                  - /url: item?id=50541796
+            - row
+            - row "9. upvote Why is Gemini 4 Carbon taking so long? (kernel.dev)":
+              - cell "9."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541790&how=up&goto=newest
+              - cell "Why is Gemini 4 Carbon taking so long? (kernel.dev)":
+                - link "Why is Gemini 4 Carbon taking so long?":
+                  - /url: https://kernel.dev/blog/why-is-gemini-4-carbon-taking-so-long/
+                - text: (
+                - link "kernel.dev":
+                  - /url: from?site=kernel.dev
+                - text: )
+            - row "1 point by deenadz 12 minutes ago | hide | past | discuss":
+              - cell
+              - cell "1 point by deenadz 12 minutes ago | hide | past | discuss":
+                - text: 1 point by
+                - link "deenadz":
+                  - /url: user?id=deenadz
+                - link "12 minutes ago":
+                  - /url: item?id=50541790
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541790&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=Why%20is%20Gemini%204%20Carbon%20taking%20so%20long%3F&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "discuss":
+                  - /url: item?id=50541790
+            - row
+            - row "10. upvote Building Lego Machines to Destroy Tall Lego Towers (2024) (kottke.org)":
+              - cell "10."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541774&how=up&goto=newest
+              - cell "Building Lego Machines to Destroy Tall Lego Towers (2024) (kottke.org)":
+                - link "Building Lego Machines to Destroy Tall Lego Towers (2024)":
+                  - /url: https://kottke.org/24/07/building-lego-machines-to-destroy-tall-lego-towers
+                - text: (
+                - link "kottke.org":
+                  - /url: from?site=kottke.org
+                - text: )
+            - row "2 points by sammatilda 15 minutes ago | hide | past | discuss":
+              - cell
+              - cell "2 points by sammatilda 15 minutes ago | hide | past | discuss":
+                - text: 2 points by
+                - link "sammatilda":
+                  - /url: user?id=sammatilda
+                - link "15 minutes ago":
+                  - /url: item?id=50541774
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541774&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=Building%20Lego%20Machines%20to%20Destroy%20Tall%20Lego%20Towers&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "discuss":
+                  - /url: item?id=50541774
+            - row
+            - row "11. upvote Measuring Alignment Eval Tells (metr.org)":
+              - cell "11."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541758&how=up&goto=newest
+              - cell "Measuring Alignment Eval Tells (metr.org)":
+                - link "Measuring Alignment Eval Tells":
+                  - /url: https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells/
+                - text: (
+                - link "metr.org":
+                  - /url: from?site=metr.org
+                - text: )
+            - row "1 point by gmays 18 minutes ago | hide | past | discuss":
+              - cell
+              - cell "1 point by gmays 18 minutes ago | hide | past | discuss":
+                - text: 1 point by
+                - link "gmays":
+                  - /url: user?id=gmays
+                - link "18 minutes ago":
+                  - /url: item?id=50541758
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541758&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=Measuring%20Alignment%20Eval%20Tells&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "discuss":
+                  - /url: item?id=50541758
+            - row
+            - row "12. upvote A.I.'S People-Pleasing Problem (nytimes.com)":
+              - cell "12."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541755&how=up&goto=newest
+              - cell "A.I.'S People-Pleasing Problem (nytimes.com)":
+                - link "A.I.'S People-Pleasing Problem":
+                  - /url: https://www.nytimes.com/2026/11/17/climate/climate-chatbots-people-pleasers.html
+                - text: (
+                - link "nytimes.com":
+                  - /url: from?site=nytimes.com
+                - text: )
+            - row "1 point by gumby 19 minutes ago | hide | past | 1 comment":
+              - cell
+              - cell "1 point by gumby 19 minutes ago | hide | past | 1 comment":
+                - text: 1 point by
+                - link "gumby":
+                  - /url: user?id=gumby
+                - link "19 minutes ago":
+                  - /url: item?id=50541755
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541755&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=A.I.%27S%20People-Pleasing%20Problem&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "1 comment":
+                  - /url: item?id=50541755
+            - row
+            - row "13. upvote How \"Independent\" AI Safety Groups Are Pumping redacted IPO – Internet of Bugs (youtube.com)":
+              - cell "13."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541738&how=up&goto=newest
+              - cell "How \"Independent\" AI Safety Groups Are Pumping redacted IPO – Internet of Bugs (youtube.com)":
+                - link "How \"Independent\" AI Safety Groups Are Pumping redacted IPO – Internet of Bugs":
+                  - /url: https://www.youtube.com/watch?v=pyRG_5dCrfg
+                - text: (
+                - link "youtube.com":
+                  - /url: from?site=youtube.com
+                - text: )
+            - row "3 points by agnosticmantis 21 minutes ago | hide | past | discuss":
+              - cell
+              - cell "3 points by agnosticmantis 21 minutes ago | hide | past | discuss":
+                - text: 3 points by
+                - link "agnosticmantis":
+                  - /url: user?id=agnosticmantis
+                - link "21 minutes ago":
+                  - /url: item?id=50541738
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541738&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=How%20%22Independent%22%20AI%20Safety%20Groups%20Are%20Pumping%20redacted%20IPO%20%E2%80%93%20Internet%20of%20Bugs&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "discuss":
+                  - /url: item?id=50541738
+            - row
+            - 'row "14. upvote Show HN: Recycle old hw HP Laserjet 1005 driver for Windows 11 x64 with Codex (github.com/hernandp)"':
+              - cell "14."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541736&how=up&goto=newest
+              - 'cell "Show HN: Recycle old hw HP Laserjet 1005 driver for Windows 11 x64 with Codex (github.com/hernandp)"':
+                - 'link "Show HN: Recycle old hw HP Laserjet 1005 driver for Windows 11 x64 with Codex"':
+                  - /url: https://github.com/hernandp/OpenHPZJS1005-x64-drv
+                - text: (
+                - link "github.com/hernandp":
+                  - /url: from?site=github.com/hernandp
+                - text: )
+            - row "2 points by hernandipietro 22 minutes ago | hide | past | discuss":
+              - cell
+              - cell "2 points by hernandipietro 22 minutes ago | hide | past | discuss":
+                - text: 2 points by
+                - link "hernandipietro":
+                  - /url: user?id=hernandipietro
+                - link "22 minutes ago":
+                  - /url: item?id=50541736
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541736&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=Show%20HN%3A%20Recycle%20old%20hw%20HP%20Laserjet%201005%20driver%20for%20Windows%2011%20x64%20with%20Codex&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "discuss":
+                  - /url: item?id=50541736
+            - row
+            - 'row "15. upvote Provisioning Networks for AI Supercomputers: A Trace-Driven Study of Performance (arxiv.org)"':
+              - cell "15."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541732&how=up&goto=newest
+              - 'cell "Provisioning Networks for AI Supercomputers: A Trace-Driven Study of Performance (arxiv.org)"':
+                - 'link "Provisioning Networks for AI Supercomputers: A Trace-Driven Study of Performance"':
+                  - /url: https://arxiv.org/abs/2610.41700
+                - text: (
+                - link "arxiv.org":
+                  - /url: from?site=arxiv.org
+                - text: )
+            - row "2 points by matt_d 23 minutes ago | hide | past | discuss":
+              - cell
+              - cell "2 points by matt_d 23 minutes ago | hide | past | discuss":
+                - text: 2 points by
+                - link "matt_d":
+                  - /url: user?id=matt_d
+                - link "23 minutes ago":
+                  - /url: item?id=50541732
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541732&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=Provisioning%20Networks%20for%20AI%20Supercomputers%3A%20A%20Trace-Driven%20Study%20of%20Performance&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "discuss":
+                  - /url: item?id=50541732
+            - row
+            - 'row "16. upvote Show HN: Project badges to show LLM preferences (agentsp.lease)"':
+              - cell "16."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541729&how=up&goto=newest
+              - 'cell "Show HN: Project badges to show LLM preferences (agentsp.lease)"':
+                - 'link "Show HN: Project badges to show LLM preferences"':
+                  - /url: https://agentsp.lease/
+                - text: (
+                - link "agentsp.lease":
+                  - /url: from?site=agentsp.lease
+                - text: )
+            - row "3 points by jmhobbs 23 minutes ago | hide | past | discuss":
+              - cell
+              - cell "3 points by jmhobbs 23 minutes ago | hide | past | discuss":
+                - text: 3 points by
+                - link "jmhobbs":
+                  - /url: user?id=jmhobbs
+                - link "23 minutes ago":
+                  - /url: item?id=50541729
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541729&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=Show%20HN%3A%20Project%20badges%20to%20show%20LLM%20preferences&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "discuss":
+                  - /url: item?id=50541729
+            - row
+            - row "17. upvote The Median Isn't the Message [pdf] (umass.edu)":
+              - cell "17."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541714&how=up&goto=newest
+              - cell "The Median Isn't the Message [pdf] (umass.edu)":
+                - link "The Median Isn't the Message [pdf]":
+                  - /url: https://people.umass.edu/biep540w/pdf/Stephen%20Jay%20Gould.pdf
+                - text: (
+                - link "umass.edu":
+                  - /url: from?site=umass.edu
+                - text: )
+            - row "3 points by hiohio 27 minutes ago | hide | past | discuss":
+              - cell
+              - cell "3 points by hiohio 27 minutes ago | hide | past | discuss":
+                - text: 3 points by
+                - link "hiohio":
+                  - /url: user?id=hiohio
+                - link "27 minutes ago":
+                  - /url: item?id=50541714
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541714&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=The%20Median%20Isn%27t%20the%20Message&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "discuss":
+                  - /url: item?id=50541714
+            - row
+            - row "18. upvote Red5 Brings Distance Independence to the Revolution in Live Production (red5.net)":
+              - cell "18."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541695&how=up&goto=newest
+              - cell "Red5 Brings Distance Independence to the Revolution in Live Production (red5.net)":
+                - link "Red5 Brings Distance Independence to the Revolution in Live Production":
+                  - /url: https://www.red5.net/blog/red5-brings-distance-independence-to-the-revolution-in-live-production/
+                - text: (
+                - link "red5.net":
+                  - /url: from?site=red5.net
+                - text: )
+            - row "3 points by mondainx 29 minutes ago | hide | past | discuss":
+              - cell
+              - cell "3 points by mondainx 29 minutes ago | hide | past | discuss":
+                - text: 3 points by
+                - link "mondainx":
+                  - /url: user?id=mondainx
+                - link "29 minutes ago":
+                  - /url: item?id=50541695
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541695&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=Red5%20Brings%20Distance%20Independence%20to%20the%20Revolution%20in%20Live%20Production&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "discuss":
+                  - /url: item?id=50541695
+            - row
+            - row "19. upvote How Warp Speed Works (2023) (howstuffworks.com)":
+              - cell "19."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541665&how=up&goto=newest
+              - cell "How Warp Speed Works (2023) (howstuffworks.com)":
+                - link "How Warp Speed Works (2023)":
+                  - /url: https://science.howstuffworks.com/warp-speed.htm
+                - text: (
+                - link "howstuffworks.com":
+                  - /url: from?site=howstuffworks.com
+                - text: )
+            - row "3 points by NaOH 32 minutes ago | hide | past | discuss":
+              - cell
+              - cell "3 points by NaOH 32 minutes ago | hide | past | discuss":
+                - text: 3 points by
+                - link "NaOH":
+                  - /url: user?id=NaOH
+                - link "32 minutes ago":
+                  - /url: item?id=50541665
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541665&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=How%20Warp%20Speed%20Works&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "discuss":
+                  - /url: item?id=50541665
+            - row
+            - row "20. upvote Car T-cell therapy shows promise in patients with multiple myeloma (massgeneralbrigham.org)":
+              - cell "20."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541656&how=up&goto=newest
+              - cell "Car T-cell therapy shows promise in patients with multiple myeloma (massgeneralbrigham.org)":
+                - link "Car T-cell therapy shows promise in patients with multiple myeloma":
+                  - /url: https://news.massgeneralbrigham.org/en/dual-targeted-car-t-cell-therapy-for-treatment-resistant-multiple-myeloma
+                - text: (
+                - link "massgeneralbrigham.org":
+                  - /url: from?site=massgeneralbrigham.org
+                - text: )
+            - row "3 points by geox 33 minutes ago | hide | past | discuss":
+              - cell
+              - cell "3 points by geox 33 minutes ago | hide | past | discuss":
+                - text: 3 points by
+                - link "geox":
+                  - /url: user?id=geox
+                - link "33 minutes ago":
+                  - /url: item?id=50541656
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541656&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=Car%20T-cell%20therapy%20shows%20promise%20in%20patients%20with%20multiple%20myeloma&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "discuss":
+                  - /url: item?id=50541656
+            - row
+            - row "21. upvote Top Command and Control (C2) with a Beacon for macOS (medium.com/nukeratframework)":
+              - cell "21."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541634&how=up&goto=newest
+              - cell "Top Command and Control (C2) with a Beacon for macOS (medium.com/nukeratframework)":
+                - link "Top Command and Control (C2) with a Beacon for macOS":
+                  - /url: https://medium.com/@nukeratframework/top-5-command-control-c2-with-a-beacon-for-macos-4e6f88a6225f
+                - text: (
+                - link "medium.com/nukeratframework":
+                  - /url: from?site=medium.com/nukeratframework
+                - text: )
+            - row "2 points by JohnTheTitor 37 minutes ago | hide | past | discuss":
+              - cell
+              - cell "2 points by JohnTheTitor 37 minutes ago | hide | past | discuss":
+                - text: 2 points by
+                - link "JohnTheTitor":
+                  - /url: user?id=JohnTheTitor
+                - link "37 minutes ago":
+                  - /url: item?id=50541634
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541634&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=Top%20Command%20and%20Control%20%28C2%29%20with%20a%20Beacon%20for%20macOS&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "discuss":
+                  - /url: item?id=50541634
+            - row
+            - row "22. upvote redacted was trained on protein sequences at scale (xinmingtu.cn)":
+              - cell "22."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541619&how=up&goto=newest
+              - cell "redacted was trained on protein sequences at scale (xinmingtu.cn)":
+                - link "redacted was trained on protein sequences at scale":
+                  - /url: http://xinmingtu.cn/blog/2026/redacted-opus-5-5-protein-sequences/
+                - text: (
+                - link "xinmingtu.cn":
+                  - /url: from?site=xinmingtu.cn
+                - text: )
+            - row "3 points by gmays 39 minutes ago | hide | past | discuss":
+              - cell
+              - cell "3 points by gmays 39 minutes ago | hide | past | discuss":
+                - text: 3 points by
+                - link "gmays":
+                  - /url: user?id=gmays
+                - link "39 minutes ago":
+                  - /url: item?id=50541619
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541619&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=redacted%20was%20trained%20on%20protein%20sequences%20at%20scale&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "discuss":
+                  - /url: item?id=50541619
+            - row
+            - 'row "23. upvote Lampin'' #1: Let There Be Light (yakshed.com)"':
+              - cell "23."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541616&how=up&goto=newest
+              - 'cell "Lampin'' #1: Let There Be Light (yakshed.com)"':
+                - 'link "Lampin'' #1: Let There Be Light"':
+                  - /url: https://yakshed.com/lamp/
+                - text: (
+                - link "yakshed.com":
+                  - /url: from?site=yakshed.com
+                - text: )
+            - row "3 points by gregsadetsky 39 minutes ago | hide | past | discuss":
+              - cell
+              - cell "3 points by gregsadetsky 39 minutes ago | hide | past | discuss":
+                - text: 3 points by
+                - link "gregsadetsky":
+                  - /url: user?id=gregsadetsky
+                - link "39 minutes ago":
+                  - /url: item?id=50541616
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541616&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=Lampin%27%20%231%3A%20Let%20There%20Be%20Light&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "discuss":
+                  - /url: item?id=50541616
+            - row
+            - row "24. upvote Climate change is making some African deserts greener (economist.com)":
+              - cell "24."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541613&how=up&goto=newest
+              - cell "Climate change is making some African deserts greener (economist.com)":
+                - link "Climate change is making some African deserts greener":
+                  - /url: https://www.economist.com/middle-east-and-africa/2026/11/17/climate-change-is-making-some-african-deserts-greener
+                - text: (
+                - link "economist.com":
+                  - /url: from?site=economist.com
+                - text: )
+            - row "7 points by andsoitis 39 minutes ago | hide | past | 1 comment":
+              - cell
+              - cell "7 points by andsoitis 39 minutes ago | hide | past | 1 comment":
+                - text: 7 points by
+                - link "andsoitis":
+                  - /url: user?id=andsoitis
+                - link "39 minutes ago":
+                  - /url: item?id=50541613
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541613&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=Climate%20change%20is%20making%20some%20African%20deserts%20greener&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "1 comment":
+                  - /url: item?id=50541613
+            - row
+            - row "25. upvote What-when-how – In Depth Tutorials and Information (archive.org)":
+              - cell "25."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541586&how=up&goto=newest
+              - cell "What-when-how – In Depth Tutorials and Information (archive.org)":
+                - link "What-when-how – In Depth Tutorials and Information":
+                  - /url: https://web.archive.org/web/20240301024646/https://what-when-how.com/
+                - text: (
+                - link "archive.org":
+                  - /url: from?site=archive.org
+                - text: )
+            - row "2 points by ankitg12 44 minutes ago | hide | past | discuss":
+              - cell
+              - cell "2 points by ankitg12 44 minutes ago | hide | past | discuss":
+                - text: 2 points by
+                - link "ankitg12":
+                  - /url: user?id=ankitg12
+                - link "44 minutes ago":
+                  - /url: item?id=50541586
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541586&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=What-when-how%20%E2%80%93%20In%20Depth%20Tutorials%20and%20Information&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "discuss":
+                  - /url: item?id=50541586
+            - row
+            - row "26. upvote Elon Musk Says Sean Duffy Turned Down Free Starlink for FAA (yahoo.com)":
+              - cell "26."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541574&how=up&goto=newest
+              - cell "Elon Musk Says Sean Duffy Turned Down Free Starlink for FAA (yahoo.com)":
+                - link "Elon Musk Says Sean Duffy Turned Down Free Starlink for FAA":
+                  - /url: https://finance.yahoo.com/technology/articles/elon-musk-says-sean-duffy-014354751.html
+                - text: (
+                - link "yahoo.com":
+                  - /url: from?site=yahoo.com
+                - text: )
+            - row "2 points by canucker2016 46 minutes ago | hide | past | 1 comment":
+              - cell
+              - cell "2 points by canucker2016 46 minutes ago | hide | past | 1 comment":
+                - text: 2 points by
+                - link "canucker2016":
+                  - /url: user?id=canucker2016
+                - link "46 minutes ago":
+                  - /url: item?id=50541574
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541574&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=Elon%20Musk%20Says%20Sean%20Duffy%20Turned%20Down%20Free%20Starlink%20for%20FAA&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "1 comment":
+                  - /url: item?id=50541574
+            - row
+            - 'row "27. upvote Show HN: Tinnitus frequency finder and audio notch tool (trynotched.com)"':
+              - cell "27."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541568&how=up&goto=newest
+              - 'cell "Show HN: Tinnitus frequency finder and audio notch tool (trynotched.com)"':
+                - 'link "Show HN: Tinnitus frequency finder and audio notch tool"':
+                  - /url: https://trynotched.com/find
+                - text: (
+                - link "trynotched.com":
+                  - /url: from?site=trynotched.com
+                - text: )
+            - row "2 points by brianrhea 46 minutes ago | hide | past | 1 comment":
+              - cell
+              - cell "2 points by brianrhea 46 minutes ago | hide | past | 1 comment":
+                - text: 2 points by
+                - link "brianrhea":
+                  - /url: user?id=brianrhea
+                - link "46 minutes ago":
+                  - /url: item?id=50541568
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541568&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=Show%20HN%3A%20Tinnitus%20frequency%20finder%20and%20audio%20notch%20tool&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "1 comment":
+                  - /url: item?id=50541568
+            - row
+            - row "28. upvote H-1B Executive Actions in 2026 [pdf] (everycrsreport.com)":
+              - cell "28."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541550&how=up&goto=newest
+              - cell "H-1B Executive Actions in 2026 [pdf] (everycrsreport.com)":
+                - link "H-1B Executive Actions in 2026 [pdf]":
+                  - /url: https://www.everycrsreport.com/files/2026-10-14_IN12747_fcb1389788aa7b9102b795882af042e85d20532c.pdf
+                - text: (
+                - link "everycrsreport.com":
+                  - /url: from?site=everycrsreport.com
+                - text: )
+            - row "2 points by rawgabbit 49 minutes ago | hide | past | discuss":
+              - cell
+              - cell "2 points by rawgabbit 49 minutes ago | hide | past | discuss":
+                - text: 2 points by
+                - link "rawgabbit":
+                  - /url: user?id=rawgabbit
+                - link "49 minutes ago":
+                  - /url: item?id=50541550
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541550&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=H-1B%20Executive%20Actions%20in%202026&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "discuss":
+                  - /url: item?id=50541550
+            - row
+            - row "29. upvote Engineering Vitals in the Age of AI (octopus.com)":
+              - cell "29."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541542&how=up&goto=newest
+              - cell "Engineering Vitals in the Age of AI (octopus.com)":
+                - link "Engineering Vitals in the Age of AI":
+                  - /url: https://octopus.com/blog/engineering-vitals-in-the-age-of-ai
+                - text: (
+                - link "octopus.com":
+                  - /url: from?site=octopus.com
+                - text: )
+            - row "7 points by paulstovell 50 minutes ago | hide | past | discuss":
+              - cell
+              - cell "7 points by paulstovell 50 minutes ago | hide | past | discuss":
+                - text: 7 points by
+                - link "paulstovell":
+                  - /url: user?id=paulstovell
+                - link "50 minutes ago":
+                  - /url: item?id=50541542
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541542&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=Engineering%20Vitals%20in%20the%20Age%20of%20AI&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "discuss":
+                  - /url: item?id=50541542
+            - row
+            - row "30. upvote Backdoor attacks against Machine Learning IRL (phrack.org)":
+              - cell "30."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541536&how=up&goto=newest
+              - cell "Backdoor attacks against Machine Learning IRL (phrack.org)":
+                - link "Backdoor attacks against Machine Learning IRL":
+                  - /url: https://phrack.org/issues/73/backdoor-attacks-against-machine-learning-irl_md
+                - text: (
+                - link "phrack.org":
+                  - /url: from?site=phrack.org
+                - text: )
+            - row "2 points by Alien1Being 51 minutes ago | hide | past | 1 comment":
+              - cell
+              - cell "2 points by Alien1Being 51 minutes ago | hide | past | 1 comment":
+                - text: 2 points by
+                - link "Alien1Being":
+                  - /url: user?id=Alien1Being
+                - link "51 minutes ago":
+                  - /url: item?id=50541536
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541536&goto=newest
+                - text: "|"
+                - link "past":
+                  - /url: https://hn.algolia.com/?query=Backdoor%20attacks%20against%20Machine%20Learning%20IRL&type=story&dateRange=all&sort=byDate&storyText=false&prefix&page=0
+                - text: "|"
+                - link "1 comment":
+                  - /url: item?id=50541536
+            - row
+            - row
+            - row "More":
+              - cell
+              - cell "More":
+                - link "More":
+                  - /url: newest?next=50541526&n=31
+    - row "Guidelines | FAQ | Lists | API | Security | Legal | Apply to YC | Contact Search:":
+      - cell "Guidelines | FAQ | Lists | API | Security | Legal | Apply to YC | Contact Search:":
+        - img
+        - table:
+          - rowgroup:
+            - row:
+              - cell
+        - link "Guidelines":
+          - /url: newsguidelines.html
+        - text: "|"
+        - link "FAQ":
+          - /url: newsfaq.html
+        - text: "|"
+        - link "Lists":
+          - /url: lists
+        - text: "|"
+        - link "API":
+          - /url: https://github.com/HackerNews/API
+        - text: "|"
+        - link "Security":
+          - /url: security.html
+        - text: "|"
+        - link "Legal":
+          - /url: https://www.ycombinator.com/legal/
+        - text: "|"
+        - link "Apply to YC":
+          - /url: https://www.ycombinator.com/apply/
+        - text: "|"
+        - link "Contact":
+          - /url: mailto:hn@ycombinator.com
+        - text: "Search:"
+        - textbox

@@ -1,0 +1,6 @@
+# page https://demo.playwright.dev/todomvc/#/active
+ul
+ li
+  a Completed
+   @"#/completed"
+btn Clear completed

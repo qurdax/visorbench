@@ -1,0 +1,62 @@
+{
+  "task": "demoqa_widgets",
+  "url": "https://demoqa.com/text-box",
+  "steps": [
+    {
+      "step": 0,
+      "action": "initial load",
+      "url": "https://demoqa.com/text-box",
+      "error": null,
+      "viewport_hidden_roots": 11
+    },
+    {
+      "step": 1,
+      "action": "type full name",
+      "url": "https://demoqa.com/text-box",
+      "error": null,
+      "viewport_hidden_roots": 11
+    },
+    {
+      "step": 2,
+      "action": "type email",
+      "url": "https://demoqa.com/text-box",
+      "error": null,
+      "viewport_hidden_roots": 11
+    },
+    {
+      "step": 3,
+      "action": "type address",
+      "url": "https://demoqa.com/text-box",
+      "error": null,
+      "viewport_hidden_roots": 11
+    },
+    {
+      "step": 4,
+      "action": "submit form",
+      "url": "https://demoqa.com/text-box",
+      "error": null,
+      "viewport_hidden_roots": 10
+    },
+    {
+      "step": 5,
+      "action": "open tabs widget",
+      "url": "https://demoqa.com/tabs",
+      "error": null,
+      "viewport_hidden_roots": 16
+    },
+    {
+      "step": 6,
+      "action": "switch to Origin tab",
+      "url": "https://demoqa.com/tabs",
+      "error": null,
+      "viewport_hidden_roots": 16
+    },
+    {
+      "step": 7,
+      "action": "switch to Use tab",
+      "url": "https://demoqa.com/tabs",
+      "error": null,
+      "viewport_hidden_roots": 16
+    }
+  ]
+}

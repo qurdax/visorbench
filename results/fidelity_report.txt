@@ -1,0 +1,89 @@
+# Perception fidelity
+
+Dataset: `dataset` - 15 tasks, 114 probed steps, 422 probes (0 dropped: no ground truth at capture), 422 scored.
+
+Probes by kind: affordance 22, attribute 56, change 80, count 59, feedback 12, offscreen 52, relation 32, state 76, text 33  
+Probes by answer type: bool 58, choice 35, int 84, string 245
+
+Headline metric: **recall per 1k tokens** = recall / (mean observation tokens per probed step / 1000).
+
+## 1. Oracle (model-free answer presence)
+
+Is the ground-truth answer string present in the observation text? Applies to string/int probes that are not `state` (299 of 422 probes); bool/choice/state probes and the screenshot are n/a (they need a reader).
+
+| Method | Applicable | Correct | Recall | n/a | Mean tok/step | Recall per 1k tok |
+|---|---|---|---|---|---|---|
+| full_aria | 299 | 258 | 86.3% | 123 | 4,365 | 0.198 |
+| viewport_aria | 299 | 206 | 68.9% | 123 | 1,199 | 0.574 |
+| delta_prev | 299 | 267 | 89.3% | 123 | 10,270 | 0.087 |
+| delta_any | 299 | 267 | 89.3% | 123 | 8,897 | 0.100 |
+| latest_delta_only | 299 | 227 | 75.9% | 123 | 2,744 | 0.277 |
+| full_aria_history | 299 | 267 | 89.3% | 123 | 15,662 | 0.057 |
+| viewport_aria_history | 299 | 222 | 74.2% | 123 | 4,719 | 0.157 |
+| screenshot | 0 | 0 | n/a | 422 | 1,366 | n/a |
+| compact_aria | 299 | 258 | 86.3% | 123 | 3,459 | 0.249 |
+| compact_delta_any | 299 | 266 | 89.0% | 123 | 7,186 | 0.124 |
+| compact_delta_nourls | 299 | 237 | 79.3% | 123 | 4,679 | 0.169 |
+| viewport_compact_delta | 299 | 224 | 74.9% | 123 | 2,641 | 0.284 |
+
+### Oracle recall by probe kind
+
+| Method | affordance | attribute | change | count | feedback | offscreen | relation | state | text |
+|---|---|---|---|---|---|---|---|---|---|
+| full_aria | 100% (10/10) | 82% (42/51) | 93% (52/56) | 58% (34/59) | 100% (9/9) | 98% (50/51) | 97% (29/30) | n/a | 97% (32/33) |
+| viewport_aria | 90% (9/10) | 71% (36/51) | 93% (52/56) | 47% (28/59) | 100% (9/9) | 27% (14/51) | 90% (27/30) | n/a | 94% (31/33) |
+| delta_prev | 100% (10/10) | 82% (42/51) | 98% (55/56) | 66% (39/59) | 100% (9/9) | 98% (50/51) | 100% (30/30) | n/a | 97% (32/33) |
+| delta_any | 100% (10/10) | 82% (42/51) | 98% (55/56) | 66% (39/59) | 100% (9/9) | 98% (50/51) | 100% (30/30) | n/a | 97% (32/33) |
+| latest_delta_only | 100% (10/10) | 80% (41/51) | 82% (46/56) | 44% (26/59) | 100% (9/9) | 84% (43/51) | 77% (23/30) | n/a | 88% (29/33) |
+| full_aria_history | 100% (10/10) | 82% (42/51) | 98% (55/56) | 66% (39/59) | 100% (9/9) | 98% (50/51) | 100% (30/30) | n/a | 97% (32/33) |
+| viewport_aria_history | 90% (9/10) | 73% (37/51) | 96% (54/56) | 53% (31/59) | 100% (9/9) | 41% (21/51) | 97% (29/30) | n/a | 97% (32/33) |
+| screenshot | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
+| compact_aria | 100% (10/10) | 80% (41/51) | 95% (53/56) | 58% (34/59) | 100% (9/9) | 98% (50/51) | 97% (29/30) | n/a | 97% (32/33) |
+| compact_delta_any | 100% (10/10) | 80% (41/51) | 98% (55/56) | 66% (39/59) | 100% (9/9) | 98% (50/51) | 100% (30/30) | n/a | 97% (32/33) |
+| compact_delta_nourls | 90% (9/10) | 29% (15/51) | 98% (55/56) | 63% (37/59) | 100% (9/9) | 98% (50/51) | 100% (30/30) | n/a | 97% (32/33) |
+| viewport_compact_delta | 90% (9/10) | 75% (38/51) | 98% (55/56) | 53% (31/59) | 100% (9/9) | 41% (21/51) | 97% (29/30) | n/a | 97% (32/33) |
+
+## 2. LLM reader (ollama:qwen3-vl:8b-instruct, effort=low)
+
+1056 requests; actual usage: input 2,903,137, cache read 0, cache write 0, output 43,051 tokens.
+
+| Method | Applicable | Correct | Accuracy | n/a | Mean tok/step | Accuracy per 1k tok |
+|---|---|---|---|---|---|---|
+| full_aria | 327 | 280 | 85.6% | 0 | 2,008 | 0.426 |
+| viewport_aria | 327 | 249 | 76.1% | 0 | 772 | 0.986 |
+| delta_prev | 327 | 261 | 79.8% | 0 | 3,796 | 0.210 |
+| delta_any | 327 | 253 | 77.4% | 0 | 3,330 | 0.232 |
+| latest_delta_only | 327 | 245 | 74.9% | 0 | 1,432 | 0.523 |
+| full_aria_history | 327 | 293 | 89.6% | 0 | 5,228 | 0.171 |
+| viewport_aria_history | 327 | 254 | 77.7% | 0 | 2,247 | 0.346 |
+| screenshot | 327 | 234 | 71.6% | 0 | 1,366 | 0.524 |
+| compact_aria | 327 | 274 | 83.8% | 0 | 1,573 | 0.533 |
+| compact_delta_any | 327 | 260 | 79.5% | 0 | 2,679 | 0.297 |
+| compact_delta_nourls | 327 | 247 | 75.5% | 0 | 1,844 | 0.410 |
+| viewport_compact_delta | 327 | 224 | 68.5% | 0 | 1,139 | 0.602 |
+
+### LLM accuracy by probe kind
+
+| Method | affordance | attribute | change | count | feedback | offscreen | relation | state | text |
+|---|---|---|---|---|---|---|---|---|---|
+| full_aria | 100% (19/19) | 70% (30/43) | 80% (48/60) | 81% (38/47) | 90% (9/10) | 87% (27/31) | 96% (24/25) | 89% (57/64) | 100% (28/28) |
+| viewport_aria | 84% (16/19) | 60% (26/43) | 78% (47/60) | 74% (35/47) | 90% (9/10) | 23% (7/31) | 92% (23/25) | 91% (58/64) | 100% (28/28) |
+| delta_prev | 95% (18/19) | 67% (29/43) | 72% (43/60) | 68% (32/47) | 90% (9/10) | 84% (26/31) | 84% (21/25) | 88% (56/64) | 96% (27/28) |
+| delta_any | 95% (18/19) | 65% (28/43) | 63% (38/60) | 68% (32/47) | 90% (9/10) | 81% (25/31) | 80% (20/25) | 89% (57/64) | 93% (26/28) |
+| latest_delta_only | 95% (18/19) | 60% (26/43) | 77% (46/60) | 68% (32/47) | 90% (9/10) | 81% (25/31) | 68% (17/25) | 70% (45/64) | 96% (27/28) |
+| full_aria_history | 100% (19/19) | 72% (31/43) | 88% (53/60) | 85% (40/47) | 90% (9/10) | 94% (29/31) | 100% (25/25) | 92% (59/64) | 100% (28/28) |
+| viewport_aria_history | 84% (16/19) | 63% (27/43) | 88% (53/60) | 70% (33/47) | 80% (8/10) | 29% (9/31) | 88% (22/25) | 91% (58/64) | 100% (28/28) |
+| screenshot | 79% (15/19) | 26% (11/43) | 82% (49/60) | 74% (35/47) | 100% (10/10) | 16% (5/31) | 88% (22/25) | 92% (59/64) | 100% (28/28) |
+| compact_aria | 100% (19/19) | 67% (29/43) | 80% (48/60) | 79% (37/47) | 100% (10/10) | 90% (28/31) | 84% (21/25) | 84% (54/64) | 100% (28/28) |
+| compact_delta_any | 100% (19/19) | 65% (28/43) | 65% (39/60) | 70% (33/47) | 90% (9/10) | 81% (25/31) | 88% (22/25) | 92% (59/64) | 93% (26/28) |
+| compact_delta_nourls | 100% (19/19) | 30% (13/43) | 67% (40/60) | 74% (35/47) | 90% (9/10) | 74% (23/31) | 88% (22/25) | 94% (60/64) | 93% (26/28) |
+| viewport_compact_delta | 84% (16/19) | 53% (23/43) | 65% (39/60) | 66% (31/47) | 80% (8/10) | 13% (4/31) | 80% (20/25) | 89% (57/64) | 93% (26/28) |
+
+## Caveats
+
+- Text tokens are counted with tiktoken `o200k_base` as a common tokenizer proxy (not public; expect +/- ~20-35%). Screenshot tokens use the vendor-documented estimate ceil(w*h/750) for the PNG as stored; actual billing may differ after server-side resizing.
+- Mean tokens/step is averaged over the steps where probes are asked. For `delta_prev` / `delta_any` it is the whole context held at that step (step-0 keyframe + all deltas), which grows with the step index; it excludes the LLM reader's instruction text.
+- Oracle = string presence, an upper bound on what a reader could extract: it does not check that the model can find/interpret it. For delta histories it can also match stale text from an earlier step that was later deleted (false positive), and for `int` probes a bare number may appear elsewhere on the page (count probes are a weak oracle).
+- Oracle normalization: NFKC + casefold + whitespace collapse + quote/dash unification; for answers containing digits, currency symbols/codes and thousands separators are also stripped from both sides. Ints use whole-number token matching.
+- LLM scoring: bool accepts yes/no/true/false; int compares the first integer; choice is a casefold match (or exactly one option mentioned); string is a normalized exact match or answer contained in a short prediction. UNKNOWN counts as wrong. Per-request responses are cached, so reruns are free and deterministic.
+- `latest_delta_only` is deliberately lossy: it shows what an agent loses if it does not keep delta history (its deltas reference lines the reader never saw).

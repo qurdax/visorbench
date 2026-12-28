@@ -1,0 +1,129 @@
+# page https://github.com/microsoft/playwright
+a Skip to content
+header
+ a Homepage
+ nav Global
+  ul
+   li
+    btn Products
+   li
+    btn Developers
+   li
+    btn Businesses
+   li
+    btn Resources
+   li
+    a Pricing
+ btn Search or jump to, type / to search Search
+ a Sign in
+ a Sign up
+ btn Appearance settings
+main
+ nav Breadcrumbs
+  ul
+   li
+    a microsoft
+   li
+    a playwright
+ nav Repository
+  ul
+   li
+    a Code
+   li
+    a Issues (44)
+   li
+    a Pull requests (28)
+   li
+    a Actions
+   li
+    a Security and quality
+   li
+    a Insights
+ b
+  a playwright
+ ul
+  li
+   a You must be signed in to change notification settings
+  li
+   a You must be signed in to fork a repository
+  li
+   a Star ()
+ btn main branch main
+ a 250 Branches
+ a 170 Tags
+ select Go to file
+ btn Code
+ a yury-s
+ a commits by yury-s
+- 'link "test: accept the context destroyed error in the worker evaluate test ("':
+ btn Open commit details
+ btn failure
+ a Commit 8124fc3
+ a 18,508 Commits
+- 'row ".azure-pipelines, (Directory) devops: update pipelines checkout (#43882) 2 weeks ago"':
+    td .azure-pipelines, (Directory)
+     a .azure-pipelines, (Directory)
+- 'link "devops: update pipelines checkout ("':
+     a #43882
+     a )
+- 'row ".redacted/skills, (Directory) devops: add daily workflow that rolls npm dependencies with advisories ( 4 days ago"':
+    td .redacted/skills, (Directory)
+     a .redacted/skills, (Directory)
+- 'row ".github, (Directory) chore: start the review bot on pull_request, not pull_request_target ( 6 hours ago"':
+    td .github, (Directory)
+     a .github, (Directory)
+- 'row "browser_patches, (Directory) feat(firefox): roll to r1578 (#44045) last week"':
+    td browser_patches, (Directory)
+     a browser_patches, (Directory)
+- 'link "feat(firefox): roll to r1578 ("':
+     a #44045
+     a )
+- 'row "docs/src, (Directory) feat(connect): add launchOptions option to browserType.connect ( 4 hours ago"':
+    td docs/src, (Directory)
+     a docs/src, (Directory)
+- 'row "examples, (Directory) test(components): restore web and html-reporter component tests ( 4 months ago"':
+    td examples, (Directory)
+     a examples, (Directory)
+- 'row "packages, (Directory) feat(connect): add launchOptions option to browserType.connect ( 4 hours ago"':
+    td packages, (Directory)
+     a packages, (Directory)
+- 'row "tests, (Directory) test: accept the context destroyed error in the worker evaluate test ( 3 hours ago"':
+    td tests, (Directory)
+     a tests, (Directory)
+- 'row "utils, (Directory) chore(docker): scan the image for secrets with Trivy, remove check_la… 6 hours ago"':
+    td utils, (Directory)
+     a utils, (Directory)
+- 'link "chore(docker): scan the image for secrets with Trivy, remove check_la…"':
+   tr .editorconfig, (File) Initial commit 7 years ago
+    td .editorconfig, (File)
+     a .editorconfig, (File)
+    td Initial commit
+     a Initial commit
+- 'row ".gitattributes, (File) feat: implement a new image comparison function (#19166) 4 years ago"':
+    td .gitattributes, (File)
+     a .gitattributes, (File)
+- 'link "feat: implement a new image comparison function ("':
+     a #19166
+     a )
+ a playwright.dev
+ a automation
+ a chrome
+ a chromium
+ a e2e-testing
+ a electron
+ a end-to-end-testing
+ a firefox
+ a javascript
+ a playwright
+ a test
+ a test-automation
+ a testing
+ a testing-tools
+ a web
+ a webkit
+ a Readme
+ a Apache-2.0 license
+ a Code of conduct
+ a Contributing
+ a Security policy
+ a Activity

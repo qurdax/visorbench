@@ -1,0 +1,13 @@
+# page https://the-internet.herokuapp.com/javascript_alerts
+a Skip to content
+main
+ ul
+  li
+   btn Click for JS Alert
+  li
+   btn Click for JS Confirm
+  li
+   btn Click for JS Prompt
+footer
+ a Elemental Selenium
+ a Sauce Labs

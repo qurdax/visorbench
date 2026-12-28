@@ -1,0 +1,57 @@
+# Perception fidelity
+
+Dataset: `dataset` - 8 tasks, 63 probed steps, 154 probes (1 dropped: no ground truth at capture), 153 scored.
+
+Probes by kind: affordance 6, attribute 11, change 28, count 32, feedback 4, offscreen 9, relation 18, state 30, text 15  
+Probes by answer type: bool 13, choice 12, int 45, string 83
+
+Headline metric: **recall per 1k tokens** = recall / (mean observation tokens per probed step / 1000).
+
+## 1. Oracle (model-free answer presence)
+
+Is the ground-truth answer string present in the observation text? Applies to string/int probes that are not `state` (111 of 153 probes); bool/choice/state probes and the screenshot are n/a (they need a reader).
+
+| Method | Applicable | Correct | Recall | n/a | Mean tok/step | Recall per 1k tok |
+|---|---|---|---|---|---|---|
+| semantic_current | 111 | 99 | 89.2% | 42 | 5,110 | 0.175 |
+| compact_aria | 111 | 97 | 87.4% | 42 | 3,726 | 0.235 |
+| controls_labeled_changes | 111 | 88 | 79.3% | 42 | 2,462 | 0.322 |
+| full_aria_history | 111 | 104 | 93.7% | 42 | 20,184 | 0.046 |
+
+### Oracle recall by probe kind
+
+| Method | affordance | attribute | change | count | feedback | offscreen | relation | state | text |
+|---|---|---|---|---|---|---|---|---|---|
+| semantic_current | 100% (1/1) | 91% (10/11) | 100% (22/22) | 69% (22/32) | 100% (4/4) | 100% (9/9) | 94% (16/17) | n/a | 100% (15/15) |
+| compact_aria | 100% (1/1) | 82% (9/11) | 95% (21/22) | 69% (22/32) | 100% (4/4) | 100% (9/9) | 94% (16/17) | n/a | 100% (15/15) |
+| controls_labeled_changes | 100% (1/1) | 27% (3/11) | 100% (22/22) | 66% (21/32) | 100% (4/4) | 67% (6/9) | 100% (17/17) | n/a | 93% (14/15) |
+| full_aria_history | 100% (1/1) | 100% (11/11) | 100% (22/22) | 81% (26/32) | 100% (4/4) | 100% (9/9) | 94% (16/17) | n/a | 100% (15/15) |
+
+## 2. LLM reader (ollama:qwen3-vl:8b-instruct, effort=low)
+
+196 requests; actual usage: input 758,659, cache read 0, cache write 0, output 5,766 tokens.
+
+| Method | Applicable | Correct | Accuracy | n/a | Mean tok/step | Accuracy per 1k tok |
+|---|---|---|---|---|---|---|
+| semantic_current | 135 | 118 | 87.4% | 0 | 2,318 | 0.377 |
+| compact_aria | 135 | 119 | 88.1% | 0 | 1,773 | 0.497 |
+| controls_labeled_changes | 135 | 108 | 80.0% | 0 | 1,174 | 0.682 |
+| full_aria_history | 135 | 120 | 88.9% | 0 | 7,401 | 0.120 |
+
+### LLM accuracy by probe kind
+
+| Method | affordance | attribute | change | count | feedback | offscreen | relation | state | text |
+|---|---|---|---|---|---|---|---|---|---|
+| semantic_current | 100% (6/6) | 91% (10/11) | 89% (17/19) | 77% (24/31) | 100% (3/3) | 89% (8/9) | 82% (14/17) | 88% (22/25) | 100% (14/14) |
+| compact_aria | 100% (6/6) | 82% (9/11) | 79% (15/19) | 81% (25/31) | 100% (3/3) | 89% (8/9) | 94% (16/17) | 92% (23/25) | 100% (14/14) |
+| controls_labeled_changes | 100% (6/6) | 18% (2/11) | 95% (18/19) | 87% (27/31) | 100% (3/3) | 56% (5/9) | 82% (14/17) | 84% (21/25) | 86% (12/14) |
+| full_aria_history | 100% (6/6) | 91% (10/11) | 89% (17/19) | 87% (27/31) | 100% (3/3) | 78% (7/9) | 94% (16/17) | 84% (21/25) | 93% (13/14) |
+
+## Caveats
+
+- Text tokens are counted with tiktoken `o200k_base` as a common tokenizer proxy (not public; expect +/- ~20-35%). Screenshot tokens use the vendor-documented estimate ceil(w*h/750) for the PNG as stored; actual billing may differ after server-side resizing.
+- Mean tokens/step is averaged over the steps where probes are asked. For `delta_prev` / `delta_any` it is the whole context held at that step (step-0 keyframe + all deltas), which grows with the step index; it excludes the LLM reader's instruction text.
+- Oracle = string presence, an upper bound on what a reader could extract: it does not check that the model can find/interpret it. For delta histories it can also match stale text from an earlier step that was later deleted (false positive), and for `int` probes a bare number may appear elsewhere on the page (count probes are a weak oracle).
+- Oracle normalization: NFKC + casefold + whitespace collapse + quote/dash unification; for answers containing digits, currency symbols/codes and thousands separators are also stripped from both sides. Ints use whole-number token matching.
+- LLM scoring: bool accepts yes/no/true/false; int compares the first integer; choice is a casefold match (or exactly one option mentioned); string is a normalized exact match or answer contained in a short prediction. UNKNOWN counts as wrong. Per-request responses are cached, so reruns are free and deterministic.
+- `latest_delta_only` is deliberately lossy: it shows what an agent loses if it does not keep delta history (its deltas reference lines the reader never saw).

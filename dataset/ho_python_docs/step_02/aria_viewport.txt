@@ -1,0 +1,99 @@
+- main:
+  - heading "5.1.1. Using Lists as Stacks" [level=3]
+  - paragraph:
+    - text: The list methods make it very easy to use a list as a stack, where the last element added is the first element retrieved (“last-in, first-out”). To add an item to the top of the stack, use
+    - link "append()":
+      - /url: ../builtins/stdtypes.html#list.append
+      - code: append()
+    - text: . To retrieve an item from the top of the stack, use
+    - link "pop()":
+      - /url: ../builtins/stdtypes.html#list.pop
+      - code: pop()
+    - text: "without an explicit index. For example:"
+  - text: ">>> stack = [3, 4, 5] >>> stack.append(6) >>> stack.append(7) >>> stack [3, 4, 5, 6, 7] >>> stack.pop() 7 >>> stack [3, 4, 5, 6] >>> stack.pop() 6 >>> stack.pop() 5 >>> stack [3, 4]"
+  - heading "5.1.2. Using Lists as Queues" [level=3]
+  - paragraph:
+    - text: It is also possible to use a list as a queue, where the first element added is the first element retrieved (“first-in, first-out”); however, lists are not efficient for this purpose. While appends and pops from the end of list are fast, doing inserts or pops from the beginning of a list is slow (because all of the other elements have to be shifted by one). See
+    - link "Time complexity of operations on built-in types":
+      - /url: ../builtins/time-complexity.html#time-complexity
+    - text: for more information.
+  - paragraph:
+    - text: To implement a queue, use
+    - link "collections.deque":
+      - /url: ../library/collections.html#collections.deque
+      - code: collections.deque
+    - text: "which was designed to have fast appends and pops from both ends. For example:"
+  - text: ">>> from collections import deque >>> queue = deque([\"Eric\", \"John\", \"Michael\"]) >>> queue.append(\"Terry\") # Terry arrives >>> queue.append(\"Graham\") # Graham arrives >>> queue.popleft() # The first to arrive now leaves 'Eric'"
+- navigation "Main":
+  - heading "Table of Contents" [level=3]:
+    - link "Table of Contents":
+      - /url: ../contents.html
+  - list:
+    - listitem:
+      - link "5. Data Structures":
+        - /url: "#"
+      - list:
+        - listitem:
+          - link "5.1. More on Lists":
+            - /url: "#more-on-lists"
+          - list:
+            - listitem:
+              - link "5.1.1. Using Lists as Stacks":
+                - /url: "#using-lists-as-stacks"
+            - listitem:
+              - link "5.1.2. Using Lists as Queues":
+                - /url: "#using-lists-as-queues"
+            - listitem:
+              - link "5.1.3. List Comprehensions":
+                - /url: "#list-comprehensions"
+            - listitem:
+              - link "5.1.4. Nested List Comprehensions":
+                - /url: "#nested-list-comprehensions"
+            - listitem:
+              - link "5.1.5. Unpacking in Lists and List Comprehensions":
+                - /url: "#unpacking-in-lists-and-list-comprehensions"
+        - listitem:
+          - link "5.2. The del statement":
+            - /url: "#the-del-statement"
+            - text: 5.2. The
+            - code: del
+            - text: statement
+        - listitem:
+          - link "5.3. Tuples and Sequences":
+            - /url: "#tuples-and-sequences"
+        - listitem:
+          - link "5.4. Sets":
+            - /url: "#sets"
+        - listitem:
+          - link "5.5. Dictionaries":
+            - /url: "#dictionaries"
+        - listitem:
+          - link "5.6. Looping Techniques":
+            - /url: "#looping-techniques"
+        - listitem:
+          - link "5.7. More on Conditions":
+            - /url: "#more-on-conditions"
+        - listitem:
+          - link "5.8. Comparing Sequences and Other Types":
+            - /url: "#comparing-sequences-and-other-types"
+  - heading "Previous topic" [level=4]
+  - paragraph:
+    - link "4. More Control Flow Tools":
+      - /url: controlflow.html
+  - heading "Next topic" [level=4]
+  - paragraph:
+    - link "6. Modules":
+      - /url: modules.html
+  - note "source link":
+    - heading "This page" [level=3]
+    - list:
+      - listitem:
+        - link "Report a bug":
+          - /url: ../bugs.html
+      - listitem:
+        - link "Improve this page":
+          - /url: https://docs.python.org/3/improve-page.html?pagetitle=5.+Data+Structures&pageurl=https%3A%2F%2Fdocs.python.org%2F3%2Ftutorial%2Fdatastructures.html&pagesource=tutorial%2Fdatastructures.rst
+      - listitem:
+        - link "Show source":
+          - /url: https://github.com/python/cpython/blob/3.15/Doc/tutorial/datastructures.rst?plain=1
+  - text: «

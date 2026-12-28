@@ -1,0 +1,23 @@
+- 'link "The Internet: home"':
+  - /url: /
+  - text: The Internet powered by Sauce Labs
+- region "Messages"
+- main:
+  - heading "JavaScript Alerts" [level=3]
+  - paragraph: Here are some examples of different JavaScript alerts which can be troublesome for automation
+  - list:
+    - listitem:
+      - button "Click for JS Alert"
+    - listitem:
+      - button "Click for JS Confirm"
+    - listitem:
+      - button "Click for JS Prompt"
+  - heading "Result:" [level=4]
+  - paragraph: "You clicked: Ok"
+- contentinfo:
+  - text: Powered by
+  - link "Elemental Selenium":
+    - /url: https://elementalselenium.com/
+  - text: and
+  - link "Sauce Labs":
+    - /url: https://saucelabs.com/

@@ -1,0 +1,62 @@
+{
+  "task": "ho_practice_table",
+  "url": "https://practicetestautomation.com/practice-test-table/",
+  "steps": [
+    {
+      "step": 0,
+      "action": "initial load",
+      "url": "https://practicetestautomation.com/practice-test-table/",
+      "error": null,
+      "viewport_hidden_roots": 50
+    },
+    {
+      "step": 1,
+      "action": "pick language Java",
+      "url": "https://practicetestautomation.com/practice-test-table/",
+      "error": null,
+      "viewport_hidden_roots": 49
+    },
+    {
+      "step": 2,
+      "action": "untick Beginner",
+      "url": "https://practicetestautomation.com/practice-test-table/",
+      "error": null,
+      "viewport_hidden_roots": 49
+    },
+    {
+      "step": 3,
+      "action": "sort by Enrollments",
+      "url": "https://practicetestautomation.com/practice-test-table/",
+      "error": null,
+      "viewport_hidden_roots": 49
+    },
+    {
+      "step": 4,
+      "action": "open min enrollments list",
+      "url": "https://practicetestautomation.com/practice-test-table/",
+      "error": null,
+      "viewport_hidden_roots": 49
+    },
+    {
+      "step": 5,
+      "action": "choose 10,000+",
+      "url": "https://practicetestautomation.com/practice-test-table/",
+      "error": null,
+      "viewport_hidden_roots": 52
+    },
+    {
+      "step": 6,
+      "action": "pick language Python",
+      "url": "https://practicetestautomation.com/practice-test-table/",
+      "error": null,
+      "viewport_hidden_roots": 52
+    },
+    {
+      "step": 7,
+      "action": "reset filters",
+      "url": "https://practicetestautomation.com/practice-test-table/",
+      "error": null,
+      "viewport_hidden_roots": 53
+    }
+  ]
+}

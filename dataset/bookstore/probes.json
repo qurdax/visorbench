@@ -1,0 +1,320 @@
+[
+  {
+    "id": "bookstore.s0.first_price",
+    "step": 0,
+    "question": "What is the price of the first book listed?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "\u00a351.77",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "bookstore.s0.first_full_title",
+    "step": 0,
+    "question": "What is the full (untruncated) title of the first book listed?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "A Light in the Attic",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "bookstore.s0.first_rating",
+    "step": 0,
+    "question": "What star rating (One-Five) does the first book have?",
+    "kind": "attribute",
+    "answer_type": "choice",
+    "answer": "Three",
+    "choices": [
+      "One",
+      "Two",
+      "Three",
+      "Four",
+      "Five"
+    ],
+    "error": null
+  },
+  {
+    "id": "bookstore.s0.results",
+    "step": 0,
+    "question": "How many results does the catalogue report in total?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "1000",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "bookstore.s0.last_price",
+    "step": 0,
+    "question": "What is the price of the last book listed on this page?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "\u00a345.17",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "bookstore.s0.pager",
+    "step": 0,
+    "question": "Which page number of the catalogue is this?",
+    "kind": "offscreen",
+    "answer_type": "int",
+    "answer": "1",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "bookstore.s1.heading",
+    "step": 1,
+    "question": "What is the page heading?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Travel",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "bookstore.s1.results",
+    "step": 1,
+    "question": "How many results are in this category?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "11",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "bookstore.s1.third_title",
+    "step": 1,
+    "question": "What is the full title of the 3rd book listed?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "See America: A Celebration of Our National Parks & Treasured Sites",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "bookstore.s1.last_full_title",
+    "step": 1,
+    "question": "What is the full title of the last book listed?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "1,000 Places to See Before You Die",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "bookstore.s2.title",
+    "step": 2,
+    "question": "What is the title of the book being viewed?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "It's Only the Himalayas",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "bookstore.s2.price",
+    "step": 2,
+    "question": "What is the price of this book?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "\u00a345.17",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "bookstore.s2.available",
+    "step": 2,
+    "question": "How many copies are available?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "19",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "bookstore.s2.upc",
+    "step": 2,
+    "question": "What is the UPC of this book?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "a22124811bfa8350",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "bookstore.s2.category",
+    "step": 2,
+    "question": "Which category does this book belong to (per the breadcrumb)?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "Travel",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "bookstore.s2.rating",
+    "step": 2,
+    "question": "What star rating (One-Five) does this book have?",
+    "kind": "attribute",
+    "answer_type": "choice",
+    "answer": "Two",
+    "choices": [
+      "One",
+      "Two",
+      "Three",
+      "Four",
+      "Five"
+    ],
+    "error": null
+  },
+  {
+    "id": "bookstore.s2.tax",
+    "step": 2,
+    "question": "How much tax is charged on this book (per the product information table)?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "\u00a30.00",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "bookstore.s3.heading",
+    "step": 3,
+    "question": "What is the page heading?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Travel",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "bookstore.s3.second_price",
+    "step": 3,
+    "question": "What is the price of the 2nd book listed?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "\u00a349.43",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "bookstore.s4.title",
+    "step": 4,
+    "question": "What is the title of the book being viewed?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Full Moon over Noah\u2019s Ark: An Odyssey to Mount Ararat and Beyond",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "bookstore.s4.price",
+    "step": 4,
+    "question": "What is the price of this book?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "\u00a349.43",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "bookstore.s4.reviews",
+    "step": 4,
+    "question": "How many reviews does this book have (per the product information table)?",
+    "kind": "offscreen",
+    "answer_type": "int",
+    "answer": "0",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "bookstore.s4.image_alt",
+    "step": 4,
+    "question": "What is the alt text of the product image?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "Full Moon over Noah\u2019s Ark: An Odyssey to Mount Ararat and Beyond",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "bookstore.s5.heading",
+    "step": 5,
+    "question": "What is the page heading?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "All products",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "bookstore.s5.categories",
+    "step": 5,
+    "question": "How many book categories are listed in the sidebar?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "50",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "bookstore.s6.page",
+    "step": 6,
+    "question": "Which page number of the catalogue is this?",
+    "kind": "change",
+    "answer_type": "int",
+    "answer": "2",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "bookstore.s6.has_prev",
+    "step": 6,
+    "question": "Is there a 'previous' page link?",
+    "kind": "affordance",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "bookstore.s7.page",
+    "step": 7,
+    "question": "Which page number of the catalogue is this?",
+    "kind": "change",
+    "answer_type": "int",
+    "answer": "3",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "bookstore.s7.first_full_title",
+    "step": 7,
+    "question": "What is the full title of the first book listed?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "Slow States of Collapse: Poems",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "bookstore.s7.last_rating",
+    "step": 7,
+    "question": "What star rating (One-Five) does the last book on this page have?",
+    "kind": "offscreen",
+    "answer_type": "choice",
+    "answer": "Three",
+    "choices": [
+      "One",
+      "Two",
+      "Three",
+      "Four",
+      "Five"
+    ],
+    "error": null
+  }
+]

@@ -1,0 +1,82 @@
+- banner:
+  - link:
+    - /url: https://demoqa.com
+    - img
+- img
+- text: Elements
+- img
+- list:
+  - listitem:
+    - link "Text Box":
+      - /url: /text-box
+      - img
+      - text: Text Box
+  - listitem:
+    - link "Check Box":
+      - /url: /checkbox
+      - img
+      - text: Check Box
+  - listitem:
+    - link "Radio Button":
+      - /url: /radio-button
+      - img
+      - text: Radio Button
+  - listitem:
+    - link "Web Tables":
+      - /url: /webtables
+      - img
+      - text: Web Tables
+  - listitem:
+    - link "Buttons":
+      - /url: /buttons
+      - img
+      - text: Buttons
+  - listitem:
+    - link "Links":
+      - /url: /links
+      - img
+      - text: Links
+  - listitem:
+    - link "Broken Links - Images":
+      - /url: /broken
+      - img
+      - text: Broken Links - Images
+  - listitem:
+    - link "Upload and Download":
+      - /url: /upload-download
+      - img
+      - text: Upload and Download
+  - listitem:
+    - link "Dynamic Properties":
+      - /url: /dynamic-properties
+      - img
+      - text: Dynamic Properties
+- img
+- text: Forms
+- img
+- img
+- text: Alerts, Frame & Windows
+- img
+- img
+- text: Widgets
+- img
+- img
+- text: Interactions
+- img
+- img
+- text: Book Store Application
+- img
+- heading "Text Box" [level=1]
+- text: Full Name
+- textbox "Full Name": Ada Agent
+- text: Email
+- textbox "name@example.com": ada@example.com
+- text: Current Address
+- textbox "Current Address": 1 Main St
+- text: Permanent Address
+- textbox
+- button "Submit"
+- paragraph: Name:Ada Agent
+- paragraph: Email:ada@example.com
+- paragraph: Current Address :1 Main St
+- contentinfo: © 2013-2026 TOOLSQA.COM | ALL RIGHTS RESERVED.

@@ -1,0 +1,9 @@
+{
+ "internet_dialogs:5": "Login page heading and instruction text (with the credentials) are dropped and the capped change list only names the navigation; the model answers null.",
+ "quotes_login:2": "The 'Username' and 'Password' label text lines are dropped; the first textbox is named 'Username Password' and the second has no name, so the model types into the unnamed second one.",
+ "quotes_login:3": "The 'Password' label line is dropped, so the unnamed second textbox is not recognisable as the password field; the model clicks Login instead.",
+ "quotes_login:6": "Quote texts and authors are dropped, leaving many identical 'a love' links; the model cannot locate the first quote carrying the tag and picks a later one.",
+ "saucedemo_menu:2": "Controls are the same as in compact; only the 'Password for all users: secret_sauce' hint is missing, and the model clicks Login before typing the password (fragile choice).",
+ "todomvc:4": "Todo item texts are plain text under unnamed list items, so all three toggles read 'cb Toggle Todo' with no item name; the model picks 'Mark all as complete'.",
+ "todomvc:8": "Item texts are gone and the capped change list only says 'navigated'; the model answers null although 'Clear completed' is present."
+}

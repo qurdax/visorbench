@@ -1,0 +1,142 @@
+- navigation:
+  - list:
+    - listitem:
+      - link "Scrape This Site":
+        - /url: /
+        - img
+        - text: Scrape This Site
+    - listitem:
+      - link " Sandbox":
+        - /url: /pages/
+    - listitem:
+      - link " Lessons":
+        - /url: /lessons/
+    - listitem:
+      - link " FAQ":
+        - /url: /faq/
+    - listitem:
+      - link "Login":
+        - /url: /login/
+- 'heading "Hockey Teams: Forms, Searching and Pagination 25 items" [level=1]'
+- separator
+- paragraph: Browse through a database of NHL team stats since 1990. Practice building a scraper that handles common website interface components. Take a look at how pagination and search elements change the URL as your browse. Build a web scraper that can conduct searches and paginate through the results.
+- separator
+- paragraph:
+  - text:  There are
+  - link "8 video lessons":
+    - /url: /lessons/
+  - text: that show you how to scrape this page.
+- separator
+- paragraph:
+  - text: Data via
+  - link "http://www.opensourcesports.com/hockey/":
+    - /url: http://www.opensourcesports.com/hockey/
+- separator
+- text: "Search for Teams:"
+- textbox "Search for Teams:":
+  - /placeholder: Search for Teams
+  - text: new
+- button "Search"
+- separator
+- table:
+  - rowgroup:
+    - row "Team Name Year Wins Losses OT Losses Win % Goals For (GF) Goals Against (GA) + / -":
+      - columnheader "Team Name"
+      - columnheader "Year"
+      - columnheader "Wins"
+      - columnheader "Losses"
+      - columnheader "OT Losses"
+      - columnheader "Win %"
+      - columnheader "Goals For (GF)"
+      - columnheader "Goals Against (GA)"
+      - columnheader "+ / -"
+    - row "Boston Bruins 1990 44 24 0.55 299 264 35":
+      - cell "Boston Bruins"
+      - cell "1990"
+      - cell "44"
+      - cell "24"
+      - cell
+      - cell "0.55"
+      - cell "299"
+      - cell "264"
+      - cell "35"
+    - row "Buffalo Sabres 1990 31 30 0.388 292 278 14":
+      - cell "Buffalo Sabres"
+      - cell "1990"
+      - cell "31"
+      - cell "30"
+      - cell
+      - cell "0.388"
+      - cell "292"
+      - cell "278"
+      - cell "14"
+    - row "Calgary Flames 1990 46 26 0.575 344 263 81":
+      - cell "Calgary Flames"
+      - cell "1990"
+      - cell "46"
+      - cell "26"
+      - cell
+      - cell "0.575"
+      - cell "344"
+      - cell "263"
+      - cell "81"
+    - row "Chicago Blackhawks 1990 49 23 0.613 284 211 73":
+      - cell "Chicago Blackhawks"
+      - cell "1990"
+      - cell "49"
+      - cell "23"
+      - cell
+      - cell "0.613"
+      - cell "284"
+      - cell "211"
+      - cell "73"
+    - row "Detroit Red Wings 1990 34 38 0.425 273 298 -25":
+      - cell "Detroit Red Wings"
+      - cell "1990"
+      - cell "34"
+      - cell "38"
+      - cell
+      - cell "0.425"
+      - cell "273"
+      - cell "298"
+      - cell "-25"
+    - row "Edmonton Oilers 1990 37 37 0.463 272 272 0":
+      - cell "Edmonton Oilers"
+      - cell "1990"
+      - cell "37"
+      - cell "37"
+      - cell
+      - cell "0.463"
+      - cell "272"
+      - cell "272"
+      - cell "0"
+    - row "Hartford Whalers 1990 31 38 0.388 238 276 -38":
+      - cell "Hartford Whalers"
+      - cell "1990"
+      - cell "31"
+      - cell "38"
+      - cell
+      - cell "0.388"
+      - cell "238"
+      - cell "276"
+      - cell "-38"
+    - row "Los Angeles Kings 1990 46 24 0.575 340 254 86":
+      - cell "Los Angeles Kings"
+      - cell "1990"
+      - cell "46"
+      - cell "24"
+      - cell
+      - cell "0.575"
+      - cell "340"
+      - cell "254"
+      - cell "86"
+    - row "Minnesota North Stars 1990 27 39 0.338 256 266 -10":
+      - cell "Minnesota North Stars"
+      - cell "1990"
+      - cell "27"
+      - cell "39"
+      - cell
+      - cell "0.338"
+      - cell "256"
+      - cell "266"
+      - cell "-10"

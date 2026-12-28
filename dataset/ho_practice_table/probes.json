@@ -1,0 +1,220 @@
+[
+  {
+    "id": "ho_practice_table.s0.lang",
+    "step": 0,
+    "question": "Which language filter is selected?",
+    "kind": "state",
+    "answer_type": "choice",
+    "answer": "Any",
+    "choices": [
+      "Any",
+      "Java",
+      "Python"
+    ],
+    "error": null
+  },
+  {
+    "id": "ho_practice_table.s0.rows",
+    "step": 0,
+    "question": "How many courses are listed in the table?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "9",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_practice_table.s0.reset_visible",
+    "step": 0,
+    "question": "Is a 'Reset' button for the filters shown?",
+    "kind": "affordance",
+    "answer_type": "bool",
+    "answer": "false",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_practice_table.s0.top_enroll",
+    "step": 0,
+    "question": "Which course has the most enrollments?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "Selenium with Java",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_practice_table.s0.view_href",
+    "step": 0,
+    "question": "What URL does the 'View' link of the course 'Selenium Grid' point to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "https://practicetestautomation.com/selenium-grid",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_practice_table.s0.test_cases",
+    "step": 0,
+    "question": "How many numbered test cases are described below the table?",
+    "kind": "offscreen",
+    "answer_type": "int",
+    "answer": "8",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_practice_table.s1.rows",
+    "step": 1,
+    "question": "How many courses are listed now?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "6",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_practice_table.s1.lang_change",
+    "step": 1,
+    "question": "Which language filter did the last action select?",
+    "kind": "change",
+    "answer_type": "choice",
+    "answer": "Java",
+    "choices": [
+      "Any",
+      "Java",
+      "Python"
+    ],
+    "error": null
+  },
+  {
+    "id": "ho_practice_table.s2.beginner",
+    "step": 2,
+    "question": "Is the 'Beginner' level checkbox ticked?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "false",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_practice_table.s2.first_course",
+    "step": 2,
+    "question": "What is the first course listed now?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "Selenium Framework",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_practice_table.s3.sort",
+    "step": 3,
+    "question": "Which column is the table sorted by?",
+    "kind": "state",
+    "answer_type": "choice",
+    "answer": "Enrollments",
+    "choices": [
+      "ID",
+      "Course Name",
+      "Language",
+      "Level",
+      "Enrollments"
+    ],
+    "error": null
+  },
+  {
+    "id": "ho_practice_table.s3.first_course",
+    "step": 3,
+    "question": "What is the first course listed after sorting?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Selenium Grid",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_practice_table.s4.n_options",
+    "step": 4,
+    "question": "How many options does the open minimum-enrollments list offer?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "4",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_practice_table.s5.min_label",
+    "step": 5,
+    "question": "Which minimum-enrollment value is selected now?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "10,000+",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_practice_table.s5.rows",
+    "step": 5,
+    "question": "How many courses are listed now?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "1",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_practice_table.s6.no_data",
+    "step": 6,
+    "question": "What message does the table area show now?",
+    "kind": "feedback",
+    "answer_type": "string",
+    "answer": "No matching courses.",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_practice_table.s6.rows",
+    "step": 6,
+    "question": "How many courses are listed now?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "0",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_practice_table.s7.lang",
+    "step": 7,
+    "question": "Which language filter is selected after the last action?",
+    "kind": "change",
+    "answer_type": "choice",
+    "answer": "Any",
+    "choices": [
+      "Any",
+      "Java",
+      "Python"
+    ],
+    "error": null
+  },
+  {
+    "id": "ho_practice_table.s7.min_label",
+    "step": 7,
+    "question": "Which minimum-enrollment value is selected now?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "Any",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_practice_table.s7.rows",
+    "step": 7,
+    "question": "How many courses are listed now?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "9",
+    "choices": null,
+    "error": null
+  }
+]

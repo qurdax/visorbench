@@ -1,0 +1,14 @@
+# page https://quotes.toscrape.com/login
+h Quotes to Scrape [level=1]
+ a Quotes to Scrape
+p
+ a Login
+input Username Password agent
+Password
+input
+btn Login
+footer
+ p
+  a GoodReads.com
+ p
+  a Zyte

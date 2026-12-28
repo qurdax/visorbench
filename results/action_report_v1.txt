@@ -1,0 +1,216 @@
+# Next-action accuracy by observation view
+
+Model qwen3-vl:8b-instruct, temperature 0, floor.py SYSTEMS[0] prompt, goals task-goal-v1 (task goal + history of actions taken). Steps: 74 that floor.py asked at full view; 54 of them solved there ("solvable"). One call per step and view; correct = the answered id is the target line (floor_targets) and the action type matches (check == click on checkboxes/radios/switches).
+
+Tokens are o200k_base counts of the observation text as sent (ids and change list included). Tokens per correct = total observation tokens over all steps / correct answers. Wins/losses are paired against compact_aria on all steps (W = view correct, compact wrong); p = exact two-sided McNemar.
+
+## Summary
+
+| view | acc (all) | 95% CI (all) | acc (solvable) | 95% CI (solvable) | mean tok/step | median tok/step | tok/correct | vs compact W/L (all) | McNemar p (all) | W/L (solvable) | McNemar p (solvable) | target shown |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| full_aria | 55/74 (74%) | 0.63-0.83 | 49/54 (91%) | 0.80-0.96 | 2,313 | 520 | 3,113 | 7/4 | 0.549 | 2/4 | 0.688 | 74/74 |
+| compact_aria | 52/74 (70%) | 0.59-0.79 | 51/54 (94%) | 0.85-0.98 | 1,853 | 348 | 2,638 | 0/0 | - | 0/0 | - | 74/74 |
+| controls_only | 47/74 (64%) | 0.52-0.74 | 44/54 (81%) | 0.69-0.90 | 652 | 124 | 1,026 | 3/8 | 0.227 | 0/7 | 0.016 | 74/74 |
+| controls_changes | 48/74 (65%) | 0.54-0.75 | 44/54 (81%) | 0.69-0.90 | 721 | 188 | 1,112 | 3/7 | 0.344 | 0/7 | 0.016 | 74/74 |
+| controls_changes_headings | 49/74 (66%) | 0.55-0.76 | 47/54 (87%) | 0.76-0.94 | 756 | 194 | 1,142 | 3/6 | 0.508 | 1/5 | 0.219 | 74/74 |
+| viewport_aria | 56/74 (76%) | 0.65-0.84 | 50/54 (93%) | 0.82-0.97 | 865 | 453 | 1,143 | 9/5 | 0.424 | 3/4 | 1.000 | 73/74 |
+| random_same_size | 19/74 (26%) | 0.17-0.37 | 18/54 (33%) | 0.22-0.47 | 701 | 179 | 2,729 | 2/35 | 0.000 | 1/34 | 0.000 | 26/74 |
+| controls_changes_uncapped | 49/74 (66%) | 0.55-0.76 | 46/54 (85%) | 0.73-0.92 | 1,306 | 346 | 1,972 | 4/7 | 0.549 | 1/6 | 0.125 | 74/74 |
+| controls_labeled | 51/74 (69%) | 0.58-0.78 | 48/54 (89%) | 0.78-0.95 | 890 | 168 | 1,291 | 3/4 | 1.000 | 1/4 | 0.375 | 74/74 |
+| controls_labeled_changes | 53/74 (72%) | 0.60-0.81 | 49/54 (91%) | 0.80-0.96 | 959 | 220 | 1,339 | 4/3 | 1.000 | 1/3 | 0.625 | 74/74 |
+| viewport_controls_labeled | 51/74 (69%) | 0.58-0.78 | 48/54 (89%) | 0.78-0.95 | 372 | 162 | 539 | 5/6 | 1.000 | 2/5 | 0.453 | 73/74 |
+
+controls_changes uses 38.9% of compact_aria's mean tokens per step and 42.2% of its tokens per correct action.
+Against full_aria: 31.2% of mean tokens per step, 35.7% of tokens per correct action.
+
+controls_labeled uses 48.0% of compact_aria's mean tokens per step and 48.9% of its tokens per correct action.
+controls_labeled_changes uses 51.7% of compact_aria's mean tokens per step and 50.8% of its tokens per correct action.
+viewport_controls_labeled uses 20.0% of compact_aria's mean tokens per step and 20.4% of its tokens per correct action.
+
+## Split by design steps
+
+The labeled views were designed from the 7 solvable steps where controls_changes failed and compact_aria succeeded (internet_dialogs:5, quotes_login:2, quotes_login:3, quotes_login:6, saucedemo_menu:2, todomvc:4, todomvc:8). A fix that only fits those steps would gain there and lose on the other 47 solvable steps or the 20 unsolvable ones. W/L is against compact_aria.
+
+| view | design steps | other solvable | W/L other solvable | unsolvable | W/L unsolvable |
+|---|---|---|---|---|---|
+| full_aria | 7/7 (100%) | 42/47 (89%) | 2/4 | 6/20 (30%) | 5/0 |
+| compact_aria | 7/7 (100%) | 44/47 (94%) | 0/0 | 1/20 (5%) | 0/0 |
+| controls_only | 3/7 (43%) | 41/47 (87%) | 0/3 | 3/20 (15%) | 3/1 |
+| controls_changes | 0/7 (0%) | 44/47 (94%) | 0/0 | 4/20 (20%) | 3/0 |
+| controls_changes_headings | 3/7 (43%) | 44/47 (94%) | 1/1 | 2/20 (10%) | 2/1 |
+| viewport_aria | 7/7 (100%) | 43/47 (91%) | 3/4 | 6/20 (30%) | 6/1 |
+| random_same_size | 3/7 (43%) | 15/47 (32%) | 1/30 | 1/20 (5%) | 1/1 |
+| controls_changes_uncapped | 1/7 (14%) | 45/47 (96%) | 1/0 | 3/20 (15%) | 3/1 |
+| controls_labeled | 6/7 (86%) | 42/47 (89%) | 1/3 | 3/20 (15%) | 2/0 |
+| controls_labeled_changes | 7/7 (100%) | 42/47 (89%) | 1/3 | 4/20 (20%) | 3/0 |
+| viewport_controls_labeled | 6/7 (86%) | 42/47 (89%) | 2/4 | 3/20 (15%) | 3/1 |
+
+## Answer profile (all steps)
+
+| view | correct | right line, wrong action | other element | null | invalid id | parse error |
+|---|---|---|---|---|---|---|
+| full_aria | 55 | 0 | 12 | 7 | 0 | 0 |
+| compact_aria | 52 | 1 | 8 | 13 | 0 | 0 |
+| controls_only | 47 | 0 | 16 | 11 | 0 | 0 |
+| controls_changes | 48 | 1 | 11 | 14 | 0 | 0 |
+| controls_changes_headings | 49 | 1 | 11 | 13 | 0 | 0 |
+| viewport_aria | 56 | 1 | 9 | 8 | 0 | 0 |
+| random_same_size | 19 | 1 | 30 | 24 | 0 | 0 |
+| controls_changes_uncapped | 49 | 0 | 12 | 13 | 0 | 0 |
+| controls_labeled | 51 | 0 | 12 | 11 | 0 | 0 |
+| controls_labeled_changes | 53 | 0 | 9 | 12 | 0 | 0 |
+| viewport_controls_labeled | 51 | 0 | 11 | 12 | 0 | 0 |
+
+Check: on the 54 steps where floor.py's baseline used the full compact snapshot (the same request as compact_aria here), compact_aria agrees with the floor baseline on 54. On the other 20 steps floor.py started from the compact viewport snapshot (full page > 12,000 tokens), so "solvable" there means solvable on the viewport.
+
+## By task (correct / steps, all steps)
+
+| task | steps | solvable | full_aria | compact_aria | controls_only | controls_changes | controls_changes_headings | viewport_aria | random_same_size | controls_changes_uncapped | controls_labeled | controls_labeled_changes | viewport_controls_labeled |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| bookstore | 4 | 1 | 1 | 1 | 2 | 2 | 1 | 1 | 0 | 2 | 1 | 1 | 2 |
+| demoqa_widgets | 6 | 6 | 5 | 6 | 6 | 6 | 6 | 5 | 3 | 6 | 5 | 5 | 5 |
+| github_repo | 5 | 3 | 4 | 2 | 1 | 2 | 1 | 3 | 1 | 2 | 3 | 3 | 3 |
+| hackernews | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
+| internet_dialogs | 6 | 5 | 5 | 5 | 5 | 5 | 6 | 6 | 0 | 6 | 4 | 6 | 4 |
+| internet_dynamic | 5 | 4 | 4 | 4 | 4 | 4 | 4 | 5 | 3 | 4 | 4 | 4 | 4 |
+| internet_widgets | 4 | 3 | 2 | 3 | 2 | 3 | 3 | 3 | 2 | 3 | 3 | 3 | 3 |
+| mdn_menus_search | 5 | 3 | 3 | 2 | 2 | 2 | 2 | 4 | 1 | 2 | 2 | 3 | 2 |
+| playwright_docs | 3 | 1 | 2 | 1 | 2 | 1 | 1 | 2 | 0 | 1 | 2 | 2 | 1 |
+| quotes_login | 7 | 6 | 7 | 6 | 3 | 3 | 3 | 5 | 1 | 3 | 6 | 6 | 5 |
+| react_docs | 4 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 0 | 1 | 0 | 1 | 1 |
+| saucedemo_checkout | 8 | 7 | 8 | 7 | 7 | 8 | 8 | 7 | 4 | 8 | 8 | 7 | 8 |
+| saucedemo_menu | 8 | 7 | 7 | 7 | 7 | 6 | 7 | 7 | 2 | 6 | 7 | 7 | 7 |
+| todomvc | 8 | 7 | 5 | 7 | 5 | 5 | 6 | 5 | 2 | 5 | 6 | 5 | 6 |
+| total | 74 | 54 | 55 | 52 | 47 | 48 | 49 | 56 | 19 | 49 | 51 | 53 | 51 |
+
+## controls_changes fails where compact_aria succeeds
+
+| step | solvable | target | controls_changes answer | reason |
+|---|---|---|---|---|
+| internet_dialogs:5 | yes | input Username | null (type) | Login page heading and instruction text (with the credentials) are dropped and the capped change list only names the navigation; the model answers null. |
+| quotes_login:2 | yes | input Username Password | input (type) | The 'Username' and 'Password' label text lines are dropped; the first textbox is named 'Username Password' and the second has no name, so the model types into the unnamed second one. |
+| quotes_login:3 | yes | input | btn Login (click) | The 'Password' label line is dropped, so the unnamed second textbox is not recognisable as the password field; the model clicks Login instead. |
+| quotes_login:6 | yes | a love | a love (click) | Quote texts and authors are dropped, leaving many identical 'a love' links; the model cannot locate the first quote carrying the tag and picks a later one. |
+| saucedemo_menu:2 | yes | input Password | btn Login (click) | Controls are the same as in compact; only the 'Password for all users: secret_sauce' hint is missing, and the model clicks Login before typing the password (fragile choice). |
+| todomvc:4 | yes | cb Toggle Todo | cb ❯Mark all as complete (click) | Todo item texts are plain text under unnamed list items, so all three toggles read 'cb Toggle Todo' with no item name; the model picks 'Mark all as complete'. |
+| todomvc:8 | yes | btn Clear completed | null (click) | Item texts are gone and the capped change list only says 'navigated'; the model answers null although 'Clear completed' is present. |
+
+The reverse (controls_changes right, compact_aria wrong): bookstore:2, internet_dialogs:2, saucedemo_checkout:7.
+
+## controls_labeled misses where compact_aria or controls_changes is right
+
+| step | solvable | compact | controls_changes | target | answer | reason |
+|---|---|---|---|---|---|---|
+| bookstore:2 | no | x | ok | a It's Only the Himalayas | a It's Only the Himalayas (click) |  |
+| demoqa_widgets:3 | yes | ok | ok | input Current Address | input (type) |  |
+| internet_dialogs:2 | no | x | ok | btn Click for JS Confirm | btn Click for JS Alert (click) |  |
+| internet_dialogs:5 | yes | ok | x | input Username | btn  Login (click) |  |
+| react_docs:3 | yes | ok | ok | search Search | a useState (click) |  |
+| todomvc:6 | yes | ok | ok | a Completed | a Active (click) |  |
+
+controls_labeled right, compact_aria wrong: github_repo:1, playwright_docs:4, saucedemo_checkout:7.
+
+## controls_labeled_changes misses where compact_aria or controls_changes is right
+
+| step | solvable | compact | controls_changes | target | answer | reason |
+|---|---|---|---|---|---|---|
+| bookstore:2 | no | x | ok | a It's Only the Himalayas | a It's Only the Himalayas (click) |  |
+| demoqa_widgets:3 | yes | ok | ok | input Current Address | input (type) |  |
+| saucedemo_checkout:7 | no | x | ok | btn Cart, 2 items "2" | null (click) |  |
+| todomvc:2 | yes | ok | ok | input What needs to be done? | null (type) |  |
+| todomvc:3 | yes | ok | ok | input What needs to be done? | cb Toggle Todo (check) |  |
+
+controls_labeled_changes right, compact_aria wrong: github_repo:1, internet_dialogs:2, mdn_menus_search:5, playwright_docs:4.
+
+## viewport_controls_labeled misses where compact_aria or controls_changes is right
+
+| step | solvable | compact | controls_changes | target | answer | reason |
+|---|---|---|---|---|---|---|
+| bookstore:1 | yes | ok | ok | a Travel | null (click) |  |
+| demoqa_widgets:3 | yes | ok | ok | input Current Address | input (type) |  |
+| github_repo:3 | no | ok | ok | a package.json, (File) | null (click) |  |
+| internet_dialogs:2 | no | x | ok | btn Click for JS Confirm | btn Click for JS Alert (click) |  |
+| internet_dialogs:5 | yes | ok | x | input Username | btn  Login (click) |  |
+| quotes_login:5 | yes | ok | ok |  | a love (click) |  |
+| todomvc:6 | yes | ok | ok | a Completed | a Active (click) |  |
+
+viewport_controls_labeled right, compact_aria wrong: bookstore:2, bookstore:4, github_repo:1, github_repo:5, saucedemo_checkout:7.
+
+## Steps
+
+| step | solvable | full_aria | compact_aria | controls_only | controls_changes | controls_changes_headings | viewport_aria | random_same_size | controls_changes_uncapped | controls_labeled | controls_labeled_changes | viewport_controls_labeled |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| bookstore:1 | yes | ok 4,969 | ok 4,105 | ok 1,220 | ok 1,220 | ok 1,228 | ok 1,557 | x 1,199 | ok 1,220 | ok 2,278 | ok 2,278 | x 649 |
+| bookstore:2 | no | x 3,472 | x 2,789 | ok 868 | ok 908 | x 915 | x 1,689 | x 898 | ok 4,576 | x 1,577 | x 1,617 | ok 740 |
+| bookstore:4 | no | x 3,472 | x 2,789 | x 868 | x 920 | x 927 | x 1,689 | x 908 | x 3,481 | x 1,577 | x 1,629 | ok 740 |
+| bookstore:5 | no | x 1,876 | x 1,628 | x 333 | x 398 | x 424 | x 662 | x 384 | x 2,091 | x 650 | x 715 | x 116 |
+| demoqa_widgets:1 | yes | ok 510 | ok 341 | ok 120 | ok 120 | ok 128 | ok 448 | x 118 | ok 120 | ok 158 | ok 158 | ok 158 |
+| demoqa_widgets:2 | yes | ok 513 | ok 343 | ok 122 | ok 156 | ok 164 | ok 451 | x 154 | ok 156 | ok 160 | ok 194 | ok 160 |
+| demoqa_widgets:3 | yes | x 517 | ok 346 | ok 125 | ok 161 | ok 169 | x 455 | ok 159 | ok 161 | x 163 | x 199 | x 163 |
+| demoqa_widgets:4 | yes | ok 522 | ok 350 | ok 129 | ok 166 | ok 174 | ok 460 | ok 165 | ok 166 | ok 167 | ok 204 | ok 167 |
+| demoqa_widgets:6 | yes | ok 616 | ok 442 | ok 112 | ok 138 | ok 145 | ok 456 | x 137 | ok 648 | ok 146 | ok 172 | ok 108 |
+| demoqa_widgets:7 | yes | ok 767 | ok 590 | ok 112 | ok 444 | ok 451 | ok 607 | ok 403 | ok 444 | ok 146 | ok 478 | ok 108 |
+| github_repo:1 | yes | ok 13,659 | x 11,242 | x 3,796 | x 3,796 | ok 4,168 | ok 3,622 | x 3,666 | x 3,796 | ok 5,033 | ok 5,033 | ok 1,604 |
+| github_repo:2 | yes | ok 6,380 | ok 5,316 | ok 2,432 | ok 2,463 | x 2,552 | ok 3,775 | ok 2,368 | ok 7,222 | ok 3,015 | ok 3,046 | ok 1,748 |
+| github_repo:3 | no | ok 5,106 | ok 4,198 | x 1,992 | ok 2,030 | x 2,129 | x 3,694 | x 1,955 | x 4,925 | ok 2,424 | ok 2,461 | x 1,715 |
+| github_repo:5 | yes | ok 13,659 | x 11,242 | x 3,796 | x 3,833 | x 4,205 | ok 3,622 | x 3,713 | ok 14,021 | x 5,033 | x 5,070 | ok 1,604 |
+| github_repo:6 | no | x 5,971 | x 4,829 | x 1,871 | x 1,901 | x 1,947 | x 2,208 | x 1,847 | x 5,986 | x 3,028 | x 3,058 | x 1,032 |
+| hackernews:1 | no | ok 10,430 | x 8,457 | x 4,737 | x 4,737 | x 4,737 | ok 7,532 | x 4,639 | x 4,737 | x 4,887 | x 4,887 | x 3,555 |
+| internet_dialogs:1 | yes | ok 220 | ok 167 | ok 65 | ok 65 | ok 82 | ok 202 | x 62 | ok 65 | ok 107 | ok 107 | ok 99 |
+| internet_dialogs:2 | no | x 226 | x 172 | x 65 | ok 98 | ok 115 | ok 208 | x 94 | ok 98 | x 107 | ok 140 | x 99 |
+| internet_dialogs:3 | yes | ok 226 | ok 172 | ok 65 | ok 101 | ok 118 | ok 208 | x 94 | ok 101 | ok 107 | ok 143 | ok 99 |
+| internet_dialogs:5 | yes | ok 276 | ok 210 | ok 53 | x 84 | ok 135 | ok 258 | x 79 | ok 260 | x 122 | ok 153 | x 114 |
+| internet_dialogs:6 | yes | ok 279 | ok 212 | ok 55 | ok 85 | ok 136 | ok 261 | x 81 | ok 85 | ok 124 | ok 154 | ok 116 |
+| internet_dialogs:7 | yes | ok 283 | ok 215 | ok 58 | ok 90 | ok 141 | ok 265 | x 86 | ok 90 | ok 127 | ok 159 | ok 119 |
+| internet_dynamic:1 | yes | ok 145 | ok 109 | ok 42 | ok 42 | ok 52 | ok 127 | x 38 | ok 42 | ok 66 | ok 66 | ok 58 |
+| internet_dynamic:2 | yes | ok 154 | ok 115 | ok 48 | ok 75 | ok 85 | ok 136 | x 70 | ok 75 | ok 72 | ok 99 | ok 64 |
+| internet_dynamic:3 | yes | ok 163 | ok 121 | ok 54 | ok 83 | ok 93 | ok 145 | ok 78 | ok 83 | ok 78 | ok 107 | ok 70 |
+| internet_dynamic:4 | no | x 172 | x 127 | x 60 | x 89 | x 99 | ok 154 | ok 84 | x 89 | x 84 | x 113 | x 76 |
+| internet_dynamic:6 | yes | ok 162 | ok 128 | ok 62 | ok 98 | ok 109 | ok 144 | ok 90 | ok 154 | ok 87 | ok 123 | ok 79 |
+| internet_widgets:1 | yes | ok 4,273 | ok 3,396 | ok 1,951 | ok 1,951 | ok 1,970 | ok 1,806 | ok 1,939 | ok 1,951 | ok 1,989 | ok 1,989 | ok 856 |
+| internet_widgets:2 | yes | x 177 | ok 135 | x 72 | ok 102 | ok 110 | ok 119 | ok 96 | ok 161 | ok 94 | ok 124 | ok 53 |
+| internet_widgets:5 | yes | ok 161 | ok 118 | ok 47 | ok 78 | ok 86 | ok 143 | x 72 | ok 128 | ok 77 | ok 108 | ok 69 |
+| internet_widgets:6 | no | x 163 | x 120 | x 49 | x 78 | x 86 | x 145 | x 72 | x 78 | x 79 | x 108 | x 71 |
+| mdn_menus_search:1 | yes | ok 4,322 | ok 3,553 | ok 1,101 | ok 1,101 | ok 1,146 | ok 937 | x 1,075 | ok 1,101 | ok 1,639 | ok 1,639 | ok 253 |
+| mdn_menus_search:2 | yes | ok 4,752 | ok 3,894 | ok 1,210 | ok 1,637 | ok 1,682 | ok 1,367 | x 1,588 | ok 1,637 | ok 1,798 | ok 2,225 | ok 407 |
+| mdn_menus_search:4 | no | x 4,322 | x 3,553 | x 1,101 | x 1,186 | x 1,231 | x 937 | x 1,158 | x 1,186 | x 1,639 | x 1,724 | x 253 |
+| mdn_menus_search:5 | no | ok 4,348 | x 3,571 | x 1,108 | x 1,142 | x 1,187 | ok 955 | x 1,115 | x 1,142 | x 1,654 | ok 1,688 | x 262 |
+| mdn_menus_search:6 | yes | x 5,012 | x 4,135 | x 1,369 | x 1,928 | x 1,973 | ok 1,627 | ok 1,882 | x 1,928 | x 1,940 | x 2,499 | x 554 |
+| playwright_docs:2 | yes | ok 5,524 | ok 4,180 | ok 1,671 | ok 2,128 | ok 2,136 | ok 1,686 | x 2,078 | ok 2,128 | ok 2,110 | ok 2,567 | ok 719 |
+| playwright_docs:3 | no | x 5,511 | x 4,167 | x 1,671 | x 2,133 | x 2,141 | x 1,685 | x 2,080 | x 2,133 | x 2,110 | x 2,572 | x 719 |
+| playwright_docs:4 | no | ok 5,678 | x 4,287 | ok 1,703 | x 1,831 | x 1,839 | ok 1,187 | x 1,793 | x 1,831 | ok 2,169 | ok 2,297 | x 529 |
+| quotes_login:1 | yes | ok 1,599 | ok 1,172 | ok 386 | ok 386 | ok 395 | ok 844 | x 366 | ok 386 | ok 613 | ok 613 | ok 314 |
+| quotes_login:2 | yes | ok 161 | ok 123 | x 71 | x 102 | x 102 | ok 161 | ok 97 | x 287 | ok 83 | ok 114 | ok 83 |
+| quotes_login:3 | yes | ok 163 | ok 124 | x 72 | x 107 | x 107 | ok 163 | x 103 | x 107 | ok 84 | ok 119 | ok 84 |
+| quotes_login:4 | yes | ok 165 | ok 125 | ok 73 | ok 104 | ok 104 | ok 165 | x 100 | ok 104 | ok 85 | ok 116 | ok 85 |
+| quotes_login:5 | yes | ok 1,968 | ok 1,461 | ok 476 | ok 507 | ok 516 | x 991 | x 479 | ok 1,854 | ok 703 | ok 734 | x 350 |
+| quotes_login:6 | yes | ok 2,559 | ok 1,995 | x 536 | x 570 | x 579 | ok 975 | x 535 | x 2,813 | ok 774 | ok 808 | ok 281 |
+| quotes_login:7 | no | ok 2,499 | x 1,981 | x 503 | x 543 | x 552 | x 1,038 | x 513 | x 1,597 | x 735 | x 775 | x 256 |
+| react_docs:1 | no | x 5,888 | x 4,976 | x 1,055 | x 1,055 | x 1,620 | ok 298 | x 1,039 | x 1,055 | x 1,866 | x 1,866 | x 133 |
+| react_docs:2 | no | x 7,165 | x 5,593 | x 1,060 | x 1,084 | x 1,124 | x 947 | x 1,059 | x 6,285 | x 1,357 | x 1,381 | x 324 |
+| react_docs:3 | yes | ok 7,209 | ok 5,601 | ok 1,085 | ok 1,358 | ok 1,398 | ok 1,121 | x 1,324 | ok 1,358 | x 1,418 | ok 1,691 | ok 385 |
+| react_docs:6 | no | x 13,058 | x 10,294 | x 2,904 | x 3,072 | x 3,183 | x 1,582 | x 2,996 | x 3,072 | x 3,870 | x 4,038 | x 596 |
+| saucedemo_checkout:1 | yes | ok 97 | ok 81 | ok 34 | ok 34 | ok 56 | ok 97 | x 30 | ok 34 | ok 77 | ok 77 | ok 77 |
+| saucedemo_checkout:2 | yes | ok 100 | ok 83 | x 36 | ok 72 | ok 93 | ok 100 | ok 67 | ok 72 | ok 79 | ok 115 | ok 79 |
+| saucedemo_checkout:3 | yes | ok 104 | ok 86 | ok 39 | ok 76 | ok 97 | ok 104 | ok 72 | ok 76 | ok 82 | ok 119 | ok 82 |
+| saucedemo_checkout:4 | yes | ok 845 | ok 698 | ok 339 | ok 372 | ok 372 | ok 641 | ok 363 | ok 1,058 | ok 496 | ok 529 | ok 374 |
+| saucedemo_checkout:5 | yes | ok 845 | ok 698 | ok 339 | ok 490 | ok 490 | ok 641 | ok 480 | ok 490 | ok 496 | ok 647 | ok 372 |
+| saucedemo_checkout:6 | yes | ok 848 | ok 700 | ok 341 | ok 405 | ok 405 | ok 644 | x 395 | ok 405 | ok 498 | ok 562 | ok 374 |
+| saucedemo_checkout:7 | no | ok 846 | x 698 | ok 339 | ok 407 | ok 407 | x 642 | x 400 | ok 407 | ok 496 | x 564 | ok 372 |
+| saucedemo_checkout:8 | yes | ok 351 | ok 279 | ok 110 | ok 144 | ok 144 | ok 330 | x 140 | ok 418 | ok 168 | ok 202 | ok 168 |
+| saucedemo_menu:1 | yes | ok 97 | ok 81 | ok 34 | ok 34 | ok 56 | ok 97 | x 30 | ok 34 | ok 77 | ok 77 | ok 77 |
+| saucedemo_menu:2 | yes | ok 100 | ok 83 | ok 36 | x 72 | ok 93 | ok 100 | ok 67 | x 72 | ok 79 | ok 115 | ok 79 |
+| saucedemo_menu:3 | yes | ok 104 | ok 86 | ok 39 | ok 76 | ok 97 | ok 104 | ok 71 | ok 76 | ok 82 | ok 119 | ok 82 |
+| saucedemo_menu:4 | no | x 845 | x 698 | x 339 | x 372 | x 372 | x 641 | x 365 | x 1,058 | x 496 | x 529 | x 374 |
+| saucedemo_menu:5 | yes | ok 230 | ok 190 | ok 70 | ok 109 | ok 109 | ok 113 | x 106 | ok 305 | ok 87 | ok 126 | ok 52 |
+| saucedemo_menu:6 | yes | ok 233 | ok 192 | ok 72 | ok 127 | ok 127 | ok 116 | x 125 | ok 127 | ok 89 | ok 144 | ok 54 |
+| saucedemo_menu:7 | yes | ok 848 | ok 700 | ok 341 | ok 380 | ok 380 | ok 644 | x 373 | ok 958 | ok 498 | ok 537 | ok 376 |
+| saucedemo_menu:8 | yes | ok 931 | ok 762 | ok 387 | ok 453 | ok 453 | ok 727 | x 445 | ok 453 | ok 546 | ok 612 | ok 424 |
+| todomvc:1 | yes | ok 148 | ok 121 | ok 51 | ok 51 | ok 58 | ok 148 | x 47 | ok 51 | ok 64 | ok 64 | ok 64 |
+| todomvc:2 | yes | x 278 | ok 205 | ok 91 | ok 191 | ok 198 | x 278 | x 182 | ok 191 | ok 120 | x 220 | ok 120 |
+| todomvc:3 | yes | x 300 | ok 219 | ok 99 | ok 184 | ok 191 | x 300 | x 176 | ok 184 | ok 134 | x 219 | ok 134 |
+| todomvc:4 | yes | ok 325 | ok 236 | x 107 | x 170 | ok 177 | ok 325 | x 161 | x 170 | ok 151 | ok 214 | ok 151 |
+| todomvc:5 | yes | ok 348 | ok 253 | ok 124 | ok 222 | ok 229 | ok 348 | x 212 | ok 222 | ok 168 | ok 266 | ok 168 |
+| todomvc:6 | yes | ok 312 | ok 231 | x 108 | ok 144 | ok 151 | ok 312 | ok 139 | ok 158 | x 146 | ok 182 | x 146 |
+| todomvc:7 | no | x 290 | x 216 | x 102 | x 139 | x 146 | x 290 | x 130 | x 181 | x 131 | x 168 | x 131 |
+| todomvc:8 | yes | ok 348 | ok 253 | ok 124 | x 160 | x 167 | ok 348 | ok 151 | x 203 | ok 168 | ok 204 | ok 168 |

@@ -1,0 +1,1580 @@
+- link "Jump to content":
+  - /url: "#bodyContent"
+- banner:
+  - navigation "Site":
+    - button "Main menu"
+  - link "Wikipedia The Free Encyclopedia":
+    - /url: /wiki/Main_Page
+    - img "Wikipedia"
+    - img "The Free Encyclopedia"
+  - search:
+    - combobox "Search Wikipedia" [expanded]: Predictive coding
+    - listbox "Search results":
+      - option "Predictive coding Theory of brain function":
+        - link "Predictive coding Theory of brain function":
+          - /url: https://en.wikipedia.org/w/index.php?title=Special%3ASearch&search=Predictive+coding&wprov=acrw1_0
+      - option "Search for pages containing Predictive coding":
+        - link "Search for pages containing Predictive coding":
+          - /url: /w/index.php?title=Special%3ASearch&fulltext=1&search=Predictive+coding
+          - text: Search for pages containing
+          - strong: Predictive coding
+    - button "Search"
+  - navigation "Personal tools":
+    - list:
+      - listitem:
+        - link "Donate":
+          - /url: https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikipedia.org&uselang=en
+      - listitem:
+        - link "Create account":
+          - /url: /w/index.php?title=Special:CreateAccount&returnto=Event+camera
+      - listitem:
+        - link "Log in":
+          - /url: /w/index.php?title=Special:UserLogin&returnto=Event+camera
+- navigation "Contents":
+  - heading "Contents" [level=2]
+  - button "Hide Contents": hide
+  - list:
+    - listitem:
+      - link "(Top)":
+        - /url: "#"
+    - listitem:
+      - link "Functional description":
+        - /url: "#Functional_description"
+      - list
+    - listitem:
+      - link "Types":
+        - /url: "#Types"
+      - list
+    - listitem:
+      - link "Retinomorphic sensors":
+        - /url: "#Retinomorphic_sensors"
+      - list
+    - listitem:
+      - link "Algorithms":
+        - /url: "#Algorithms"
+      - button "Toggle Algorithms subsection" [expanded]
+      - list:
+        - listitem:
+          - link "Image reconstruction":
+            - /url: "#Image_reconstruction"
+          - list
+        - listitem:
+          - link "Spatial convolutions":
+            - /url: "#Spatial_convolutions"
+          - list
+        - listitem:
+          - link "Motion detection and tracking":
+            - /url: "#Motion_detection_and_tracking"
+          - list
+    - listitem:
+      - link "Potential applications":
+        - /url: "#Potential_applications"
+      - list
+    - listitem:
+      - link "See also":
+        - /url: "#See_also"
+      - list
+    - listitem:
+      - link "References":
+        - /url: "#References"
+      - list
+- main:
+  - heading "Event camera" [level=1]
+  - button "4 languages"
+  - navigation "Namespaces":
+    - list:
+      - listitem:
+        - link "Article":
+          - /url: /wiki/Event_camera
+      - listitem:
+        - link "Talk":
+          - /url: /wiki/Talk:Event_camera
+  - navigation "Views":
+    - list:
+      - listitem:
+        - link "Read":
+          - /url: /wiki/Event_camera
+      - listitem:
+        - link "Edit":
+          - /url: /w/index.php?title=Event_camera&action=edit
+      - listitem:
+        - link "View history":
+          - /url: /w/index.php?title=Event_camera&action=history
+      - listitem:
+        - link "Save":
+          - /url: "#"
+  - navigation "Page tools":
+    - button "Tools"
+  - navigation "Appearance":
+    - text: Appearance
+    - button "Hide Appearance": hide
+    - text: Text
+    - list:
+      - listitem:
+        - radio "Small"
+        - text: Small
+        - radio "Standard" [checked]
+        - text: Standard
+        - radio "Large"
+        - text: Large
+    - text: Width
+    - list:
+      - listitem:
+        - radio "Standard" [checked]
+        - text: Standard
+        - radio "Wide"
+        - text: Wide
+    - text: Color
+    - list:
+      - listitem:
+        - radio "Automatic"
+        - text: Automatic
+        - radio "Light" [checked]
+        - text: Light
+        - radio "Dark"
+        - text: Dark
+  - text: From Wikipedia, the free encyclopedia
+  - note:
+    - text: "\"Silicon retina\" redirects here. For visual prosthesis, see"
+    - link "Artificial silicon retina":
+      - /url: https://en.wikipedia.org/wiki/Artificial_silicon_retina
+    - text: .
+  - note:
+    - text: "\"Dynamic vision sensor\" redirects here. For information processing cameras, see"
+    - link "Smart vision sensor":
+      - /url: https://en.wikipedia.org/wiki/Smart_vision_sensor
+    - text: . For other uses, see
+    - link "Vision sensor":
+      - /url: https://en.wikipedia.org/wiki/Vision_sensor_(disambiguation)
+    - text: .
+  - figure "A Prophesee event camera.":
+    - link "A Prophesee event camera.":
+      - /url: https://en.wikipedia.org/wiki/File:Prophesee_Event_Camera_Evaluation_Kit.jpg
+      - img "A Prophesee event camera."
+    - text: A Prophesee event camera.
+  - paragraph:
+    - text: An event camera, also known as a neuromorphic camera,
+    - superscript:
+      - link "[1]":
+        - /url: "#cite_note-1"
+    - text: silicon retina,
+    - superscript:
+      - link "[2]":
+        - /url: "#cite_note-2"
+    - text: or dynamic vision sensor,
+    - superscript:
+      - link "[3]":
+        - /url: "#cite_note-3"
+    - text: is an
+    - link "imaging sensor":
+      - /url: https://en.wikipedia.org/wiki/Image_sensor
+    - text: that responds to local changes in brightness. Event cameras do not capture images using a
+    - link "shutter":
+      - /url: https://en.wikipedia.org/wiki/Shutter_(photography)
+    - text: as
+    - link "conventional (frame) cameras":
+      - /url: https://en.wikipedia.org/wiki/Camera
+    - text: do. Instead, each pixel inside an event camera operates independently and asynchronously, reporting changes in brightness as they occur, and staying silent otherwise.
+  - region "Functional description":
+    - heading "Functional description" [level=2]
+    - link "edit":
+      - /url: /w/index.php?title=Event_camera&action=edit&section=1
+    - paragraph:
+      - text: Event camera pixels independently respond to changes in brightness as they occur.
+      - superscript:
+        - link "[4]":
+          - /url: "#cite_note-:2-4"
+      - text: "Each pixel stores a reference brightness level, and continuously compares it to the current brightness level. If the difference in brightness exceeds a threshold, that pixel resets its reference level and generates an event: a discrete packet that contains the pixel address and timestamp. Events may also contain the polarity (increase or decrease) of a brightness change, or an instantaneous measurement of the illumination level,"
+      - superscript:
+        - link "[5]":
+          - /url: "#cite_note-:3-5"
+      - text: depending on the specific sensor model. Thus, event cameras output an asynchronous stream of events triggered by changes in scene illumination.
+    - figure "Comparison of the data produced by an event camera and a conventional camera.":
+      - link:
+        - /url: https://en.wikipedia.org/wiki/File:Event_camera_comparison.jpg
+        - img
+      - text: Comparison of the data produced by an event camera and a conventional camera.
+    - paragraph:
+      - text: Event cameras typically report timestamps with a microsecond
+      - link "temporal resolution":
+        - /url: https://en.wikipedia.org/wiki/Temporal_resolution
+      - text: ", 120 dB"
+      - link "dynamic range":
+        - /url: https://en.wikipedia.org/wiki/Dynamic_range
+      - text: ", and less"
+      - link "under/overexposure":
+        - /url: https://en.wikipedia.org/wiki/Exposure_(photography)
+      - text: and
+      - link "motion blur":
+        - /url: https://en.wikipedia.org/wiki/Motion_blur
+      - superscript:
+        - link "[4]":
+          - /url: "#cite_note-:2-4"
+      - superscript:
+        - link "[6]":
+          - /url: "#cite_note-6"
+      - text: than frame cameras. This allows them to track object and camera movement (
+      - link "optical flow":
+        - /url: https://en.wikipedia.org/wiki/Optical_flow
+      - text: ) more accurately. They yield grey-scale information. Initially (2014), resolution was limited to 100 pixels.
+      - superscript:
+        - text: "["
+        - link "citation needed":
+          - /url: https://en.wikipedia.org/wiki/Wikipedia:Citation_needed
+        - text: "]"
+      - text: A later entry reached 640x480 resolution in 2019.
+      - superscript:
+        - text: "["
+        - link "citation needed":
+          - /url: https://en.wikipedia.org/wiki/Wikipedia:Citation_needed
+        - text: "]"
+      - text: Because individual pixels fire independently, event cameras appear suitable for integration with asynchronous computing architectures such as
+      - link "neuromorphic computing":
+        - /url: https://en.wikipedia.org/wiki/Neuromorphic_engineering
+      - text: . Pixel independence allows these cameras to cope with scenes with brightly and dimly lit regions without having to average across them.
+      - superscript:
+        - link "[7]":
+          - /url: "#cite_note-:7-7"
+      - text: While the camera reports events with microsecond resolution, the actual temporal resolution (or, alternatively, the bandwidth for sensing) is on the order of tens of microseconds to a few milliseconds, depending on signal contrast, lighting conditions, and sensor design.
+      - superscript:
+        - link "[8]":
+          - /url: "#cite_note-8"
+    - table "Typical image sensor characteristics":
+      - caption: Typical image sensor characteristics
+      - rowgroup:
+        - row "Sensor Dynamic range (dB) Equivalent framerate (fps) Spatial resolution (MP)":
+          - columnheader "Sensor"
+          - columnheader "Dynamic range (dB)":
+            - text: Dynamic
+            - paragraph: range (dB)
+          - columnheader "Equivalent framerate (fps)":
+            - text: Equivalent
+            - paragraph: framerate (fps)
+          - columnheader "Spatial resolution (MP)":
+            - text: Spatial
+            - paragraph: resolution (MP)
+        - row "Human eye 30–40 200-300* -":
+          - cell "Human eye"
+          - cell "30–40"
+          - cell "200-300*"
+          - cell "-"
+        - row "High-end DSLR camera (Nikon D850) 44.6[9] 120 2–8":
+          - cell "High-end DSLR camera (Nikon D850)":
+            - text: High-end DSLR camera (
+            - link "Nikon D850":
+              - /url: https://en.wikipedia.org/wiki/Nikon_D850
+            - text: )
+          - cell "44.6[9]":
+            - text: "44.6"
+            - superscript:
+              - link "[9]":
+                - /url: "#cite_note-9"
+          - cell "120"
+          - cell "2–8"
+        - row "Ultrahigh-speed camera (Phantom v2640)[10] 64 12,500 0.3–4":
+          - cell "Ultrahigh-speed camera (Phantom v2640)[10]":
+            - text: Ultrahigh-speed camera (Phantom v2640)
+            - superscript:
+              - link "[10]":
+                - /url: "#cite_note-10"
+          - cell "64"
+          - cell "12,500"
+          - cell "0.3–4"
+        - row "Event camera[11] 120 50,000 – 300,000** 0.1–1":
+          - cell "Event camera[11]":
+            - text: Event camera
+            - superscript:
+              - link "[11]":
+                - /url: "#cite_note-11"
+          - cell "120"
+          - cell "50,000 – 300,000**"
+          - cell "0.1–1"
+    - paragraph:
+      - superscript: "* Indicates human perception temporal resolution, including cognitive processing time. **Refers to change recognition rates, and varies according to signal and sensor model."
+  - region "Types":
+    - heading "Types" [level=2]
+    - link "edit":
+      - /url: /w/index.php?title=Event_camera&action=edit&section=2
+    - paragraph:
+      - text: Temporal contrast sensors (such as DVS
+      - superscript:
+        - link "[4]":
+          - /url: "#cite_note-:2-4"
+      - text: (Dynamic Vision Sensor), or sDVS
+      - superscript:
+        - link "[12]":
+          - /url: "#cite_note-:20-12"
+      - text: (sensitive-DVS)) produce events that indicate polarity (increase or decrease in brightness), while temporal image sensors
+      - superscript:
+        - link "[5]":
+          - /url: "#cite_note-:3-5"
+      - text: indicate the instantaneous
+      - link "intensity":
+        - /url: https://en.wikipedia.org/wiki/Irradiance
+      - text: with each event. The DAVIS
+      - superscript:
+        - link "[13]":
+          - /url: "#cite_note-:0-13"
+      - text: (Dynamic and Active-pixel Vision Sensor) contains a global shutter
+      - link "active pixel sensor":
+        - /url: https://en.wikipedia.org/wiki/Active_pixel_sensor
+      - text: (APS) in addition to the dynamic vision sensor (DVS) that shares the same photo
+      - link "sensor array":
+        - /url: https://en.wikipedia.org/wiki/Sensor_array
+      - text: . Thus, it has the ability to produce image frames alongside events. The CSDVS (Center Surround Dynamic Vision Sensor) adds a resistive
+      - link "center surround":
+        - /url: https://en.wikipedia.org/wiki/Lateral_inhibition
+      - text: network to connect adjacent DVS pixels.
+      - superscript:
+        - link "[14]":
+          - /url: "#cite_note-14"
+      - superscript:
+        - link "[15]":
+          - /url: "#cite_note-15"
+      - text: This center surround implements a spatial high-pass filter to further reduce output redundancy. Many event cameras additionally carry an
+      - link "inertial measurement unit":
+        - /url: https://en.wikipedia.org/wiki/Inertial_measurement_unit
+      - text: (IMU).
+  - region "Retinomorphic sensors":
+    - heading "Retinomorphic sensors" [level=2]
+    - link "edit":
+      - /url: /w/index.php?title=Event_camera&action=edit&section=3
+    - note:
+      - text: "Main article:"
+      - link "Retinomorphic sensor":
+        - /url: https://en.wikipedia.org/wiki/Retinomorphic_sensor
+    - 'figure "Left: schematic cross-sectional diagram of photosensitive capacitor. Center: circuit diagram of retinomorphic sensor, with photosensitive capacitor at top. Right: Expected transient response of retinomorphic sensor to application of constant illumination."':
+      - link:
+        - /url: https://en.wikipedia.org/wiki/File:Retinomorphic_Sensor.jpg
+        - img
+      - text: "Left: schematic cross-sectional diagram of photosensitive capacitor. Center: circuit diagram of"
+      - link "retinomorphic sensor":
+        - /url: https://en.wikipedia.org/wiki/Retinomorphic_sensor
+      - text: ", with photosensitive capacitor at top. Right: Expected transient response of retinomorphic sensor to application of constant illumination."
+    - paragraph:
+      - text: Another class of event sensors are so-called retinomorphic sensors. While the term retinomorphic has been used to describe event sensors generally,
+      - superscript:
+        - link "[16]":
+          - /url: "#cite_note-16"
+      - superscript:
+        - link "[17]":
+          - /url: "#cite_note-17"
+      - text: in 2020 it was adopted as the name for a specific sensor design based on a resistor and photosensitive
+      - link "capacitor":
+        - /url: https://en.wikipedia.org/wiki/Capacitor
+      - text: in series.
+      - superscript:
+        - link "[18]":
+          - /url: "#cite_note-18"
+      - text: These capacitors are distinct from
+      - link "photocapacitors":
+        - /url: https://en.wikipedia.org/wiki/Supercapacitor
+      - text: ", which are used to store"
+      - link "solar energy":
+        - /url: https://en.wikipedia.org/wiki/Solar_energy
+      - text: ","
+      - superscript:
+        - link "[19]":
+          - /url: "#cite_note-19"
+      - text: and are instead designed to change capacitance under illumination. They (dis)charge slightly when the capacitance is changed, but otherwise remain in equilibrium. When a photosensitive capacitor is placed in series with a
+      - link "resistor":
+        - /url: https://en.wikipedia.org/wiki/Resistor
+      - text: ", and an input voltage is applied across the circuit, the result is a sensor that outputs a voltage when the light intensity changes, but otherwise does not."
+    - paragraph:
+      - text: Unlike other event sensors (typically a
+      - link "photodiode":
+        - /url: https://en.wikipedia.org/wiki/Photodiode
+      - text: and some other circuit elements), these sensors produce the signal inherently. They can hence be considered a single device that produces the same result as a small circuit in other event cameras. Retinomorphic sensors have to-date
+      - superscript:
+        - text: "["
+        - link "as of?":
+          - /url: https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Dates_and_numbers#Chronological_items
+        - text: "]"
+      - text: only been studied in a research environment.
+      - superscript:
+        - link "[20]":
+          - /url: "#cite_note-20"
+      - superscript:
+        - link "[21]":
+          - /url: "#cite_note-21"
+      - superscript:
+        - link "[22]":
+          - /url: "#cite_note-:6-22"
+      - superscript:
+        - link "[23]":
+          - /url: "#cite_note-23"
+  - region "Algorithms":
+    - heading "Algorithms" [level=2]
+    - link "edit":
+      - /url: /w/index.php?title=Event_camera&action=edit&section=4
+    - 'figure "A pedestrian runs in front of car headlights at night. Left: an image taken with a conventional camera, exhibiting severe motion blur and underexposure. Right: an image reconstructed by combining the left image with events from an event camera.[24]"':
+      - link "Night run reconstruction":
+        - /url: https://en.wikipedia.org/wiki/File:Night_run_reconstruction.png
+        - img "Night run reconstruction"
+      - text: "A pedestrian runs in front of car headlights at night. Left: an image taken with a conventional camera, exhibiting severe motion blur and underexposure. Right: an image reconstructed by combining the left image with events from an event camera."
+      - superscript:
+        - link "[24]":
+          - /url: "#cite_note-:1-24"
+    - region "Image reconstruction":
+      - heading "Image reconstruction" [level=3]
+      - link "edit":
+        - /url: /w/index.php?title=Event_camera&action=edit&section=5
+      - paragraph:
+        - text: Image reconstruction from events has the potential to create images and video with high dynamic range, high temporal resolution, and reduced motion blur. Image reconstruction can be achieved using temporal smoothing, e.g.
+        - link "high-pass":
+          - /url: https://en.wikipedia.org/wiki/High-pass_filter
+        - text: or complementary filter.
+        - superscript:
+          - link "[24]":
+            - /url: "#cite_note-:1-24"
+        - text: Alternative methods include
+        - link "optimization":
+          - /url: https://en.wikipedia.org/wiki/Mathematical_optimization
+        - superscript:
+          - link "[25]":
+            - /url: "#cite_note-25"
+        - text: and gradient estimation
+        - superscript:
+          - link "[26]":
+            - /url: "#cite_note-26"
+        - text: followed by
+        - link "Poisson integration":
+          - /url: https://en.wikipedia.org/wiki/Gradient-domain_image_processing
+        - text: . It has been also shown that the image of a static scene can also be recovered from noise events only by analyzing their correlation with scene brightness.
+        - superscript:
+          - link "[27]":
+            - /url: "#cite_note-27"
+    - region "Spatial convolutions":
+      - heading "Spatial convolutions" [level=3]
+      - link "edit":
+        - /url: /w/index.php?title=Event_camera&action=edit&section=6
+      - paragraph:
+        - text: The concept of spatial event-driven convolution was postulated in 1999
+        - superscript:
+          - link "[28]":
+            - /url: "#cite_note-:21-28"
+        - text: (before the DVS), but later generalized during EU project CAVIAR
+        - superscript:
+          - link "[29]":
+            - /url: "#cite_note-:22-29"
+        - text: (during which the DVS was invented) by projecting event-by-event an arbitrary
+        - link "convolution kernel":
+          - /url: https://en.wikipedia.org/wiki/Convolution
+        - text: around the event coordinate in an array of integrate-and-fire pixels.
+        - superscript:
+          - link "[30]":
+            - /url: "#cite_note-:23-30"
+        - text: Extension to multi-kernel event-driven convolutions
+        - superscript:
+          - link "[31]":
+            - /url: "#cite_note-:24-31"
+        - text: allows for event-driven deep
+        - link "convolutional neural networks":
+          - /url: https://en.wikipedia.org/wiki/Convolutional_neural_networks
+        - text: .
+        - superscript:
+          - link "[32]":
+            - /url: "#cite_note-:25-32"
+    - region "Motion detection and tracking":
+      - heading "Motion detection and tracking" [level=3]
+      - link "edit":
+        - /url: /w/index.php?title=Event_camera&action=edit&section=7
+      - paragraph:
+        - link "Segmentation":
+          - /url: https://en.wikipedia.org/wiki/Image_segmentation
+        - text: and
+        - link "detection of moving objects":
+          - /url: https://en.wikipedia.org/wiki/Moving_object_detection
+        - text: viewed by an event camera can seem to be a trivial task, as it is done by the sensor on-chip. However, these tasks are difficult, because events carry little information
+        - superscript:
+          - link "[33]":
+            - /url: "#cite_note-:4-33"
+        - text: and do not contain useful visual features like texture and color.
+        - superscript:
+          - link "[34]":
+            - /url: "#cite_note-:5-34"
+        - text: These tasks become even more challenging given a moving camera,
+        - superscript:
+          - link "[33]":
+            - /url: "#cite_note-:4-33"
+        - text: because events are triggered everywhere on the image plane, produced by moving objects and the static scene (whose apparent motion is induced by the camera's ego-motion). Some of the recent
+        - superscript:
+          - text: "["
+          - link "when?":
+            - /url: https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Dates_and_numbers#Chronological_items
+          - text: "]"
+        - text: approaches to solving this problem include the incorporation of motion-compensation models
+        - superscript:
+          - link "[35]":
+            - /url: "#cite_note-35"
+        - superscript:
+          - link "[36]":
+            - /url: "#cite_note-36"
+        - text: and traditional
+        - link "clustering algorithms":
+          - /url: https://en.wikipedia.org/wiki/Cluster_analysis
+        - text: .
+        - superscript:
+          - link "[37]":
+            - /url: "#cite_note-37"
+        - superscript:
+          - link "[38]":
+            - /url: "#cite_note-38"
+        - superscript:
+          - link "[34]":
+            - /url: "#cite_note-:5-34"
+        - superscript:
+          - link "[39]":
+            - /url: "#cite_note-39"
+  - region "Potential applications":
+    - heading "Potential applications" [level=2]
+    - link "edit":
+      - /url: /w/index.php?title=Event_camera&action=edit&section=8
+    - paragraph:
+      - text: Potential applications include most tasks classically fitting conventional cameras, but with emphasis on
+      - link "machine vision":
+        - /url: https://en.wikipedia.org/wiki/Machine_vision
+      - text: tasks (such as object recognition, autonomous vehicles, and robotics.
+      - superscript:
+        - link "[22]":
+          - /url: "#cite_note-:6-22"
+      - text: ). The US military is
+      - superscript:
+        - text: "["
+        - link "as of?":
+          - /url: https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Dates_and_numbers#Chronological_items
+        - text: "]"
+      - text: considering infrared and other event cameras because of their lower power consumption and reduced heat generation.
+      - superscript:
+        - link "[7]":
+          - /url: "#cite_note-:7-7"
+    - paragraph:
+      - text: Considering the advantages the event camera possesses, compared to conventional image sensors, it is considered fitting for applications requiring low power consumption and latency, and where it is difficult to stabilize the camera's line of sight. These applications include the aforementioned autonomous systems, but also space imaging, security, defense, and industrial monitoring. Research into color sensing with event cameras is
+      - superscript:
+        - text: "["
+        - link "when?":
+          - /url: https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Dates_and_numbers#Chronological_items
+        - text: "]"
+      - text: underway,
+      - superscript:
+        - link "[40]":
+          - /url: "#cite_note-40"
+      - text: but it is not yet
+      - superscript:
+        - text: "["
+        - link "when?":
+          - /url: https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Dates_and_numbers#Chronological_items
+        - text: "]"
+      - text: convenient for use with applications requiring color sensing.
+  - region "See also":
+    - heading "See also" [level=2]
+    - link "edit":
+      - /url: /w/index.php?title=Event_camera&action=edit&section=9
+    - list:
+      - listitem:
+        - link "Neuromorphic engineering":
+          - /url: https://en.wikipedia.org/wiki/Neuromorphic_engineering
+      - listitem:
+        - link "Retinomorphic sensor":
+          - /url: https://en.wikipedia.org/wiki/Retinomorphic_sensor
+      - listitem:
+        - link "Rolling shutter":
+          - /url: https://en.wikipedia.org/wiki/Rolling_shutter
+  - region "References":
+    - heading "References" [level=2]
+    - link "edit":
+      - /url: /w/index.php?title=Event_camera&action=edit&section=10
+    - list:
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-1"
+          - text: ^
+        - text: Li, Hongmin; Liu, Hanchao; Ji, Xiangyang; Li, Guoqi; Shi, Luping (2017).
+        - 'link "\"CIFAR10-DVS: An Event-Stream Dataset for Object Classification\""':
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5447775
+        - text: . Frontiers in Neuroscience. 11 309.
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.3389/fnins.2017.00309":
+          - /url: https://doi.org/10.3389%2Ffnins.2017.00309
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "1662-453X":
+          - /url: https://search.worldcat.org/issn/1662-453X
+        - text: .
+        - link "PMC":
+          - /url: https://en.wikipedia.org/wiki/PMC_(identifier)
+        - link "5447775":
+          - /url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5447775
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "28611582":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/28611582
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-2"
+          - text: ^
+        - text: Sarmadi, Hamid; Muñoz-Salinas, Rafael; Olivares-Mendez, Miguel A.; Medina-Carnicer, Rafael (2021).
+        - link "\"Detection of Binary Square Fiducial Markers Using an Event Camera\"":
+          - /url: https://doi.org/10.1109%2FACCESS.2021.3058423
+        - text: ". IEEE Access. 9: 27813–27826."
+        - link "arXiv":
+          - /url: https://en.wikipedia.org/wiki/ArXiv_(identifier)
+        - text: ":"
+        - link "2012.06516":
+          - /url: https://arxiv.org/abs/2012.06516
+        - text: .
+        - link "Bibcode":
+          - /url: https://en.wikipedia.org/wiki/Bibcode_(identifier)
+        - text: ":"
+        - link "2021IEEEA...927813S":
+          - /url: https://scixplorer.org/abs/2021IEEEA...927813S
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1109/ACCESS.2021.3058423":
+          - /url: https://doi.org/10.1109%2FACCESS.2021.3058423
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "2169-3536":
+          - /url: https://search.worldcat.org/issn/2169-3536
+        - text: .
+        - link "S2CID":
+          - /url: https://en.wikipedia.org/wiki/S2CID_(identifier)
+        - link "228375825":
+          - /url: https://api.semanticscholar.org/CorpusID:228375825
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-3"
+          - text: ^
+        - text: "Liu, Min; Delbruck, Tobi (May 2017). \"Block-matching optical flow for dynamic vision sensors: Algorithm and FPGA implementation\". 2017 IEEE International Symposium on Circuits and Systems (ISCAS). pp. 1–4."
+        - link "arXiv":
+          - /url: https://en.wikipedia.org/wiki/ArXiv_(identifier)
+        - text: ":"
+        - link "1706.05415":
+          - /url: https://arxiv.org/abs/1706.05415
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1109/ISCAS.2017.8050295":
+          - /url: https://doi.org/10.1109%2FISCAS.2017.8050295
+        - text: .
+        - link "ISBN":
+          - /url: https://en.wikipedia.org/wiki/ISBN_(identifier)
+        - link "978-1-4673-6853-7":
+          - /url: https://en.wikipedia.org/wiki/Special:BookSources/978-1-4673-6853-7
+        - text: .
+        - link "S2CID":
+          - /url: https://en.wikipedia.org/wiki/S2CID_(identifier)
+        - link "2283149":
+          - /url: https://api.semanticscholar.org/CorpusID:2283149
+        - text: .
+      - listitem:
+        - text: ^
+        - link "Jump up to:":
+          - /url: "#cite_ref-:2_4-0"
+        - link:
+          - /url: "#cite_ref-:2_4-1"
+        - link:
+          - /url: "#cite_ref-:2_4-2"
+        - text: Lichtsteiner, P.; Posch, C.; Delbruck, T. (February 2008).
+        - link "\"A 128×128 120 dB 15μs Latency Asynchronous Temporal Contrast Vision Sensor\"":
+          - /url: https://web.archive.org/web/20210503085033/https://www.zora.uzh.ch/id/eprint/17629/1/Lichtsteiner_Latency_V.pdf
+        - text: "(PDF). IEEE Journal of Solid-State Circuits. 43 (2): 566–576."
+        - link "Bibcode":
+          - /url: https://en.wikipedia.org/wiki/Bibcode_(identifier)
+        - text: ":"
+        - link "2008IJSSC..43..566L":
+          - /url: https://scixplorer.org/abs/2008IJSSC..43..566L
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1109/JSSC.2007.914337":
+          - /url: https://doi.org/10.1109%2FJSSC.2007.914337
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "0018-9200":
+          - /url: https://search.worldcat.org/issn/0018-9200
+        - text: .
+        - link "S2CID":
+          - /url: https://en.wikipedia.org/wiki/S2CID_(identifier)
+        - link "6119048":
+          - /url: https://api.semanticscholar.org/CorpusID:6119048
+        - text: . Archived from
+        - link "the original":
+          - /url: https://www.zora.uzh.ch/id/eprint/17629/1/Lichtsteiner_Latency_V.pdf
+        - text: (PDF) on 2021-05-03. Retrieved 2019-12-06.
+      - listitem:
+        - text: ^
+        - link "Jump up to:":
+          - /url: "#cite_ref-:3_5-0"
+        - link:
+          - /url: "#cite_ref-:3_5-1"
+        - text: "Posch, C.; Matolin, D.; Wohlgenannt, R. (January 2011). \"A QVGA 143 dB Dynamic Range Frame-Free PWM Image Sensor With Lossless Pixel-Level Video Compression and Time-Domain CDS\". IEEE Journal of Solid-State Circuits. 46 (1): 259–275."
+        - link "Bibcode":
+          - /url: https://en.wikipedia.org/wiki/Bibcode_(identifier)
+        - text: ":"
+        - link "2011IJSSC..46..259P":
+          - /url: https://scixplorer.org/abs/2011IJSSC..46..259P
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1109/JSSC.2010.2085952":
+          - /url: https://doi.org/10.1109%2FJSSC.2010.2085952
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "0018-9200":
+          - /url: https://search.worldcat.org/issn/0018-9200
+        - text: .
+        - link "S2CID":
+          - /url: https://en.wikipedia.org/wiki/S2CID_(identifier)
+        - link "21317717":
+          - /url: https://api.semanticscholar.org/CorpusID:21317717
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-6"
+          - text: ^
+        - text: Longinotti, Luca.
+        - link "\"Product Specifications\"":
+          - /url: https://web.archive.org/web/20190402163200/https://inivation.com/support/product-specifications/
+        - text: . iniVation. Archived from
+        - link "the original":
+          - /url: https://inivation.com/support/product-specifications/
+        - text: on 2019-04-02. Retrieved 2019-04-21.
+      - listitem:
+        - text: ^
+        - link "Jump up to:":
+          - /url: "#cite_ref-:7_7-0"
+        - link:
+          - /url: "#cite_ref-:7_7-1"
+        - link "\"A new type of camera\"":
+          - /url: https://www.economist.com/science-and-technology/a-new-type-of-camera/21807384
+        - text: . The Economist. 2022-01-29.
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "0013-0613":
+          - /url: https://search.worldcat.org/issn/0013-0613
+        - text: . Retrieved 2022-02-02.
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-8"
+          - text: ^
+        - text: "Hu, Yuhuang; Liu, Shih-Chii; Delbruck, Tobi (2021-04-19). \"v2e: From Video Frames to Realistic DVS Events\"."
+        - link "arXiv":
+          - /url: https://en.wikipedia.org/wiki/ArXiv_(identifier)
+        - text: ":"
+        - link "2006.07722":
+          - /url: https://arxiv.org/abs/2006.07722
+        - text: "["
+        - link "cs.CV":
+          - /url: https://arxiv.org/archive/cs.CV
+        - text: "]."
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-9"
+          - text: ^
+        - text: DxO.
+        - 'link "\"Nikon D850: Tests and Reviews | DxOMark\""':
+          - /url: https://www.dxomark.com/Cameras/Nikon/D850
+        - text: . www.dxomark.com. Retrieved 2019-04-22.
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-10"
+          - text: ^
+        - link "\"Phantom v2640\"":
+          - /url: https://www.phantomhighspeed.com/products/cameras/ultrahighspeed/v2640
+        - text: . www.phantomhighspeed.com. Retrieved 2019-04-22.
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-11"
+          - text: ^
+        - text: Longinotti, Luca.
+        - link "\"Product Specifications\"":
+          - /url: https://web.archive.org/web/20190402163200/https://inivation.com/support/product-specifications/
+        - text: . iniVation. Archived from
+        - link "the original":
+          - /url: https://inivation.com/support/product-specifications/
+        - text: on 2019-04-02. Retrieved 2019-04-22.
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-:20_12-0"
+          - text: ^
+        - text: Serrano-Gotarredona, T.; Linares-Barranco, B. (March 2013).
+        - link "\"A 128x128 1.5% Contrast Sensitivity 0.9% FPN 3μs Latency 4mW Asynchronous Frame-Free Dynamic Vision Sensor Using Transimpedance Amplifiers\"":
+          - /url: http://www.imse-cnm.csic.es/~bernabe/jssc13_AuthorAcceptedVersion.pdf
+        - text: "(PDF). IEEE Journal of Solid-State Circuits. 48 (3): 827–838."
+        - link "Bibcode":
+          - /url: https://en.wikipedia.org/wiki/Bibcode_(identifier)
+        - text: ":"
+        - link "2013IJSSC..48..827S":
+          - /url: https://scixplorer.org/abs/2013IJSSC..48..827S
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1109/JSSC.2012.2230553":
+          - /url: https://doi.org/10.1109%2FJSSC.2012.2230553
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "0018-9200":
+          - /url: https://search.worldcat.org/issn/0018-9200
+        - text: .
+        - link "S2CID":
+          - /url: https://en.wikipedia.org/wiki/S2CID_(identifier)
+        - link "6686013":
+          - /url: https://api.semanticscholar.org/CorpusID:6686013
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-:0_13-0"
+          - text: ^
+        - text: Brandli, C.; Berner, R.; Yang, M.; Liu, S.; Delbruck, T. (October 2014).
+        - link "\"A 240 × 180 130 dB 3 µs Latency Global Shutter Spatiotemporal Vision Sensor\"":
+          - /url: https://doi.org/10.1109%2FJSSC.2014.2342715
+        - text: ". IEEE Journal of Solid-State Circuits. 49 (10): 2333–2341."
+        - link "Bibcode":
+          - /url: https://en.wikipedia.org/wiki/Bibcode_(identifier)
+        - text: ":"
+        - link "2014IJSSC..49.2333B":
+          - /url: https://scixplorer.org/abs/2014IJSSC..49.2333B
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1109/JSSC.2014.2342715":
+          - /url: https://doi.org/10.1109%2FJSSC.2014.2342715
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "0018-9200":
+          - /url: https://search.worldcat.org/issn/0018-9200
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-14"
+          - text: ^
+        - text: Delbruck, Tobi; Li, Chenghan; Graca, Rui; Mcreynolds, Brian (October 2022). "Utility and Feasibility of a Center Surround Event Camera". 2022 IEEE International Conference on Image Processing (ICIP). pp. 381–385.
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1109/ICIP46576.2022.9897354":
+          - /url: https://doi.org/10.1109%2FICIP46576.2022.9897354
+        - text: .
+        - link "ISBN":
+          - /url: https://en.wikipedia.org/wiki/ISBN_(identifier)
+        - link "978-1-6654-9620-9":
+          - /url: https://en.wikipedia.org/wiki/Special:BookSources/978-1-6654-9620-9
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-15"
+          - text: ^
+        - text: Di Girolamo, Arturo; Metzner, Christian; Urhan, Özcan (May 2025). "An Event-Based Line Sensor with Configurable Antagonistic Center Surround". 2025 IEEE International Symposium on Circuits and Systems (ISCAS). pp. 1–5.
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1109/ISCAS56072.2025.11043186":
+          - /url: https://doi.org/10.1109%2FISCAS56072.2025.11043186
+        - text: .
+        - link "ISBN":
+          - /url: https://en.wikipedia.org/wiki/ISBN_(identifier)
+        - link "979-8-3503-5683-0":
+          - /url: https://en.wikipedia.org/wiki/Special:BookSources/979-8-3503-5683-0
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-16"
+          - text: ^
+        - text: Boahen, K. (1996). "Retinomorphic vision systems". Proceedings of Fifth International Conference on Microelectronics for Neural Networks. pp. 2–14.
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1109/MNNFS.1996.493766":
+          - /url: https://doi.org/10.1109%2FMNNFS.1996.493766
+        - text: .
+        - link "ISBN":
+          - /url: https://en.wikipedia.org/wiki/ISBN_(identifier)
+        - link "0-8186-7373-7":
+          - /url: https://en.wikipedia.org/wiki/Special:BookSources/0-8186-7373-7
+        - text: .
+        - link "S2CID":
+          - /url: https://en.wikipedia.org/wiki/S2CID_(identifier)
+        - link "62609792":
+          - /url: https://api.semanticscholar.org/CorpusID:62609792
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-17"
+          - text: ^
+        - text: "Posch, Christoph; Serrano-Gotarredona, Teresa; Linares-Barranco, Bernabe; Delbruck, Tobi (2014). \"Retinomorphic Event-Based Vision Sensors: Bioinspired Cameras With Spiking Output\". Proceedings of the IEEE. 102 (10): 1470–1484."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1109/JPROC.2014.2346153":
+          - /url: https://doi.org/10.1109%2FJPROC.2014.2346153
+        - text: .
+        - link "hdl":
+          - /url: https://en.wikipedia.org/wiki/Hdl_(identifier)
+        - text: ":"
+        - link "11441/102353":
+          - /url: https://hdl.handle.net/11441%2F102353
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "1558-2256":
+          - /url: https://search.worldcat.org/issn/1558-2256
+        - text: .
+        - link "S2CID":
+          - /url: https://en.wikipedia.org/wiki/S2CID_(identifier)
+        - link "11513955":
+          - /url: https://api.semanticscholar.org/CorpusID:11513955
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-18"
+          - text: ^
+        - text: Trujillo Herrera, Cinthya; Labram, John G. (2020-12-07).
+        - link "\"A perovskite retinomorphic sensor\"":
+          - /url: https://doi.org/10.1063%2F5.0030097
+        - text: ". Applied Physics Letters. 117 (23): 233501."
+        - link "Bibcode":
+          - /url: https://en.wikipedia.org/wiki/Bibcode_(identifier)
+        - text: ":"
+        - link "2020ApPhL.117w3501T":
+          - /url: https://scixplorer.org/abs/2020ApPhL.117w3501T
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1063/5.0030097":
+          - /url: https://doi.org/10.1063%2F5.0030097
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "0003-6951":
+          - /url: https://search.worldcat.org/issn/0003-6951
+        - text: .
+        - link "S2CID":
+          - /url: https://en.wikipedia.org/wiki/S2CID_(identifier)
+        - link "230546095":
+          - /url: https://api.semanticscholar.org/CorpusID:230546095
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-19"
+          - text: ^
+        - text: Miyasaka, Tsutomu; Murakami, Takurou N. (2004-10-25).
+        - 'link "\"The photocapacitor: An efficient self-charging capacitor for direct storage of solar energy\""':
+          - /url: https://aip.scitation.org/doi/10.1063/1.1810630
+        - text: ". Applied Physics Letters. 85 (17): 3932–3934."
+        - link "Bibcode":
+          - /url: https://en.wikipedia.org/wiki/Bibcode_(identifier)
+        - text: ":"
+        - link "2004ApPhL..85.3932M":
+          - /url: https://scixplorer.org/abs/2004ApPhL..85.3932M
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1063/1.1810630":
+          - /url: https://doi.org/10.1063%2F1.1810630
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "0003-6951":
+          - /url: https://search.worldcat.org/issn/0003-6951
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-20"
+          - text: ^
+        - link "\"Perovskite sensor sees more like the human eye\"":
+          - /url: https://physicsworld.com/perovskite-sensor-sees-more-like-the-human-eye/
+        - text: . Physics World. 2021-01-18. Retrieved 2021-10-28.
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-21"
+          - text: ^
+        - link "\"Simple Eyelike Sensors Could Make AI Systems More Efficient\"":
+          - /url: https://insidescience.org/news/simple-eyelike-sensors-could-make-ai-systems-more-efficient
+        - text: . Inside Science. 8 December 2020. Retrieved 2021-10-28.
+      - listitem:
+        - text: ^
+        - link "Jump up to:":
+          - /url: "#cite_ref-:6_22-0"
+        - link:
+          - /url: "#cite_ref-:6_22-1"
+        - text: Hambling, David.
+        - link "\"AI vision could be improved with sensors that mimic human eyes\"":
+          - /url: https://www.newscientist.com/article/2259491-ai-vision-could-be-improved-with-sensors-that-mimic-human-eyes/
+        - text: . New Scientist. Retrieved 2021-10-28.
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-23"
+          - text: ^
+        - 'link "\"An eye for an AI: Optic device mimics human retina\""':
+          - /url: https://www.sciencefocus.com/news/an-eye-for-an-ai-optic-device-mimics-human-retina/
+        - text: . BBC Science Focus Magazine. 10 December 2020. Retrieved 2021-10-28.
+      - listitem:
+        - text: ^
+        - link "Jump up to:":
+          - /url: "#cite_ref-:1_24-0"
+        - link:
+          - /url: "#cite_ref-:1_24-1"
+        - text: Scheerlinck, Cedric; Barnes, Nick; Mahony, Robert (2019). "Continuous-Time Intensity Estimation Using Event Cameras". Computer Vision – ACCV 2018. Lecture Notes in Computer Science. Vol. 11365. Springer International Publishing. pp. 308–324.
+        - link "arXiv":
+          - /url: https://en.wikipedia.org/wiki/ArXiv_(identifier)
+        - text: ":"
+        - link "1811.00386":
+          - /url: https://arxiv.org/abs/1811.00386
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1007/978-3-030-20873-8_20":
+          - /url: https://doi.org/10.1007%2F978-3-030-20873-8_20
+        - text: .
+        - link "ISBN":
+          - /url: https://en.wikipedia.org/wiki/ISBN_(identifier)
+        - link "978-3-030-20873-8":
+          - /url: https://en.wikipedia.org/wiki/Special:BookSources/978-3-030-20873-8
+        - text: .
+        - link "S2CID":
+          - /url: https://en.wikipedia.org/wiki/S2CID_(identifier)
+        - link "53182986":
+          - /url: https://api.semanticscholar.org/CorpusID:53182986
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-25"
+          - text: ^
+        - text: "Pan, Liyuan; Scheerlinck, Cedric; Yu, Xin; Hartley, Richard; Liu, Miaomiao; Dai, Yuchao (June 2019). \"Bringing a Blurry Frame Alive at High Frame-Rate With an Event Camera\". 2019 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). Long Beach, CA, USA: IEEE. pp. 6813–6822."
+        - link "arXiv":
+          - /url: https://en.wikipedia.org/wiki/ArXiv_(identifier)
+        - text: ":"
+        - link "1811.10180":
+          - /url: https://arxiv.org/abs/1811.10180
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1109/CVPR.2019.00698":
+          - /url: https://doi.org/10.1109%2FCVPR.2019.00698
+        - text: .
+        - link "ISBN":
+          - /url: https://en.wikipedia.org/wiki/ISBN_(identifier)
+        - link "978-1-7281-3293-8":
+          - /url: https://en.wikipedia.org/wiki/Special:BookSources/978-1-7281-3293-8
+        - text: .
+        - link "S2CID":
+          - /url: https://en.wikipedia.org/wiki/S2CID_(identifier)
+        - link "53749928":
+          - /url: https://api.semanticscholar.org/CorpusID:53749928
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-26"
+          - text: ^
+        - text: "Scheerlinck, Cedric; Barnes, Nick; Mahony, Robert (April 2019). \"Asynchronous Spatial Image Convolutions for Event Cameras\". IEEE Robotics and Automation Letters. 4 (2): 816–822."
+        - link "arXiv":
+          - /url: https://en.wikipedia.org/wiki/ArXiv_(identifier)
+        - text: ":"
+        - link "1812.00438":
+          - /url: https://arxiv.org/abs/1812.00438
+        - text: .
+        - link "Bibcode":
+          - /url: https://en.wikipedia.org/wiki/Bibcode_(identifier)
+        - text: ":"
+        - link "2019IRAL....4..816S":
+          - /url: https://scixplorer.org/abs/2019IRAL....4..816S
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1109/LRA.2019.2893427":
+          - /url: https://doi.org/10.1109%2FLRA.2019.2893427
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "2377-3766":
+          - /url: https://search.worldcat.org/issn/2377-3766
+        - text: .
+        - link "S2CID":
+          - /url: https://en.wikipedia.org/wiki/S2CID_(identifier)
+        - link "59619729":
+          - /url: https://api.semanticscholar.org/CorpusID:59619729
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-27"
+          - text: ^
+        - text: "Cao, Ruiming; Galor, Dekel; Kohli, Amit; Yates, Jacob L.; Waller, Laura (20 January 2025). \"Noise2Image: noise-enabled static scene recovery for event cameras\". Optica. 12 (1): 46."
+        - link "arXiv":
+          - /url: https://en.wikipedia.org/wiki/ArXiv_(identifier)
+        - text: ":"
+        - link "2404.01298":
+          - /url: https://arxiv.org/abs/2404.01298
+        - text: .
+        - link "Bibcode":
+          - /url: https://en.wikipedia.org/wiki/Bibcode_(identifier)
+        - text: ":"
+        - link "2025Optic..12...46C":
+          - /url: https://scixplorer.org/abs/2025Optic..12...46C
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1364/OPTICA.538916":
+          - /url: https://doi.org/10.1364%2FOPTICA.538916
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-:21_28-0"
+          - text: ^
+        - text: "Serrano-Gotarredona, T.; Andreou, A.; Linares-Barranco, B. (Sep 1999). \"AER Image Filtering Architecture for Vision Processing Systems\". IEEE Transactions on Circuits and Systems I: Fundamental Theory and Applications. 46 (9): 1064–1071."
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1109/81.788808":
+          - /url: https://doi.org/10.1109%2F81.788808
+        - text: .
+        - link "hdl":
+          - /url: https://en.wikipedia.org/wiki/Hdl_(identifier)
+        - text: ":"
+        - link "11441/76405":
+          - /url: https://hdl.handle.net/11441%2F76405
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "1057-7122":
+          - /url: https://search.worldcat.org/issn/1057-7122
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-:22_29-0"
+          - text: ^
+        - text: "Serrano-Gotarredona, R.; et, al (Sep 2009). \"CAVIAR: A 45k-Neuron, 5M-Synapse, 12G-connects/sec AER Hardware Sensory-Processing-Learning-Actuating System for High Speed Visual Object Recognition and Tracking\". IEEE Transactions on Neural Networks. 20 (9): 1417–1438."
+        - link "Bibcode":
+          - /url: https://en.wikipedia.org/wiki/Bibcode_(identifier)
+        - text: ":"
+        - link "2009ITNN...20.1417S":
+          - /url: https://scixplorer.org/abs/2009ITNN...20.1417S
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1109/TNN.2009.2023653":
+          - /url: https://doi.org/10.1109%2FTNN.2009.2023653
+        - text: .
+        - link "hdl":
+          - /url: https://en.wikipedia.org/wiki/Hdl_(identifier)
+        - text: ":"
+        - link "10261/86527":
+          - /url: https://hdl.handle.net/10261%2F86527
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "1045-9227":
+          - /url: https://search.worldcat.org/issn/1045-9227
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "19635693":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/19635693
+        - text: .
+        - link "S2CID":
+          - /url: https://en.wikipedia.org/wiki/S2CID_(identifier)
+        - link "6537174":
+          - /url: https://api.semanticscholar.org/CorpusID:6537174
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-:23_30-0"
+          - text: ^
+        - text: "Serrano-Gotarredona, R.; Serrano-Gotarredona, T.; Acosta-Jimenez, A.; Linares-Barranco, B. (Dec 2006). \"A Neuromorphic Cortical-Layer Microchip for Spike-Based Event Processing Vision Systems\". IEEE Transactions on Circuits and Systems I: Regular Papers. 53 (12): 2548–2566."
+        - link "Bibcode":
+          - /url: https://en.wikipedia.org/wiki/Bibcode_(identifier)
+        - text: ":"
+        - link "2006ITCSR..53.2548S":
+          - /url: https://scixplorer.org/abs/2006ITCSR..53.2548S
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1109/TCSI.2006.883843":
+          - /url: https://doi.org/10.1109%2FTCSI.2006.883843
+        - text: .
+        - link "hdl":
+          - /url: https://en.wikipedia.org/wiki/Hdl_(identifier)
+        - text: ":"
+        - link "10261/7823":
+          - /url: https://hdl.handle.net/10261%2F7823
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "1549-8328":
+          - /url: https://search.worldcat.org/issn/1549-8328
+        - text: .
+        - link "S2CID":
+          - /url: https://en.wikipedia.org/wiki/S2CID_(identifier)
+        - link "8287877":
+          - /url: https://api.semanticscholar.org/CorpusID:8287877
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-:24_31-0"
+          - text: ^
+        - text: "Camuñas-Mesa, L.; et, al (Feb 2012). \"An Event-Driven Multi-Kernel Convolution Processor Module for Event-Driven Vision Sensors\". IEEE Journal of Solid-State Circuits. 47 (2): 504–517."
+        - link "Bibcode":
+          - /url: https://en.wikipedia.org/wiki/Bibcode_(identifier)
+        - text: ":"
+        - link "2012IJSSC..47..504C":
+          - /url: https://scixplorer.org/abs/2012IJSSC..47..504C
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1109/JSSC.2011.2167409":
+          - /url: https://doi.org/10.1109%2FJSSC.2011.2167409
+        - text: .
+        - link "hdl":
+          - /url: https://en.wikipedia.org/wiki/Hdl_(identifier)
+        - text: ":"
+        - link "11441/93004":
+          - /url: https://hdl.handle.net/11441%2F93004
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "0018-9200":
+          - /url: https://search.worldcat.org/issn/0018-9200
+        - text: .
+        - link "S2CID":
+          - /url: https://en.wikipedia.org/wiki/S2CID_(identifier)
+        - link "23238741":
+          - /url: https://api.semanticscholar.org/CorpusID:23238741
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-:25_32-0"
+          - text: ^
+        - text: Pérez-Carrasco, J.A.; Zhao, B.; Serrano, C.; Acha, B.; Serrano-Gotarredona, T.; Chen, S.; Linares-Barranco, B. (November 2013).
+        - link "\"Mapping from Frame-Driven to Frame-Free Event-Driven Vision Systems by Low-Rate Rate-Coding and Coincidence Processing. Application to Feed-Forward ConvNets\"":
+          - /url: http://www.imse-cnm.csic.es/~bernabe/tpami2013_AdditionalMaterialVideo.wmv
+        - text: ". IEEE Transactions on Pattern Analysis and Machine Intelligence. 35 (11): 2706–2719."
+        - link "Bibcode":
+          - /url: https://en.wikipedia.org/wiki/Bibcode_(identifier)
+        - text: ":"
+        - link "2013ITPAM..35.2706P":
+          - /url: https://scixplorer.org/abs/2013ITPAM..35.2706P
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1109/TPAMI.2013.71":
+          - /url: https://doi.org/10.1109%2FTPAMI.2013.71
+        - text: .
+        - link "hdl":
+          - /url: https://en.wikipedia.org/wiki/Hdl_(identifier)
+        - text: ":"
+        - link "11441/79657":
+          - /url: https://hdl.handle.net/11441%2F79657
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "0162-8828":
+          - /url: https://search.worldcat.org/issn/0162-8828
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "24051730":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/24051730
+        - text: .
+        - link "S2CID":
+          - /url: https://en.wikipedia.org/wiki/S2CID_(identifier)
+        - link "170040":
+          - /url: https://api.semanticscholar.org/CorpusID:170040
+        - text: .
+      - listitem:
+        - text: ^
+        - link "Jump up to:":
+          - /url: "#cite_ref-:4_33-0"
+        - link:
+          - /url: "#cite_ref-:4_33-1"
+        - text: "Gallego, Guillermo; Delbruck, Tobi; Orchard, Garrick Michael; Bartolozzi, Chiara; Taba, Brian; Censi, Andrea; Leutenegger, Stefan; Davison, Andrew; Conradt, Jorg; Daniilidis, Kostas; Scaramuzza, Davide (2020). \"Event-based Vision: A Survey\". IEEE Transactions on Pattern Analysis and Machine Intelligence. PP (1): 154–180."
+        - link "arXiv":
+          - /url: https://en.wikipedia.org/wiki/ArXiv_(identifier)
+        - text: ":"
+        - link "1904.08405":
+          - /url: https://arxiv.org/abs/1904.08405
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1109/TPAMI.2020.3008413":
+          - /url: https://doi.org/10.1109%2FTPAMI.2020.3008413
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "1939-3539":
+          - /url: https://search.worldcat.org/issn/1939-3539
+        - text: .
+        - link "PMID":
+          - /url: https://en.wikipedia.org/wiki/PMID_(identifier)
+        - link "32750812":
+          - /url: https://pubmed.ncbi.nlm.nih.gov/32750812
+        - text: .
+        - link "S2CID":
+          - /url: https://en.wikipedia.org/wiki/S2CID_(identifier)
+        - link "234740723":
+          - /url: https://api.semanticscholar.org/CorpusID:234740723
+        - text: .
+      - listitem:
+        - text: ^
+        - link "Jump up to:":
+          - /url: "#cite_ref-:5_34-0"
+        - link:
+          - /url: "#cite_ref-:5_34-1"
+        - text: Mondal, Anindya; R, Shashant; Giraldo, Jhony H.; Bouwmans, Thierry; Chowdhury, Ananda S. (2021).
+        - link "\"Moving Object Detection for Event-based Vision using Graph Spectral Clustering\"":
+          - /url: https://openaccess.thecvf.com/content/ICCV2021W/GSP-CV/html/Mondal_Moving_Object_Detection_for_Event-Based_Vision_Using_Graph_Spectral_Clustering_ICCVW_2021_paper.html
+        - text: . 2021 IEEE/CVF International Conference on Computer Vision Workshops (ICCVW). pp. 876–884.
+        - link "arXiv":
+          - /url: https://en.wikipedia.org/wiki/ArXiv_(identifier)
+        - text: ":"
+        - link "2109.14979":
+          - /url: https://arxiv.org/abs/2109.14979
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1109/ICCVW54120.2021.00103":
+          - /url: https://doi.org/10.1109%2FICCVW54120.2021.00103
+        - text: .
+        - link "ISBN":
+          - /url: https://en.wikipedia.org/wiki/ISBN_(identifier)
+        - link "978-1-6654-0191-3":
+          - /url: https://en.wikipedia.org/wiki/Special:BookSources/978-1-6654-0191-3
+        - text: .
+        - link "S2CID":
+          - /url: https://en.wikipedia.org/wiki/S2CID_(identifier)
+        - link "238227007":
+          - /url: https://api.semanticscholar.org/CorpusID:238227007
+        - text: – via IEEE Xplore.
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-35"
+          - text: ^
+        - text: "Mitrokhin, Anton; Fermuller, Cornelia; Parameshwara, Chethan; Aloimonos, Yiannis (October 2018). \"Event-Based Moving Object Detection and Tracking\". 2018 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS). Madrid: IEEE. pp. 1–9."
+        - link "arXiv":
+          - /url: https://en.wikipedia.org/wiki/ArXiv_(identifier)
+        - text: ":"
+        - link "1803.04523":
+          - /url: https://arxiv.org/abs/1803.04523
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1109/IROS.2018.8593805":
+          - /url: https://doi.org/10.1109%2FIROS.2018.8593805
+        - text: .
+        - link "ISBN":
+          - /url: https://en.wikipedia.org/wiki/ISBN_(identifier)
+        - link "978-1-5386-8094-0":
+          - /url: https://en.wikipedia.org/wiki/Special:BookSources/978-1-5386-8094-0
+        - text: .
+        - link "S2CID":
+          - /url: https://en.wikipedia.org/wiki/S2CID_(identifier)
+        - link "3845250":
+          - /url: https://api.semanticscholar.org/CorpusID:3845250
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-36"
+          - text: ^
+        - text: Stoffregen, Timo; Gallego, Guillermo; Drummond, Tom; Kleeman, Lindsay; Scaramuzza, Davide (2019).
+        - link "\"Event-Based Motion Segmentation by Motion Compensation\"":
+          - /url: https://openaccess.thecvf.com/content_ICCV_2019/html/Stoffregen_Event-Based_Motion_Segmentation_by_Motion_Compensation_ICCV_2019_paper.html
+        - text: . 2019 IEEE/CVF International Conference on Computer Vision (ICCV). pp. 7244–7253.
+        - link "arXiv":
+          - /url: https://en.wikipedia.org/wiki/ArXiv_(identifier)
+        - text: ":"
+        - link "1904.01293":
+          - /url: https://arxiv.org/abs/1904.01293
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1109/ICCV.2019.00734":
+          - /url: https://doi.org/10.1109%2FICCV.2019.00734
+        - text: .
+        - link "ISBN":
+          - /url: https://en.wikipedia.org/wiki/ISBN_(identifier)
+        - link "978-1-7281-4803-8":
+          - /url: https://en.wikipedia.org/wiki/Special:BookSources/978-1-7281-4803-8
+        - text: .
+        - link "S2CID":
+          - /url: https://en.wikipedia.org/wiki/S2CID_(identifier)
+        - link "91183976":
+          - /url: https://api.semanticscholar.org/CorpusID:91183976
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-37"
+          - text: ^
+        - text: Piątkowska, Ewa; Belbachir, Ahmed Nabil; Schraml, Stephan; Gelautz, Margrit (June 2012). "Spatiotemporal multiple persons tracking using Dynamic Vision Sensor". 2012 IEEE Computer Society Conference on Computer Vision and Pattern Recognition Workshops. pp. 35–40.
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1109/CVPRW.2012.6238892":
+          - /url: https://doi.org/10.1109%2FCVPRW.2012.6238892
+        - text: .
+        - link "ISBN":
+          - /url: https://en.wikipedia.org/wiki/ISBN_(identifier)
+        - link "978-1-4673-1612-5":
+          - /url: https://en.wikipedia.org/wiki/Special:BookSources/978-1-4673-1612-5
+        - text: .
+        - link "S2CID":
+          - /url: https://en.wikipedia.org/wiki/S2CID_(identifier)
+        - link "310741":
+          - /url: https://api.semanticscholar.org/CorpusID:310741
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-38"
+          - text: ^
+        - text: Chen, Guang; Cao, Hu; Aafaque, Muhammad; Chen, Jieneng; Ye, Canbo; Röhrbein, Florian; Conradt, Jörg; Chen, Kai; Bing, Zhenshan; Liu, Xingbo; Hinz, Gereon (2018-12-02).
+        - link "\"Neuromorphic Vision Based Multivehicle Detection and Tracking for Intelligent Transportation System\"":
+          - /url: https://doi.org/10.1155%2F2018%2F4815383
+        - text: . Journal of Advanced Transportation. 2018 e4815383.
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1155/2018/4815383":
+          - /url: https://doi.org/10.1155%2F2018%2F4815383
+        - text: .
+        - link "ISSN":
+          - /url: https://en.wikipedia.org/wiki/ISSN_(identifier)
+        - link "0197-6729":
+          - /url: https://search.worldcat.org/issn/0197-6729
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-39"
+          - text: ^
+        - text: Mondal, Anindya; Das, Mayukhmali (2021-11-08). "Moving Object Detection for Event-based Vision using k-means Clustering". 2021 IEEE 8th Uttar Pradesh Section International Conference on Electrical, Electronics and Computer Engineering (UPCON). pp. 1–6.
+        - link "arXiv":
+          - /url: https://en.wikipedia.org/wiki/ArXiv_(identifier)
+        - text: ":"
+        - link "2109.01879":
+          - /url: https://arxiv.org/abs/2109.01879
+        - text: .
+        - link "doi":
+          - /url: https://en.wikipedia.org/wiki/Doi_(identifier)
+        - text: ":"
+        - link "10.1109/UPCON52273.2021.9667636":
+          - /url: https://doi.org/10.1109%2FUPCON52273.2021.9667636
+        - text: .
+        - link "ISBN":
+          - /url: https://en.wikipedia.org/wiki/ISBN_(identifier)
+        - link "978-1-6654-0962-9":
+          - /url: https://en.wikipedia.org/wiki/Special:BookSources/978-1-6654-0962-9
+        - text: .
+        - link "S2CID":
+          - /url: https://en.wikipedia.org/wiki/S2CID_(identifier)
+        - link "237420620":
+          - /url: https://api.semanticscholar.org/CorpusID:237420620
+        - text: .
+      - listitem:
+        - link "Jump up":
+          - /url: "#cite_ref-40"
+          - text: ^
+        - 'link "\"CED: Color Event Camera Dataset\""':
+          - /url: https://rpg.ifi.uzh.ch/CED.html
+        - text: . rpg.ifi.uzh.ch. Retrieved 2024-04-08.
+  - link "Categories":
+    - /url: /wiki/Help:Category
+  - text: ":"
+  - list:
+    - listitem:
+      - link "Science of photography":
+        - /url: /wiki/Category:Science_of_photography
+    - listitem:
+      - link "Image sensors":
+        - /url: /wiki/Category:Image_sensors
+- contentinfo:
+  - list:
+    - listitem: This page was last edited on 4 July 2026, at 02:38 (UTC).
+    - listitem:
+      - text: Page was rendered with
+      - link "Parsoid":
+        - /url: https://www.mediawiki.org/wiki/Special:MyLanguage/Parsoid
+      - text: .
+    - listitem:
+      - text: Text is available under the
+      - link "Creative Commons Attribution-ShareAlike 4.0 License":
+        - /url: /wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License
+      - text: ; additional terms may apply. By using this site, you agree to the
+      - link "Terms of Use":
+        - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use
+      - text: and
+      - link "Privacy Policy":
+        - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy
+      - text: . Wikipedia® is a registered trademark of the
+      - link "Wikimedia Foundation, Inc.":
+        - /url: https://wikimediafoundation.org/
+      - text: ", a non-profit organization."
+  - list:
+    - listitem:
+      - link "Privacy policy":
+        - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy
+    - listitem:
+      - link "About Wikipedia":
+        - /url: /wiki/Wikipedia:About
+    - listitem:
+      - link "Disclaimers":
+        - /url: /wiki/Wikipedia:General_disclaimer
+    - listitem:
+      - link "Contact Wikipedia":
+        - /url: //en.wikipedia.org/wiki/Wikipedia:Contact_us
+    - listitem:
+      - link "Legal & safety contacts":
+        - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Legal:Wikimedia_Foundation_Legal_and_Safety_Contact_Information
+    - listitem:
+      - link "Code of Conduct":
+        - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Universal_Code_of_Conduct
+    - listitem:
+      - link "Developers":
+        - /url: https://developer.wikimedia.org
+    - listitem:
+      - link "Statistics":
+        - /url: https://stats.wikimedia.org/#/en.wikipedia.org
+    - listitem:
+      - link "Cookie statement":
+        - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Cookie_statement
+    - listitem:
+      - link "Mobile view":
+        - /url: //en.wikipedia.org/w/index.php?title=Event_camera&mobileaction=toggle_view_mobile
+  - list:
+    - listitem:
+      - link "Wikimedia Foundation":
+        - /url: https://www.wikimedia.org/
+        - img "Wikimedia Foundation"
+    - listitem:
+      - link "Powered by MediaWiki":
+        - /url: https://www.mediawiki.org/
+        - img "Powered by MediaWiki"
+- list

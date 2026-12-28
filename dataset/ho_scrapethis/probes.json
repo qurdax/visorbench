@@ -1,0 +1,192 @@
+[
+  {
+    "id": "ho_scrapethis.s0.heading",
+    "step": 0,
+    "question": "What is the main heading of the page?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "Web Scraping Sandbox",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_scrapethis.s0.n_pages",
+    "step": 0,
+    "question": "How many practice pages are listed?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "5",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_scrapethis.s0.frames_href",
+    "step": 0,
+    "question": "What URL path does the 'Turtles All the Way Down' page link point to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "/pages/frames/",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_scrapethis.s0.last_title",
+    "step": 0,
+    "question": "What is the title of the last practice page listed?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "Advanced Topics: Real World Challenges You'll Encounter",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_scrapethis.s1.first_team",
+    "step": 1,
+    "question": "Which team is in the first row of the table?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "Boston Bruins",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_scrapethis.s1.items",
+    "step": 1,
+    "question": "How many items does the heading say are shown?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "25",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_scrapethis.s1.bruins_wins",
+    "step": 1,
+    "question": "How many wins did the Boston Bruins have in 1990?",
+    "kind": "relation",
+    "answer_type": "int",
+    "answer": "44",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_scrapethis.s1.per_page",
+    "step": 1,
+    "question": "How many rows per page are selected in the per-page control?",
+    "kind": "offscreen",
+    "answer_type": "int",
+    "answer": "25",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_scrapethis.s2.query",
+    "step": 2,
+    "question": "What text is in the team search box?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "new",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_scrapethis.s3.n_pages",
+    "step": 3,
+    "question": "How many numbered result pages does the pagination offer?",
+    "kind": "offscreen",
+    "answer_type": "int",
+    "answer": "3",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_scrapethis.s3.all_new",
+    "step": 3,
+    "question": "Does every team name in the results contain 'New'?",
+    "kind": "relation",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_scrapethis.s3.url_query",
+    "step": 3,
+    "question": "What query string parameter value was searched for (q=...)?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "new",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_scrapethis.s4.page",
+    "step": 4,
+    "question": "Which page of the results is shown?",
+    "kind": "change",
+    "answer_type": "int",
+    "answer": "2",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_scrapethis.s4.first_team_year",
+    "step": 4,
+    "question": "In which year is the first row of this page?",
+    "kind": "relation",
+    "answer_type": "int",
+    "answer": "1998",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_scrapethis.s6.heading",
+    "step": 6,
+    "question": "What is the main heading of the page now (without the item count)?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Oscar Winning Films: AJAX and Javascript",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_scrapethis.s6.n_years",
+    "step": 6,
+    "question": "How many year links can be chosen?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "6",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_scrapethis.s7.n_films",
+    "step": 7,
+    "question": "How many films are listed now?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "15",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_scrapethis.s7.best_picture",
+    "step": 7,
+    "question": "Which film in the list won Best Picture?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "Argo",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_scrapethis.s7.most_nominations",
+    "step": 7,
+    "question": "Which listed film has the most nominations?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "Lincoln",
+    "choices": null,
+    "error": null
+  }
+]

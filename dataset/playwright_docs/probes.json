@@ -1,0 +1,314 @@
+[
+  {
+    "id": "playwright_docs.s0.h1",
+    "step": 0,
+    "question": "What is the main heading of the page?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "Installation",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "playwright_docs.s0.pkg_tab",
+    "step": 0,
+    "question": "Which package-manager tab is selected?",
+    "kind": "state",
+    "answer_type": "choice",
+    "answer": "npm",
+    "choices": [
+      "npm",
+      "yarn",
+      "pnpm"
+    ],
+    "error": null
+  },
+  {
+    "id": "playwright_docs.s0.install_cmd",
+    "step": 0,
+    "question": "What command installs Playwright with the selected package manager?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "npm init playwright@latest",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "playwright_docs.s0.copy_btn",
+    "step": 0,
+    "question": "Which button copies the install command to the clipboard (its label)?",
+    "kind": "affordance",
+    "answer_type": "string",
+    "answer": "Copy code to clipboard",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "playwright_docs.s0.learn_items",
+    "step": 0,
+    "question": "How many items are in the 'You will learn' list?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "4",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "playwright_docs.s0.node_req",
+    "step": 0,
+    "question": "Which Node.js versions are listed as system requirements?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "latest 22.x, 24.x or 26.x",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "playwright_docs.s0.next_href",
+    "step": 0,
+    "question": "Which path does the 'Next' pagination link go to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "/docs/writing-tests",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "playwright_docs.s0.next_label",
+    "step": 0,
+    "question": "What is the title of the next doc page?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "Writing tests",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "playwright_docs.s1.pkg_tab",
+    "step": 1,
+    "question": "Which package-manager tab is selected?",
+    "kind": "state",
+    "answer_type": "choice",
+    "answer": "pnpm",
+    "choices": [
+      "npm",
+      "yarn",
+      "pnpm"
+    ],
+    "error": null
+  },
+  {
+    "id": "playwright_docs.s1.install_cmd",
+    "step": 1,
+    "question": "What install command is shown now?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "pnpm create playwright",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "playwright_docs.s1.report_cmd",
+    "step": 1,
+    "question": "What command opens the HTML test report with the selected package manager?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "pnpm exec playwright show-report",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "playwright_docs.s2.pkg_tab",
+    "step": 2,
+    "question": "Which package-manager tab is selected?",
+    "kind": "state",
+    "answer_type": "choice",
+    "answer": "yarn",
+    "choices": [
+      "npm",
+      "yarn",
+      "pnpm"
+    ],
+    "error": null
+  },
+  {
+    "id": "playwright_docs.s2.install_cmd",
+    "step": 2,
+    "question": "What install command is shown now?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "yarn create playwright",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "playwright_docs.s2.version_cmd",
+    "step": 2,
+    "question": "What command prints the installed Playwright version with the selected package manager?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "yarn playwright --version",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "playwright_docs.s3.search_open",
+    "step": 3,
+    "question": "Is the search dialog open?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "playwright_docs.s3.search_empty",
+    "step": 3,
+    "question": "Is the search box empty?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "playwright_docs.s4.query",
+    "step": 4,
+    "question": "What text is in the search box?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "locator",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "playwright_docs.s4.selected_hit",
+    "step": 4,
+    "question": "Which suggestion is currently highlighted?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "Locators",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "playwright_docs.s4.num_hits",
+    "step": 4,
+    "question": "How many search suggestions are listed?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "13",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "playwright_docs.s4.first_hit_href",
+    "step": 4,
+    "question": "Which path does the first suggestion link to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "/docs/locators",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "playwright_docs.s4.first_group",
+    "step": 4,
+    "question": "Under which category is the first suggestion grouped?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "Guides",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "playwright_docs.s4.last_group",
+    "step": 4,
+    "question": "What is the last category of suggestions in the list?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "Playwright Test",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "playwright_docs.s5.h1",
+    "step": 5,
+    "question": "What is the main heading of the page now shown?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Locators",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "playwright_docs.s5.num_h2",
+    "step": 5,
+    "question": "How many top-level (h2) sections does the page have?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "8",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "playwright_docs.s5.last_h2",
+    "step": 5,
+    "question": "What is the last top-level (h2) section of the page?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "More Locators",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "playwright_docs.s5.next_href",
+    "step": 5,
+    "question": "Which path does the 'Next' pagination link go to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "/docs/mock",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "playwright_docs.s5.active_sidebar",
+    "step": 5,
+    "question": "Which sidebar entry is highlighted as the current page?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "Locators",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "playwright_docs.s6.h1",
+    "step": 6,
+    "question": "What is the main heading of the page now shown?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Mock APIs",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "playwright_docs.s6.prev_label",
+    "step": 6,
+    "question": "What is the title of the previous doc page (pagination)?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "Locators",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "playwright_docs.s6.last_h2",
+    "step": 6,
+    "question": "What is the last top-level (h2) section of the page?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "Mock WebSockets",
+    "choices": null,
+    "error": null
+  }
+]

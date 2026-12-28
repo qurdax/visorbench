@@ -1,0 +1,64 @@
+# page https://quotes.toscrape.com/
+h Quotes to Scrape [level=1]
+ a Quotes to Scrape
+p
+ a Login
+a (about)
+a change
+a deep-thoughts
+a thinking
+a world
+a (about)
+a abilities
+a choices
+a (about)
+a inspirational
+a life
+a live
+a miracle
+a miracles
+a (about)
+a aliteracy
+a books
+a classic
+a humor
+a (about)
+a be-yourself
+a inspirational
+a (about)
+a adulthood
+a success
+a value
+a (about)
+a life
+a love
+a (about)
+a edison
+a failure
+a inspirational
+a paraphrased
+a (about)
+a misattributed-eleanor-roosevelt
+a (about)
+a humor
+a obvious
+a simile
+nav
+ ul
+  li
+   a Next
+a love
+a inspirational
+a life
+a humor
+a books
+a reading
+a friendship
+a friends
+a truth
+a simile
+footer
+ p
+  a GoodReads.com
+ p
+  a Zyte

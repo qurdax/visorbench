@@ -1,0 +1,192 @@
+- banner:
+  - navigation "Main navigation":
+    - link "Bootstrap":
+      - /url: /docs/5.3/getting-started/introduction/
+      - img "Bootstrap"
+    - button "Search docs…": Search docs… ⌘K
+    - list:
+      - listitem:
+        - link "Docs":
+          - /url: /docs/5.3/getting-started/introduction/
+      - listitem:
+        - link "Examples":
+          - /url: /docs/5.3/examples/
+      - listitem:
+        - link "Icons":
+          - /url: https://icons.getbootstrap.com/
+      - listitem:
+        - link "Blog":
+          - /url: https://blog.getbootstrap.com/
+    - list:
+      - listitem:
+        - link "GitHub":
+          - /url: https://github.com/twbs
+          - img "GitHub"
+      - listitem:
+        - link "X":
+          - /url: https://x.com/getbootstrap
+          - img "X"
+      - listitem:
+        - link "Open Collective":
+          - /url: https://opencollective.com/bootstrap
+          - img "Open Collective"
+      - listitem
+      - listitem:
+        - button "Bootstrap v5.3 (switch to other versions)"
+      - listitem
+      - listitem:
+        - button "Toggle theme (light)"
+- complementary:
+  - navigation "Docs navigation":
+    - list:
+      - listitem:
+        - strong: Forms
+        - list:
+          - listitem:
+            - link "Overview":
+              - /url: /docs/5.3/forms/overview
+          - listitem:
+            - link "Form control":
+              - /url: /docs/5.3/forms/form-control
+          - listitem:
+            - link "Select":
+              - /url: /docs/5.3/forms/select
+          - listitem:
+            - link "Checks & radios":
+              - /url: /docs/5.3/forms/checks-radios
+          - listitem:
+            - link "Range":
+              - /url: /docs/5.3/forms/range
+          - listitem:
+            - link "Input group":
+              - /url: /docs/5.3/forms/input-group
+          - listitem:
+            - link "Floating labels":
+              - /url: /docs/5.3/forms/floating-labels
+          - listitem:
+            - link "Layout":
+              - /url: /docs/5.3/forms/layout
+          - listitem:
+            - link "Validation":
+              - /url: /docs/5.3/forms/validation
+      - listitem:
+        - strong: Components
+        - list:
+          - listitem:
+            - link "Accordion":
+              - /url: /docs/5.3/components/accordion
+          - listitem:
+            - link "Alerts":
+              - /url: /docs/5.3/components/alerts
+          - listitem:
+            - link "Badge":
+              - /url: /docs/5.3/components/badge
+          - listitem:
+            - link "Breadcrumb":
+              - /url: /docs/5.3/components/breadcrumb
+          - listitem:
+            - link "Buttons":
+              - /url: /docs/5.3/components/buttons
+          - listitem:
+            - link "Button group":
+              - /url: /docs/5.3/components/button-group
+          - listitem:
+            - link "Card":
+              - /url: /docs/5.3/components/card
+          - listitem:
+            - link "Carousel":
+              - /url: /docs/5.3/components/carousel
+          - listitem:
+            - link "Close button":
+              - /url: /docs/5.3/components/close-button
+          - listitem:
+            - link "Collapse":
+              - /url: /docs/5.3/components/collapse
+          - listitem:
+            - link "Dropdowns":
+              - /url: /docs/5.3/components/dropdowns
+          - listitem:
+            - link "List group":
+              - /url: /docs/5.3/components/list-group
+          - listitem:
+            - link "Modal":
+              - /url: /docs/5.3/components/modal
+- main:
+  - strong: On this page
+  - separator
+  - navigation "On this page":
+    - list:
+      - listitem:
+        - link "How it works":
+          - /url: "#how-it-works"
+      - listitem:
+        - link "Example":
+          - /url: "#example"
+        - list:
+          - listitem:
+            - link "Flush":
+              - /url: "#flush"
+          - listitem:
+            - link "Always open":
+              - /url: "#always-open"
+      - listitem:
+        - link "Accessibility":
+          - /url: "#accessibility"
+      - listitem:
+        - link "CSS":
+          - /url: "#css"
+        - list:
+          - listitem:
+            - link "Variables":
+              - /url: "#variables"
+          - listitem:
+            - link "Sass variables":
+              - /url: "#sass-variables"
+      - listitem:
+        - link "Usage":
+          - /url: "#usage"
+        - list:
+          - listitem:
+            - link "Via data attributes":
+              - /url: "#via-data-attributes"
+          - listitem:
+            - link "Via JavaScript":
+              - /url: "#via-javascript"
+          - listitem:
+            - link "Options":
+              - /url: "#options"
+          - listitem:
+            - link "Methods":
+              - /url: "#methods"
+          - listitem:
+            - link "Events":
+              - /url: "#events"
+  - link "ads via Carbon":
+    - /url: https://srv.carbonads.net/ads/click/x/GTND4277FTBDC2QICT74YKQUF6ADE2QUF6SDEZ3JCAAILKJEC6SIK53KC6BIP5QYFTSIVK3EFTBIK27NF67IPK7NHEYI55QYCEYDE53ECTNCYBZ52K
+    - img "ads via Carbon"
+  - link "Replace GitHub actions with CI built for agents. Start free with 30k mins/mo.":
+    - /url: https://srv.carbonads.net/ads/click/x/GTND4277FTBDC2QICT74YKQUF6ADE2QUF6SDEZ3JCAAILKJEC6SIK53KC6BIP5QYFTSIVK3EFTBIK27NF67IPK7NHEYI55QYCEYDE53ECTNCYBZ52K
+  - link "ads via Carbon":
+    - /url: http://carbonads.net/?utm_source=getbootstrapcom&utm_medium=ad_via_link&utm_campaign=in_unit&utm_term=carbon
+  - code: "Accordion Item #1 Placeholder content for this accordion, which is intended to demonstrate the .accordion-flush class. This is the first item’s accordion body. Accordion Item #2 Placeholder content for this accordion, which is intended to demonstrate the .accordion-flush class. This is the second item’s accordion body. Let’s imagine this being filled with some actual content. <button class=\"accordion-button collapsed\" type=\"button\" data-bs-toggle=\"collapse\" Accordion Item #3 </button> </h2> <div id=\"flush-collapseThree\" class=\"accordion-collapse collapse\" data-bs-parent=\"#accordionFlushExample <div class=\"accordion-body\">Placeholder content for this accordion, which is intended to demonstrate the .accordion-flush class. This is the third item’s accordion body. Nothing more exciting happening here in terms of content, but just filling up the space to make it look, at least at first glance, a bit more representative of how this would look in a real-world application. </div> </div> </div>"
+  - 'heading "Always openLink to this section: Always open" [level=3]':
+    - text: Always open
+    - 'link "Link to this section: Always open"':
+      - /url: "#always-open"
+      - text: "#"
+  - paragraph:
+    - text: Omit the
+    - code: data-bs-parent
+    - text: attribute on each
+    - code: .accordion-collapse
+    - text: to make accordion items stay open when another item is opened.
+  - 'heading "Accordion Item #1" [level=2]':
+    - 'button "Accordion Item #1"'
+  - 'heading "Accordion Item #2" [level=2]':
+    - 'button "Accordion Item #2"'
+  - 'heading "Accordion Item #3" [level=2]':
+    - 'button "Accordion Item #3"'
+  - text: html
+  - button "Try it on StackBlitz"
+  - button "Copy to clipboard"
+  - code: "<div class=\"accordion\" id=\"accordionPanelsStayOpenExample\"> <div class=\"accordion-item\"> <h2 class=\"accordion-header\"> <button class=\"accordion-button\" type=\"button\" data-bs-toggle=\"collapse\" data-bs-target Accordion Item #1 </button> </h2> <div id=\"panelsStayOpen-collapseOne\" class=\"accordion-collapse collapse show\"> <div class=\"accordion-body\"> This is the first item’s accordion body. It is shown by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the .accordion-body, though the transition does limit overflow. Accordion Item #2 This is the second item’s accordion body. It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the .accordion-body, though the transition does limit overflow. Accordion Item #3 This is the third item’s accordion body. It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the .accordion-body, though the transition does limit overflow."

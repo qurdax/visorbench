@@ -1,0 +1,90 @@
+# page https://books.toscrape.com/
+header
+ a Books to Scrape
+ul
+ li
+  a Home
+complementary
+ ul
+  li
+   a Books
+   ul
+    li
+     a Travel
+    li
+     a Mystery
+    li
+     a Historical Fiction
+    li
+     a Sequential Art
+    li
+     a Classics
+    li
+     a Philosophy
+    li
+     a Romance
+    li
+     a Womens Fiction
+    li
+     a Fiction
+    li
+     a Childrens
+    li
+     a Religion
+    li
+     a Nonfiction
+    li
+     a Music
+    li
+     a Default
+    li
+     a Science Fiction
+    li
+     a Sports and Games
+    li
+     a Add a comment
+    li
+     a Fantasy
+    li
+     a New Adult
+    li
+     a Young Adult
+    li
+     a Science
+    li
+     a Poetry
+    li
+     a Paranormal
+    li
+     a Art
+    li
+     a Psychology
+    li
+     a Autobiography
+    li
+     a Parenting
+ul
+ li
+  art
+   a A Light in the Attic
+   h A Light in the ... [level=3]
+    a A Light in the ...
+   btn Add to basket
+ li
+  art
+   a Tipping the Velvet
+   h Tipping the Velvet [level=3]
+    a Tipping the Velvet
+   btn Add to basket
+ li
+  art
+   a Soumission
+   h Soumission [level=3]
+    a Soumission
+   btn Add to basket
+ li
+  art
+   a Sharp Objects
+   h Sharp Objects [level=3]
+    a Sharp Objects
+   btn Add to basket

@@ -1,0 +1,572 @@
+- table:
+  - rowgroup:
+    - row:
+      - cell:
+        - table:
+          - rowgroup:
+            - row "272 points by petecooper 8 hours ago | hide | 151 comments":
+              - cell
+              - cell "272 points by petecooper 8 hours ago | hide | 151 comments":
+                - text: 272 points by
+                - link "petecooper":
+                  - /url: user?id=petecooper
+                - link "8 hours ago":
+                  - /url: item?id=50537156
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50537156&goto=news
+                - text: "|"
+                - link "151 comments":
+                  - /url: item?id=50537156
+            - row
+            - row "12. upvote MAI Code 2 and Code 2 Flash (microsoft.ai)":
+              - cell "12."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50535885&how=up&goto=news
+              - cell "MAI Code 2 and Code 2 Flash (microsoft.ai)":
+                - link "MAI Code 2 and Code 2 Flash":
+                  - /url: https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/
+                - text: (
+                - link "microsoft.ai":
+                  - /url: from?site=microsoft.ai
+                - text: )
+            - row "308 points by lemonish97 10 hours ago | hide | 143 comments":
+              - cell
+              - cell "308 points by lemonish97 10 hours ago | hide | 143 comments":
+                - text: 308 points by
+                - link "lemonish97":
+                  - /url: user?id=lemonish97
+                - link "10 hours ago":
+                  - /url: item?id=50535885
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50535885&goto=news
+                - text: "|"
+                - link "143 comments":
+                  - /url: item?id=50535885
+            - row
+            - row "13. upvote Phrack 73 Released (phrack.org)":
+              - cell "13."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50535992&how=up&goto=news
+              - cell "Phrack 73 Released (phrack.org)":
+                - link "Phrack 73 Released":
+                  - /url: https://phrack.org/issues/73/introduction_md
+                - text: (
+                - link "phrack.org":
+                  - /url: from?site=phrack.org
+                - text: )
+            - row "311 points by notmine1337 9 hours ago | hide | 46 comments":
+              - cell
+              - cell "311 points by notmine1337 9 hours ago | hide | 46 comments":
+                - text: 311 points by
+                - link "notmine1337":
+                  - /url: user?id=notmine1337
+                - link "9 hours ago":
+                  - /url: item?id=50535992
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50535992&goto=news
+                - text: "|"
+                - link "46 comments":
+                  - /url: item?id=50535992
+            - row
+            - row "14. upvote 350 years ago, Ole Rømer discovered that light has a finite speed (sciencenorway.no)":
+              - cell "14."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50536813&how=up&goto=news
+              - cell "350 years ago, Ole Rømer discovered that light has a finite speed (sciencenorway.no)":
+                - link "350 years ago, Ole Rømer discovered that light has a finite speed":
+                  - /url: https://www.sciencenorway.no/culture-history-history-of-science/350-years-ago-this-man-discovered-that-light-has-a-finite-speed/2737969
+                - text: (
+                - link "sciencenorway.no":
+                  - /url: from?site=sciencenorway.no
+                - text: )
+            - row "275 points by dxs 9 hours ago | hide | 82 comments":
+              - cell
+              - cell "275 points by dxs 9 hours ago | hide | 82 comments":
+                - text: 275 points by
+                - link "dxs":
+                  - /url: user?id=dxs
+                - link "9 hours ago":
+                  - /url: item?id=50536813
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50536813&goto=news
+                - text: "|"
+                - link "82 comments":
+                  - /url: item?id=50536813
+            - row
+            - row "15. upvote Engineering Vitals in the Age of AI (octopus.com)":
+              - cell "15."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50541542&how=up&goto=news
+              - cell "Engineering Vitals in the Age of AI (octopus.com)":
+                - link "Engineering Vitals in the Age of AI":
+                  - /url: https://octopus.com/blog/engineering-vitals-in-the-age-of-ai
+                - text: (
+                - link "octopus.com":
+                  - /url: from?site=octopus.com
+                - text: )
+            - row "7 points by paulstovell 50 minutes ago | hide | discuss":
+              - cell
+              - cell "7 points by paulstovell 50 minutes ago | hide | discuss":
+                - text: 7 points by
+                - link "paulstovell":
+                  - /url: user?id=paulstovell
+                - link "50 minutes ago":
+                  - /url: item?id=50541542
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50541542&goto=news
+                - text: "|"
+                - link "discuss":
+                  - /url: item?id=50541542
+            - row
+            - row "16. upvote Harvard researchers find AI coding agents shifted the bottleneck to code review (complexdiscovery.com)":
+              - cell "16."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50538303&how=up&goto=news
+              - cell "Harvard researchers find AI coding agents shifted the bottleneck to code review (complexdiscovery.com)":
+                - link "Harvard researchers find AI coding agents shifted the bottleneck to code review":
+                  - /url: https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/
+                - text: (
+                - link "complexdiscovery.com":
+                  - /url: from?site=complexdiscovery.com
+                - text: )
+            - row "92 points by judahmeek 7 hours ago | hide | 152 comments":
+              - cell
+              - cell "92 points by judahmeek 7 hours ago | hide | 152 comments":
+                - text: 92 points by
+                - link "judahmeek":
+                  - /url: user?id=judahmeek
+                - link "7 hours ago":
+                  - /url: item?id=50538303
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50538303&goto=news
+                - text: "|"
+                - link "152 comments":
+                  - /url: item?id=50538303
+            - row
+            - row "17. upvote Cerebras Disaggregated Inference (cerebras.ai)":
+              - cell "17."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50540472&how=up&goto=news
+              - cell "Cerebras Disaggregated Inference (cerebras.ai)":
+                - link "Cerebras Disaggregated Inference":
+                  - /url: https://www.cerebras.ai/blog/cerebras-launches-disaggregated-inference
+                - text: (
+                - link "cerebras.ai":
+                  - /url: from?site=cerebras.ai
+                - text: )
+            - row "44 points by emschwartz 3 hours ago | hide | 13 comments":
+              - cell
+              - cell "44 points by emschwartz 3 hours ago | hide | 13 comments":
+                - text: 44 points by
+                - link "emschwartz":
+                  - /url: user?id=emschwartz
+                - link "3 hours ago":
+                  - /url: item?id=50540472
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50540472&goto=news
+                - text: "|"
+                - link "13 comments":
+                  - /url: item?id=50540472
+            - row
+            - row "18. upvote Solid 2.0 (solidjs.com)":
+              - cell "18."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50536387&how=up&goto=news
+              - cell "Solid 2.0 (solidjs.com)":
+                - link "Solid 2.0":
+                  - /url: https://www.solidjs.com/blog/solid-2-0-the-long-hold/
+                - text: (
+                - link "solidjs.com":
+                  - /url: from?site=solidjs.com
+                - text: )
+            - row "255 points by pier25 9 hours ago | hide | 73 comments":
+              - cell
+              - cell "255 points by pier25 9 hours ago | hide | 73 comments":
+                - text: 255 points by
+                - link "pier25":
+                  - /url: user?id=pier25
+                - link "9 hours ago":
+                  - /url: item?id=50536387
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50536387&goto=news
+                - text: "|"
+                - link "73 comments":
+                  - /url: item?id=50536387
+            - row
+            - row "19. upvote Fun with Constrained Programming (cmpxchg8b.com)":
+              - cell "19."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50503492&how=up&goto=news
+              - cell "Fun with Constrained Programming (cmpxchg8b.com)":
+                - link "Fun with Constrained Programming":
+                  - /url: https://blog.cmpxchg8b.com/2012/09/fun-with-constrained-programming.html
+                - text: (
+                - link "cmpxchg8b.com":
+                  - /url: from?site=cmpxchg8b.com
+                - text: )
+            - row "30 points by colejohnson66 4 hours ago | hide | discuss":
+              - cell
+              - cell "30 points by colejohnson66 4 hours ago | hide | discuss":
+                - text: 30 points by
+                - link "colejohnson66":
+                  - /url: user?id=colejohnson66
+                - link "4 hours ago":
+                  - /url: item?id=50503492
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50503492&goto=news
+                - text: "|"
+                - link "discuss":
+                  - /url: item?id=50503492
+            - row
+            - row "20. upvote What is the best harness for each model? (runta.com)":
+              - cell "20."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50532191&how=up&goto=news
+              - cell "What is the best harness for each model? (runta.com)":
+                - link "What is the best harness for each model?":
+                  - /url: https://runta.com/blog/introducing-frontierharness-eval-v1-1/
+                - text: (
+                - link "runta.com":
+                  - /url: from?site=runta.com
+                - text: )
+            - row "346 points by Edward40 13 hours ago | hide | 120 comments":
+              - cell
+              - cell "346 points by Edward40 13 hours ago | hide | 120 comments":
+                - text: 346 points by
+                - link "Edward40":
+                  - /url: user?id=Edward40
+                - link "13 hours ago":
+                  - /url: item?id=50532191
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50532191&goto=news
+                - text: "|"
+                - link "120 comments":
+                  - /url: item?id=50532191
+            - row
+            - row "21. upvote Tencent Hy4 Flash (tencent.ai)":
+              - cell "21."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50538184&how=up&goto=news
+              - cell "Tencent Hy4 Flash (tencent.ai)":
+                - link "Tencent Hy4 Flash":
+                  - /url: https://hy.tencent.ai/research/hy4-flash
+                - text: (
+                - link "tencent.ai":
+                  - /url: from?site=tencent.ai
+                - text: )
+            - row "80 points by lyra1337 7 hours ago | hide | 11 comments":
+              - cell
+              - cell "80 points by lyra1337 7 hours ago | hide | 11 comments":
+                - text: 80 points by
+                - link "lyra1337":
+                  - /url: user?id=lyra1337
+                - link "7 hours ago":
+                  - /url: item?id=50538184
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50538184&goto=news
+                - text: "|"
+                - link "11 comments":
+                  - /url: item?id=50538184
+            - row
+            - 'row "22. upvote Launch HN: StarSling (YC P25) – Self-improving CI for agent-volume repos (starsling.dev)"':
+              - cell "22."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50536468&how=up&goto=news
+              - 'cell "Launch HN: StarSling (YC P25) – Self-improving CI for agent-volume repos (starsling.dev)"':
+                - 'link "Launch HN: StarSling (YC P25) – Self-improving CI for agent-volume repos"':
+                  - /url: https://starsling.dev
+                - text: (
+                - link "starsling.dev":
+                  - /url: from?site=starsling.dev
+                - text: )
+            - row "62 points by yonasb 9 hours ago | hide | 35 comments":
+              - cell
+              - cell "62 points by yonasb 9 hours ago | hide | 35 comments":
+                - text: 62 points by
+                - link "yonasb":
+                  - /url: user?id=yonasb
+                - link "9 hours ago":
+                  - /url: item?id=50536468
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50536468&goto=news
+                - text: "|"
+                - link "35 comments":
+                  - /url: item?id=50536468
+            - row
+            - row "23. upvote Apple Services Down (developer.apple.com)":
+              - cell "23."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50535238&how=up&goto=news
+              - cell "Apple Services Down (developer.apple.com)":
+                - link "Apple Services Down":
+                  - /url: https://developer.apple.com/system-status/
+                - text: (
+                - link "developer.apple.com":
+                  - /url: from?site=developer.apple.com
+                - text: )
+            - row "655 points by willy_k 10 hours ago | hide | 369 comments":
+              - cell
+              - cell "655 points by willy_k 10 hours ago | hide | 369 comments":
+                - text: 655 points by
+                - link "willy_k":
+                  - /url: user?id=willy_k
+                - link "10 hours ago":
+                  - /url: item?id=50535238
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50535238&goto=news
+                - text: "|"
+                - link "369 comments":
+                  - /url: item?id=50535238
+            - row
+            - row "24. upvote Web Browser Engineering (2021) (browser.engineering)":
+              - cell "24."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50537290&how=up&goto=news
+              - cell "Web Browser Engineering (2021) (browser.engineering)":
+                - link "Web Browser Engineering (2021)":
+                  - /url: https://browser.engineering/
+                - text: (
+                - link "browser.engineering":
+                  - /url: from?site=browser.engineering
+                - text: )
+            - row "136 points by ibobev 8 hours ago | hide | 20 comments":
+              - cell
+              - cell "136 points by ibobev 8 hours ago | hide | 20 comments":
+                - text: 136 points by
+                - link "ibobev":
+                  - /url: user?id=ibobev
+                - link "8 hours ago":
+                  - /url: item?id=50537290
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50537290&goto=news
+                - text: "|"
+                - link "20 comments":
+                  - /url: item?id=50537290
+            - row
+            - row "25. upvote Latent Lattice Language Models (shivamduggal4.github.io)":
+              - cell "25."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50539039&how=up&goto=news
+              - cell "Latent Lattice Language Models (shivamduggal4.github.io)":
+                - link "Latent Lattice Language Models":
+                  - /url: https://shivamduggal4.github.io/latent-lattice-language-models/
+                - text: (
+                - link "shivamduggal4.github.io":
+                  - /url: from?site=shivamduggal4.github.io
+                - text: )
+            - row "34 points by E-Reverance 6 hours ago | hide | 4 comments":
+              - cell
+              - cell "34 points by E-Reverance 6 hours ago | hide | 4 comments":
+                - text: 34 points by
+                - link "E-Reverance":
+                  - /url: user?id=E-Reverance
+                - link "6 hours ago":
+                  - /url: item?id=50539039
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50539039&goto=news
+                - text: "|"
+                - link "4 comments":
+                  - /url: item?id=50539039
+            - row
+            - row "26. upvote Not Everything Needs an LLM (posthog.com)":
+              - cell "26."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50535740&how=up&goto=news
+              - cell "Not Everything Needs an LLM (posthog.com)":
+                - link "Not Everything Needs an LLM":
+                  - /url: https://newsletter.posthog.com/p/decision-models
+                - text: (
+                - link "posthog.com":
+                  - /url: from?site=posthog.com
+                - text: )
+            - row "117 points by speckx 10 hours ago | hide | 46 comments":
+              - cell
+              - cell "117 points by speckx 10 hours ago | hide | 46 comments":
+                - text: 117 points by
+                - link "speckx":
+                  - /url: user?id=speckx
+                - link "10 hours ago":
+                  - /url: item?id=50535740
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50535740&goto=news
+                - text: "|"
+                - link "46 comments":
+                  - /url: item?id=50535740
+            - row
+            - row "27. upvote Effects of a Nuclear Detonation in Low Earth Orbit (arxiv.org)":
+              - cell "27."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50537120&how=up&goto=news
+              - cell "Effects of a Nuclear Detonation in Low Earth Orbit (arxiv.org)":
+                - link "Effects of a Nuclear Detonation in Low Earth Orbit":
+                  - /url: https://arxiv.org/abs/2611.09827
+                - text: (
+                - link "arxiv.org":
+                  - /url: from?site=arxiv.org
+                - text: )
+            - row "90 points by PaulHoule 8 hours ago | hide | 63 comments":
+              - cell
+              - cell "90 points by PaulHoule 8 hours ago | hide | 63 comments":
+                - text: 90 points by
+                - link "PaulHoule":
+                  - /url: user?id=PaulHoule
+                - link "8 hours ago":
+                  - /url: item?id=50537120
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50537120&goto=news
+                - text: "|"
+                - link "63 comments":
+                  - /url: item?id=50537120
+            - row
+            - row "28. upvote Who Builds the Machines That Build the Machines? (corematter.com)":
+              - cell "28."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50535208&how=up&goto=news
+              - cell "Who Builds the Machines That Build the Machines? (corematter.com)":
+                - link "Who Builds the Machines That Build the Machines?":
+                  - /url: https://read.corematter.com/p/section-232-us-machine-tools
+                - text: (
+                - link "corematter.com":
+                  - /url: from?site=corematter.com
+                - text: )
+            - row "113 points by gmays 10 hours ago | hide | 35 comments":
+              - cell
+              - cell "113 points by gmays 10 hours ago | hide | 35 comments":
+                - text: 113 points by
+                - link "gmays":
+                  - /url: user?id=gmays
+                - link "10 hours ago":
+                  - /url: item?id=50535208
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50535208&goto=news
+                - text: "|"
+                - link "35 comments":
+                  - /url: item?id=50535208
+            - row
+            - row "29. upvote Mouse Party (aboard.com)":
+              - cell "29."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50497872&how=up&goto=news
+              - cell "Mouse Party (aboard.com)":
+                - link "Mouse Party":
+                  - /url: https://aboard.com/lets-have-a-mouse-party/
+                - text: (
+                - link "aboard.com":
+                  - /url: from?site=aboard.com
+                - text: )
+            - row "77 points by bookofjoe 10 hours ago | hide | 14 comments":
+              - cell
+              - cell "77 points by bookofjoe 10 hours ago | hide | 14 comments":
+                - text: 77 points by
+                - link "bookofjoe":
+                  - /url: user?id=bookofjoe
+                - link "10 hours ago":
+                  - /url: item?id=50497872
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50497872&goto=news
+                - text: "|"
+                - link "14 comments":
+                  - /url: item?id=50497872
+            - row
+            - 'row "30. upvote Adopting Python 3.15''s lazy imports: a 4× faster CLI, and where they didn''t help (namegarage.com)"':
+              - cell "30."
+              - cell "upvote":
+                - link "upvote":
+                  - /url: vote?id=50497903&how=up&goto=news
+              - 'cell "Adopting Python 3.15''s lazy imports: a 4× faster CLI, and where they didn''t help (namegarage.com)"':
+                - 'link "Adopting Python 3.15''s lazy imports: a 4× faster CLI, and where they didn''t help"':
+                  - /url: https://namegarage.com/blog/python-3-15-lazy-imports
+                - text: (
+                - link "namegarage.com":
+                  - /url: from?site=namegarage.com
+                - text: )
+            - row "6 points by rbanffy 1 hour ago | hide | 3 comments":
+              - cell
+              - cell "6 points by rbanffy 1 hour ago | hide | 3 comments":
+                - text: 6 points by
+                - link "rbanffy":
+                  - /url: user?id=rbanffy
+                - link "1 hour ago":
+                  - /url: item?id=50497903
+                - text: "|"
+                - link "hide":
+                  - /url: hide?id=50497903&goto=news
+                - text: "|"
+                - link "3 comments":
+                  - /url: item?id=50497903
+            - row
+            - row
+            - row "More":
+              - cell
+              - cell "More":
+                - link "More":
+                  - /url: "?p=2"
+    - row "Guidelines | FAQ | Lists | API | Security | Legal | Apply to YC | Contact Search:":
+      - cell "Guidelines | FAQ | Lists | API | Security | Legal | Apply to YC | Contact Search:":
+        - img
+        - table:
+          - rowgroup:
+            - row:
+              - cell
+        - link "Guidelines":
+          - /url: newsguidelines.html
+        - text: "|"
+        - link "FAQ":
+          - /url: newsfaq.html
+        - text: "|"
+        - link "Lists":
+          - /url: lists
+        - text: "|"
+        - link "API":
+          - /url: https://github.com/HackerNews/API
+        - text: "|"
+        - link "Security":
+          - /url: security.html
+        - text: "|"
+        - link "Legal":
+          - /url: https://www.ycombinator.com/legal/
+        - text: "|"
+        - link "Apply to YC":
+          - /url: https://www.ycombinator.com/apply/
+        - text: "|"
+        - link "Contact":
+          - /url: mailto:hn@ycombinator.com
+        - text: "Search:"
+        - textbox

@@ -1,0 +1,206 @@
+[
+  {
+    "id": "ho_todomvc_vue.s0.heading",
+    "step": 0,
+    "question": "What is the main heading of the app?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "todos",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_todomvc_vue.s0.count",
+    "step": 0,
+    "question": "How many todos are listed?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "0",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_todomvc_vue.s0.placeholder",
+    "step": 0,
+    "question": "What placeholder does the new-todo input show?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "What needs to be done?",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_todomvc_vue.s0.source_href",
+    "step": 0,
+    "question": "What URL does the 'Source' link in the side panel point to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "https://github.com/tastejs/todomvc/tree/gh-pages/examples/vue",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_todomvc_vue.s1.added",
+    "step": 1,
+    "question": "Which todo did the last action add?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "pay rent",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_todomvc_vue.s1.left",
+    "step": 1,
+    "question": "How many items are left according to the counter?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "1",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_todomvc_vue.s2.first",
+    "step": 2,
+    "question": "What is the text of the first todo?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "pay rent",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_todomvc_vue.s3.count",
+    "step": 3,
+    "question": "How many todos are listed?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "3",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_todomvc_vue.s3.input_empty",
+    "step": 3,
+    "question": "Is the new-todo input empty?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_todomvc_vue.s4.mom_done",
+    "step": 4,
+    "question": "Is 'call mom' marked as completed?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_todomvc_vue.s4.rent_done",
+    "step": 4,
+    "question": "Is 'pay rent' marked as completed?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "false",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_todomvc_vue.s4.left",
+    "step": 4,
+    "question": "How many items are left according to the counter?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "2",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_todomvc_vue.s4.clear_btn",
+    "step": 4,
+    "question": "Is a 'Clear completed' button available?",
+    "kind": "affordance",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_todomvc_vue.s5.filter",
+    "step": 5,
+    "question": "Which filter is selected?",
+    "kind": "state",
+    "answer_type": "choice",
+    "answer": "Completed",
+    "choices": [
+      "All",
+      "Active",
+      "Completed"
+    ],
+    "error": null
+  },
+  {
+    "id": "ho_todomvc_vue.s5.shown",
+    "step": 5,
+    "question": "Which todo is shown in the list?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "call mom",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_todomvc_vue.s6.count",
+    "step": 6,
+    "question": "How many todos are shown?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "3",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_todomvc_vue.s7.removed",
+    "step": 7,
+    "question": "Which todo did the last action remove?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "call mom",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_todomvc_vue.s7.count",
+    "step": 7,
+    "question": "How many todos are listed?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "2",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_todomvc_vue.s8.all_done",
+    "step": 8,
+    "question": "Are all remaining todos marked completed?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "ho_todomvc_vue.s8.left",
+    "step": 8,
+    "question": "How many items are left according to the counter?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "0",
+    "choices": null,
+    "error": null
+  }
+]

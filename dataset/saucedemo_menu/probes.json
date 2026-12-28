@@ -1,0 +1,310 @@
+[
+  {
+    "id": "saucedemo_menu.s0.brand",
+    "step": 0,
+    "question": "What is the name of the store shown on the login page?",
+    "kind": "text",
+    "answer_type": "string",
+    "answer": "Swag Labs",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_menu.s0.num_usernames",
+    "step": 0,
+    "question": "How many accepted usernames are listed?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "6",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_menu.s0.password_type",
+    "step": 0,
+    "question": "What is the input type of the password field?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "password",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_menu.s1.username_value",
+    "step": 1,
+    "question": "What value is in the Username field?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "standard_user",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_menu.s1.field_filled",
+    "step": 1,
+    "question": "Which field was filled in by the last action?",
+    "kind": "change",
+    "answer_type": "choice",
+    "answer": "Username",
+    "choices": [
+      "Username",
+      "Password"
+    ],
+    "error": null
+  },
+  {
+    "id": "saucedemo_menu.s2.password_value",
+    "step": 2,
+    "question": "What value is in the Password field?",
+    "kind": "state",
+    "answer_type": "string",
+    "answer": "secret_sauce",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_menu.s2.login_enabled",
+    "step": 2,
+    "question": "Is the Login button enabled?",
+    "kind": "affordance",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_menu.s3.title",
+    "step": 3,
+    "question": "What is the title of the page shown after login?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Products",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_menu.s3.num_products",
+    "step": 3,
+    "question": "How many products are listed?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "6",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_menu.s3.sort",
+    "step": 3,
+    "question": "Which sort order is currently selected?",
+    "kind": "state",
+    "answer_type": "choice",
+    "answer": "Name (A to Z)",
+    "choices": [
+      "Name (A to Z)",
+      "Name (Z to A)",
+      "Price (low to high)",
+      "Price (high to low)"
+    ],
+    "error": null
+  },
+  {
+    "id": "saucedemo_menu.s3.price_bolt",
+    "step": 3,
+    "question": "What is the price of the Sauce Labs Bolt T-Shirt?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "$15.99",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_menu.s3.cart_empty",
+    "step": 3,
+    "question": "Is the shopping cart empty?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_menu.s3.price_last",
+    "step": 3,
+    "question": "What is the price of the last product in the list?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "$15.99",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_menu.s3.footer_year",
+    "step": 3,
+    "question": "Which year is shown in the footer copyright notice?",
+    "kind": "offscreen",
+    "answer_type": "string",
+    "answer": "2026",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_menu.s3.linkedin_url",
+    "step": 3,
+    "question": "What URL does the LinkedIn footer link point to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "https://www.linkedin.com/company/sauce-labs/",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_menu.s4.detail_name",
+    "step": 4,
+    "question": "Which product's detail page is open?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Sauce Labs Backpack",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_menu.s4.detail_price",
+    "step": 4,
+    "question": "What is the price of the product shown?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "$29.99",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_menu.s4.detail_alt",
+    "step": 4,
+    "question": "What is the alt text of the product image?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "Sauce Labs Backpack",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_menu.s4.back_btn",
+    "step": 4,
+    "question": "Which button returns to the product list?",
+    "kind": "affordance",
+    "answer_type": "string",
+    "answer": "Back to products",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_menu.s5.badge",
+    "step": 5,
+    "question": "What number does the cart badge show?",
+    "kind": "state",
+    "answer_type": "int",
+    "answer": "1",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_menu.s5.btn_now",
+    "step": 5,
+    "question": "What does the product's cart button say after the last action?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "Remove",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_menu.s6.backpack_btn",
+    "step": 6,
+    "question": "What does the Sauce Labs Backpack's cart button say?",
+    "kind": "relation",
+    "answer_type": "string",
+    "answer": "Remove",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_menu.s6.add_buttons",
+    "step": 6,
+    "question": "How many products show an 'Add to cart' button?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "5",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_menu.s7.menu_open",
+    "step": 7,
+    "question": "Is the side menu open?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_menu.s7.menu_items",
+    "step": 7,
+    "question": "How many items does the side menu list?",
+    "kind": "count",
+    "answer_type": "int",
+    "answer": "5",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_menu.s7.about_href",
+    "step": 7,
+    "question": "Where does the About menu item link to?",
+    "kind": "attribute",
+    "answer_type": "string",
+    "answer": "https://saucelabs.com/",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_menu.s7.logout_item",
+    "step": 7,
+    "question": "Which menu item logs you out?",
+    "kind": "affordance",
+    "answer_type": "string",
+    "answer": "Logout",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_menu.s7.menu_appeared",
+    "step": 7,
+    "question": "What is the top item of the menu that appeared after the last action?",
+    "kind": "change",
+    "answer_type": "string",
+    "answer": "All Items",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_menu.s8.menu_open",
+    "step": 8,
+    "question": "Is the side menu open?",
+    "kind": "state",
+    "answer_type": "bool",
+    "answer": "false",
+    "choices": null,
+    "error": null
+  },
+  {
+    "id": "saucedemo_menu.s8.menu_closed",
+    "step": 8,
+    "question": "Did the side menu close after the last action?",
+    "kind": "change",
+    "answer_type": "bool",
+    "answer": "true",
+    "choices": null,
+    "error": null
+  }
+]

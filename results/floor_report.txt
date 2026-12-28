@@ -1,0 +1,206 @@
+# Perception floor report
+
+Steps: 82; model: qwen3-vl:8b-instruct; goals: task-goal-v1 (one task-level goal per task plus a plain-language history of the actions already taken; see floor_goals.py). Status counts: ok=54, target_not_in_viewport=7, too_large=1, unsolvable_at_full=20.
+
+Solvable at full view (the search request at the start view picks the target): 54/74 (73%). Unsolvable steps are reported, not searched.
+
+F_all keeps only the page line and the target with its ancestors as must-keep; F_ctx additionally keeps every interactive line. Tokens are o200k_base on the unnumbered compact text. Ratios are floor tokens / method tokens at step k-1 (full_aria = raw Playwright ARIA snapshot, compact_aria = visorbench.compact).
+
+## Floor size
+
+| floor | n | median tok | p90 tok | median lines | p90 lines | median / full_aria | p90 / full_aria | median / compact_aria | p90 / compact_aria | upper-bound |
+|---|---|---|---|---|---|---|---|---|---|---|
+| F_all | 54 | 19 | 52 | 2 | 5 | 0.061 | 0.200 | 0.082 | 0.247 | 2 |
+| F_ctx | 54 | 95 | 725 | 22 | 90 | 0.307 | 0.423 | 0.389 | 0.577 | 3 |
+
+## Validity controls
+
+- re-check: the final view is asked again with a fresh call of the exact search request (temperature 0) and 3 prompt/sampling variants; stable = fresh passes and >=2/3.
+- null control: only the must-keep closure (F_all: the target line; F_ctx: every interactive line, no content). Pass = the model still picks the target.
+- random ablation: the same number of lines as the floor, chosen at random around the must-keep closure, 3 seeds. Pass rate is the mean over seeds and steps.
+- no-target: the floor minus the target; any id answered is a hallucination.
+
+| floor | n | fresh re-check pass | stable | null-control pass | random-ablation pass | random pass where null fails | no-target halluc. |
+|---|---|---|---|---|---|---|---|
+| F_all | 54 | 54/54 (100%) | 54/54 (100%) | 53/54 (98%) | 97.5% | 33.3% (n=1) | 7/54 (13%) |
+| F_ctx | 54 | 54/54 (100%) | 52/54 (96%) | 43/54 (80%) | 88.3% | 45.5% (n=11) | 38/54 (70%) |
+
+Note: F_all's null view passes on 53/54 steps, so the floor is mostly the must-keep closure itself and the random control at the same size is the same view. Such a floor says the model acts on the only candidate it is shown, not which page content it needs.
+
+F_ctx context beyond the interactive skeleton: median 0 tokens kept (p90 37); median share of the non-interactive content kept 0.0% (p90 11.4%). Steps where content is needed (null fails): 11/54; on those, median F_ctx / compact_aria 0.524 and median content tokens kept 9.
+
+Median target-only tokens (page line + target + ancestors): 19.
+
+## By task
+
+| task | steps | solvable | F_all median tok | F_all median / compact | F_ctx median tok | F_ctx median / compact |
+|---|---|---|---|---|---|---|
+| bookstore | 6 | 1 | 29 | 0.008 | 383 | 0.101 |
+| demoqa_widgets | 6 | 6 | 14 | 0.041 | 98 | 0.330 |
+| github_repo | 5 | 3 | 59 | 0.012 | 978 | 0.093 |
+| hackernews | 3 | 0 | n/a | n/a | n/a | n/a |
+| internet_dialogs | 6 | 5 | 18 | 0.094 | 44 | 0.223 |
+| internet_dynamic | 5 | 4 | 18 | 0.183 | 38 | 0.379 |
+| internet_widgets | 5 | 3 | 16 | 0.132 | 92 | 0.349 |
+| mdn_menus_search | 5 | 3 | 56 | 0.015 | 280 | 0.078 |
+| playwright_docs | 5 | 1 | 21 | 0.006 | 545 | 0.147 |
+| quotes_login | 7 | 6 | 15 | 0.071 | 150 | 0.585 |
+| react_docs | 4 | 1 | 19 | 0.004 | 213 | 0.040 |
+| saucedemo_checkout | 8 | 7 | 20 | 0.069 | 94 | 0.443 |
+| saucedemo_menu | 8 | 7 | 19 | 0.142 | 66 | 0.398 |
+| todomvc | 8 | 7 | 20 | 0.112 | 98 | 0.500 |
+| wikipedia | 1 | 0 | n/a | n/a | n/a | n/a |
+
+## Method coverage of F_all
+
+Coverage = share of floor lines whose text appears in the method's content (delta methods: anywhere in the history, so an upper bound). Efficiency = floor tokens / method tokens, over steps where coverage is 100%.
+
+| method | mean coverage | steps at 100% | median efficiency |
+|---|---|---|---|
+| compact_aria | 98.8% | 52/54 | 0.090 |
+| compact_delta_any | 98.8% | 52/54 | 0.033 |
+| compact_delta_nourls | 97.2% | 48/54 | 0.036 |
+| delta_any | 98.8% | 52/54 | 0.026 |
+| delta_prev | 98.8% | 52/54 | 0.026 |
+| full_aria | 98.8% | 52/54 | 0.067 |
+| full_aria_history | 98.8% | 52/54 | 0.012 |
+| latest_delta_only | 44.2% | 18/54 | 0.034 |
+| semantic_current | 98.8% | 52/54 | 0.055 |
+| semantic_delta | 97.8% | 51/54 | 0.028 |
+| semantic_delta_any | 97.8% | 50/53 | 0.027 |
+| semantic_delta_state | 97.8% | 51/54 | 0.025 |
+| viewport_aria | 97.8% | 52/54 | 0.070 |
+| viewport_aria_history | 97.8% | 52/54 | 0.018 |
+| viewport_compact_delta | 97.8% | 52/54 | 0.034 |
+
+## Method coverage of F_ctx
+
+Coverage = share of floor lines whose text appears in the method's content (delta methods: anywhere in the history, so an upper bound). Efficiency = floor tokens / method tokens, over steps where coverage is 100%.
+
+| method | mean coverage | steps at 100% | median efficiency |
+|---|---|---|---|
+| compact_aria | 99.8% | 51/54 | 0.392 |
+| compact_delta_any | 99.8% | 51/54 | 0.244 |
+| compact_delta_nourls | 97.2% | 42/54 | 0.265 |
+| delta_any | 99.8% | 51/54 | 0.199 |
+| delta_prev | 99.8% | 51/54 | 0.187 |
+| full_aria | 99.8% | 51/54 | 0.307 |
+| full_aria_history | 99.8% | 51/54 | 0.091 |
+| latest_delta_only | 45.4% | 13/54 | 0.205 |
+| semantic_current | 99.8% | 51/54 | 0.271 |
+| semantic_delta | 94.5% | 28/54 | 0.235 |
+| semantic_delta_any | 94.3% | 27/53 | 0.233 |
+| semantic_delta_state | 94.5% | 28/54 | 0.220 |
+| viewport_aria | 89.5% | 31/54 | 0.329 |
+| viewport_aria_history | 89.6% | 31/54 | 0.143 |
+| viewport_compact_delta | 89.6% | 31/54 | 0.292 |
+
+## By step type
+
+| group | n | F_all median tokens | F_all median / compact_aria | F_ctx median tokens | F_ctx median / compact_aria |
+|---|---|---|---|---|---|
+| in-page | 37 | 19 | 0.103 | 92 | 0.392 |
+| navigation | 17 | 24 | 0.017 | 236 | 0.265 |
+
+## By action class
+
+| group | n | F_all median tokens | F_all median / compact_aria | F_ctx median tokens | F_ctx median / compact_aria |
+|---|---|---|---|---|---|
+| check | 2 | 18 | 0.129 | 66 | 0.411 |
+| click | 35 | 20 | 0.035 | 107 | 0.382 |
+| select | 2 | 23 | 0.091 | 207 | 0.666 |
+| type | 15 | 19 | 0.112 | 61 | 0.392 |
+
+## By target uniqueness (positional = one of several same-name lines; pass needs the exact line)
+
+| group | n | F_all median tokens | F_all median / compact_aria | F_ctx median tokens | F_ctx median / compact_aria |
+|---|---|---|---|---|---|
+| positional | 7 | 20 | 0.033 | 272 | 0.473 |
+| unique-name | 47 | 19 | 0.086 | 94 | 0.382 |
+
+## Steps
+
+| task | k | status | start | baseline | F_all tok | F_all calls | F_all flags | F_ctx tok | F_ctx calls | F_ctx flags |
+|---|---|---|---|---|---|---|---|---|---|---|
+| bookstore | 1 | ok | viewport | 1 | 29 | 4 | null_pass,rand=1.00 | 383 | 7 | null_pass,rand=1.00 |
+| bookstore | 2 | unsolvable_at_full | full | 0 |  |  |  |  |  |  |
+| bookstore | 4 | unsolvable_at_full | full | 0 |  |  |  |  |  |  |
+| bookstore | 5 | unsolvable_at_full | full | 0 |  |  |  |  |  |  |
+| bookstore | 6 | target_not_in_viewport | viewport |  |  |  |  |  |  |  |
+| bookstore | 7 | target_not_in_viewport | viewport |  |  |  |  |  |  |  |
+| demoqa_widgets | 1 | ok | full | 1 | 13 | 1 | null_pass,rand=1.00 | 97 | 3 | null_pass,rand=1.00,halluc |
+| demoqa_widgets | 2 | ok | full | 1 | 14 | 1 | null_pass,rand=1.00,halluc | 99 | 3 | null_pass,rand=1.00,halluc |
+| demoqa_widgets | 3 | ok | full | 1 | 13 | 1 | null_pass,rand=1.00 | 254 | 20 | upper_bound,rand=0.00,halluc |
+| demoqa_widgets | 4 | ok | full | 1 | 12 | 1 | null_pass,rand=1.00 | 106 | 3 | null_pass,rand=1.00,halluc |
+| demoqa_widgets | 6 | ok | full | 1 | 14 | 2 | null_pass,rand=1.00 | 94 | 3 | null_pass,rand=1.00,halluc |
+| demoqa_widgets | 7 | ok | full | 1 | 14 | 2 | null_pass,rand=1.00 | 94 | 3 | null_pass,rand=1.00,halluc |
+| github_repo | 1 | ok | viewport | 1 | 52 | 2 | null_pass,rand=1.00 | 978 | 10 | rand=1.00,halluc |
+| github_repo | 2 | ok | viewport | 1 | 59 | 2 | null_pass,rand=1.00 | 1010 | 6 | null_pass,rand=1.00,halluc |
+| github_repo | 3 | unsolvable_at_full | viewport | 0 |  |  |  |  |  |  |
+| github_repo | 5 | ok | viewport | 1 | 167 | 20 | upper_bound,null_pass,rand=0.67 | 967 | 6 | null_pass,rand=1.00 |
+| github_repo | 6 | unsolvable_at_full | viewport | 0 |  |  |  |  |  |  |
+| hackernews | 1 | unsolvable_at_full | viewport | 0 |  |  |  |  |  |  |
+| hackernews | 2 | too_large | viewport |  |  |  |  |  |  |  |
+| hackernews | 4 | target_not_in_viewport | viewport |  |  |  |  |  |  |  |
+| internet_dialogs | 1 | ok | full | 1 | 26 | 3 | null_pass,rand=1.00 | 62 | 3 | null_pass,rand=1.00,halluc |
+| internet_dialogs | 2 | unsolvable_at_full | full | 0 |  |  |  |  |  |  |
+| internet_dialogs | 3 | ok | full | 1 | 31 | 11 | null_pass,rand=1.00 | 62 | 3 | null_pass,rand=1.00,halluc |
+| internet_dialogs | 5 | ok | full | 1 | 18 | 6 | null_pass,rand=1.00 | 39 | 3 | null_pass,rand=1.00,halluc |
+| internet_dialogs | 6 | ok | full | 1 | 15 | 2 | null_pass,rand=1.00 | 41 | 3 | null_pass,rand=1.00,halluc |
+| internet_dialogs | 7 | ok | full | 1 | 17 | 2 | null_pass,rand=1.00 | 44 | 3 | null_pass,rand=1.00 |
+| internet_dynamic | 1 | ok | full | 1 | 18 | 2 | null_pass,rand=1.00 | 34 | 3 | null_pass,rand=1.00 |
+| internet_dynamic | 2 | ok | full | 1 | 18 | 2 | null_pass,rand=1.00 | 37 | 3 | null_pass,rand=1.00 |
+| internet_dynamic | 3 | ok | full | 1 | 18 | 2 | null_pass,rand=1.00 | 40 | 3 | null_pass,rand=1.00 |
+| internet_dynamic | 4 | unsolvable_at_full | full | 0 |  |  |  |  |  |  |
+| internet_dynamic | 6 | ok | full | 1 | 36 | 1 | null_pass,rand=1.00 | 52 | 3 | null_pass,rand=1.00 |
+| internet_widgets | 1 | ok | viewport | 1 | 52 | 4 | null_pass,rand=1.00 | 725 | 5 | null_pass,rand=1.00,halluc |
+| internet_widgets | 2 | ok | full | 1 | 15 | 3 | null_pass,rand=1.00 | 92 | 3 | unstable,null_pass,rand=1.00 |
+| internet_widgets | 4 | target_not_in_viewport | viewport |  |  |  |  |  |  |  |
+| internet_widgets | 5 | ok | full | 1 | 16 | 2 | null_pass,rand=1.00 | 36 | 3 | null_pass,rand=1.00,halluc |
+| internet_widgets | 6 | unsolvable_at_full | full | 0 |  |  |  |  |  |  |
+| mdn_menus_search | 1 | ok | viewport | 1 | 21 | 4 | null_pass,rand=1.00 | 159 | 5 | null_pass,rand=1.00,halluc |
+| mdn_menus_search | 2 | ok | viewport | 1 | 123 | 20 | upper_bound,null_pass,rand=1.00,halluc | 280 | 6 | null_pass,rand=1.00,halluc |
+| mdn_menus_search | 4 | unsolvable_at_full | viewport | 0 |  |  |  |  |  |  |
+| mdn_menus_search | 5 | unsolvable_at_full | viewport | 0 |  |  |  |  |  |  |
+| mdn_menus_search | 6 | ok | viewport | 1 | 56 | 7 | rand=0.33,halluc | 1015 | 20 | upper_bound,rand=0.33,halluc |
+| playwright_docs | 1 | target_not_in_viewport | viewport |  |  |  |  |  |  |  |
+| playwright_docs | 2 | ok | viewport | 1 | 21 | 4 | null_pass,rand=1.00 | 545 | 6 | null_pass,rand=1.00,halluc |
+| playwright_docs | 3 | unsolvable_at_full | viewport | 0 |  |  |  |  |  |  |
+| playwright_docs | 4 | unsolvable_at_full | viewport | 0 |  |  |  |  |  |  |
+| playwright_docs | 6 | target_not_in_viewport | viewport |  |  |  |  |  |  |  |
+| quotes_login | 1 | ok | full | 1 | 15 | 2 | null_pass,rand=1.00 | 236 | 5 | null_pass,rand=1.00 |
+| quotes_login | 2 | ok | full | 1 | 15 | 1 | null_pass,rand=1.00 | 63 | 12 | rand=0.33,halluc |
+| quotes_login | 3 | ok | full | 1 | 13 | 1 | null_pass,rand=1.00 | 61 | 5 | rand=0.00,halluc |
+| quotes_login | 4 | ok | full | 1 | 14 | 1 | null_pass,rand=1.00 | 60 | 3 | null_pass,rand=1.00,halluc |
+| quotes_login | 5 | ok | full | 1 | 21 | 2 | null_pass,rand=1.00 | 296 | 5 | null_pass,rand=1.00,halluc |
+| quotes_login | 6 | ok | full | 1 | 16 | 2 | null_pass,rand=1.00 | 1334 | 20 | upper_bound,rand=0.67,halluc |
+| quotes_login | 7 | unsolvable_at_full | full | 0 |  |  |  |  |  |  |
+| react_docs | 1 | unsolvable_at_full | viewport | 0 |  |  |  |  |  |  |
+| react_docs | 2 | unsolvable_at_full | viewport | 0 |  |  |  |  |  |  |
+| react_docs | 3 | ok | viewport | 1 | 19 | 3 | null_pass,rand=1.00,halluc | 213 | 14 | rand=0.00,halluc |
+| react_docs | 6 | unsolvable_at_full | viewport | 0 |  |  |  |  |  |  |
+| saucedemo_checkout | 1 | ok | full | 1 | 19 | 3 | null_pass,rand=1.00 | 27 | 2 | null_pass,rand=1.00,halluc |
+| saucedemo_checkout | 2 | ok | full | 1 | 23 | 7 | null_pass,rand=1.00 | 33 | 6 | rand=1.00,halluc |
+| saucedemo_checkout | 3 | ok | full | 1 | 19 | 3 | null_pass,rand=1.00 | 32 | 2 | null_pass,rand=1.00 |
+| saucedemo_checkout | 4 | ok | full | 1 | 31 | 8 | null_pass,rand=1.00,halluc | 322 | 14 | unstable,rand=0.67 |
+| saucedemo_checkout | 5 | ok | full | 1 | 20 | 2 | null_pass,rand=1.00 | 272 | 3 | null_pass,rand=1.00,halluc |
+| saucedemo_checkout | 6 | ok | full | 1 | 20 | 2 | null_pass,rand=1.00 | 311 | 3 | null_pass,rand=1.00,halluc |
+| saucedemo_checkout | 7 | unsolvable_at_full | full | 0 |  |  |  |  |  |  |
+| saucedemo_checkout | 8 | ok | full | 1 | 17 | 2 | null_pass,rand=1.00 | 94 | 2 | null_pass,rand=1.00,halluc |
+| saucedemo_menu | 1 | ok | full | 1 | 19 | 3 | null_pass,rand=1.00 | 27 | 2 | null_pass,rand=1.00,halluc |
+| saucedemo_menu | 2 | ok | full | 1 | 19 | 3 | null_pass,rand=1.00 | 29 | 2 | null_pass,rand=1.00,halluc |
+| saucedemo_menu | 3 | ok | full | 1 | 19 | 3 | null_pass,rand=1.00 | 32 | 2 | null_pass,rand=1.00,halluc |
+| saucedemo_menu | 4 | unsolvable_at_full | full | 0 |  |  |  |  |  |  |
+| saucedemo_menu | 5 | ok | full | 1 | 24 | 2 | null_pass,rand=1.00 | 66 | 2 | null_pass,rand=1.00,halluc |
+| saucedemo_menu | 6 | ok | full | 1 | 24 | 2 | null_pass,rand=1.00 | 68 | 2 | null_pass,rand=1.00 |
+| saucedemo_menu | 7 | ok | full | 1 | 19 | 2 | null_pass,rand=1.00 | 274 | 3 | null_pass,rand=1.00,halluc |
+| saucedemo_menu | 8 | ok | full | 1 | 19 | 2 | null_pass,rand=1.00 | 304 | 4 | null_pass,rand=1.00,halluc |
+| todomvc | 1 | ok | full | 1 | 20 | 1 | null_pass,rand=1.00 | 52 | 6 | null_pass,rand=0.67 |
+| todomvc | 2 | ok | full | 1 | 20 | 1 | null_pass,rand=1.00 | 82 | 4 | null_pass,rand=1.00 |
+| todomvc | 3 | ok | full | 1 | 20 | 1 | null_pass,rand=1.00 | 98 | 6 | rand=1.00 |
+| todomvc | 4 | ok | full | 3 | 21 | 3 | null_pass,rand=1.00 | 96 | 4 | null_pass,rand=1.00,halluc |
+| todomvc | 5 | ok | full | 1 | 29 | 9 | null_pass,rand=0.67,halluc | 107 | 4 | null_pass,rand=1.00,halluc |
+| todomvc | 6 | ok | full | 1 | 31 | 9 | null_pass,rand=1.00,halluc | 104 | 6 | rand=0.00,halluc |
+| todomvc | 7 | unsolvable_at_full | full | 0 |  |  |  |  |  |  |
+| todomvc | 8 | ok | full | 1 | 16 | 1 | null_pass,rand=1.00 | 107 | 4 | null_pass,rand=1.00 |
+| wikipedia | 2 | target_not_in_viewport | viewport |  |  |  |  |  |  |  |

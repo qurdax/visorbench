@@ -1,0 +1,55 @@
+{
+  "task": "internet_dynamic",
+  "url": "https://the-internet.herokuapp.com/add_remove_elements/",
+  "steps": [
+    {
+      "step": 0,
+      "action": "initial load",
+      "url": "https://the-internet.herokuapp.com/add_remove_elements/",
+      "error": null,
+      "viewport_hidden_roots": 5
+    },
+    {
+      "step": 1,
+      "action": "add element",
+      "url": "https://the-internet.herokuapp.com/add_remove_elements/",
+      "error": null,
+      "viewport_hidden_roots": 4
+    },
+    {
+      "step": 2,
+      "action": "add element",
+      "url": "https://the-internet.herokuapp.com/add_remove_elements/",
+      "error": null,
+      "viewport_hidden_roots": 4
+    },
+    {
+      "step": 3,
+      "action": "add element",
+      "url": "https://the-internet.herokuapp.com/add_remove_elements/",
+      "error": null,
+      "viewport_hidden_roots": 4
+    },
+    {
+      "step": 4,
+      "action": "delete one element",
+      "url": "https://the-internet.herokuapp.com/add_remove_elements/",
+      "error": null,
+      "viewport_hidden_roots": 4
+    },
+    {
+      "step": 5,
+      "action": "open dynamic loading",
+      "url": "https://the-internet.herokuapp.com/dynamic_loading/2",
+      "error": null,
+      "viewport_hidden_roots": 3
+    },
+    {
+      "step": 6,
+      "action": "click Start and wait",
+      "url": "https://the-internet.herokuapp.com/dynamic_loading/2",
+      "error": null,
+      "viewport_hidden_roots": 5
+    }
+  ]
+}

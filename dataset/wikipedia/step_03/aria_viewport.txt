@@ -1,0 +1,138 @@
+- link "Jump to content":
+  - /url: "#bodyContent"
+- banner:
+  - navigation "Site":
+    - button "Main menu"
+  - link "Wikipedia The Free Encyclopedia":
+    - /url: /wiki/Main_Page
+    - img "Wikipedia"
+    - img "The Free Encyclopedia"
+  - search:
+    - searchbox "Search Wikipedia"
+    - button "Search"
+  - navigation "Personal tools":
+    - list:
+      - listitem:
+        - link "Donate":
+          - /url: https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikipedia.org&uselang=en
+      - listitem:
+        - link "Create account":
+          - /url: /w/index.php?title=Special:CreateAccount&returnto=Predictive+coding
+      - listitem:
+        - link "Log in":
+          - /url: /w/index.php?title=Special:UserLogin&returnto=Predictive+coding
+- region "fundraising banner":
+  - button "Close"
+  - text: "The internet is changing. November 17: An important update for readers in the United States."
+  - paragraph: Thank you for visiting Wikipedia this Tuesday, November 17. This year, Wikipedia has seen fewer visitors and fewer new readers, so your visit today means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to give $2.75 if you can.
+  - paragraph: Like public libraries and food banks, we exist to serve everyone, not profit from your attention. That's why we don't run ads or put knowledge behind a paywall. Wikipedia's here to satisfy your curiosity and give you the facts you need.
+  - paragraph: Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent. Please donate $2.75 today. Thank you.
+  - img "Wikimedia Foundation"
+  - text: Proud host of Wikipedia and other free knowledge projects
+  - strong: Please select an amount (USD)
+  - text: . The average donation in the United States is around $13. Many first-time donors give $2.75. If you've never given, all that matters is that you're choosing to stand up for free, open information. For that, you have our gratitude.
+  - button "$2.75"
+  - button "$15"
+  - button "$25"
+  - button "$50"
+  - button "$100"
+  - button "$250"
+  - button "$500"
+  - button "Other"
+  - button "Maybe later"
+  - link "Problems donating?":
+    - /url: https://wikimediafoundation.org/give/donor-frequently-asked-questions/#problems-donating
+  - text: "|"
+  - link "Frequently asked questions":
+    - /url: https://wikimediafoundation.org/give/donor-frequently-asked-questions/
+  - text: "|"
+  - link "Where your donation goes":
+    - /url: "#"
+  - text: "|"
+  - link "Other ways to give":
+    - /url: https://wikimediafoundation.org/give/#ways-to-give
+  - text: "|"
+  - link "I already donated":
+    - /url: "#"
+  - text: We never sell your information. By submitting, you are agreeing to our
+  - link "donor privacy policy":
+    - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Donor_privacy_policy?uselang=en
+  - text: . The Wikimedia Foundation is a nonprofit,
+  - link "tax-exempt organization":
+    - /url: https://wikimediafoundation.org/give/donor-frequently-asked-questions/#tax-deductibility
+  - text: . If you make a recurring donation, you will be debited by the Wikimedia Foundation until you notify us to stop. We’ll send you an email which will include a link to
+  - link "easy cancellation instructions":
+    - /url: https://wikimediafoundation.org/give/manage-your-donation/
+  - text: .
+- navigation "Contents":
+  - heading "Contents" [level=2]
+  - button "Hide Contents": hide
+  - list:
+    - listitem:
+      - link "(Top)":
+        - /url: "#"
+    - listitem:
+      - link "Origins":
+        - /url: "#Origins"
+    - listitem:
+      - link "General framework":
+        - /url: "#General_framework"
+      - button "Toggle General framework subsection" [expanded]
+      - list:
+        - listitem:
+          - link "Precision weighting":
+            - /url: "#Precision_weighting"
+- main:
+  - heading "Predictive coding" [level=1]
+  - button "9 languages"
+  - navigation "Namespaces":
+    - list:
+      - listitem:
+        - link "Article":
+          - /url: /wiki/Predictive_coding
+      - listitem:
+        - link "Talk":
+          - /url: /wiki/Talk:Predictive_coding
+  - navigation "Views":
+    - list:
+      - listitem:
+        - link "Read":
+          - /url: /wiki/Predictive_coding
+      - listitem:
+        - link "Edit":
+          - /url: /w/index.php?title=Predictive_coding&action=edit
+      - listitem:
+        - link "View history":
+          - /url: /w/index.php?title=Predictive_coding&action=history
+      - listitem:
+        - link "Save":
+          - /url: "#"
+  - navigation "Page tools":
+    - button "Tools"
+  - navigation "Appearance":
+    - text: Appearance
+    - button "Hide Appearance": hide
+    - text: Text
+    - list:
+      - listitem:
+        - radio "Small"
+        - text: Small
+        - radio "Standard" [checked]
+        - text: Standard
+  - text: From Wikipedia, the free encyclopedia
+  - note:
+    - text: For the speech processing technology, see
+    - link "Linear predictive coding":
+      - /url: https://en.wikipedia.org/wiki/Linear_predictive_coding
+    - text: .
+  - paragraph:
+    - text: In
+    - link "neuroscience":
+      - /url: https://en.wikipedia.org/wiki/Neuroscience
+    - text: ","
+    - link "psychology":
+      - /url: https://en.wikipedia.org/wiki/Psychology
+    - text: and
+    - link "cognitive science":
+      - /url: https://en.wikipedia.org/wiki/Cognitive_science
+    - text: ", predictive coding (also known as predictive processing) is a theory of function which postulates that the brain is constantly generating and updating a \"\" of the environment. According to the theory, such a mental model is used to predict input signals from the that are then compared with the actual input signals from those senses. Predictive coding is one member of a wider set of theories that follow the ."

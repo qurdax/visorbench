@@ -1,0 +1,167 @@
+- navigation:
+  - link "React":
+    - /url: /
+    - img
+    - text: React
+  - link "v19.3":
+    - /url: /versions
+  - button "Search ⌘ K":
+    - img
+    - text: Search ⌘ K
+  - link "Learn":
+    - /url: /learn
+  - link "Reference":
+    - /url: /reference/react
+  - link "Community":
+    - /url: /community
+  - link "Blog":
+    - /url: /blog
+  - button "Use Dark Mode":
+    - img
+  - link "Translations":
+    - /url: /community/translations
+    - img
+  - link "Open on GitHub":
+    - /url: https://github.com/react/react/releases
+    - img
+- complementary:
+  - navigation:
+    - list:
+      - listitem:
+        - region:
+          - list:
+            - listitem:
+              - link "useId":
+                - /url: /reference/react/useId
+            - listitem:
+              - link "useImperativeHandle":
+                - /url: /reference/react/useImperativeHandle
+            - listitem:
+              - link "useInsertionEffect":
+                - /url: /reference/react/useInsertionEffect
+            - listitem:
+              - link "useLayoutEffect":
+                - /url: /reference/react/useLayoutEffect
+            - listitem:
+              - link "useMemo":
+                - /url: /reference/react/useMemo
+            - listitem:
+              - link "useOptimistic":
+                - /url: /reference/react/useOptimistic
+            - listitem:
+              - link "useReducer":
+                - /url: /reference/react/useReducer
+            - listitem:
+              - link "useRef":
+                - /url: /reference/react/useRef
+            - listitem:
+              - link "useState":
+                - /url: /reference/react/useState
+            - listitem:
+              - link "useSyncExternalStore":
+                - /url: /reference/react/useSyncExternalStore
+            - listitem:
+              - link "useTransition":
+                - /url: /reference/react/useTransition
+      - listitem:
+        - link "Components":
+          - /url: /reference/react/components
+          - text: Components
+          - img
+      - listitem:
+        - link "APIs":
+          - /url: /reference/react/apis
+          - text: APIs
+          - img
+      - separator
+      - heading "react-dom@19.3" [level=3]
+      - listitem:
+        - link "Hooks":
+          - /url: /reference/react-dom/hooks
+          - text: Hooks
+          - img
+      - listitem:
+        - link "Components":
+          - /url: /reference/react-dom/components
+          - text: Components
+          - img
+      - listitem:
+        - link "APIs":
+          - /url: /reference/react-dom
+- main:
+  - article:
+    - code
+    - heading "Parameters Link for Parameters" [level=4]:
+      - text: Parameters
+      - link "Link for Parameters":
+        - /url: "#setstate-parameters"
+    - list:
+      - listitem:
+        - code: nextState
+        - text: ": The value that you want the state to be. It can be a value of any type, but there is a special behavior for functions."
+        - list:
+          - listitem:
+            - text: If you pass a function as
+            - code: nextState
+            - text: ", it will be treated as an"
+            - emphasis: updater function
+            - text: . It must be pure, should take the pending state as its only argument, and should return the next state. React will put your updater function in a queue and re-render your component. During the next render, React will calculate the next state by applying all of the queued updaters to the previous state.
+            - link "See an example below.":
+              - /url: "#updating-state-based-on-the-previous-state"
+    - heading "Returns Link for Returns" [level=4]:
+      - text: Returns
+      - link "Link for Returns":
+        - /url: "#setstate-returns"
+    - paragraph:
+      - code: set
+      - text: functions do not have a return value.
+    - heading "Caveats Link for Caveats" [level=4]:
+      - text: Caveats
+      - link "Link for Caveats":
+        - /url: "#setstate-caveats"
+    - list:
+      - listitem:
+        - paragraph:
+          - text: The
+          - code: set
+          - text: function
+          - strong:
+            - text: only updates the state variable for the
+            - emphasis: next
+            - text: render
+          - text: . If you read the state variable after calling the
+          - code: set
+          - text: function,
+          - link "you will still get the old value":
+            - /url: "#ive-updated-the-state-but-logging-gives-me-the-old-value"
+          - text: that was on the screen before your call.
+      - listitem:
+        - paragraph:
+          - text: If the new value you provide is identical to the current
+          - code: state
+          - text: ", as determined by an"
+          - link "Object.is":
+            - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/is
+            - code: Object.is
+          - text: comparison, React will
+          - strong: skip re-rendering the component and its children.
+          - text: This is an optimization. Although in some cases React may still need to call your component before skipping the children, it shouldn’t affect your code.
+      - listitem:
+        - paragraph:
+          - text: React
+          - link "batches state updates.":
+            - /url: /learn/queueing-a-series-of-state-updates
+          - text: It updates the screen
+          - strong: after all the event handlers have run
+          - text: and have called their
+          - code: set
+          - text: functions. This prevents multiple re-renders during a single event. In the rare case that you need to force React to update the screen earlier, for example to access the DOM, you can use
+          - link "flushSync.":
+            - /url: /reference/react-dom/flushSync
+            - code: flushSync
+            - text: .
+      - listitem:
+        - paragraph:
+          - text: The
+          - code: set
+          - text: function has a stable identity, so you will often see it omitted from Effect dependencies, but including it will not cause the Effect to fire. If the linter lets you omit a dependency without errors, it is safe to do.

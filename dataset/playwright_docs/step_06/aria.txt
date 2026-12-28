@@ -1,0 +1,523 @@
+- region "Skip to main content":
+  - link "Skip to main content":
+    - /url: "#__docusaurus_skipToContent_fallback"
+- navigation "Main":
+  - link "Playwright logo Playwright":
+    - /url: /
+    - img "Playwright logo"
+    - text: Playwright
+  - link "Docs":
+    - /url: /docs/intro
+  - link "MCP":
+    - /url: /mcp/introduction
+  - link "CLI":
+    - /url: /agent-cli/introduction
+  - link "API":
+    - /url: /docs/api/class-playwright
+  - button "Node.js"
+  - link "GitHub repository":
+    - /url: https://github.com/microsoft/playwright
+  - link "Discord server":
+    - /url: https://aka.ms/playwright/discord
+  - button "Switch between dark and light mode (currently system mode)"
+  - button "Search (Meta+k)": Search ⌘ K
+- complementary:
+  - navigation "Docs sidebar":
+    - list:
+      - listitem:
+        - button "Getting Started" [expanded]
+        - list:
+          - listitem:
+            - link "Installation":
+              - /url: /docs/intro
+          - listitem:
+            - link "Writing tests":
+              - /url: /docs/writing-tests
+          - listitem:
+            - link "Generating tests":
+              - /url: /docs/codegen-intro
+          - listitem:
+            - link "Running and debugging tests":
+              - /url: /docs/running-tests
+          - listitem:
+            - link "Trace viewer":
+              - /url: /docs/trace-viewer-intro
+          - listitem:
+            - link "Setting up CI":
+              - /url: /docs/ci-intro
+          - listitem:
+            - link "VS Code":
+              - /url: /docs/getting-started-vscode
+      - listitem:
+        - link "Release notes":
+          - /url: /docs/release-notes
+      - listitem:
+        - link "Canary releases":
+          - /url: /docs/canary-releases
+      - listitem:
+        - button "Playwright Test" [expanded]
+        - list:
+          - listitem:
+            - link "Agents":
+              - /url: /docs/test-agents
+          - listitem:
+            - link "Annotations":
+              - /url: /docs/test-annotations
+          - listitem:
+            - link "Command line":
+              - /url: /docs/test-cli
+          - listitem:
+            - link "Configuration":
+              - /url: /docs/test-configuration
+          - listitem:
+            - link "Configuration (use)":
+              - /url: /docs/test-use-options
+          - listitem:
+            - link "Emulation":
+              - /url: /docs/emulation
+          - listitem:
+            - link "Fixtures":
+              - /url: /docs/test-fixtures
+          - listitem:
+            - link "Global setup and teardown":
+              - /url: /docs/test-global-setup-teardown
+          - listitem:
+            - link "Parallelism":
+              - /url: /docs/test-parallel
+          - listitem:
+            - link "Parameterize tests":
+              - /url: /docs/test-parameterize
+          - listitem:
+            - link "Projects":
+              - /url: /docs/test-projects
+          - listitem:
+            - link "Reporters":
+              - /url: /docs/test-reporters
+          - listitem:
+            - link "Retries":
+              - /url: /docs/test-retries
+          - listitem:
+            - link "Sharding":
+              - /url: /docs/test-sharding
+          - listitem:
+            - link "Timeouts":
+              - /url: /docs/test-timeouts
+          - listitem:
+            - link "TypeScript":
+              - /url: /docs/test-typescript
+          - listitem:
+            - link "UI Mode":
+              - /url: /docs/test-ui-mode
+          - listitem:
+            - link "Web server":
+              - /url: /docs/test-webserver
+      - listitem:
+        - button "Guides" [expanded]
+        - list:
+          - listitem:
+            - link "Library":
+              - /url: /docs/library
+          - listitem:
+            - link "Accessibility testing":
+              - /url: /docs/accessibility-testing
+          - listitem:
+            - link "Actions":
+              - /url: /docs/input
+          - listitem:
+            - link "Assertions":
+              - /url: /docs/test-assertions
+          - listitem:
+            - link "API testing":
+              - /url: /docs/api-testing
+          - listitem:
+            - link "Authentication":
+              - /url: /docs/auth
+          - listitem:
+            - link "Auto-waiting":
+              - /url: /docs/actionability
+          - listitem:
+            - link "Best Practices":
+              - /url: /docs/best-practices
+          - listitem:
+            - link "Browsers":
+              - /url: /docs/browsers
+          - listitem:
+            - link "Chrome extensions":
+              - /url: /docs/chrome-extensions
+          - listitem:
+            - link "Clock":
+              - /url: /docs/clock
+          - listitem:
+            - link "Component testing":
+              - /url: /docs/test-components
+          - listitem:
+            - link "Debugging Tests":
+              - /url: /docs/debug
+          - listitem:
+            - link "Dialogs":
+              - /url: /docs/dialogs
+          - listitem:
+            - link "Downloads":
+              - /url: /docs/downloads
+          - listitem:
+            - link "Evaluating JavaScript":
+              - /url: /docs/evaluating
+          - listitem:
+            - link "Events":
+              - /url: /docs/events
+          - listitem:
+            - link "Extensibility":
+              - /url: /docs/extensibility
+          - listitem:
+            - link "Frames":
+              - /url: /docs/frames
+          - listitem:
+            - link "Handles":
+              - /url: /docs/handles
+          - listitem:
+            - link "Isolation":
+              - /url: /docs/browser-contexts
+          - listitem:
+            - link "Locators":
+              - /url: /docs/locators
+          - listitem:
+            - link "Mock APIs":
+              - /url: /docs/mock
+          - listitem:
+            - link "Mock browser APIs":
+              - /url: /docs/mock-browser-apis
+          - listitem:
+            - link "Navigations":
+              - /url: /docs/navigations
+          - listitem:
+            - link "Network":
+              - /url: /docs/network
+          - listitem:
+            - link "Other locators":
+              - /url: /docs/other-locators
+          - listitem:
+            - link "Pages":
+              - /url: /docs/pages
+          - listitem:
+            - link "Page object models":
+              - /url: /docs/pom
+          - listitem:
+            - link "Screenshots":
+              - /url: /docs/screenshots
+          - listitem:
+            - link "Service Workers":
+              - /url: /docs/service-workers
+          - listitem:
+            - link "Snapshot testing":
+              - /url: /docs/aria-snapshots
+          - listitem:
+            - link "Test generator":
+              - /url: /docs/codegen
+          - listitem:
+            - link "Touch events (legacy)":
+              - /url: /docs/touch-events
+          - listitem:
+            - link "Trace viewer":
+              - /url: /docs/trace-viewer
+          - listitem:
+            - link "Videos":
+              - /url: /docs/videos
+          - listitem:
+            - link "Visual comparisons":
+              - /url: /docs/test-snapshots
+          - listitem:
+            - link "WebView2":
+              - /url: /docs/webview2
+      - listitem:
+        - button "Migration"
+      - listitem:
+        - button "Integrations"
+      - listitem:
+        - link "Supported languages":
+          - /url: /docs/languages
+- main:
+  - article:
+    - navigation "Breadcrumbs":
+      - list:
+        - listitem:
+          - link "Home page":
+            - /url: /
+            - img
+        - listitem: Guides
+        - listitem: Mock APIs
+    - heading "Mock APIs" [level=1]
+    - heading "IntroductionDirect link to Introduction" [level=2]:
+      - text: Introduction
+      - link "Direct link to Introduction":
+        - /url: "#introduction"
+        - text: "#"
+    - paragraph:
+      - text: Web APIs are usually implemented as HTTP endpoints. Playwright provides APIs to
+      - strong: mock
+      - text: and
+      - strong: modify
+      - text: network traffic, both HTTP and HTTPS. Any requests that a page does, including
+      - link "XHRs":
+        - /url: https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest
+      - text: and
+      - link "fetch":
+        - /url: https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API
+      - text: requests, can be tracked, modified and mocked. With Playwright you can also mock using HAR files that contain multiple network requests made by the page.
+    - heading "Mock API requestsDirect link to Mock API requests" [level=2]:
+      - text: Mock API requests
+      - link "Direct link to Mock API requests":
+        - /url: "#mock-api-requests"
+        - text: "#"
+    - paragraph:
+      - text: The following code will intercept all the calls to
+      - code: "*/**/api/v1/fruits"
+      - text: and will return a custom response instead. No requests to the API will be made. The test goes to the URL that uses the mocked route and asserts that mock data is present on the page.
+    - code: "test(\"mocks a fruit and doesn't call api\", async ({ page }) => { // Mock the api call before navigating await page.route('*/**/api/v1/fruits', async route => { const json = [{ name: 'Strawberry', id: 21 }]; await route.fulfill({ json }); }); // Go to the page await page.goto('https://demo.playwright.dev/api-mocking'); // Assert that the Strawberry fruit is visible await expect(page.getByText('Strawberry')).toBeVisible(); });"
+    - button "Copy code to clipboard"
+    - paragraph: You can see from the trace of the example test that the API was never called, it was however fulfilled with the mock data.
+    - img "api mocking trace"
+    - paragraph:
+      - text: Read more about
+      - link "advanced networking":
+        - /url: /docs/network
+      - text: .
+    - heading "Modify API responsesDirect link to Modify API responses" [level=2]:
+      - text: Modify API responses
+      - link "Direct link to Modify API responses":
+        - /url: "#modify-api-responses"
+        - text: "#"
+    - paragraph: Sometimes, it is essential to make an API request, but the response needs to be patched to allow for reproducible testing. In that case, instead of mocking the request, one can perform the request and fulfill it with the modified response.
+    - paragraph: "In the example below we intercept the call to the fruit API and add a new fruit called 'Loquat', to the data. We then go to the url and assert that this data is there:"
+    - code: "test('gets the json from api and adds a new fruit', async ({ page }) => { // Get the response and add to it await page.route('*/**/api/v1/fruits', async route => { const response = await route.fetch(); const json = await response.json(); json.push({ name: 'Loquat', id: 100 }); // Fulfill using the original response, while patching the response body // with the given JSON object. await route.fulfill({ response, json }); }); // Go to the page await page.goto('https://demo.playwright.dev/api-mocking'); // Assert that the new fruit is visible await expect(page.getByText('Loquat', { exact: true })).toBeVisible(); });"
+    - button "Toggle word wrap"
+    - button "Copy code to clipboard"
+    - paragraph: In the trace of our test we can see that the API was called and the response was modified.
+    - img "trace of test showing api being called and fulfilled"
+    - paragraph: By inspecting the response we can see that our new fruit was added to the list.
+    - img "trace of test showing the mock response"
+    - paragraph:
+      - text: Read more about
+      - link "advanced networking":
+        - /url: /docs/network
+      - text: .
+    - heading "Mocking with HAR filesDirect link to Mocking with HAR files" [level=2]:
+      - text: Mocking with HAR files
+      - link "Direct link to Mocking with HAR files":
+        - /url: "#mocking-with-har-files"
+        - text: "#"
+    - paragraph:
+      - text: A HAR file is an
+      - link "HTTP Archive":
+        - /url: http://www.softwareishard.com/blog/har-12-spec/
+      - text: "file that contains a record of all the network requests that are made when a page is loaded. It contains information about the request and response headers, cookies, content, timings, and more. You can use HAR files to mock network requests in your tests. You'll need to:"
+    - list:
+      - listitem: Record a HAR file.
+      - listitem: Commit the HAR file alongside the tests.
+      - listitem: Route requests using the saved HAR files in the tests.
+    - heading "Recording a HAR fileDirect link to Recording a HAR file" [level=3]:
+      - text: Recording a HAR file
+      - link "Direct link to Recording a HAR file":
+        - /url: "#recording-a-har-file"
+        - text: "#"
+    - paragraph:
+      - text: To record a HAR file we use
+      - link "page.routeFromHAR()":
+        - /url: /docs/api/class-page#page-route-from-har
+      - text: or
+      - link "browserContext.routeFromHAR()":
+        - /url: /docs/api/class-browsercontext#browser-context-route-from-har
+      - text: method. This method takes in the path to the HAR file and an optional object of options. The options object can contain the URL so that only requests with the URL matching the specified glob pattern will be served from the HAR File. If not specified, all requests will be served from the HAR file.
+    - paragraph:
+      - text: Setting
+      - code: update
+      - text: option to true will create or update the HAR file with the actual network information instead of serving the requests from the HAR file. Use it when creating a test to populate the HAR with real data.
+    - heading [level=4]
+    - paragraph:
+      - text: Alternatively, you can also record HAR files by using the
+      - link "recordHar":
+        - /url: /docs/api/class-browser#browser-new-context-option-record-har
+      - text: option in
+      - link "browser.newContext()":
+        - /url: /docs/api/class-browser#browser-new-context
+      - text: when creating a browser context. This allows you to capture all network traffic for the entire context until the context is closed.
+    - heading "Modifying a HAR fileDirect link to Modifying a HAR file" [level=3]:
+      - text: Modifying a HAR file
+      - link "Direct link to Modifying a HAR file":
+        - /url: "#modifying-a-har-file"
+        - text: "#"
+    - paragraph:
+      - text: Once you have recorded a HAR file you can modify it by opening the hashed .txt file inside your 'hars' folder and editing the JSON. This file should be committed to your source control. Anytime you run this test with
+      - code: "update: true"
+      - text: it will update your HAR file with the request from the API.
+    - code: "[ { \"name\": \"Playwright\", \"id\": 100 }, // ... other fruits ]"
+    - button "Copy code to clipboard"
+    - heading "Replaying from HARDirect link to Replaying from HAR" [level=3]:
+      - text: Replaying from HAR
+      - link "Direct link to Replaying from HAR":
+        - /url: "#replaying-from-har"
+        - text: "#"
+    - paragraph:
+      - text: Now that you have the HAR file recorded and modified the mock data, it can be used to serve matching responses in the test. For this, just turn off or simply remove the
+      - code: update
+      - text: option. This will run the test against the HAR file instead of hitting the API.
+    - code: "test('gets the json from HAR and checks the new fruit has been added', async ({ page }) => { // Replay API requests from HAR. // Either use a matching response from the HAR, // or abort the request if nothing matches. await page.routeFromHAR('./hars/fruit.har', { url: '*/**/api/v1/fruits', update: false, }); // Go to the page await page.goto('https://demo.playwright.dev/api-mocking'); // Assert that the Playwright fruit is visible await expect(page.getByText('Playwright', { exact: true })).toBeVisible(); });"
+    - button "Toggle word wrap"
+    - button "Copy code to clipboard"
+    - paragraph: In the trace of our test we can see that the route was fulfilled from the HAR file and the API was not called.
+    - img "trace showing the HAR file being used"
+    - paragraph:
+      - text: If we inspect the response we can see our new fruit was added to the JSON, which was done by manually updating the hashed
+      - code: .txt
+      - text: file inside the
+      - code: hars
+      - text: folder.
+    - img "trace showing response from HAR file"
+    - paragraph: HAR replay matches URL and HTTP method strictly. For POST requests, it also matches POST payloads strictly. If multiple recordings match a request, the one with the most matching headers is picked. An entry resulting in a redirect will be followed automatically.
+    - paragraph:
+      - text: Similar to when recording, if given HAR file name ends with
+      - code: .zip
+      - text: ", it is considered an archive containing the HAR file along with network payloads stored as separate entries. You can also extract this archive, edit payloads or HAR log manually and point to the extracted har file. All the payloads will be resolved relative to the extracted har file on the file system."
+    - heading "Recording HAR with CLIDirect link to Recording HAR with CLI" [level=4]:
+      - text: Recording HAR with CLI
+      - link "Direct link to Recording HAR with CLI":
+        - /url: "#recording-har-with-cli"
+        - text: "#"
+    - paragraph:
+      - text: We recommend the
+      - code: update
+      - text: option to record HAR file for your test. However, you can also record the HAR with Playwright CLI.
+    - paragraph:
+      - text: Open the browser with Playwright CLI and pass
+      - code: "--save-har"
+      - text: option to produce a HAR file. Optionally, use
+      - code: "--save-har-glob"
+      - text: to only save requests you are interested in, for example API endpoints. If the har file name ends with
+      - code: .zip
+      - text: ", artifacts are written as separate files and are all compressed into a single"
+      - code: zip
+      - text: .
+    - code: "# Save API requests from example.com as \"example.har\" archive. npx playwright open --save-har=example.har --save-har-glob=\"**/api/**\" https://example.com"
+    - button "Toggle word wrap"
+    - button "Copy code to clipboard"
+    - paragraph:
+      - text: Read more about
+      - link "advanced networking":
+        - /url: /docs/network
+      - text: .
+    - heading "Mock WebSocketsDirect link to Mock WebSockets" [level=2]:
+      - text: Mock WebSockets
+      - link "Direct link to Mock WebSockets":
+        - /url: "#mock-websockets"
+        - text: "#"
+    - paragraph:
+      - text: The following code will intercept WebSocket connections and mock entire communication over the WebSocket, instead of connecting to the server. This example responds to a
+      - code: "\"request\""
+      - text: with a
+      - code: "\"response\""
+      - text: .
+    - code: "await page.routeWebSocket('wss://example.com/ws', ws => { ws.onMessage(message => { if (message === 'request') ws.send('response'); }); });"
+    - button "Copy code to clipboard"
+    - paragraph: Alternatively, you may want to connect to the actual server, but intercept messages in-between and modify or block them. Here is an example that modifies some of the messages sent by the page to the server, and leaves the rest unmodified.
+    - code: "await page.routeWebSocket('wss://example.com/ws', ws => { const server = ws.connectToServer(); ws.onMessage(message => { if (message === 'request') server.send('request2'); else server.send(message); }); });"
+    - button "Copy code to clipboard"
+    - paragraph:
+      - text: For more details, see
+      - link "WebSocketRoute":
+        - /url: /docs/api/class-websocketroute
+      - text: .
+  - navigation "Docs pages":
+    - link "Previous « Locators":
+      - /url: /docs/locators
+    - link "Next Mock browser APIs »":
+      - /url: /docs/mock-browser-apis
+  - list:
+    - listitem:
+      - link "Introduction":
+        - /url: "#introduction"
+    - listitem:
+      - link "Mock API requests":
+        - /url: "#mock-api-requests"
+    - listitem:
+      - link "Modify API responses":
+        - /url: "#modify-api-responses"
+    - listitem:
+      - link "Mocking with HAR files":
+        - /url: "#mocking-with-har-files"
+      - list:
+        - listitem:
+          - link "Recording a HAR file":
+            - /url: "#recording-a-har-file"
+        - listitem:
+          - link "Modifying a HAR file":
+            - /url: "#modifying-a-har-file"
+        - listitem:
+          - link "Replaying from HAR":
+            - /url: "#replaying-from-har"
+    - listitem:
+      - link "Mock WebSockets":
+        - /url: "#mock-websockets"
+- contentinfo:
+  - text: Learn
+  - list:
+    - listitem:
+      - link "Getting started":
+        - /url: /docs/intro
+    - listitem:
+      - link "Playwright Training(opens in new tab)":
+        - /url: https://learn.microsoft.com/en-us/training/modules/build-with-playwright/
+        - text: Playwright Training
+        - img "(opens in new tab)"
+    - listitem:
+      - link "Learn Videos":
+        - /url: /community/learn-videos
+    - listitem:
+      - link "Feature Videos":
+        - /url: /community/feature-videos
+  - text: Community
+  - list:
+    - listitem:
+      - link "Stack Overflow(opens in new tab)":
+        - /url: https://stackoverflow.com/questions/tagged/playwright
+        - text: Stack Overflow
+        - img "(opens in new tab)"
+    - listitem:
+      - link "Discord(opens in new tab)":
+        - /url: https://aka.ms/playwright/discord
+        - text: Discord
+        - img "(opens in new tab)"
+    - listitem:
+      - link "X(opens in new tab)":
+        - /url: https://x.com/playwrightweb
+        - text: X
+        - img "(opens in new tab)"
+    - listitem:
+      - link "LinkedIn(opens in new tab)":
+        - /url: https://www.linkedin.com/company/playwrightweb
+        - text: LinkedIn
+        - img "(opens in new tab)"
+  - text: More
+  - list:
+    - listitem:
+      - link "GitHub(opens in new tab)":
+        - /url: https://github.com/microsoft/playwright
+        - text: GitHub
+        - img "(opens in new tab)"
+    - listitem:
+      - link "YouTube(opens in new tab)":
+        - /url: https://www.youtube.com/channel/UC46Zj8pDH5tDosqm1gd7WTg
+        - text: YouTube
+        - img "(opens in new tab)"
+    - listitem:
+      - link "Blog(opens in new tab)":
+        - /url: https://dev.to/playwright
+        - text: Blog
+        - img "(opens in new tab)"
+    - listitem:
+      - link "Ambassadors":
+        - /url: /community/ambassadors
+    - listitem:
+      - link "Microsoft Privacy Statement(opens in new tab)":
+        - /url: https://go.microsoft.com/fwlink/?LinkId=521839
+        - text: Microsoft Privacy Statement
+        - img "(opens in new tab)"
+  - text: Copyright © 2026 Microsoft

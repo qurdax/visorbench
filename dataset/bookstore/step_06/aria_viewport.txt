@@ -1,0 +1,155 @@
+- banner:
+  - link "Books to Scrape":
+    - /url: ../index.html
+  - text: We love being scraped!
+- list:
+  - listitem:
+    - link "Home":
+      - /url: ../index.html
+  - listitem: / All products
+- complementary:
+  - list:
+    - listitem:
+      - link "Books":
+        - /url: category/books_1/index.html
+      - list:
+        - listitem:
+          - link "Travel":
+            - /url: category/books/travel_2/index.html
+        - listitem:
+          - link "Mystery":
+            - /url: category/books/mystery_3/index.html
+        - listitem:
+          - link "Historical Fiction":
+            - /url: category/books/historical-fiction_4/index.html
+        - listitem:
+          - link "Sequential Art":
+            - /url: category/books/sequential-art_5/index.html
+        - listitem:
+          - link "Classics":
+            - /url: category/books/classics_6/index.html
+        - listitem:
+          - link "Philosophy":
+            - /url: category/books/philosophy_7/index.html
+        - listitem:
+          - link "Romance":
+            - /url: category/books/romance_8/index.html
+        - listitem:
+          - link "Womens Fiction":
+            - /url: category/books/womens-fiction_9/index.html
+        - listitem:
+          - link "Fiction":
+            - /url: category/books/fiction_10/index.html
+        - listitem:
+          - link "Childrens":
+            - /url: category/books/childrens_11/index.html
+        - listitem:
+          - link "Religion":
+            - /url: category/books/religion_12/index.html
+        - listitem:
+          - link "Nonfiction":
+            - /url: category/books/nonfiction_13/index.html
+        - listitem:
+          - link "Music":
+            - /url: category/books/music_14/index.html
+        - listitem:
+          - link "Default":
+            - /url: category/books/default_15/index.html
+        - listitem:
+          - link "Science Fiction":
+            - /url: category/books/science-fiction_16/index.html
+        - listitem:
+          - link "Sports and Games":
+            - /url: category/books/sports-and-games_17/index.html
+        - listitem:
+          - link "Add a comment":
+            - /url: category/books/add-a-comment_18/index.html
+        - listitem:
+          - link "Fantasy":
+            - /url: category/books/fantasy_19/index.html
+        - listitem:
+          - link "New Adult":
+            - /url: category/books/new-adult_20/index.html
+        - listitem:
+          - link "Young Adult":
+            - /url: category/books/young-adult_21/index.html
+        - listitem:
+          - link "Science":
+            - /url: category/books/science_22/index.html
+        - listitem:
+          - link "Poetry":
+            - /url: category/books/poetry_23/index.html
+        - listitem:
+          - link "Paranormal":
+            - /url: category/books/paranormal_24/index.html
+        - listitem:
+          - link "Art":
+            - /url: category/books/art_25/index.html
+        - listitem:
+          - link "Psychology":
+            - /url: category/books/psychology_26/index.html
+        - listitem:
+          - link "Autobiography":
+            - /url: category/books/autobiography_27/index.html
+        - listitem:
+          - link "Parenting":
+            - /url: category/books/parenting_28/index.html
+- heading "All products" [level=1]
+- strong: "1000"
+- text: results - showing
+- strong: "21"
+- text: to
+- strong: "40"
+- text: .
+- alert:
+  - strong: Warning!
+  - text: This is a demo website for web scraping purposes. Prices and ratings here were randomly assigned and have no real meaning.
+- list:
+  - listitem:
+    - article:
+      - link "In Her Wake":
+        - /url: in-her-wake_980/index.html
+        - img "In Her Wake"
+      - paragraph:     
+      - heading "In Her Wake" [level=3]:
+        - link "In Her Wake":
+          - /url: in-her-wake_980/index.html
+      - paragraph: £12.84
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - link "How Music Works":
+        - /url: how-music-works_979/index.html
+        - img "How Music Works"
+      - paragraph:     
+      - heading "How Music Works" [level=3]:
+        - link "How Music Works":
+          - /url: how-music-works_979/index.html
+      - paragraph: £37.32
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - 'link "Foolproof Preserving: A Guide to Small Batch Jams, Jellies, Pickles, Condiments, and More: A Foolproof Guide to Making Small Batch Jams, Jellies, Pickles, Condiments, and More"':
+        - /url: foolproof-preserving-a-guide-to-small-batch-jams-jellies-pickles-condiments-and-more-a-foolproof-guide-to-making-small-batch-jams-jellies-pickles-condiments-and-more_978/index.html
+        - 'img "Foolproof Preserving: A Guide to Small Batch Jams, Jellies, Pickles, Condiments, and More: A Foolproof Guide to Making Small Batch Jams, Jellies, Pickles, Condiments, and More"'
+      - paragraph:     
+      - 'heading "Foolproof Preserving: A Guide ..." [level=3]':
+        - 'link "Foolproof Preserving: A Guide ..."':
+          - /url: foolproof-preserving-a-guide-to-small-batch-jams-jellies-pickles-condiments-and-more-a-foolproof-guide-to-making-small-batch-jams-jellies-pickles-condiments-and-more_978/index.html
+      - paragraph: £30.52
+      - paragraph:  In stock
+      - button "Add to basket"
+  - listitem:
+    - article:
+      - 'link "Chase Me (Paris Nights #2)"':
+        - /url: chase-me-paris-nights-2_977/index.html
+        - 'img "Chase Me (Paris Nights #2)"'
+      - paragraph:     
+      - heading "Chase Me (Paris Nights ..." [level=3]:
+        - link "Chase Me (Paris Nights ...":
+          - /url: chase-me-paris-nights-2_977/index.html
+      - paragraph: £25.27
+      - paragraph:  In stock
+      - button "Add to basket"

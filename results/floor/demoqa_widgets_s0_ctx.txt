@@ -1,0 +1,27 @@
+# page https://demoqa.com/text-box
+header
+ a
+ul
+ li
+  a Text Box
+ li
+  a Check Box
+ li
+  a Radio Button
+ li
+  a Web Tables
+ li
+  a Buttons
+ li
+  a Links
+ li
+  a Broken Links - Images
+ li
+  a Upload and Download
+ li
+  a Dynamic Properties
+input Full Name
+input name@example.com
+input Current Address
+input
+btn Submit

@@ -1,0 +1,141 @@
+- main:
+  - term:
+    - text: enumerate(
+    - emphasis: iterable
+    - text: ","
+    - emphasis: start=0
+    - text: )
+  - definition:
+    - paragraph:
+      - text: Return an enumerate object.
+      - emphasis: iterable
+      - text: must be a sequence, an
+      - link "iterator":
+        - /url: ../glossary.html#term-iterator
+      - text: ", or some other object which supports iteration. The"
+      - link "__next__()":
+        - /url: stdtypes.html#iterator.__next__
+        - code: __next__()
+      - text: method of the iterator returned by
+      - code: enumerate()
+      - text: returns a tuple containing a count (from
+      - emphasis: start
+      - text: which defaults to 0) and the values obtained from iterating over
+      - emphasis: iterable
+      - text: .
+    - text: ">>> seasons = ['Spring', 'Summer', 'Fall', 'Winter'] >>> list(enumerate(seasons)) [(0, 'Spring'), (1, 'Summer'), (2, 'Fall'), (3, 'Winter')] >>> list(enumerate(seasons, start=1)) [(1, 'Spring'), (2, 'Summer'), (3, 'Fall'), (4, 'Winter')]"
+    - paragraph: "Equivalent to:"
+    - text: "def enumerate(iterable, start=0): n = start for elem in iterable: yield n, elem n += 1"
+  - term:
+    - text: eval(
+    - emphasis: source
+    - text: ","
+    - emphasis: /
+    - text: ","
+    - emphasis: globals=None
+    - text: ","
+    - emphasis: locals=None
+    - text: )
+  - definition:
+    - term: "Parameters:"
+    - definition:
+      - list:
+        - listitem:
+          - paragraph:
+            - strong: source
+            - text: (
+            - link "str":
+              - /url: stdtypes.html#str
+              - code: str
+            - text: "|"
+            - link "code object":
+              - /url: ../reference/datamodel.html#code-objects
+            - text: ) – A Python expression.
+        - listitem:
+          - paragraph:
+            - strong: globals
+            - text: (
+            - link "dict":
+              - /url: stdtypes.html#dict
+              - code: dict
+            - text: "|"
+            - link "frozendict":
+              - /url: stdtypes.html#frozendict
+              - code: frozendict
+            - text: "|"
+            - code: None
+            - text: ") – The global namespace (default:"
+            - code: None
+            - text: ).
+        - listitem:
+          - paragraph:
+            - strong: locals
+            - text: (
+            - link "mapping":
+              - /url: ../glossary.html#term-mapping
+            - text: "|"
+            - code: None
+            - text: ") – The local namespace (default:"
+            - code: None
+            - text: ).
+    - term: "Returns:"
+    - definition:
+      - paragraph: The result of the evaluated expression.
+    - term: "Raises:"
+    - definition:
+      - paragraph: Syntax errors are reported as exceptions.
+    - paragraph: "Warning:"
+    - paragraph: This function executes arbitrary code. Calling it with untrusted user-supplied input will lead to security vulnerabilities.
+    - paragraph:
+      - text: The
+      - emphasis: source
+      - text: argument is parsed and evaluated as a Python expression (technically speaking, an
+      - link "expression list":
+        - /url: ../reference/expressions.html#exprlists
+      - text: ) using the
+      - emphasis: globals
+      - text: and
+      - emphasis: locals
+      - text: mappings as global and local namespace. If the
+      - emphasis: globals
+      - text: dictionary is present and does not contain a value for the key
+      - code: __builtins__
+      - text: ", a reference to the dictionary of the built-in module"
+      - link "builtins":
+        - /url: ../library/builtins.html#module-builtins
+        - code: builtins
+      - text: is inserted under that key before
+      - emphasis: source
+      - text: is parsed. Overriding
+      - code: __builtins__
+      - text: can be used to restrict or change the available names, but this is
+      - strong: not
+      - text: "a security mechanism: the executed code can still access all builtins. If the"
+      - emphasis: locals
+      - text: mapping is omitted it defaults to the
+      - emphasis: globals
+      - text: dictionary. If both mappings are omitted, the source is executed with the and in the environment where is called. Note, will only have access to the (non-locals) in the enclosing environment if they are already referenced in the scope that is calling (e.g. via a statement).
+    - paragraph
+    - paragraph
+- navigation "Main":
+  - heading "Previous topic" [level=4]
+  - paragraph:
+    - link "Built-in Constants":
+      - /url: constants.html
+  - heading "Next topic" [level=4]
+  - paragraph:
+    - link "Built-in Exceptions":
+      - /url: exceptions.html
+  - note "source link":
+    - heading "This page" [level=3]
+    - list:
+      - listitem:
+        - link "Report a bug":
+          - /url: ../bugs.html
+      - listitem:
+        - link "Improve this page":
+          - /url: https://docs.python.org/3/improve-page.html?pagetitle=Built-in+functions&pageurl=https%3A%2F%2Fdocs.python.org%2F3%2Fbuiltins%2Ffunctions.html%23enumerate&pagesource=builtins%2Ffunctions.rst
+      - listitem:
+        - link "Show source":
+          - /url: https://github.com/python/cpython/blob/3.15/Doc/builtins/functions.rst?plain=1
+  - text: «

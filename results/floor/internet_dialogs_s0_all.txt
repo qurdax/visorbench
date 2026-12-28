@@ -1,0 +1,5 @@
+# page https://the-internet.herokuapp.com/javascript_alerts
+main
+ ul
+  li
+   btn Click for JS Alert

@@ -1,0 +1,106 @@
+# page https://playwright.dev/docs/intro
+nav Main
+ a Playwright logo Playwright
+ a Docs
+ a MCP
+ a CLI
+ a API
+ btn Node.js
+ a GitHub repository
+ a Discord server
+ btn Switch between dark and light mode (currently system mode)
+ btn Search (Meta+k) Search ⌘ K
+complementary
+ nav Docs sidebar
+  ul
+   li
+    btn Getting Started [expanded]
+    ul
+     li
+      a Installation
+     li
+      a Writing tests
+     li
+      a Generating tests
+     li
+      a Running and debugging tests
+     li
+      a Trace viewer
+     li
+      a Setting up CI
+     li
+      a VS Code
+   li
+    a Release notes
+   li
+    a Canary releases
+   li
+    btn Playwright Test [expanded]
+    ul
+     li
+      a Agents
+     li
+      a Annotations
+     li
+      a Command line
+     li
+      a Configuration
+     li
+      a Configuration (use)
+     li
+      a Emulation
+     li
+      a Fixtures
+     li
+      a Global setup and teardown
+     li
+      a Parallelism
+     li
+      a Parameterize tests
+main
+ art
+  ul
+   li
+    a How to install Playwright
+   li
+    a What's installed
+   li
+    a How to run the example test
+   li
+    a How to open the HTML test report
+  h Installing PlaywrightDirect link to Installing Playwright [level=2]
+   a Direct link to Installing Playwright
+  h Using npm, yarn or pnpmDirect link to Using npm, yarn or pnpm [level=3]
+   a Direct link to Using npm, yarn or pnpm
+  tabs
+   tab npm
+   tab yarn
+   tab pnpm [selected]
+  panel
+   btn Copy code to clipboard
+  h Using the VS Code ExtensionDirect link to Using the VS Code Extension [level=3]
+   a Direct link to Using the VS Code Extension
+ ul
+  li
+   a Introduction
+  li
+   a Installing Playwright
+   ul
+    li
+     a Using npm, yarn or pnpm
+    li
+     a Using the VS Code Extension
+  li
+   a What's Installed
+  li
+   a Running the Example Test
+  li
+   a HTML Test Reports
+  li
+   a Running the Example Test in UI Mode
+  li
+   a Updating Playwright
+  li
+   a System requirements
+  li
+   a What's next

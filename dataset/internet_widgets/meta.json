@@ -1,0 +1,55 @@
+{
+  "task": "internet_widgets",
+  "url": "https://the-internet.herokuapp.com/",
+  "steps": [
+    {
+      "step": 0,
+      "action": "initial load",
+      "url": "https://the-internet.herokuapp.com/",
+      "error": null,
+      "viewport_hidden_roots": 50
+    },
+    {
+      "step": 1,
+      "action": "open Dropdown page",
+      "url": "https://the-internet.herokuapp.com/dropdown",
+      "error": null,
+      "viewport_hidden_roots": 6
+    },
+    {
+      "step": 2,
+      "action": "select Option 2",
+      "url": "https://the-internet.herokuapp.com/dropdown",
+      "error": null,
+      "viewport_hidden_roots": 6
+    },
+    {
+      "step": 3,
+      "action": "go back to index",
+      "url": "https://the-internet.herokuapp.com/",
+      "error": null,
+      "viewport_hidden_roots": 50
+    },
+    {
+      "step": 4,
+      "action": "open Checkboxes page",
+      "url": "https://the-internet.herokuapp.com/checkboxes",
+      "error": null,
+      "viewport_hidden_roots": 3
+    },
+    {
+      "step": 5,
+      "action": "check checkbox 1",
+      "url": "https://the-internet.herokuapp.com/checkboxes",
+      "error": null,
+      "viewport_hidden_roots": 3
+    },
+    {
+      "step": 6,
+      "action": "uncheck checkbox 2",
+      "url": "https://the-internet.herokuapp.com/checkboxes",
+      "error": null,
+      "viewport_hidden_roots": 3
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+- banner:
+  - link "Web Scraper Cloud replaces your complex scraping stack. Try it free for 7 days":
+    - /url: https://cloud.webscraper.io/register?utm_source=cloud-landing&utm_medium=announcement-bar
+    - text: Web Scraper Cloud replaces your complex scraping stack. Try it free for 7 days
+    - img
+  - button "Close":
+    - img
+  - navigation "Primary":
+    - link "Web Scraper":
+      - /url: /
+      - img "Web Scraper"
+    - list:
+      - listitem:
+        - link "Web Scraper Cloud":
+          - /url: /
+      - listitem:
+        - link "Extension":
+          - /url: /web-scraper-extension
+      - listitem:
+        - link "Pricing":
+          - /url: /pricing
+      - listitem:
+        - link "Marketplace":
+          - /url: /marketplace
+      - listitem:
+        - button "Solutions":
+          - text: Solutions
+          - img
+      - listitem:
+        - button "Learn":
+          - text: Learn
+          - img
+    - link "Install extension":
+      - /url: https://chromewebstore.google.com/detail/web-scraper/jnhgnonknehpejjnehehllkliplmbmhn?hl=en
+    - link "Cloud login":
+      - /url: https://cloud.webscraper.io/
+- main:
+  - heading "Test Sites" [level=1]
+  - navigation:
+    - list:
+      - listitem:
+        - link "Home":
+          - /url: /test-sites/e-commerce/static
+      - listitem:
+        - link "Navigation category":
+          - /url: /test-sites/e-commerce/static/computers
+          - text: Computers
+      - listitem:
+        - link "Navigation category":
+          - /url: /test-sites/e-commerce/static/phones
+          - text: Phones
+  - heading "E-commerce training site" [level=2]
+  - paragraph: Welcome to WebScraper e-commerce site. You can use this site for training to learn how to use the Web Scraper. Items listed here are not for sale.
+  - heading "Top items being scraped right now" [level=3]
+  - img "item"
+  - heading "$1114.55" [level=4]
+  - heading "Toshiba Porteg..." [level=4]:
+    - link "Toshiba Porteg...":
+      - /url: /test-sites/e-commerce/static/product/102
+  - paragraph: Toshiba Portege Z30-C-16J Grey, 13.3" FHD, Core i5-6200U, 8GB, 256GB SSD, Windows 10 Pro
+  - img "item"
+  - heading "$1143.4" [level=4]
+  - heading "Dell Latitude..." [level=4]:
+    - link "Dell Latitude...":
+      - /url: /test-sites/e-commerce/static/product/110
+  - paragraph: Dell Latitude 5480, 14" FHD, Core i5-7440HQ, 8GB, 256GB SSD, Windows 10 Pro
+  - img "item"
+  - heading "$1273.11" [level=4]
+  - heading "Hewlett Packar..." [level=4]:
+    - link "Hewlett Packar...":
+      - /url: /test-sites/e-commerce/static/product/133
+  - paragraph: Hewlett Packard Spectre 13-v106na Dark Ash Silver, 13.3" FHD IPS, Core i5-7200U, 8GB, 256GB SSD, Windows 10 Home
+- button "Customer support"

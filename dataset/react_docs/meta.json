@@ -1,0 +1,55 @@
+{
+  "task": "react_docs",
+  "url": "https://react.dev/",
+  "steps": [
+    {
+      "step": 0,
+      "action": "initial load",
+      "url": "https://react.dev/",
+      "error": null,
+      "viewport_hidden_roots": 20
+    },
+    {
+      "step": 1,
+      "action": "open Learn",
+      "url": "https://react.dev/learn",
+      "error": null,
+      "viewport_hidden_roots": 39
+    },
+    {
+      "step": 2,
+      "action": "open search dialog",
+      "url": "https://react.dev/learn",
+      "error": null,
+      "viewport_hidden_roots": 43
+    },
+    {
+      "step": 3,
+      "action": "type 'useState'",
+      "url": "https://react.dev/learn",
+      "error": null,
+      "viewport_hidden_roots": 50
+    },
+    {
+      "step": 4,
+      "action": "open first suggestion",
+      "url": "https://react.dev/reference/react/useState",
+      "error": null,
+      "viewport_hidden_roots": 106
+    },
+    {
+      "step": 5,
+      "action": "scroll down",
+      "url": "https://react.dev/reference/react/useState",
+      "error": null,
+      "viewport_hidden_roots": 108
+    },
+    {
+      "step": 6,
+      "action": "open Reference",
+      "url": "https://react.dev/reference/react",
+      "error": null,
+      "viewport_hidden_roots": 57
+    }
+  ]
+}
